@@ -128,7 +128,191 @@
         ],
         "add": true
       },
-      "ambient_tint": "#6f86c9"
+      "ambient_tint": "#6f86c9",
+      "looks": [
+        {
+          "id": "overgrown",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "@floor_vines_3",
+            "@floor_vines_4",
+            "@floor_vines_5",
+            "@floor_vines_6"
+          ],
+          "wall_alternates": [
+            {
+              "weight": 80,
+              "prefixes": [
+                "wall_vines"
+              ]
+            }
+          ],
+          "modulate": [
+            1.0,
+            1.02,
+            0.94,
+            1
+          ],
+          "ambient_tint": "#7fae8a",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 100
+            },
+            {
+              "id": "mold_1",
+              "weight": 35
+            },
+            {
+              "id": "mold_2",
+              "weight": 35
+            },
+            {
+              "id": "campfire",
+              "weight": 12
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              0.78,
+              0.88,
+              0.6
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.0,
+              1.03,
+              0.94
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#8fa878"
+          },
+          "dress": {
+            "rubble": 0.008,
+            "pools": 4,
+            "pool_size": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "id": "flooded",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "floor_vines"
+          ],
+          "wall_alternates": [
+            {
+              "weight": 25,
+              "prefixes": [
+                "wall_vines"
+              ]
+            }
+          ],
+          "modulate": [
+            0.95,
+            1.0,
+            1.05,
+            1
+          ],
+          "ambient_tint": "#5f9ac9",
+          "wall_torches": 0.14,
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.0,
+            "color": [
+              0.65,
+              0.8,
+              0.95
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.97,
+              1.0,
+              1.05
+            ],
+            "saturation": 1.08,
+            "memory_tint": "#7f9ab8"
+          },
+          "dress": {
+            "rubble": 0.008,
+            "pools": 10,
+            "pool_size": [
+              2,
+              4
+            ]
+          }
+        },
+        {
+          "id": "torchlit",
+          "floor_secondary": [
+            "labyrinth"
+          ],
+          "wall_alternates": [
+            {
+              "weight": 45,
+              "prefixes": [
+                "dungeon_alt"
+              ]
+            }
+          ],
+          "wall_torches": 0.24,
+          "ambient_density": 0.018,
+          "ambient_tint": "#c98f5a",
+          "modulate": [
+            1.05,
+            0.98,
+            0.88,
+            1
+          ],
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 100
+            },
+            {
+              "id": "flame_0",
+              "weight": 50
+            },
+            {
+              "id": "campfire",
+              "weight": 35
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.4,
+            "color": [
+              1.0,
+              0.75,
+              0.45
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.07,
+              1.0,
+              0.9
+            ],
+            "saturation": 1.12
+          },
+          "dress": {
+            "rubble": 0.008
+          }
+        }
+      ]
     },
     "dungeon_dark": {
       "display_name": "the Dark Dungeon",
