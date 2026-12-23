@@ -200,7 +200,8 @@
               2,
               3
             ]
-          }
+          },
+          "fog_edge": "ragged"
         },
         {
           "id": "flooded",
@@ -252,7 +253,8 @@
               2,
               4
             ]
-          }
+          },
+          "fog_edge": "mist"
         },
         {
           "id": "torchlit",
@@ -310,9 +312,11 @@
           },
           "dress": {
             "rubble": 0.008
-          }
+          },
+          "fog_edge": "smooth"
         }
-      ]
+      ],
+      "fog_edge": "smooth"
     },
     "dungeon_dark": {
       "display_name": "the Dark Dungeon",
@@ -500,7 +504,8 @@
               2,
               4
             ]
-          }
+          },
+          "fog_edge": "mist"
         },
         {
           "id": "catacombs",
@@ -550,9 +555,11 @@
           },
           "dress": {
             "rubble": 0.02
-          }
+          },
+          "fog_edge": "ragged"
         }
-      ]
+      ],
+      "fog_edge": "smooth"
     },
     "mines": {
       "display_name": "the Orcish Mines",
@@ -791,9 +798,11 @@
               2,
               3
             ]
-          }
+          },
+          "fog_edge": "mist"
         }
-      ]
+      ],
+      "fog_edge": "ragged"
     },
     "lair": {
       "display_name": "the Lair",
@@ -1044,9 +1053,11 @@
               2,
               4
             ]
-          }
+          },
+          "fog_edge": "mist"
         }
-      ]
+      ],
+      "fog_edge": "ragged"
     },
     "forest": {
       "display_name": "the Forest",
@@ -1227,7 +1238,8 @@
             ],
             "saturation": 1.12,
             "memory_tint": "#b89060"
-          }
+          },
+          "fog_edge": "ragged"
         },
         {
           "id": "moonlit",
@@ -1288,7 +1300,8 @@
             ]
           }
         }
-      ]
+      ],
+      "fog_edge": "mist"
     },
     "swamp": {
       "display_name": "the Swamp",
@@ -1412,7 +1425,8 @@
           0.4
         ]
       },
-      "ambient_tint": "#7f8a3e"
+      "ambient_tint": "#7f8a3e",
+      "fog_edge": "mist"
     },
     "snake": {
       "display_name": "the Snake Pit",
@@ -1516,7 +1530,8 @@
         ],
         "add": true
       },
-      "ambient_tint": "#b0963f"
+      "ambient_tint": "#b0963f",
+      "fog_edge": "ragged"
     },
     "shoals": {
       "display_name": "the Shoals",
@@ -1611,7 +1626,8 @@
           1.0
         ]
       },
-      "ambient_tint": "#3f9aa8"
+      "ambient_tint": "#3f9aa8",
+      "fog_edge": "mist"
     },
     "orc": {
       "display_name": "the Orc Hold",
@@ -1833,9 +1849,11 @@
               0.94
             ],
             "saturation": 1.05
-          }
+          },
+          "fog_edge": "smooth"
         }
-      ]
+      ],
+      "fog_edge": "ragged"
     },
     "vaults": {
       "display_name": "the Vaults",
@@ -1951,7 +1969,8 @@
           "weight": 1
         }
       ],
-      "ambient_tint": "#8494b0"
+      "ambient_tint": "#8494b0",
+      "fog_edge": "smooth"
     },
     "crypt": {
       "display_name": "the Crypt",
@@ -2067,7 +2086,8 @@
         "kind": "dust",
         "density": 0.8
       },
-      "ambient_tint": "#6a5fb8"
+      "ambient_tint": "#6a5fb8",
+      "fog_edge": "mist"
     },
     "tomb": {
       "display_name": "the Tomb",
@@ -2189,7 +2209,8 @@
         ],
         "add": true
       },
-      "ambient_tint": "#b09060"
+      "ambient_tint": "#b09060",
+      "fog_edge": "smooth"
     },
     "forge": {
       "display_name": "the Forge",
@@ -2314,7 +2335,8 @@
       "atmosphere": {
         "kind": "embers"
       },
-      "ambient_tint": "#b8402a"
+      "ambient_tint": "#b8402a",
+      "fog_edge": "ragged"
     },
     "glacier": {
       "display_name": "the Glacier",
@@ -2425,7 +2447,8 @@
       "atmosphere": {
         "kind": "snow"
       },
-      "ambient_tint": "#6fb2e0"
+      "ambient_tint": "#6fb2e0",
+      "fog_edge": "mist"
     },
     "slime": {
       "display_name": "the Slime Pits",
@@ -2539,7 +2562,8 @@
           0.3
         ]
       },
-      "ambient_tint": "#8ab83a"
+      "ambient_tint": "#8ab83a",
+      "fog_edge": "mist"
     },
     "hive": {
       "display_name": "the Hive",
@@ -2650,7 +2674,8 @@
           0.3
         ]
       },
-      "ambient_tint": "#c0902a"
+      "ambient_tint": "#c0902a",
+      "fog_edge": "ragged"
     },
     "labyrinth": {
       "display_name": "the Labyrinth",
@@ -2769,7 +2794,8 @@
         "density": 0.5,
         "add": true
       },
-      "ambient_tint": "#8a8478"
+      "ambient_tint": "#8a8478",
+      "fog_edge": "smooth"
     },
     "abyss": {
       "display_name": "the Abyss",
@@ -2890,7 +2916,8 @@
           1.0
         ]
       },
-      "ambient_tint": "#9a3fa8"
+      "ambient_tint": "#9a3fa8",
+      "fog_edge": "mist"
     },
     "pandemonium": {
       "display_name": "Pandemonium",
@@ -3024,7 +3051,8 @@
           0.5
         ]
       },
-      "ambient_tint": "#b82a3a"
+      "ambient_tint": "#b82a3a",
+      "fog_edge": "ragged"
     },
     "zot": {
       "display_name": "the Realm of Zot",
@@ -3145,7 +3173,8 @@
           "weight": 1
         }
       ],
-      "ambient_tint": "#8a4fd0"
+      "ambient_tint": "#8a4fd0",
+      "fog_edge": "smooth"
     },
     "elf": {
       "display_name": "the Elven Halls",
@@ -3257,7 +3286,8 @@
           1.0
         ]
       },
-      "ambient_tint": "#9a8ad0"
+      "ambient_tint": "#9a8ad0",
+      "fog_edge": "smooth"
     },
     "spider": {
       "display_name": "the Spider Nest",
@@ -3369,7 +3399,8 @@
         ],
         "add": true
       },
-      "ambient_tint": "#7a8a50"
+      "ambient_tint": "#7a8a50",
+      "fog_edge": "ragged"
     },
     "temple": {
       "display_name": "the Ecumenical Temple",
@@ -3588,9 +3619,11 @@
               2,
               3
             ]
-          }
+          },
+          "fog_edge": "mist"
         }
-      ]
+      ],
+      "fog_edge": "smooth"
     },
     "depths": {
       "display_name": "the Depths",
@@ -3740,7 +3773,8 @@
         ],
         "add": true
       },
-      "ambient_tint": "#3f5ab8"
+      "ambient_tint": "#3f5ab8",
+      "fog_edge": "ragged"
     },
     "portal_sewer": {
       "display_name": "the Sewers",
@@ -3851,7 +3885,8 @@
       },
       "ambient_tint": "#5f8a4a",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "mist"
     },
     "portal_ossuary": {
       "display_name": "an Ossuary",
@@ -3962,7 +3997,8 @@
       },
       "ambient_tint": "#a88c58",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "ragged"
     },
     "portal_bailey": {
       "display_name": "the Bailey",
@@ -4074,7 +4110,8 @@
       },
       "ambient_tint": "#8a7448",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "smooth"
     },
     "portal_wizlab": {
       "display_name": "a Wizard's Laboratory",
@@ -4189,7 +4226,8 @@
       },
       "ambient_tint": "#9a5ad0",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "mist"
     },
     "portal_bazaar": {
       "display_name": "the Bazaar",
@@ -4300,7 +4338,8 @@
       },
       "ambient_tint": "#c8a868",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "smooth"
     },
     "portal_trove": {
       "display_name": "a Treasure Trove",
@@ -4410,7 +4449,8 @@
       },
       "ambient_tint": "#d8a838",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "smooth"
     },
     "portal_ice_cave": {
       "display_name": "an Ice Cave",
@@ -4516,7 +4556,8 @@
       },
       "ambient_tint": "#7ab8e8",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "mist"
     },
     "portal_volcano": {
       "display_name": "a Volcano",
@@ -4622,7 +4663,8 @@
       },
       "ambient_tint": "#d05028",
       "encompass_chance": 0.9,
-      "portal_only": true
+      "portal_only": true,
+      "fog_edge": "ragged"
     }
   }
 }
