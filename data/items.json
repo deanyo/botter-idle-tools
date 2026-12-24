@@ -3404,9 +3404,10 @@
 				"of_max_health": 5
 			},
 			"default_tint": {
-				"hue": 0,
+				"hue": 5,
 				"sat": 1.2,
-				"mode": "normal"
+				"mode": "colorize",
+				"colorize_strength": 1.0
 			}
 		},
 		{
@@ -3453,7 +3454,7 @@
 				"of_max_health": 5
 			},
 			"default_tint": {
-				"hue": 120,
+				"hue": 0,
 				"sat": 1.1,
 				"mode": "normal"
 			}
@@ -3502,7 +3503,7 @@
 				"of_max_health": 5
 			},
 			"default_tint": {
-				"hue": 200,
+				"hue": 0,
 				"sat": 1.1,
 				"mode": "normal"
 			}
@@ -3996,7 +3997,7 @@
 				"of_max_health": 5
 			},
 			"default_tint": {
-				"hue": 45,
+				"hue": 0,
 				"sat": 1.15,
 				"mode": "normal"
 			}
@@ -16442,8 +16443,8 @@
 			"damage_min": 45,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 1.7,
-				"mode": "normal",
+				"hue": 355.0,
+				"mode": "colorize",
 				"sat": 1.177
 			},
 			"drop_weights": [
@@ -18703,7 +18704,7 @@
 			"damage_min": 63,
 			"damage_type": "dark",
 			"default_tint": {
-				"hue": 11.6,
+				"hue": 330.0,
 				"mode": "normal",
 				"sat": 1.228
 			},
@@ -19595,8 +19596,8 @@
 			},
 			"base_type": "ring_stealth",
 			"default_tint": {
-				"hue": 355.8,
-				"mode": "normal",
+				"hue": 355.0,
+				"mode": "colorize",
 				"sat": 1.042
 			},
 			"drop_weights": [
@@ -19661,7 +19662,7 @@
 			},
 			"base_type": "amulet_acrobat",
 			"default_tint": {
-				"hue": 15.2,
+				"hue": 240.0,
 				"mode": "shimmer",
 				"sat": 1.162
 			},
@@ -19980,7 +19981,7 @@
 			},
 			"base_type": "amulet_faith",
 			"default_tint": {
-				"hue": 154.4,
+				"hue": 105.0,
 				"mode": "shimmer",
 				"sat": 1.083
 			},
@@ -20285,7 +20286,7 @@
 			},
 			"base_type": "ring_dexterity",
 			"default_tint": {
-				"hue": 147.4,
+				"hue": 25.0,
 				"mode": "shimmer",
 				"sat": 0.884
 			},
@@ -22791,7 +22792,7 @@
 				"of_cryomancer": 35
 			},
 			"default_tint": {
-				"hue": 200,
+				"hue": 0,
 				"sat": 1.0,
 				"mode": "normal"
 			}
