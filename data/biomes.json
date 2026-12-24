@@ -2592,6 +2592,9 @@
         "hive"
       ],
       "wall_accent": [],
+      "wall_top": [
+        "sandstone_wall"
+      ],
       "modulate": [
         1.05,
         1,
