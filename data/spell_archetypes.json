@@ -243,7 +243,7 @@
 			"element": "dark",
 			"mana_cost": 8,
 			"primary_stat": "int",
-			"projectile": "res://assets/tiles/projectiles/drain.png",
+			"projectile": "res://assets/tiles/spells/effects/blood_arrow2.png",
 			"projectile_speed": 280.0,
 			"range_cells": 8,
 			"trail_flavor": "dark",
