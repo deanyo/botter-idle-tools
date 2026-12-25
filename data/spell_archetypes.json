@@ -544,6 +544,7 @@
 			"element": "poison",
 			"mana_cost": 9,
 			"primary_stat": "int",
+			"alt_stat": "dex",
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 5,
