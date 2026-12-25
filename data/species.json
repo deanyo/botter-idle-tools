@@ -27,7 +27,7 @@
         "id": "human_flexibility",
         "kind": "highest_stat_pct",
         "value": 5,
-        "desc": "+5% to your highest primary stat (auto-detects build)."
+        "desc": "+5% to its highest stat."
       }
     },
     {
@@ -56,7 +56,7 @@
         "id": "spriggan_quickfoot",
         "kind": "evasion_flat",
         "value": 8,
-        "desc": "+8 innate evasion rating (increased by Dexterity)."
+        "desc": "+8 evasion, improved by Dexterity."
       }
     },
     {
@@ -85,7 +85,7 @@
         "id": "minotaur_brute_swing",
         "kind": "every_nth_armor_pen",
         "value": 5,
-        "desc": "Every 5th hit ignores enemy armor entirely."
+        "desc": "Every 5th hit ignores armor."
       }
     },
     {
@@ -117,7 +117,7 @@
         "id": "naga_serpent_blood",
         "kind": "poison_immune_threshold",
         "value": 100,
-        "desc": "100% poison resistance threshold + immune to slow."
+        "desc": "Immune to poison and to being slowed."
       }
     },
     {
@@ -146,7 +146,7 @@
         "id": "tengu_swift_arrow",
         "kind": "spell_proj_speed_flat",
         "value": 25,
-        "desc": "+25% projectile speed for spells (sky-blooded reflexes)."
+        "desc": "Spell projectiles fly 25% faster."
       }
     },
     {
@@ -175,7 +175,7 @@
         "id": "troll_inverted_regen",
         "kind": "missing_hp_regen_pct",
         "value": 4,
-        "desc": "Regen scales with missing HP \u2014 at 0% HP regens at +4\u00d7 base rate (DCSS troll shape)."
+        "desc": "Heals faster the more hurt it is, up to 5 times as fast."
       }
     },
     {
@@ -210,7 +210,7 @@
         "id": "octopode_eight_arms",
         "kind": "ring_dr_skip",
         "value": 0,
-        "desc": "Ring affixes ignore per-affix-id DR with each other (rings stack at full effectiveness)."
+        "desc": "Can wear four rings at once."
       }
     },
     {
@@ -242,7 +242,7 @@
         "params": {
           "holy_taken_pct": 25
         },
-        "desc": "+25% fire-spell damage. Take +25% holy damage."
+        "desc": "+25% fire spell damage, but takes 25% more holy damage."
       }
     },
     {
@@ -271,7 +271,7 @@
         "id": "vampire_blood_thirst",
         "kind": "lifesteal_cap_bump",
         "value": 5,
-        "desc": "+5% Lifesteal."
+        "desc": "+5% lifesteal."
       }
     },
     {
@@ -301,7 +301,7 @@
         "id": "mummy_dryflesh",
         "kind": "undead_immunities",
         "value": 0,
-        "desc": "Immune to bleed, poison, and lifesteal-against (dry bone yields no blood)."
+        "desc": "Immune to bleeding, poison and life drain."
       }
     },
     {
@@ -335,7 +335,7 @@
           "duration_s": 8.0,
           "threshold_pct": 30
         },
-        "desc": "At <30% HP: +50% damage and +50% haste for 8s. Once per floor."
+        "desc": "Below 30% HP: +50% damage and haste for 8 seconds, once per floor."
       }
     },
     {
@@ -365,7 +365,7 @@
         "id": "deep_elf_scholar",
         "kind": "spell_damage_cap_bump",
         "value": 30,
-        "desc": "+30% Spell Damage."
+        "desc": "+30% spell damage."
       }
     },
     {
@@ -394,7 +394,7 @@
         "id": "gargoyle_living_stone",
         "kind": "hp_pct_armor_scaler",
         "value": 50,
-        "desc": "+50% armor while at full HP, scales down linearly to +0% at 0% HP."
+        "desc": "+50% armor at full HP, fading as it gets hurt."
       }
     },
     {
@@ -423,7 +423,7 @@
         "id": "halfling_lucky_pockets",
         "kind": "loot_quantity_flat",
         "value": 10,
-        "desc": "+10% loot quantity (extra-drop chance)."
+        "desc": "+10% chance of extra loot."
       }
     },
     {
@@ -452,7 +452,7 @@
         "id": "kobold_scavenger",
         "kind": "on_kill_extra_gold",
         "value": 25,
-        "desc": "25% chance on kill to find extra gold (scavenger flavor)."
+        "desc": "25% chance of extra gold from each kill."
       }
     }
   ]
