@@ -62,16 +62,38 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 100
+          "weight": 45
+        },
+        {
+          "id": "lamp",
+          "weight": 35
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 35
         },
         {
           "id": "flame_0",
-          "weight": 30
+          "weight": 25
         },
         {
           "id": "campfire",
           "weight": 12
         }
+      ],
+      "props": [
+        "bust",
+        "column",
+        "broken_column",
+        "stone_sword",
+        "statue_sigmund",
+        "statue_hero",
+        "training_dummy",
+        "large_box",
+        "bones",
+        "cheese",
+        "card_deck",
+        "rock"
       ],
       "ambient_density": 0.012,
       "wall_torches": 0.08,
@@ -385,12 +407,30 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 60
+          "weight": 30
+        },
+        {
+          "id": "lamp",
+          "weight": 20
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 15
         },
         {
           "id": "flame_0",
           "weight": 50
         }
+      ],
+      "props": [
+        "bones",
+        "broken_column",
+        "statue_hero",
+        "stone_sword",
+        "bust",
+        "large_box",
+        "hand_mirror",
+        "cheese"
       ],
       "ambient_density": 0.018,
       "layout": "basic",
@@ -626,12 +666,30 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 70
+          "weight": 20
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 55
+        },
+        {
+          "id": "lamp",
+          "weight": 20
         },
         {
           "id": "sparkles_1",
-          "weight": 30
+          "weight": 25
         }
+      ],
+      "props": [
+        "rock",
+        "boulder",
+        "large_box",
+        "statue_dwarf",
+        "machine",
+        "stump",
+        "sausage",
+        "bones"
       ],
       "ambient_density": 0.014,
       "wall_torches": 0.08,
@@ -882,16 +940,28 @@
       "ambient_decor": [
         {
           "id": "mold_1",
-          "weight": 60
+          "weight": 50
         },
         {
           "id": "mold_2",
-          "weight": 60
+          "weight": 50
+        },
+        {
+          "id": "glow_mold",
+          "weight": 40
         },
         {
           "id": "flame_0",
           "weight": 20
         }
+      ],
+      "props": [
+        "bones",
+        "boulder",
+        "statue_centaur",
+        "statue_snail",
+        "stump",
+        "rock"
       ],
       "ambient_density": 0.018,
       "layout": "caves_open",
@@ -1147,16 +1217,28 @@
       "ambient_decor": [
         {
           "id": "mold_1",
-          "weight": 50
+          "weight": 40
         },
         {
           "id": "mold_2",
-          "weight": 50
+          "weight": 40
+        },
+        {
+          "id": "glow_mold",
+          "weight": 40
         },
         {
           "id": "flame_0",
           "weight": 15
         }
+      ],
+      "props": [
+        "stump",
+        "statue_archer",
+        "statue_centaur",
+        "statue_cat",
+        "bones",
+        "broken_column"
       ],
       "ambient_density": 0.014,
       "layout": "caves_open",
@@ -1394,16 +1476,28 @@
       "ambient_decor": [
         {
           "id": "mold_1",
-          "weight": 80
+          "weight": 60
         },
         {
           "id": "mold_2",
-          "weight": 50
+          "weight": 40
+        },
+        {
+          "id": "glow_mold",
+          "weight": 40
         },
         {
           "id": "flame_0",
           "weight": 10
         }
+      ],
+      "props": [
+        "statue_snail",
+        "statue_hydra",
+        "bones",
+        "blue_bottle",
+        "broken_column",
+        "rock"
       ],
       "ambient_density": 0.02,
       "layout": "caves",
@@ -1666,8 +1760,24 @@
       "ambient_decor": [
         {
           "id": "orb",
-          "weight": 50
+          "weight": 30
+        },
+        {
+          "id": "rune_stone",
+          "weight": 20
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 15
         }
+      ],
+      "props": [
+        "statue_naga",
+        "bones",
+        "column",
+        "broken_column",
+        "hand_mirror",
+        "rock"
       ],
       "ambient_density": 0.012,
       "layout": "caves_tight",
@@ -1912,8 +2022,23 @@
       "ambient_decor": [
         {
           "id": "crystal_orb",
-          "weight": 50
+          "weight": 35
+        },
+        {
+          "id": "rune_stone",
+          "weight": 15
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 15
         }
+      ],
+      "props": [
+        "statue_mermaid",
+        "blue_bottle",
+        "rock",
+        "large_box",
+        "broken_column"
       ],
       "ambient_density": 0.01,
       "layout": "caves_open",
@@ -2144,7 +2269,11 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 80
+          "weight": 35
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 35
         },
         {
           "id": "flame_0",
@@ -2153,7 +2282,20 @@
         {
           "id": "flame_1",
           "weight": 40
+        },
+        {
+          "id": "campfire",
+          "weight": 12
         }
+      ],
+      "props": [
+        "orcish_idol",
+        "horn",
+        "sausage",
+        "training_dummy",
+        "large_box",
+        "bones",
+        "card_deck"
       ],
       "ambient_density": 0.02,
       "wall_torches": 0.08,
@@ -2371,16 +2513,38 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 80
+          "weight": 20
+        },
+        {
+          "id": "lamp",
+          "weight": 35
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 35
         },
         {
           "id": "magic_lamp",
-          "weight": 50
+          "weight": 35
         },
         {
           "id": "orb",
-          "weight": 30
+          "weight": 20
+        },
+        {
+          "id": "rune_stone",
+          "weight": 15
         }
+      ],
+      "props": [
+        "golden_statue",
+        "jade_elephant",
+        "iron_golem",
+        "key",
+        "card_deck",
+        "large_box",
+        "bust",
+        "column"
       ],
       "ambient_density": 0.014,
       "layout": "basic",
@@ -2611,16 +2775,29 @@
       "ambient_decor": [
         {
           "id": "flame_0",
-          "weight": 70
+          "weight": 60
         },
         {
           "id": "flame_1",
-          "weight": 60
+          "weight": 50
         },
         {
           "id": "flame_2",
           "weight": 40
+        },
+        {
+          "id": "lantern",
+          "weight": 20
         }
+      ],
+      "props": [
+        "sarcophagus",
+        "statue_wraith",
+        "bones",
+        "broken_column",
+        "statue_evil",
+        "bust",
+        "stump"
       ],
       "ambient_density": 0.022,
       "layout": "basic",
@@ -2845,16 +3022,33 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 60
+          "weight": 25
+        },
+        {
+          "id": "lamp",
+          "weight": 25
         },
         {
           "id": "magic_lamp",
-          "weight": 50
+          "weight": 40
         },
         {
           "id": "flame_0",
           "weight": 30
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 20
         }
+      ],
+      "props": [
+        "obelisk",
+        "ushabti",
+        "sarcophagus",
+        "pillar_of_salt",
+        "statue_cat",
+        "golden_statue",
+        "broken_column"
       ],
       "ambient_density": 0.014,
       "layout": "basic",
@@ -3133,7 +3327,19 @@
         {
           "id": "flame_2",
           "weight": 60
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 30
         }
+      ],
+      "props": [
+        "machine",
+        "iron_golem",
+        "statue_dwarf",
+        "training_dummy",
+        "stump",
+        "rock"
       ],
       "ambient_density": 0.03,
       "layout": "caves_open",
@@ -3351,12 +3557,28 @@
       "ambient_decor": [
         {
           "id": "crystal_orb",
-          "weight": 80
+          "weight": 40
         },
         {
           "id": "orb",
-          "weight": 40
+          "weight": 20
+        },
+        {
+          "id": "ice_block",
+          "weight": 60
+        },
+        {
+          "id": "rune_stone",
+          "weight": 20
         }
+      ],
+      "props": [
+        "frozen_fruit",
+        "rock",
+        "statue_snail",
+        "stump",
+        "broken_column",
+        "pillar_of_salt"
       ],
       "ambient_density": 0.018,
       "layout": "caves_open",
@@ -3585,12 +3807,23 @@
       "ambient_decor": [
         {
           "id": "mold_1",
-          "weight": 80
+          "weight": 60
         },
         {
           "id": "mold_2",
-          "weight": 80
+          "weight": 60
+        },
+        {
+          "id": "glow_mold",
+          "weight": 40
         }
+      ],
+      "props": [
+        "royal_jelly",
+        "statue_snail",
+        "bones",
+        "blue_bottle",
+        "broken_column"
       ],
       "ambient_density": 0.025,
       "layout": "caves",
@@ -3809,13 +4042,28 @@
       ],
       "ambient_decor": [
         {
+          "id": "brass_lantern",
+          "weight": 30
+        },
+        {
           "id": "lantern",
-          "weight": 50
+          "weight": 15
         },
         {
           "id": "sparkles_1",
-          "weight": 50
+          "weight": 40
+        },
+        {
+          "id": "lamp",
+          "weight": 15
         }
+      ],
+      "props": [
+        "honeycomb",
+        "bones",
+        "stump",
+        "rock",
+        "blue_bottle"
       ],
       "ambient_density": 0.018,
       "layout": "caves_tight",
@@ -4047,12 +4295,28 @@
       "ambient_decor": [
         {
           "id": "magic_lamp",
-          "weight": 80
+          "weight": 50
         },
         {
           "id": "zot_pillar",
           "weight": 30
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 30
+        },
+        {
+          "id": "rune_stone",
+          "weight": 25
         }
+      ],
+      "props": [
+        "key",
+        "statue_triangle",
+        "statue_twins",
+        "bones",
+        "column",
+        "cheese"
       ],
       "ambient_density": 0.012,
       "layout": "basic",
@@ -4295,16 +4559,30 @@
       "ambient_decor": [
         {
           "id": "orb_2",
-          "weight": 80
+          "weight": 40
         },
         {
           "id": "crystal_orb",
-          "weight": 80
+          "weight": 50
         },
         {
           "id": "magic_lamp",
-          "weight": 40
+          "weight": 25
+        },
+        {
+          "id": "small_maelstrom",
+          "weight": 50
+        },
+        {
+          "id": "prism",
+          "weight": 30
         }
+      ],
+      "props": [
+        "statue_evil",
+        "statue_triangle",
+        "broken_column",
+        "hand_mirror"
       ],
       "ambient_density": 0.02,
       "layout": "caves",
@@ -4544,7 +4822,7 @@
       "ambient_decor": [
         {
           "id": "flame_0",
-          "weight": 80
+          "weight": 70
         },
         {
           "id": "flame_2",
@@ -4553,7 +4831,19 @@
         {
           "id": "zot_pillar",
           "weight": 30
+        },
+        {
+          "id": "prism",
+          "weight": 20
         }
+      ],
+      "props": [
+        "demonic_bust",
+        "statue_dragon",
+        "statue_evil",
+        "bones",
+        "pillar_of_salt",
+        "sausage"
       ],
       "ambient_density": 0.025,
       "layout": "caves_open",
@@ -4810,16 +5100,31 @@
       "ambient_decor": [
         {
           "id": "zot_pillar",
-          "weight": 100
+          "weight": 80
         },
         {
           "id": "magic_lamp",
-          "weight": 60
+          "weight": 40
         },
         {
           "id": "crystal_orb",
-          "weight": 50
+          "weight": 40
+        },
+        {
+          "id": "rune_stone",
+          "weight": 40
+        },
+        {
+          "id": "prism",
+          "weight": 30
         }
+      ],
+      "props": [
+        "golden_statue",
+        "statue_dragon",
+        "statue_triangle",
+        "column",
+        "key"
       ],
       "ambient_density": 0.025,
       "layout": "basic",
@@ -5044,8 +5349,33 @@
       "ambient_decor": [
         {
           "id": "magic_lamp",
-          "weight": 95
+          "weight": 25
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 35
+        },
+        {
+          "id": "crystal_orb",
+          "weight": 25
+        },
+        {
+          "id": "rune_stone",
+          "weight": 25
+        },
+        {
+          "id": "prism",
+          "weight": 20
         }
+      ],
+      "props": [
+        "statue_archer",
+        "statue_cat",
+        "statue_princess",
+        "hand_mirror",
+        "column",
+        "blue_bottle",
+        "card_deck"
       ],
       "ambient_density": 0.018,
       "layout": "basic",
@@ -5290,12 +5620,23 @@
       "ambient_decor": [
         {
           "id": "mold_1",
-          "weight": 50
+          "weight": 45
         },
         {
           "id": "mold_2",
-          "weight": 40
+          "weight": 35
+        },
+        {
+          "id": "glow_mold",
+          "weight": 35
         }
+      ],
+      "props": [
+        "bones",
+        "broken_column",
+        "large_box",
+        "stump",
+        "rock"
       ],
       "ambient_density": 0.014,
       "layout": "caves",
@@ -5508,12 +5849,28 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 100
+          "weight": 35
+        },
+        {
+          "id": "lamp",
+          "weight": 45
         },
         {
           "id": "magic_lamp",
-          "weight": 60
+          "weight": 35
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 45
         }
+      ],
+      "props": [
+        "column",
+        "statue_cat",
+        "statue_twins",
+        "bust",
+        "hand_mirror",
+        "statue_princess"
       ],
       "ambient_density": 0.022,
       "wall_torches": 0.06,
@@ -5763,12 +6120,28 @@
       "ambient_decor": [
         {
           "id": "crystal_orb",
-          "weight": 60
+          "weight": 45
         },
         {
           "id": "magic_lamp",
+          "weight": 20
+        },
+        {
+          "id": "rune_stone",
           "weight": 30
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 15
         }
+      ],
+      "props": [
+        "broken_column",
+        "demonic_bust",
+        "statue_dragon",
+        "statue_hero",
+        "bones",
+        "boulder"
       ],
       "ambient_density": 0.014,
       "layout": "basic",
@@ -6033,12 +6406,21 @@
       "ambient_decor": [
         {
           "id": "mold_1",
-          "weight": 60
+          "weight": 50
         },
         {
           "id": "mold_2",
-          "weight": 40
+          "weight": 35
+        },
+        {
+          "id": "glow_mold",
+          "weight": 35
         }
+      ],
+      "props": [
+        "cheese",
+        "bones",
+        "blue_bottle"
       ],
       "ambient_density": 0.02,
       "layout": "basic",
@@ -6148,12 +6530,21 @@
       "ambient_decor": [
         {
           "id": "flame_0",
-          "weight": 60
+          "weight": 50
         },
         {
           "id": "flame_1",
           "weight": 40
+        },
+        {
+          "id": "lantern",
+          "weight": 20
         }
+      ],
+      "props": [
+        "bones",
+        "sarcophagus",
+        "ushabti"
       ],
       "ambient_density": 0.02,
       "layout": "basic",
@@ -6269,8 +6660,18 @@
         },
         {
           "id": "lantern",
-          "weight": 50
+          "weight": 20
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 35
         }
+      ],
+      "props": [
+        "training_dummy",
+        "horn",
+        "sausage",
+        "statue_princess"
       ],
       "ambient_density": 0.016,
       "layout": "basic",
@@ -6378,16 +6779,30 @@
       "ambient_decor": [
         {
           "id": "magic_lamp",
-          "weight": 60
-        },
-        {
-          "id": "sparkles_1",
           "weight": 40
         },
         {
+          "id": "sparkles_1",
+          "weight": 35
+        },
+        {
           "id": "orb_2",
+          "weight": 25
+        },
+        {
+          "id": "prism",
+          "weight": 35
+        },
+        {
+          "id": "rune_stone",
           "weight": 30
         }
+      ],
+      "props": [
+        "blue_bottle",
+        "card_deck",
+        "hand_mirror",
+        "machine"
       ],
       "ambient_density": 0.02,
       "layout": "basic",
@@ -6493,12 +6908,25 @@
       "ambient_decor": [
         {
           "id": "lantern",
-          "weight": 60
+          "weight": 20
+        },
+        {
+          "id": "lamp",
+          "weight": 40
         },
         {
           "id": "magic_lamp",
+          "weight": 35
+        },
+        {
+          "id": "brass_lantern",
           "weight": 40
         }
+      ],
+      "props": [
+        "card_deck",
+        "large_box",
+        "golden_statue"
       ],
       "ambient_density": 0.02,
       "layout": "basic",
@@ -6605,12 +7033,21 @@
       "ambient_decor": [
         {
           "id": "orb",
-          "weight": 50
+          "weight": 40
         },
         {
           "id": "sparkles_1",
           "weight": 50
+        },
+        {
+          "id": "brass_lantern",
+          "weight": 20
         }
+      ],
+      "props": [
+        "key",
+        "golden_statue",
+        "large_box"
       ],
       "ambient_density": 0.02,
       "layout": "basic",
@@ -6716,12 +7153,20 @@
       "ambient_decor": [
         {
           "id": "crystal_orb",
-          "weight": 70
+          "weight": 40
         },
         {
           "id": "orb",
-          "weight": 30
+          "weight": 20
+        },
+        {
+          "id": "ice_block",
+          "weight": 60
         }
+      ],
+      "props": [
+        "frozen_fruit",
+        "rock"
       ],
       "ambient_density": 0.016,
       "layout": "basic",
@@ -6832,6 +7277,11 @@
           "id": "flame_2",
           "weight": 50
         }
+      ],
+      "props": [
+        "rock",
+        "boulder",
+        "stump"
       ],
       "ambient_density": 0.02,
       "layout": "basic",
