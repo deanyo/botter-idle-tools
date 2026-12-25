@@ -638,7 +638,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "armoured": true
   },
   "orc_priest": {
     "name": "Orc Priest",
@@ -907,7 +908,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "armoured": true
   },
   "centaur_warrior": {
     "name": "Centaur Warrior",
@@ -1060,7 +1062,8 @@
         "type": "dark",
         "fraction": 0.35
       }
-    ]
+    ],
+    "armoured": true
   },
   "deep_elf_knight": {
     "name": "Deep Elf Knight",
@@ -1080,7 +1083,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "armoured": true
   },
   "manticore": {
     "name": "Manticore",
@@ -1344,7 +1348,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "armoured": true
   },
   "orc_warlord": {
     "name": "Orc Warlord",
@@ -1364,7 +1369,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "armoured": true
   },
   "deep_troll": {
     "name": "Deep Troll",
