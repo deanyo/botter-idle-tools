@@ -1057,7 +1057,8 @@
           "fog_edge": "mist"
         }
       ],
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "vision": 11
     },
     "forest": {
       "display_name": "the Forest",
@@ -1301,7 +1302,8 @@
           }
         }
       ],
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "vision": 11
     },
     "swamp": {
       "display_name": "the Swamp",
@@ -1426,7 +1428,166 @@
         ]
       },
       "ambient_tint": "#7f8a3e",
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "blackwater",
+          "floor_primary": [
+            "swamp_alt"
+          ],
+          "floor_secondary": [
+            "moss"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "slime"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 15,
+              "prefixes": [
+                "@mangrove_1"
+              ]
+            },
+            {
+              "weight": 15,
+              "prefixes": [
+                "@mangrove_2"
+              ]
+            },
+            {
+              "weight": 10,
+              "prefixes": [
+                "@mangrove_3"
+              ]
+            }
+          ],
+          "modulate": [
+            0.78,
+            0.95,
+            0.95,
+            1
+          ],
+          "ambient_tint": "#3f8a78",
+          "ambient_decor": [
+            {
+              "id": "mold_1",
+              "weight": 70
+            },
+            {
+              "id": "mold_2",
+              "weight": 70
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 12
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.4,
+            "color": [
+              0.5,
+              0.8,
+              0.7
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.86,
+              1.03,
+              1.0
+            ],
+            "saturation": 1.0,
+            "memory_tint": "#6f9f90"
+          },
+          "dress": {
+            "pools": 12,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "sunken_ruin",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "floor_vines"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "lair_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 12,
+              "prefixes": [
+                "@mangrove_1",
+                "@mangrove_2"
+              ]
+            }
+          ],
+          "wall_torches": 0.06,
+          "modulate": [
+            0.98,
+            1.02,
+            0.85,
+            1
+          ],
+          "ambient_tint": "#a09a58",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 35
+            },
+            {
+              "id": "mold_1",
+              "weight": 50
+            },
+            {
+              "id": "mold_2",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              0.85,
+              0.85,
+              0.55
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.03,
+              1.03,
+              0.86
+            ],
+            "saturation": 1.0,
+            "memory_tint": "#a8a878"
+          },
+          "dress": {
+            "pools": 9,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "ragged"
+        }
+      ]
     },
     "snake": {
       "display_name": "the Snake Pit",
@@ -1531,7 +1692,148 @@
         "add": true
       },
       "ambient_tint": "#b0963f",
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "jungle_temple",
+          "floor_primary": [
+            "vaults_pattern"
+          ],
+          "floor_secondary": [
+            "forest_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "snake"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 8,
+              "prefixes": [
+                "brick_brown-vines"
+              ]
+            }
+          ],
+          "wall_torches": 0.1,
+          "modulate": [
+            0.95,
+            1.05,
+            0.85,
+            1
+          ],
+          "ambient_tint": "#7fae4a",
+          "ambient_decor": [
+            {
+              "id": "mold_1",
+              "weight": 50
+            },
+            {
+              "id": "mold_2",
+              "weight": 40
+            },
+            {
+              "id": "campfire",
+              "weight": 15
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              0.75,
+              0.95,
+              0.5
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.98,
+              1.06,
+              0.85
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#90b060"
+          },
+          "dress": {
+            "pools": 6,
+            "pool_size": [
+              2,
+              3
+            ]
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "gilded_nest",
+          "floor_primary": [
+            "mines"
+          ],
+          "floor_secondary": [
+            "tomb"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "sandstone_wall"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 10,
+              "prefixes": [
+                "snake"
+              ]
+            }
+          ],
+          "wall_torches": 0.18,
+          "modulate": [
+            1.08,
+            0.96,
+            0.78,
+            1
+          ],
+          "ambient_tint": "#d09a3c",
+          "ambient_decor": [
+            {
+              "id": "campfire",
+              "weight": 45
+            },
+            {
+              "id": "flame_0",
+              "weight": 40
+            },
+            {
+              "id": "lantern",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.5,
+            "color": [
+              1.0,
+              0.8,
+              0.42
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.09,
+              1.0,
+              0.8
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#c8a058"
+          },
+          "fog_edge": "smooth"
+        }
+      ],
+      "vision": 11
     },
     "shoals": {
       "display_name": "the Shoals",
@@ -1627,7 +1929,131 @@
         ]
       },
       "ambient_tint": "#3f9aa8",
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "moonlit_tide",
+          "floor_primary": [
+            "shoals"
+          ],
+          "floor_secondary": [
+            "floor_sand_rock"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "dungeon_dark"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.55,
+            0.7,
+            1.05,
+            1
+          ],
+          "ambient_tint": "#4f7fd0",
+          "ambient_decor": [
+            {
+              "id": "magic_lamp",
+              "weight": 30
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.4,
+            "color": [
+              0.6,
+              0.8,
+              1.0
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.82,
+              0.94,
+              1.2
+            ],
+            "saturation": 0.95,
+            "memory_tint": "#7090c8"
+          },
+          "dress": {
+            "pools": 8,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "coral_reef",
+          "floor_primary": [
+            "shoals_alt"
+          ],
+          "floor_secondary": [
+            "shoals"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "lab-rock"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.86,
+            0.78,
+            0.74,
+            1
+          ],
+          "ambient_tint": "#e08a78",
+          "ambient_decor": [
+            {
+              "id": "sparkles_1",
+              "weight": 40
+            },
+            {
+              "id": "orb_glow_1",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              1.0,
+              0.75,
+              0.65
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.05,
+              0.98,
+              0.95
+            ],
+            "saturation": 1.15,
+            "memory_tint": "#c89888"
+          },
+          "dress": {
+            "pools": 10,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "mist"
+        }
+      ],
+      "vision": 13
     },
     "orc": {
       "display_name": "the Orc Hold",
@@ -1970,7 +2396,125 @@
         }
       ],
       "ambient_tint": "#8494b0",
-      "fog_edge": "smooth"
+      "fog_edge": "smooth",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "treasury",
+          "floor_primary": [
+            "vaults_pattern"
+          ],
+          "floor_secondary": [
+            "dungeon_dark"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "@mines_0",
+            "@mines_1",
+            "@mines_2",
+            "@mines_3"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.16,
+          "modulate": [
+            1.08,
+            1.0,
+            0.8,
+            1
+          ],
+          "ambient_tint": "#d0a040",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 70
+            },
+            {
+              "id": "sparkles_1",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.0,
+            "color": [
+              1.0,
+              0.85,
+              0.45
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.08,
+              1.02,
+              0.84
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#c0a060"
+          },
+          "fog_edge": "smooth"
+        },
+        {
+          "id": "strongroom",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "cobble_blood"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "@mines_4",
+            "@mines_5",
+            "@mines_6",
+            "@mines_7"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.1,
+          "modulate": [
+            0.95,
+            1.0,
+            1.1,
+            1
+          ],
+          "ambient_tint": "#7fa0c0",
+          "ambient_decor": [
+            {
+              "id": "lamp",
+              "weight": 60
+            },
+            {
+              "id": "magic_lamp",
+              "weight": 25
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 0.7,
+            "color": [
+              0.75,
+              0.82,
+              0.95
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.95,
+              1.0,
+              1.08
+            ],
+            "saturation": 0.85,
+            "memory_tint": "#8898b0"
+          },
+          "fog_edge": "smooth"
+        }
+      ],
+      "vision": 11
     },
     "crypt": {
       "display_name": "the Crypt",
@@ -1997,7 +2541,7 @@
         "memory_tint": "#8880b8"
       },
       "floor_primary": [
-        "crypt"
+        "crypt_alt"
       ],
       "floor_accent": [],
       "wall_primary": [
@@ -2006,9 +2550,9 @@
       "wall_accent": [],
       "wall_alternates": [],
       "modulate": [
-        0.7,
-        0.7,
-        0.85,
+        0.8,
+        0.8,
+        0.98,
         1
       ],
       "darkness": 0.55,
@@ -2073,7 +2617,7 @@
       ],
       "liquid_type": "water",
       "floor_secondary": [
-        "crypt_alt"
+        "crypt"
       ],
       "edge_overlay": {
         "shadow": "dark",
@@ -2087,7 +2631,123 @@
         "density": 0.8
       },
       "ambient_tint": "#6a5fb8",
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "pale_tombs",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "crypt_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "temple"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.95,
+            1.02,
+            1.15,
+            1
+          ],
+          "ambient_tint": "#6fa8c8",
+          "ambient_decor": [
+            {
+              "id": "magic_lamp",
+              "weight": 40
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 25
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.5,
+            "color": [
+              0.7,
+              0.85,
+              1.0
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.92,
+              1.0,
+              1.1
+            ],
+            "saturation": 0.85,
+            "memory_tint": "#88a0c0"
+          },
+          "dress": {
+            "rubble": 0.02
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "blood_rite",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "dungeon_dark_blood"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "crypt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.16,
+          "modulate": [
+            1.1,
+            0.86,
+            0.84,
+            1
+          ],
+          "ambient_tint": "#c04038",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 60
+            },
+            {
+              "id": "lantern",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.0,
+            "color": [
+              1.0,
+              0.45,
+              0.38
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.1,
+              0.92,
+              0.9
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#a86868"
+          },
+          "dress": {
+            "rubble": 0.012
+          },
+          "fog_edge": "ragged"
+        }
+      ]
     },
     "tomb": {
       "display_name": "the Tomb",
@@ -2210,7 +2870,137 @@
         "add": true
       },
       "ambient_tint": "#b09060",
-      "fog_edge": "smooth"
+      "fog_edge": "smooth",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "moon_tomb",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "tomb_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "tomb_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 2,
+              "prefixes": [
+                "@sarcophagus_sealed",
+                "@sarcophagus_open"
+              ]
+            }
+          ],
+          "modulate": [
+            0.72,
+            0.82,
+            1.1,
+            1
+          ],
+          "ambient_tint": "#5f80c8",
+          "ambient_decor": [
+            {
+              "id": "magic_lamp",
+              "weight": 50
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              0.7,
+              0.8,
+              1.0
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.9,
+              0.96,
+              1.12
+            ],
+            "saturation": 0.85,
+            "memory_tint": "#8090b8"
+          },
+          "fog_edge": "smooth"
+        },
+        {
+          "id": "painted_halls",
+          "floor_primary": [
+            "mines"
+          ],
+          "floor_secondary": [
+            "tomb"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "labyrinth"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 2,
+              "prefixes": [
+                "@sarcophagus_sealed",
+                "@sarcophagus_open"
+              ]
+            }
+          ],
+          "wall_torches": 0.22,
+          "modulate": [
+            1.1,
+            0.95,
+            0.78,
+            1
+          ],
+          "ambient_tint": "#d07838",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 50
+            },
+            {
+              "id": "lantern",
+              "weight": 50
+            },
+            {
+              "id": "campfire",
+              "weight": 15
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.4,
+            "color": [
+              1.0,
+              0.72,
+              0.42
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.1,
+              0.98,
+              0.82
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#c89060"
+          },
+          "fog_edge": "smooth"
+        }
+      ]
     },
     "forge": {
       "display_name": "the Forge",
@@ -2336,7 +3126,124 @@
         "kind": "embers"
       },
       "ambient_tint": "#b8402a",
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "cooling_slag",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "mines"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "dungeon_dark"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            1.08,
+            0.92,
+            0.85,
+            1
+          ],
+          "ambient_tint": "#d05028",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 40
+            },
+            {
+              "id": "campfire",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "embers",
+            "density": 0.8,
+            "speed": 0.7
+          },
+          "color_grade": {
+            "tint": [
+              1.1,
+              0.95,
+              0.86
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#a87868"
+          },
+          "dress": {
+            "pools": 8,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "ragged",
+          "floor_lift": 1.0
+        },
+        {
+          "id": "foundry",
+          "floor_primary": [
+            "dungeon_alt"
+          ],
+          "floor_secondary": [
+            "cobble_blood"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "labyrinth_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.2,
+          "modulate": [
+            1.3,
+            1.1,
+            0.86,
+            1
+          ],
+          "ambient_tint": "#e08030",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 50
+            },
+            {
+              "id": "campfire",
+              "weight": 50
+            }
+          ],
+          "atmosphere": {
+            "kind": "embers",
+            "density": 1.4,
+            "speed": 1.0
+          },
+          "color_grade": {
+            "tint": [
+              1.12,
+              1.0,
+              0.82
+            ],
+            "saturation": 1.12,
+            "memory_tint": "#c89058"
+          },
+          "dress": {
+            "pools": 5,
+            "pool_size": [
+              2,
+              3
+            ]
+          },
+          "fog_edge": "smooth",
+          "floor_lift": 1.0
+        }
+      ],
+      "floor_lift": 0.25
     },
     "glacier": {
       "display_name": "the Glacier",
@@ -2448,7 +3355,122 @@
         "kind": "snow"
       },
       "ambient_tint": "#6fb2e0",
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "deep_ice",
+          "floor_primary": [
+            "frozen"
+          ],
+          "floor_secondary": [
+            "glacier_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "glacier_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 14,
+              "prefixes": [
+                "@crystal_wall_lightblue"
+              ]
+            }
+          ],
+          "modulate": [
+            0.7,
+            0.85,
+            1.15,
+            1
+          ],
+          "ambient_tint": "#3f78e0",
+          "ambient_decor": [
+            {
+              "id": "magic_lamp",
+              "weight": 40
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "snow",
+            "density": 0.5,
+            "speed": 0.6
+          },
+          "color_grade": {
+            "tint": [
+              0.86,
+              0.95,
+              1.18
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#6890d0"
+          },
+          "dress": {
+            "pools": 6,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "snowbound_hall",
+          "floor_primary": [
+            "glacier"
+          ],
+          "floor_secondary": [
+            "dungeon_dark"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "dungeon"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.16,
+          "modulate": [
+            0.92,
+            0.96,
+            1.02,
+            1
+          ],
+          "ambient_tint": "#e0a060",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 60
+            },
+            {
+              "id": "campfire",
+              "weight": 35
+            }
+          ],
+          "atmosphere": {
+            "kind": "snow",
+            "density": 1.2,
+            "speed": 1.1
+          },
+          "color_grade": {
+            "tint": [
+              1.0,
+              0.99,
+              1.02
+            ],
+            "saturation": 0.95,
+            "memory_tint": "#a8b0c0"
+          },
+          "fog_edge": "ragged"
+        }
+      ],
+      "vision": 12
     },
     "slime": {
       "display_name": "the Slime Pits",
@@ -2563,7 +3585,128 @@
         ]
       },
       "ambient_tint": "#8ab83a",
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "acid_sewer",
+          "floor_primary": [
+            "floor_vines"
+          ],
+          "floor_secondary": [
+            "dungeon_dark"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "wall_vines"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.92,
+            1.06,
+            0.82,
+            1
+          ],
+          "ambient_tint": "#8fc040",
+          "ambient_decor": [
+            {
+              "id": "mold_1",
+              "weight": 80
+            },
+            {
+              "id": "mold_2",
+              "weight": 70
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 0.8,
+            "speed": 0.6,
+            "color": [
+              0.6,
+              1.0,
+              0.35
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              0.96,
+              1.08,
+              0.84
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#98b868"
+          },
+          "dress": {
+            "pools": 12,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "royal_jelly",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [],
+          "floor_accent": [],
+          "wall_primary": [
+            "slime"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            1.25,
+            0.72,
+            1.25,
+            1
+          ],
+          "ambient_tint": "#c050c8",
+          "ambient_decor": [
+            {
+              "id": "orb_glow_1",
+              "weight": 50
+            },
+            {
+              "id": "sparkles_1",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 0.8,
+            "speed": 0.5,
+            "color": [
+              1.0,
+              0.5,
+              0.95
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              1.08,
+              0.88,
+              1.12
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#a878b0"
+          },
+          "dress": {
+            "pools": 5,
+            "pool_size": [
+              2,
+              3
+            ]
+          },
+          "fog_edge": "mist"
+        }
+      ]
     },
     "hive": {
       "display_name": "the Hive",
@@ -2678,7 +3821,123 @@
         ]
       },
       "ambient_tint": "#c0902a",
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "wild_comb",
+          "floor_primary": [
+            "forest_alt"
+          ],
+          "floor_secondary": [
+            "swamp_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "forest_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 25,
+              "prefixes": [
+                "hive"
+              ]
+            }
+          ],
+          "modulate": [
+            1.0,
+            1.02,
+            0.78,
+            1
+          ],
+          "ambient_tint": "#a8b040",
+          "ambient_decor": [
+            {
+              "id": "mold_1",
+              "weight": 40
+            },
+            {
+              "id": "sparkles_1",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 0.8,
+            "speed": 0.7,
+            "color": [
+              1.0,
+              0.9,
+              0.4
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              1.05,
+              1.05,
+              0.8
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#b0a850"
+          },
+          "fog_edge": "ragged"
+        },
+        {
+          "id": "dark_brood",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "hive"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "hive"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.9,
+            0.62,
+            0.55,
+            1
+          ],
+          "ambient_tint": "#c05028",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 30
+            },
+            {
+              "id": "orb_glow_1",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              1.0,
+              0.55,
+              0.3
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.06,
+              0.92,
+              0.82
+            ],
+            "saturation": 1.0,
+            "memory_tint": "#a87850"
+          },
+          "fog_edge": "mist"
+        }
+      ]
     },
     "labyrinth": {
       "display_name": "the Labyrinth",
@@ -2798,7 +4057,129 @@
         "add": true
       },
       "ambient_tint": "#8a8478",
-      "fog_edge": "smooth"
+      "fog_edge": "smooth",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "overgrown_maze",
+          "floor_primary": [
+            "floor_vines"
+          ],
+          "floor_secondary": [
+            "forest_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "labyrinth"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 22,
+              "prefixes": [
+                "brick_brown-vines"
+              ]
+            }
+          ],
+          "wall_torches": 0.06,
+          "modulate": [
+            0.96,
+            1.02,
+            0.84,
+            1
+          ],
+          "ambient_tint": "#88a850",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 30
+            },
+            {
+              "id": "mold_1",
+              "weight": 60
+            },
+            {
+              "id": "mold_2",
+              "weight": 50
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              0.8,
+              0.95,
+              0.6
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.0,
+              1.05,
+              0.88
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#a0a878"
+          },
+          "fog_edge": "ragged"
+        },
+        {
+          "id": "iron_maze",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "dungeon_dark_blood"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "labyrinth_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.18,
+          "modulate": [
+            1.05,
+            0.95,
+            0.92,
+            1
+          ],
+          "ambient_tint": "#c85838",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 40
+            },
+            {
+              "id": "lantern",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 0.9,
+            "color": [
+              1.0,
+              0.65,
+              0.45
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.05,
+              0.96,
+              0.92
+            ],
+            "saturation": 1.0,
+            "memory_tint": "#a88880"
+          },
+          "fog_edge": "smooth"
+        }
+      ]
     },
     "abyss": {
       "display_name": "the Abyss",
@@ -2920,7 +4301,123 @@
         ]
       },
       "ambient_tint": "#9a3fa8",
-      "fog_edge": "mist"
+      "fog_edge": "mist",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "the_void",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "depths"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "cobalt_rock"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.85,
+            0.78,
+            1.25,
+            1
+          ],
+          "ambient_tint": "#5a50e0",
+          "ambient_decor": [
+            {
+              "id": "orb_glow_0",
+              "weight": 50
+            },
+            {
+              "id": "crystal_orb",
+              "weight": 20
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 1.4,
+            "speed": 0.6,
+            "color": [
+              0.5,
+              0.6,
+              1.0
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              0.88,
+              0.86,
+              1.2
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#7870c8"
+          },
+          "dress": {
+            "rubble": 0.02
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "festering",
+          "floor_primary": [
+            "moss"
+          ],
+          "floor_secondary": [
+            "swamp_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "abyss"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.95,
+            1.1,
+            0.6,
+            1
+          ],
+          "ambient_tint": "#90b040",
+          "ambient_decor": [
+            {
+              "id": "mold_1",
+              "weight": 50
+            },
+            {
+              "id": "mold_2",
+              "weight": 50
+            },
+            {
+              "id": "orb_glow_1",
+              "weight": 20
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.5,
+            "color": [
+              0.75,
+              0.95,
+              0.4
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.0,
+              1.08,
+              0.8
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#98a860"
+          },
+          "fog_edge": "mist"
+        }
+      ]
     },
     "pandemonium": {
       "display_name": "Pandemonium",
@@ -3055,7 +4552,134 @@
         ]
       },
       "ambient_tint": "#b82a3a",
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "brimstone",
+          "floor_primary": [
+            "dungeon_alt"
+          ],
+          "floor_secondary": [
+            "forge"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "forest_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            1.25,
+            1.05,
+            0.6,
+            1
+          ],
+          "ambient_tint": "#e0a020",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 60
+            },
+            {
+              "id": "campfire",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "embers",
+            "density": 1.8,
+            "speed": 1.2,
+            "color": [
+              1.0,
+              0.8,
+              0.25
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              1.12,
+              1.02,
+              0.76
+            ],
+            "saturation": 1.15,
+            "memory_tint": "#c89040"
+          },
+          "dress": {
+            "pools": 8,
+            "pool_size": [
+              2,
+              4
+            ]
+          },
+          "fog_edge": "ragged"
+        },
+        {
+          "id": "ashen_court",
+          "floor_primary": [
+            "cobble_blood"
+          ],
+          "floor_secondary": [
+            "mines"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "temple"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 10,
+              "prefixes": [
+                "@crystal_wall_darkgray"
+              ]
+            }
+          ],
+          "wall_torches": 0.16,
+          "modulate": [
+            1.05,
+            0.85,
+            0.95,
+            1
+          ],
+          "ambient_tint": "#b03050",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 50
+            },
+            {
+              "id": "lamp",
+              "weight": 25
+            }
+          ],
+          "atmosphere": {
+            "kind": "snow",
+            "density": 0.8,
+            "speed": 0.4,
+            "color": [
+              0.62,
+              0.56,
+              0.6
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              1.04,
+              0.92,
+              1.0
+            ],
+            "saturation": 0.85,
+            "memory_tint": "#988090"
+          },
+          "dress": {
+            "rubble": 0.015
+          },
+          "fog_edge": "smooth"
+        }
+      ]
     },
     "zot": {
       "display_name": "the Realm of Zot",
@@ -3177,7 +4801,121 @@
         }
       ],
       "ambient_tint": "#8a4fd0",
-      "fog_edge": "smooth"
+      "fog_edge": "smooth",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "orb_light",
+          "floor_primary": [
+            "zot"
+          ],
+          "floor_secondary": [
+            "crystal_floor"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "vaults_alt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            0.85,
+            1.05,
+            1.05,
+            1
+          ],
+          "ambient_tint": "#38c8c0",
+          "ambient_decor": [
+            {
+              "id": "crystal_orb",
+              "weight": 50
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 1.2,
+            "speed": 0.6,
+            "color": [
+              0.4,
+              1.0,
+              0.95
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              0.88,
+              1.05,
+              1.05
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#68b0b0"
+          },
+          "fog_edge": "smooth"
+        },
+        {
+          "id": "violet_sanctum",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "temple"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "@crystal_wall_magenta"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            1.12,
+            0.85,
+            1.2,
+            1
+          ],
+          "ambient_tint": "#b850e8",
+          "ambient_decor": [
+            {
+              "id": "zot_pillar",
+              "weight": 12
+            },
+            {
+              "id": "orb_glow_1",
+              "weight": 50
+            },
+            {
+              "id": "sparkles_1",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 1.4,
+            "speed": 0.5,
+            "color": [
+              0.9,
+              0.45,
+              1.0
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              1.05,
+              0.88,
+              1.15
+            ],
+            "saturation": 1.12,
+            "memory_tint": "#a070c8"
+          },
+          "fog_edge": "mist"
+        }
+      ],
+      "vision": 11
     },
     "elf": {
       "display_name": "the Elven Halls",
@@ -3290,7 +5028,130 @@
         ]
       },
       "ambient_tint": "#9a8ad0",
-      "fog_edge": "smooth"
+      "fog_edge": "smooth",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "moonlit_court",
+          "floor_primary": [
+            "temple"
+          ],
+          "floor_secondary": [
+            "vaults_alt2"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "vaults"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.08,
+          "modulate": [
+            0.88,
+            0.95,
+            1.18,
+            1
+          ],
+          "ambient_tint": "#7098e8",
+          "ambient_decor": [
+            {
+              "id": "magic_lamp",
+              "weight": 60
+            },
+            {
+              "id": "sparkles_1",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "sparks",
+            "density": 1.0,
+            "speed": 0.5,
+            "color": [
+              0.7,
+              0.85,
+              1.0
+            ]
+          },
+          "color_grade": {
+            "tint": [
+              0.92,
+              0.98,
+              1.12
+            ],
+            "saturation": 1.0,
+            "memory_tint": "#8898d0"
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "living_halls",
+          "floor_primary": [
+            "forest_alt"
+          ],
+          "floor_secondary": [
+            "floor_vines"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "forest"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 14,
+              "prefixes": [
+                "@tree_1_yellow",
+                "@tree_2_yellow"
+              ]
+            }
+          ],
+          "modulate": [
+            0.98,
+            1.06,
+            0.9,
+            1
+          ],
+          "ambient_tint": "#90c868",
+          "ambient_decor": [
+            {
+              "id": "magic_lamp",
+              "weight": 40
+            },
+            {
+              "id": "sparkles_1",
+              "weight": 40
+            },
+            {
+              "id": "mold_1",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              0.8,
+              1.0,
+              0.65
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.0,
+              1.06,
+              0.92
+            ],
+            "saturation": 1.1,
+            "memory_tint": "#98b888"
+          },
+          "fog_edge": "ragged"
+        }
+      ],
+      "vision": 12
     },
     "spider": {
       "display_name": "the Spider Nest",
@@ -3403,7 +5264,133 @@
         "add": true
       },
       "ambient_tint": "#7a8a50",
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "silk_cavern",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "tomb_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "crypt"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 2,
+              "prefixes": [
+                "wall_vines"
+              ]
+            }
+          ],
+          "modulate": [
+            1.02,
+            1.02,
+            1.05,
+            1
+          ],
+          "ambient_tint": "#b0b0c0",
+          "ambient_decor": [
+            {
+              "id": "lamp",
+              "weight": 25
+            },
+            {
+              "id": "orb_glow_0",
+              "weight": 20
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 2.0,
+            "color": [
+              0.9,
+              0.9,
+              0.95
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              0.98,
+              0.98,
+              1.04
+            ],
+            "saturation": 0.75,
+            "memory_tint": "#a0a0b0"
+          },
+          "dress": {
+            "rubble": 0.02
+          },
+          "fog_edge": "mist"
+        },
+        {
+          "id": "egg_chamber",
+          "floor_primary": [
+            "spider"
+          ],
+          "floor_secondary": [
+            "swamp_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "lab-rock"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "modulate": [
+            1.02,
+            0.78,
+            0.92,
+            1
+          ],
+          "ambient_tint": "#b04878",
+          "ambient_decor": [
+            {
+              "id": "orb_glow_1",
+              "weight": 40
+            },
+            {
+              "id": "mold_1",
+              "weight": 40
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              1.0,
+              0.55,
+              0.75
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.04,
+              0.9,
+              1.0
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#a07088"
+          },
+          "dress": {
+            "pools": 5,
+            "pool_size": [
+              2,
+              3
+            ]
+          },
+          "fog_edge": "ragged"
+        }
+      ]
     },
     "temple": {
       "display_name": "the Ecumenical Temple",
@@ -3626,7 +5613,8 @@
           "fog_edge": "mist"
         }
       ],
-      "fog_edge": "smooth"
+      "fog_edge": "smooth",
+      "vision": 12
     },
     "depths": {
       "display_name": "the Depths",
@@ -3777,7 +5765,130 @@
         "add": true
       },
       "ambient_tint": "#3f5ab8",
-      "fog_edge": "ragged"
+      "fog_edge": "ragged",
+      "looks": [
+        {
+          "id": "classic"
+        },
+        {
+          "id": "red_deep",
+          "floor_primary": [
+            "dungeon_dark"
+          ],
+          "floor_secondary": [
+            "dungeon_alt"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "dungeon_dark"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [],
+          "wall_torches": 0.14,
+          "modulate": [
+            1.08,
+            0.85,
+            0.82,
+            1
+          ],
+          "ambient_tint": "#c83828",
+          "ambient_decor": [
+            {
+              "id": "flame_0",
+              "weight": 50
+            },
+            {
+              "id": "lantern",
+              "weight": 25
+            }
+          ],
+          "atmosphere": {
+            "kind": "embers",
+            "density": 0.7,
+            "speed": 0.6
+          },
+          "color_grade": {
+            "tint": [
+              1.08,
+              0.92,
+              0.88
+            ],
+            "saturation": 1.05,
+            "memory_tint": "#a07068"
+          },
+          "dress": {
+            "rubble": 0.02
+          },
+          "fog_edge": "ragged"
+        },
+        {
+          "id": "old_kings",
+          "floor_primary": [
+            "mines"
+          ],
+          "floor_secondary": [
+            "tomb"
+          ],
+          "floor_accent": [],
+          "wall_primary": [
+            "@mines_4",
+            "@mines_5",
+            "@mines_6",
+            "@mines_7"
+          ],
+          "wall_accent": [],
+          "wall_alternates": [
+            {
+              "weight": 8,
+              "prefixes": [
+                "@mines_0",
+                "@mines_1"
+              ]
+            }
+          ],
+          "wall_torches": 0.2,
+          "modulate": [
+            1.06,
+            1.0,
+            0.84,
+            1
+          ],
+          "ambient_tint": "#c8a050",
+          "ambient_decor": [
+            {
+              "id": "lantern",
+              "weight": 60
+            },
+            {
+              "id": "flame_0",
+              "weight": 30
+            }
+          ],
+          "atmosphere": {
+            "kind": "dust",
+            "density": 1.2,
+            "color": [
+              1.0,
+              0.85,
+              0.55
+            ],
+            "add": true
+          },
+          "color_grade": {
+            "tint": [
+              1.06,
+              1.01,
+              0.86
+            ],
+            "saturation": 1.0,
+            "memory_tint": "#b8a070"
+          },
+          "dress": {
+            "rubble": 0.012
+          },
+          "fog_edge": "smooth"
+        }
+      ]
     },
     "portal_sewer": {
       "display_name": "the Sewers",
