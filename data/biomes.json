@@ -1058,7 +1058,7 @@
         }
       ],
       "fog_edge": "ragged",
-      "vision": 11
+      "vision": 12
     },
     "forest": {
       "display_name": "the Forest",
@@ -1303,7 +1303,7 @@
         }
       ],
       "fog_edge": "mist",
-      "vision": 11
+      "vision": 12
     },
     "swamp": {
       "display_name": "the Swamp",
@@ -1833,7 +1833,7 @@
           "fog_edge": "smooth"
         }
       ],
-      "vision": 11
+      "vision": 12
     },
     "shoals": {
       "display_name": "the Shoals",
@@ -2053,7 +2053,7 @@
           "fog_edge": "mist"
         }
       ],
-      "vision": 13
+      "vision": 14
     },
     "orc": {
       "display_name": "the Orc Hold",
@@ -2514,7 +2514,7 @@
           "fog_edge": "smooth"
         }
       ],
-      "vision": 11
+      "vision": 12
     },
     "crypt": {
       "display_name": "the Crypt",
@@ -3470,7 +3470,7 @@
           "fog_edge": "ragged"
         }
       ],
-      "vision": 12
+      "vision": 13
     },
     "slime": {
       "display_name": "the Slime Pits",
@@ -4915,7 +4915,7 @@
           "fog_edge": "mist"
         }
       ],
-      "vision": 11
+      "vision": 12
     },
     "elf": {
       "display_name": "the Elven Halls",
@@ -5151,7 +5151,7 @@
           "fog_edge": "ragged"
         }
       ],
-      "vision": 12
+      "vision": 13
     },
     "spider": {
       "display_name": "the Spider Nest",
@@ -5614,7 +5614,7 @@
         }
       ],
       "fog_edge": "smooth",
-      "vision": 12
+      "vision": 13
     },
     "depths": {
       "display_name": "the Depths",
