@@ -190,14 +190,10 @@
 			],
 			"shape_params": {
 				"target_mode": "n_nearest",
-				"tint_flavor": "bone",
 				"status": {
 					"id": "cursed",
 					"dur": 4.0
-				},
-				"marker": "res://assets/tiles/effects/doom_flash.png",
-				"marker_rotation": "none",
-				"tether": true
+				}
 			},
 			"school": "dark",
 			"blurb": "Curses the closest enemy for 4 seconds: it takes 15% more damage from everything and loses half its armour. +1 target per added Projectile.",
