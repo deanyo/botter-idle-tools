@@ -2,7 +2,7 @@
   "biomes": {
     "dungeon": {
       "display_name": "the Dungeon",
-      "flavor": "The first descent. Stone corridors and stitched-together rooms; everything kills in one or two hits if you stop paying attention.",
+      "flavor": "The first descent. Rats, jackals and a man called Sigmund, and any of them can kill you on your first day.",
       "color_grade": {
         "tint": [
           1.04,
@@ -342,7 +342,7 @@
     },
     "dungeon_dark": {
       "display_name": "the Dark Dungeon",
-      "flavor": "The torches go out a level deep. Same stones, different nightmare \u2014 silhouettes and ambushes where the light should have been.",
+      "flavor": "The torches stop one level down. You'll hear most things before you see them.",
       "color_grade": {
         "tint": [
           0.85,
@@ -607,7 +607,7 @@
     },
     "mines": {
       "display_name": "the Orcish Mines",
-      "flavor": "Orcish picks struck this rock for a hundred years. Echoes of work-songs, mounds of scrap iron, and the orcs themselves still digging.",
+      "flavor": "Orcs have dug here for a hundred years, badly. Expect scrap iron, picks and the orcs.",
       "color_grade": {
         "tint": [
           1.1,
@@ -872,7 +872,7 @@
     },
     "lair": {
       "display_name": "the Lair",
-      "flavor": "Damp earth and gnawed bones. Beasts run in packs here; the air smells of fur and bog. No walls \u2014 only territory.",
+      "flavor": "Damp earth and gnawed bones. Everything in here hunts in packs, and you can smell it.",
       "color_grade": {
         "tint": [
           1.0,
@@ -1143,7 +1143,7 @@
     },
     "forest": {
       "display_name": "the Forest",
-      "flavor": "Crooked oaks lean inward as if listening. Spriggans and faerie things flit between trunks; the bark is older than your bot.",
+      "flavor": "Crooked oaks and very small people with very sharp knives. Stay off the mushrooms.",
       "color_grade": {
         "tint": [
           0.95,
@@ -1404,7 +1404,7 @@
     },
     "swamp": {
       "display_name": "the Swamp",
-      "flavor": "Brackish water, drowned roots, things that aren't logs. Step wrong and the floor breathes. Hydras at the bottom.",
+      "flavor": "Brackish water and things that look like logs. The hydras live at the bottom.",
       "color_grade": {
         "tint": [
           0.95,
@@ -1703,7 +1703,7 @@
     },
     "snake": {
       "display_name": "the Snake Pit",
-      "flavor": "Coiled caverns of scoured stone. Naga twine in patrol-spirals; the floor is warm wherever they've recently passed.",
+      "flavor": "Smooth stone tunnels, warm underfoot where the nagas have been. Bring something for poison.",
       "color_grade": {
         "tint": [
           1.05,
@@ -1968,7 +1968,7 @@
     },
     "shoals": {
       "display_name": "the Shoals",
-      "flavor": "Salt-bleached reef and tide pools at the edge of the world. Merfolk hunt in lines; the sea lifts the cavern floor.",
+      "flavor": "Reefs and tide pools. The merfolk fight in lines, and the tide is on their side.",
       "color_grade": {
         "tint": [
           0.95,
@@ -2207,7 +2207,7 @@
     },
     "orc": {
       "display_name": "the Orc Hold",
-      "flavor": "Beogh's stronghold. Banners, butcher tables, an altar slick with blessing-blood. The warband is here, and so is its warlord.",
+      "flavor": "Beogh's own fortress. The warband is home, the warlord is in, and dinner is on the table.",
       "color_grade": {
         "tint": [
           1.1,
@@ -2454,7 +2454,7 @@
     },
     "vaults": {
       "display_name": "the Vaults",
-      "flavor": "Geometric halls of polished stone, cut by guildsmiths. Rare loot, regimented patrols, and a Vault Sentinel that does not blink.",
+      "flavor": "Polished halls full of locked-up treasure. The guards work in shifts and there are a lot of them.",
       "color_grade": {
         "tint": [
           0.98,
@@ -2715,7 +2715,7 @@
     },
     "crypt": {
       "display_name": "the Crypt",
-      "flavor": "Catacombs lit by lichlight. The dead don't know they're dead. Wraiths drift through walls; mummies count their prayers.",
+      "flavor": "Rows of tombs, most of them open. Wraiths come through the walls, so corners won't help.",
       "color_grade": {
         "tint": [
           1.02,
@@ -2965,7 +2965,7 @@
     },
     "tomb": {
       "display_name": "the Tomb",
-      "flavor": "A pyramid of pharaohs and their grudges. Every chamber a curse, every corridor older than the dungeon itself.",
+      "flavor": "Three floors of dead kings and the traps they left for visitors. The mummies curse whoever hits them last.",
       "color_grade": {
         "tint": [
           1.1,
@@ -3239,7 +3239,7 @@
     },
     "forge": {
       "display_name": "the Forge",
-      "flavor": "Demonic workshops where weapons drink heat instead of metal. Lava channels, anvils that hum on their own, and the smith-king at the heart.",
+      "flavor": "A working demon smithy. Lava runs down the middle of the floor and the smith-king doesn't stop for guests.",
       "color_grade": {
         "tint": [
           1.2,
@@ -3497,7 +3497,7 @@
     },
     "glacier": {
       "display_name": "the Glacier",
-      "flavor": "Blue ice in slabs the size of houses. Frostbite kills as fast as the ice giants do; the cold has weight.",
+      "flavor": "Blue ice the size of houses. The giants throw it.",
       "color_grade": {
         "tint": [
           0.82,
@@ -3743,7 +3743,7 @@
     },
     "slime": {
       "display_name": "the Slime Pits",
-      "flavor": "Acidic chambers where the floor pulses. Jellies split and re-form; the Royal Jelly at the bottom is not a metaphor.",
+      "flavor": "Acid pools and jellies that split when you hit them. The Royal Jelly is at the bottom, and it is enormous.",
       "color_grade": {
         "tint": [
           0.9,
@@ -3993,7 +3993,7 @@
     },
     "hive": {
       "display_name": "the Hive",
-      "flavor": "Honeycomb walls and the buzz of a thousand wings. Bees defend territory like an army; the queen is the size of a cart.",
+      "flavor": "Honeycomb from floor to ceiling and thousands of bees. The queen is about the size of a cart.",
       "color_grade": {
         "tint": [
           1.15,
@@ -4242,7 +4242,7 @@
     },
     "labyrinth": {
       "display_name": "the Labyrinth",
-      "flavor": "A maze that rearranges itself when you blink. The Minotaur is somewhere in here, and so is everyone who ever entered.",
+      "flavor": "The maze rearranges itself, and the Minotaur has had years to learn it. You've had a minute.",
       "color_grade": {
         "tint": [
           0.98,
@@ -4504,7 +4504,7 @@
     },
     "abyss": {
       "display_name": "the Abyss",
-      "flavor": "The walls drift. Geometry won't hold still long enough to map. Things from outside the dungeon hunt here; reality is the prey.",
+      "flavor": "The floor moves, the walls move, and your map is wrong. Things from outside the dungeon come here to feed.",
       "color_grade": {
         "tint": [
           1.0,
@@ -4760,7 +4760,7 @@
     },
     "pandemonium": {
       "display_name": "Pandemonium",
-      "flavor": "An infinite plane of demon-lord palaces. Each lord wants something different; none of them want you to leave.",
+      "flavor": "Every demon lord keeps a palace here. They hate each other, and they'll put that aside for you.",
       "color_grade": {
         "tint": [
           1.1,
@@ -5038,7 +5038,7 @@
     },
     "zot": {
       "display_name": "the Realm of Zot",
-      "flavor": "The deepest sanctum. Orbs of menacing power; the Orb of Zot itself, and the killers it's worth.",
+      "flavor": "The last halls before the Orb of Zot. Everything still alive down here has killed a great many adventurers.",
       "color_grade": {
         "tint": [
           1.05,
@@ -5293,7 +5293,7 @@
     },
     "elf": {
       "display_name": "the Elven Halls",
-      "flavor": "Mirrored halls and cool-burning lanterns. Elven mages cast in unison; even the silence is choreographed.",
+      "flavor": "Mirrors, cold lamps and elves who cast in unison. They've been practising.",
       "color_grade": {
         "tint": [
           0.95,
@@ -5554,7 +5554,7 @@
     },
     "spider": {
       "display_name": "the Spider Nest",
-      "flavor": "Webbing in the corners, cocoons in the alcoves, eyes everywhere. Spiders the size of dogs, spiders the size of horses.",
+      "flavor": "Webs in every corner. The small ones are the size of dogs.",
       "color_grade": {
         "tint": [
           0.92,
@@ -5807,7 +5807,7 @@
     },
     "temple": {
       "display_name": "the Ecumenical Temple",
-      "flavor": "A neutral ground at the dungeon's surface \u2014 every god's altar in a single hall. Bless here; the gods watch the rest of the run.",
+      "flavor": "Every god's altar in one hall, and no fighting. Pick a blessing before you go down.",
       "color_grade": {
         "tint": [
           1.1,
@@ -6051,7 +6051,7 @@
     },
     "depths": {
       "display_name": "the Depths",
-      "flavor": "Deeper still than the Vaults \u2014 natural caverns warped by long pressure. The bridge between civilization and the bottom of the world.",
+      "flavor": "Natural caverns, far below the Vaults. Giants, dragons and hell knights all come through here.",
       "color_grade": {
         "tint": [
           0.95,
@@ -6345,7 +6345,7 @@
     },
     "portal_sewer": {
       "display_name": "the Sewers",
-      "flavor": "Brick tunnels sweating green. Something big swims in the runoff, and the rats are not afraid of you.",
+      "flavor": "Old brick tunnels under the city. The rats are big, and something bigger is eating them.",
       "color_grade": {
         "tint": [
           0.92,
@@ -6469,7 +6469,7 @@
     },
     "portal_ossuary": {
       "display_name": "an Ossuary",
-      "flavor": "Sandstone vaults stacked with the honoured dead. The honoured dead have opinions about visitors.",
+      "flavor": "Sandstone rooms stacked with bones. Some of the bones get up.",
       "color_grade": {
         "tint": [
           1.06,
@@ -6594,7 +6594,7 @@
     },
     "portal_bailey": {
       "display_name": "the Bailey",
-      "flavor": "A walled orc keep with a muddy yard. Banners, palisades, and a garrison that drills all day.",
+      "flavor": "A walled orc keep with a muddy yard. The garrison drills all day and you've arrived mid-drill.",
       "color_grade": {
         "tint": [
           1.05,
@@ -6717,7 +6717,7 @@
     },
     "portal_wizlab": {
       "display_name": "a Wizard's Laboratory",
-      "flavor": "Crystal corridors humming with half-finished spells. The experiments got out; the wizard did not.",
+      "flavor": "A wizard's laboratory. The experiments got out and the wizard didn't.",
       "color_grade": {
         "tint": [
           1.05,
@@ -6847,7 +6847,7 @@
     },
     "portal_bazaar": {
       "display_name": "the Bazaar",
-      "flavor": "Marble halls of stalls and awnings. Every merchant has a bodyguard, and the bodyguards are bored.",
+      "flavor": "Marble halls full of merchants. The prices are high because the bodyguards are expensive.",
       "color_grade": {
         "tint": [
           1.05,
@@ -6972,7 +6972,7 @@
     },
     "portal_trove": {
       "display_name": "a Treasure Trove",
-      "flavor": "A sealed vault of gold and guardians. The treasure is real; so are the things paid to keep it.",
+      "flavor": "A sealed treasure vault. The gold is real, and so are the guards.",
       "color_grade": {
         "tint": [
           1.08,
@@ -7092,7 +7092,7 @@
     },
     "portal_ice_cave": {
       "display_name": "an Ice Cave",
-      "flavor": "A frozen grotto where every breath hangs in the air. The ice is clear enough to see what is frozen inside.",
+      "flavor": "A frozen cave with clear ice walls. Several adventurers are on display.",
       "color_grade": {
         "tint": [
           0.85,
@@ -7210,7 +7210,7 @@
     },
     "portal_volcano": {
       "display_name": "a Volcano",
-      "flavor": "Black rock split by rivers of lava. The heat shimmers, and the things that live here like it that way.",
+      "flavor": "Black rock and rivers of lava. Everything that lives here likes the heat.",
       "color_grade": {
         "tint": [
           1.12,

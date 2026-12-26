@@ -40,7 +40,7 @@
     {
       "id": "fortified",
       "name": "Fortified",
-      "desc": "Chests are stuffed — 2× contents.",
+      "desc": "Chests hold twice as much.",
       "min_tier": 1,
       "effects": { "chest_contents_mult": 2.0 }
     },

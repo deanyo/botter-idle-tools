@@ -442,7 +442,7 @@
 				}
 			},
 			"school": "arcane",
-			"blurb": "Pins the target with magic lances. Each hit adds a pin (max 5) and every pin makes the target take +5% damage from your hits for 8s — so it sets up the rest of your loadout instead of carrying the kill itself. Refreshes on every hit; the pins fall out if you stop.",
+			"blurb": "Pins the target with magic lances. Each hit adds a pin (max 5) and every pin makes the target take +5% damage from your hits for 8s. Every hit refreshes the pins, and they fall out if you stop.",
 			"blurb_by_element": {
 				"lightning": "Targets within 4 cells; its chains stay within 4 cells of you and cannot cross walls."
 			},
@@ -597,7 +597,7 @@
 				"duration"
 			],
 			"school": "fire",
-			"blurb": "Self-buff: +20% melee AND spell damage for 4 seconds. The buff window is fixed — Spell Duration does NOT extend it.",
+			"blurb": "Self-buff: +20% melee AND spell damage for 4 seconds. Spell Duration does not extend it.",
 			"class": "utility",
 			"cooldown": 12.0,
 			"damage": 0,

@@ -16,7 +16,7 @@
 			"speed": 0.45,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Fashioned from something that used to be alive.",
+			"lore": "Whittled from a shin. The teeth marks came first.",
 			"drop_weights": [
 				80,
 				10,
@@ -69,7 +69,7 @@
 			"speed": 0.6,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A serviceable blade, if you ignore the nicks.",
+			"lore": "Three chips in the edge, and the seller only mentioned one.",
 			"drop_weights": [
 				80,
 				15,
@@ -122,7 +122,7 @@
 			"speed": 0.5,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Standard issue for those who prefer not to be seen.",
+			"lore": "What the guards carry under the sword they're supposed to use.",
 			"drop_weights": [
 				50,
 				35,
@@ -230,7 +230,7 @@
 			"speed": 0.5,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Improvised. Effective. Ugly.",
+			"lore": "Used to be a spoon.",
 			"drop_weights": [
 				80,
 				10,
@@ -283,7 +283,7 @@
 			"speed": 0.65,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A light curved blade. More than it looks.",
+			"lore": "Cut down from a longer falchion after an argument with a door.",
 			"drop_weights": [
 				50,
 				35,
@@ -338,7 +338,7 @@
 			"speed": 0.5,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Light enough to forget you're carrying it, until you aren't.",
+			"lore": "Elves mostly use these for opening letters.",
 			"drop_weights": [
 				10,
 				65,
@@ -393,7 +393,7 @@
 			"speed": 0.65,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "A broad single-edge blade. Prefers wide swings.",
+			"lore": "Made for wide swings and wide rooms.",
 			"drop_weights": [
 				15,
 				65,
@@ -448,7 +448,7 @@
 			"speed": 0.6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Hacked from black iron. Bites first, asks nothing.",
+			"lore": "Hacked out of black iron with what looks like another sword.",
 			"drop_weights": [
 				8,
 				60,
@@ -503,7 +503,7 @@
 			"speed": 0.6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "The fastest blade in the Dungeon. Blink and it's already over.",
+			"lore": "The fastest blade in the Dungeon, by about half an orc.",
 			"drop_weights": [
 				3,
 				40,
@@ -559,7 +559,7 @@
 			"speed": 0.55,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "A slender thrusting weapon. Rewards patience.",
+			"lore": "Best used from slightly further away than you'd like.",
 			"drop_weights": [
 				5,
 				50,
@@ -615,7 +615,7 @@
 			"speed": 0.6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Properly forged. An honest weapon.",
+			"lore": "Comes with a scabbard that actually fits.",
 			"drop_weights": [
 				15,
 				65,
@@ -670,7 +670,7 @@
 			"speed": 0.7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A proper weapon for a proper fight.",
+			"lore": "The one on every tavern sign.",
 			"drop_weights": [
 				0,
 				15,
@@ -726,7 +726,7 @@
 			"speed": 0.6,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Light. Strong. Expensive to replace.",
+			"lore": "Weighs about as much as the receipt.",
 			"drop_weights": [
 				0,
 				12,
@@ -840,7 +840,7 @@
 			"flavor_tags": [
 				"holy"
 			],
-			"lore": "Dipped in holy water before forging. Undead hate it.",
+			"lore": "Dipped in holy water before forging, which upset the smith and the undead equally.",
 			"drop_weights": [
 				0,
 				10,
@@ -898,7 +898,7 @@
 			"flavor_tags": [
 				"holy"
 			],
-			"lore": "Silver-edged. Blessed. Smells faintly of incense.",
+			"lore": "Belonged to a priest with a second job.",
 			"drop_weights": [
 				0,
 				8,
@@ -954,7 +954,7 @@
 			"speed": 0.65,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A proper blade, properly made.",
+			"lore": "Proper steel, from a smith who signs his work.",
 			"drop_weights": [
 				0,
 				15,
@@ -1010,7 +1010,7 @@
 			"speed": 0.7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Longer than it looks. Lighter than possible.",
+			"lore": "Elves call this one the kitchen knife.",
 			"drop_weights": [
 				0,
 				0,
@@ -1067,7 +1067,7 @@
 			"speed": 0.6,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Almost too light to feel. Compensates by being very sharp.",
+			"lore": "Folded by moonlight, because the elves won't pay for candles.",
 			"drop_weights": [
 				0,
 				0,
@@ -1124,7 +1124,7 @@
 			"speed": 0.6,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Simple. Exact. Deadly.",
+			"lore": "Folded a thousand times, according to everyone who owns one.",
 			"drop_weights": [
 				0,
 				0,
@@ -1181,7 +1181,7 @@
 			"speed": 0.45,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Always finds the right place to be. Unfortunately for whatever it lands in.",
+			"lore": "Balanced for throwing, which makes you unarmed.",
 			"drop_weights": [
 				0,
 				0,
@@ -1238,7 +1238,7 @@
 			"speed": 0.7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Light enough to carry all day, heavy enough to end the day.",
+			"lore": "Light enough to carry all day and fight at the end of it.",
 			"drop_weights": [
 				0,
 				0,
@@ -1352,7 +1352,7 @@
 			"speed": 0.6,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "The runes pulse when it cuts. Nobody knows why.",
+			"lore": "The runes light up on every cut, and the manual was in Elvish.",
 			"drop_weights": [
 				0,
 				0,
@@ -1409,7 +1409,7 @@
 			"speed": 0.7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Dependable. Exactly as good as it needs to be.",
+			"lore": "Army pattern. Forty years in service and no complaints from survivors.",
 			"drop_weights": [
 				0,
 				0,
@@ -1467,7 +1467,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Nobody remembers who made it. Nobody dares ask.",
+			"lore": "The museum would like it back.",
 			"drop_weights": [
 				0,
 				0,
@@ -1524,7 +1524,7 @@
 			"speed": 0.7,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Lightning runs the length of the blade. It hisses when wet.",
+			"lore": "Lightning runs the length of the blade, so mind the puddles.",
 			"drop_weights": [
 				0,
 				0,
@@ -1582,7 +1582,7 @@
 				"vampiric",
 				"dark"
 			],
-			"lore": "Drinks deep from those it cuts. Never seems satisfied.",
+			"lore": "Priests have tried to cleanse it twice, and both have since retired.",
 			"drop_weights": [
 				0,
 				0,
@@ -1640,7 +1640,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Leaves wounds that refuse to close. Cold as the depths of Glacier.",
+			"lore": "Kept in a snowbank between owners.",
 			"drop_weights": [
 				0,
 				0,
@@ -1696,7 +1696,7 @@
 			"speed": 0.7,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Carved from a single growth of arcane crystal. Hums when hungry.",
+			"lore": "Grown in a cave over nine centuries, then sharpened in an afternoon.",
 			"drop_weights": [
 				0,
 				0,
@@ -1755,7 +1755,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Forged in a plane that shouldn't exist. Wants to go back.",
+			"lore": "There's a demon on the hilt with its mouth open, so mind your fingers.",
 			"drop_weights": [
 				0,
 				0,
@@ -1812,7 +1812,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "A weapon that has ended civilizations. It prefers it that way.",
+			"lore": "Three kingdoms fell to this sword and the fourth paid in advance.",
 			"drop_weights": [
 				0,
 				0,
@@ -1871,7 +1871,7 @@
 				"holy",
 				"fire"
 			],
-			"lore": "Forged from a fragment of dawn. It does not dim.",
+			"lore": "Forged from a piece of the dawn, and handy for finding the stairs.",
 			"drop_weights": [
 				0,
 				0,
@@ -1929,7 +1929,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "A blade wreathed in eternal flame. It doesn't burn you. Yet.",
+			"lore": "The scabbard is the ninth one so far.",
 			"drop_weights": [
 				0,
 				0,
@@ -1988,7 +1988,7 @@
 			"flavor_tags": [
 				"holy"
 			],
-			"lore": "Each kill draws the bearer further into something they can't quite name.",
+			"lore": "There's a hymn engraved along the blade, with the verses about mercy filed off.",
 			"drop_weights": [
 				0,
 				0,
@@ -2047,7 +2047,7 @@
 				"dark",
 				"vampiric"
 			],
-			"lore": "Whispers names of the people the bearer has lost. Or will lose.",
+			"lore": "The wizard who made it paid for every spell in blood, mostly other people's.",
 			"drop_weights": [
 				0,
 				0,
@@ -2106,7 +2106,7 @@
 			"speed": 0.6,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Forged over seven years. Used for the rest.",
+			"lore": "Seven years at the forge, and the smith still says it needed eight.",
 			"drop_weights": [
 				0,
 				0,
@@ -2165,7 +2165,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "Drips. Doesn't matter what you wipe it with.",
+			"lore": "Drips green on whatever you put it down on.",
 			"drop_weights": [
 				0,
 				0,
@@ -2223,7 +2223,7 @@
 			"speed": 0.7,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "A blade said to sing in battle. The tune changes with each kill.",
+			"lore": "Knows four songs and will take requests from royalty.",
 			"drop_weights": [
 				0,
 				0,
@@ -2279,7 +2279,7 @@
 			"speed": 0.45,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Light as a leaf-stem. Faster than thought.",
+			"lore": "Made for hands half your size.",
 			"drop_weights": [
 				0,
 				0,
@@ -2338,7 +2338,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Cerebov never let it go. Even in defeat. Even now.",
+			"lore": "Cerebov is still looking for this.",
 			"drop_weights": [
 				0,
 				0,
@@ -2453,7 +2453,7 @@
 				"dark",
 				"vampiric"
 			],
-			"lore": "Each kill rises briefly to fight beside the bearer. Briefly.",
+			"lore": "The dead it raises are polite, confused and only up for a few seconds.",
 			"drop_weights": [
 				0,
 				0,
@@ -2512,7 +2512,7 @@
 				"vampiric",
 				"dark"
 			],
-			"lore": "It thirsts. Always. The wearer learns to provide.",
+			"lore": "From the upper left. The vampire has had a gap ever since.",
 			"drop_weights": [
 				0,
 				0,
@@ -2569,7 +2569,7 @@
 			"flavor_tags": [
 				"holy"
 			],
-			"lore": "Forged to end dragons. Still hungry.",
+			"lore": "Notched forty times along the hilt, and the last notch is unfinished.",
 			"drop_weights": [
 				0,
 				0,
@@ -2623,7 +2623,7 @@
 			"evasion": 2,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Cheap and reliable. Heavy on the shoulders.",
+			"lore": "Iron plates sewn into a coat by somebody paid per plate.",
 			"drop_weights": [
 				50,
 				35,
@@ -2703,7 +2703,7 @@
 			"evasion": 1,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Cured rough. Smells like a forge.",
+			"lore": "Cured in something the orcs won't discuss.",
 			"drop_weights": [
 				70,
 				22,
@@ -2742,7 +2742,7 @@
 			"evasion": 5,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Mended often. Keeps falling apart.",
+			"lore": "More patch than robe by now.",
 			"drop_weights": [
 				80,
 				15,
@@ -2788,7 +2788,7 @@
 			"evasion": 2,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Iron rivets in a leather grid. Doesn't catch on fences.",
+			"lore": "The rivets stop blades. The leather stops the rivets.",
 			"drop_weights": [
 				55,
 				35,
@@ -2868,7 +2868,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Lighter than air, by all accounts.",
+			"lore": "Supple, green and cut for someone with no shoulders.",
 			"drop_weights": [
 				8,
 				55,
@@ -2909,7 +2909,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Each ring closed cleanly. A craftsman's pride.",
+			"lore": "Eleven thousand rings, closed by one very patient dwarf.",
 			"drop_weights": [
 				12,
 				60,
@@ -2950,7 +2950,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Not pretty. Not subtle. Stops things.",
+			"lore": "Some of the rings are door hinges.",
 			"drop_weights": [
 				12,
 				55,
@@ -2991,7 +2991,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Hammered hot, riveted cold. Effective.",
+			"lore": "Hammered hot and handed over hot.",
 			"drop_weights": [
 				15,
 				60,
@@ -3032,7 +3032,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Each scale overlaps the next. Almost fish.",
+			"lore": "Rust starts under the arms.",
 			"drop_weights": [
 				5,
 				50,
@@ -3074,7 +3074,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Dyed in grass-shadow. Nobody sees it coming.",
+			"lore": "Grass-green, so the scouts in the snow had a hard winter.",
 			"drop_weights": [
 				15,
 				65,
@@ -3120,7 +3120,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Raw hide, still healing slowly. So is the wearer.",
+			"lore": "Still healing where it was cut. Trim it every few weeks.",
 			"drop_weights": [
 				10,
 				50,
@@ -3162,7 +3162,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Bands ring against each other when you walk.",
+			"lore": "You can hear it coming from two rooms away.",
 			"drop_weights": [
 				0,
 				15,
@@ -3204,7 +3204,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Mithril-scaled, light as silk, strong as steel.",
+			"lore": "Mithril scales sewn on silk, one at a time.",
 			"drop_weights": [
 				0,
 				12,
@@ -3246,7 +3246,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Looks like it was bashed into shape. It was.",
+			"lore": "Beaten into shape over the previous owner.",
 			"drop_weights": [
 				0,
 				18,
@@ -3288,7 +3288,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Strips of steel over linen. A compromise that works.",
+			"lore": "Steel strips riveted to linen, for people who couldn't afford plate.",
 			"drop_weights": [
 				0,
 				18,
@@ -3330,7 +3330,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "It bleeds when struck. The bleeding stops on its own.",
+			"lore": "Cuts in it close up overnight, sometimes around a finger.",
 			"drop_weights": [
 				0,
 				8,
@@ -3372,7 +3372,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Warm where you wear it. Warmer where it strikes.",
+			"lore": "Never needs drying.",
 			"drop_weights": [
 				0,
 				0,
@@ -3421,7 +3421,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Dappled jade. Worn by a wyrm who poisoned cities.",
+			"lore": "The dragon poisoned two cities before somebody thought of a longer spear.",
 			"drop_weights": [
 				0,
 				0,
@@ -3470,7 +3470,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Cold to the touch. Colder when struck.",
+			"lore": "Wear something thick underneath.",
 			"drop_weights": [
 				0,
 				0,
@@ -3519,7 +3519,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Patchwork brown. Spat sticky napalm.",
+			"lore": "The mottled dragon spat burning tar. Some of it is still on here.",
 			"drop_weights": [
 				0,
 				0,
@@ -3562,7 +3562,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Forged plates. Heavy. Honest.",
+			"lore": "Takes twenty minutes and a friend to put on.",
 			"drop_weights": [
 				0,
 				0,
@@ -3604,7 +3604,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "The colors shift with what's looking at it.",
+			"lore": "Changes colour to match whatever is about to hit you.",
 			"drop_weights": [
 				0,
 				0,
@@ -3652,7 +3652,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Always damp. Smells faintly of bog.",
+			"lore": "Smells of bog, and after a day so do you.",
 			"drop_weights": [
 				0,
 				0,
@@ -3701,7 +3701,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Built around the spine of something that never stopped flying.",
+			"lore": "One scale is missing over the heart, same as on the wyrm.",
 			"drop_weights": [
 				0,
 				0,
@@ -3743,7 +3743,7 @@
 			"evasion": 12,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Worn by Zhor, who could not be found. Or hurt.",
+			"lore": "Zhor had one good coat and three hundred enemies.",
 			"drop_weights": [
 				0,
 				0,
@@ -3785,7 +3785,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Living crystal grown over a hauberk. Hums in melee.",
+			"lore": "Living crystal, grown over a suit of mail by someone with a lot of time.",
 			"drop_weights": [
 				0,
 				0,
@@ -3827,7 +3827,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn by the wyrm who claimed the title. Briefly.",
+			"lore": "The Dragon King reigned for one long weekend.",
 			"drop_weights": [
 				0,
 				0,
@@ -3918,7 +3918,7 @@
 			"evasion": 12,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Light enough to be silly. Strong enough to be feared.",
+			"lore": "Pink, unless you say so out loud.",
 			"drop_weights": [
 				0,
 				0,
@@ -3965,7 +3965,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Each scale catches the sun. Catches the spell, too.",
+			"lore": "Worth more than the vault it was kept in.",
 			"drop_weights": [
 				0,
 				0,
@@ -4013,7 +4013,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn by a king who refused to take it off.",
+			"lore": "He gave away the kingdom and kept the armor.",
 			"drop_weights": [
 				0,
 				0,
@@ -4056,7 +4056,7 @@
 			"evasion": 24,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Crackles when struck. Doesn't always wait to be struck.",
+			"lore": "Shaking hands is a bad idea for the first hour.",
 			"drop_weights": [
 				0,
 				0,
@@ -4101,7 +4101,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn by saints, briefly. Always returned.",
+			"lore": "Four saints have worn it. The stains are communion wine, officially.",
 			"drop_weights": [
 				0,
 				0,
@@ -4151,7 +4151,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Liquid sheen. Always slightly off-pace with the rest of the world.",
+			"lore": "It pours itself on.",
 			"drop_weights": [
 				0,
 				0,
@@ -4194,7 +4194,7 @@
 			"evasion": 36,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Stitched from a thousand rats. They were a problem first.",
+			"lore": "It took a hundred rats and one very odd weekend.",
 			"drop_weights": [
 				0,
 				15,
@@ -4247,7 +4247,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Fades in and out of solid the longer the wearer stands still.",
+			"lore": "Fades out if you stand still, which has made it hard to sell.",
 			"drop_weights": [
 				0,
 				0,
@@ -4290,7 +4290,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Anyone who wears it makes one terrible decision. They survive it.",
+			"lore": "The last owner is remembered for one decision.",
 			"drop_weights": [
 				0,
 				0,
@@ -4332,7 +4332,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Bad things happen near it. Worse things happen when struck.",
+			"lore": "Embroidered with a constellation that has since exploded.",
 			"drop_weights": [
 				0,
 				0,
@@ -4376,7 +4376,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Dimmer than the room around it. Always.",
+			"lore": "Dropped on a dark floor once and not found until spring.",
 			"drop_weights": [
 				0,
 				0,
@@ -4418,7 +4418,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn by spell-eaters. Charred at the cuffs.",
+			"lore": "Scorched, frozen, struck by lightning and still under warranty.",
 			"drop_weights": [
 				0,
 				0,
@@ -4469,7 +4469,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Hot to the touch. Cold to the things hitting it.",
+			"lore": "Wash cold.",
 			"drop_weights": [
 				0,
 				0,
@@ -4511,7 +4511,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Light bends around it. So do gazes.",
+			"lore": "Hard to find in the wardrobe.",
 			"drop_weights": [
 				0,
 				0,
@@ -4554,7 +4554,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Lighter than the mail. Darker than the void.",
+			"lore": "Nobody has seen a shadow dragon, though several people have been eaten by one.",
 			"drop_weights": [
 				0,
 				0,
@@ -4602,7 +4602,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Spectral wyrm. Spell-thirsty even in death.",
+			"lore": "The dragon had been dead for a century when they took it, and it complained.",
 			"drop_weights": [
 				0,
 				0,
@@ -4651,7 +4651,7 @@
 			"evasion": 36,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Twilight clings to it. So does whatever's hunting you.",
+			"lore": "Visible from a long way off, which the seller described as a feature.",
 			"drop_weights": [
 				0,
 				0,
@@ -4706,7 +4706,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Dented in too many places to count.",
+			"lore": "The dents are all on the same side.",
 			"drop_weights": [
 				80,
 				15,
@@ -4746,7 +4746,7 @@
 			"evasion": 2,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Cold iron. Better than soft leather.",
+			"lore": "Cold in the morning and loud in the rain.",
 			"drop_weights": [
 				70,
 				20,
@@ -4786,7 +4786,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Bells included. They jingle even on the dead.",
+			"lore": "The bells were the king's idea.",
 			"drop_weights": [
 				40,
 				35,
@@ -4830,7 +4830,7 @@
 			"evasion": 4,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Soft leather. Better than nothing.",
+			"lore": "Better than hair.",
 			"drop_weights": [
 				80,
 				15,
@@ -4870,7 +4870,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Quilted layers absorb the worst of it.",
+			"lore": "Meant to go under a helmet. You don't have a helmet.",
 			"drop_weights": [
 				55,
 				30,
@@ -4913,7 +4913,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A flourish that announces a fight.",
+			"lore": "The feather is from a tengu, who was not asked.",
 			"drop_weights": [
 				50,
 				35,
@@ -4956,7 +4956,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Drawn close, the wearer's face becomes weather.",
+			"lore": "There's half a sandwich in the lining.",
 			"drop_weights": [
 				45,
 				35,
@@ -5041,7 +5041,7 @@
 			"evasion": 5,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "So light you forget it isn't your own scalp.",
+			"lore": "Has holes cut for the ears, too high up for yours.",
 			"drop_weights": [
 				8,
 				55,
@@ -5084,7 +5084,7 @@
 			"evasion": 5,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "The runes don't quite stay still in lamplight.",
+			"lore": "Runes for luck on the front, the owner's address on the back.",
 			"drop_weights": [
 				5,
 				50,
@@ -5127,7 +5127,7 @@
 			"evasion": 5,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "A common soldier's helm. Practical to a fault.",
+			"lore": "Also a kettle.",
 			"drop_weights": [
 				15,
 				65,
@@ -5213,7 +5213,7 @@
 			"evasion": 7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "The mask sees what the wearer hasn't. Yet.",
+			"lore": "Somebody painted the eyes in after it was finished.",
 			"drop_weights": [
 				0,
 				12,
@@ -5256,7 +5256,7 @@
 			"evasion": 7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Heavy and hot. Worth it when the blow comes.",
+			"lore": "You can see about a third of the fight.",
 			"drop_weights": [
 				0,
 				18,
@@ -5305,7 +5305,7 @@
 			"evasion": 7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "All eyes, no expression. Effective.",
+			"lore": "Whoever is in there, they had soup for lunch.",
 			"drop_weights": [
 				0,
 				15,
@@ -5354,7 +5354,7 @@
 			"evasion": 7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Only the truly wise wear something this silly.",
+			"lore": "A wide brim, for reading in the rain.",
 			"drop_weights": [
 				0,
 				10,
@@ -5398,7 +5398,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Carved from a wyrm too old to remember its hatchling name.",
+			"lore": "Carved from the skull of a wyrm that died of old age, whatever the carver says.",
 			"drop_weights": [
 				0,
 				0,
@@ -5441,7 +5441,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "The bindings hum when spells fly nearby.",
+			"lore": "Wrapped in copper wire by a mage who'd been struck by lightning twice.",
 			"drop_weights": [
 				0,
 				0,
@@ -5490,7 +5490,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Worn by mountain-thanes who never quite died.",
+			"lore": "Every dent has a name, and the thanes will tell you all of them.",
 			"drop_weights": [
 				0,
 				0,
@@ -5540,7 +5540,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "It sees in the dark. It sees the dark.",
+			"lore": "Issued to the night shift.",
 			"drop_weights": [
 				0,
 				0,
@@ -5588,7 +5588,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Cold cloth. Things see less of you while you wear it.",
+			"lore": "Goes cold when something dead walks in, so in here it's always cold.",
 			"drop_weights": [
 				0,
 				0,
@@ -5631,7 +5631,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "It looks at the battlefield differently.",
+			"lore": "The slit was cut narrow so he couldn't see the odds.",
 			"drop_weights": [
 				0,
 				0,
@@ -5675,7 +5675,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Pointier than the regulation hat. Worn by the difficult professors.",
+			"lore": "Two inches taller than the dean's, which was raised at a meeting.",
 			"drop_weights": [
 				0,
 				0,
@@ -5763,7 +5763,7 @@
 			"evasion": 18,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "It remembers every order it ever wore.",
+			"lore": "Four enormous gems, and one of them is glass.",
 			"drop_weights": [
 				0,
 				0,
@@ -5808,7 +5808,7 @@
 			"evasion": 16,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "It refracts more than light.",
+			"lore": "Casts little rainbows, which undermines the effect.",
 			"drop_weights": [
 				0,
 				0,
@@ -5852,7 +5852,7 @@
 			"evasion": 16,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Issued to the lieutenants of the gate. Returned, mostly.",
+			"lore": "Belongs to the Vaults. There's a form to fill in.",
 			"drop_weights": [
 				0,
 				0,
@@ -5900,7 +5900,7 @@
 			"evasion": 16,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Rests just above the head. Doesn't ask permission.",
+			"lore": "Floats a hand's width above your head. Mind the doorways.",
 			"drop_weights": [
 				0,
 				0,
@@ -5945,7 +5945,7 @@
 			"evasion": 18,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "It thinks for you. You don't always agree.",
+			"lore": "It came up with this description.",
 			"drop_weights": [
 				0,
 				0,
@@ -5990,7 +5990,7 @@
 			"evasion": 18,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Six hands forged it. Five of them disagreed.",
+			"lore": "Designed by six councillors, which is why it has two fronts.",
 			"drop_weights": [
 				0,
 				0,
@@ -6040,7 +6040,7 @@
 			"evasion": 18,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Worn by the last knight to challenge the wyrm. Briefly worn by the wyrm afterward.",
+			"lore": "Worn by the last knight to challenge the wyrm, then for a while by the wyrm.",
 			"drop_weights": [
 				0,
 				0,
@@ -6227,7 +6227,7 @@
 			"evasion": 2,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Worn down by decades of arrow strikes.",
+			"lore": "There are eleven arrowheads still in it.",
 			"drop_weights": [
 				55,
 				35,
@@ -6274,7 +6274,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Round, plain, splintery.",
+			"lore": "A barrel lid with ambitions.",
 			"drop_weights": [
 				80,
 				15,
@@ -6319,7 +6319,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Light. Almost silly. The dents tell another story.",
+			"lore": "Light enough that it blows away if you put it down outside.",
 			"drop_weights": [
 				10,
 				60,
@@ -6366,7 +6366,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Filigreed silver vines. The vines grow if you stop looking.",
+			"lore": "The silver vines have grown over the maker's name.",
 			"drop_weights": [
 				8,
 				55,
@@ -6413,7 +6413,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Standard issue. Never quite clean.",
+			"lore": "Standard issue, one per guard, deducted from wages.",
 			"drop_weights": [
 				12,
 				60,
@@ -6460,7 +6460,7 @@
 			"evasion": 3,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Iron rim welded over wood. Twice the weight, twice the life.",
+			"lore": "A wooden buckler with an iron rim, added after the first axe.",
 			"drop_weights": [
 				15,
 				65,
@@ -6507,7 +6507,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Stout, riveted, slightly grumpy.",
+			"lore": "Dwarves call this a dinner plate.",
 			"drop_weights": [
 				0,
 				15,
@@ -6550,7 +6550,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Heavier than its size. Heavier than its weight.",
+			"lore": "The size of a pie and the weight of the oven.",
 			"drop_weights": [
 				0,
 				12,
@@ -6598,7 +6598,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Gilt with leaves. Holds blows lightly.",
+			"lore": "Gilded with oak leaves that turn red in autumn.",
 			"drop_weights": [
 				0,
 				18,
@@ -6646,7 +6646,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Tall as a person. Heavy as a person.",
+			"lore": "Doubles as a door if you find yourself short of one.",
 			"drop_weights": [
 				0,
 				12,
@@ -6693,7 +6693,7 @@
 			"evasion": 5,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Engraved against magic. The runes sting when struck.",
+			"lore": "The runes were copied from a church bell.",
 			"drop_weights": [
 				0,
 				12,
@@ -6740,7 +6740,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Forged in deep halls. Inherited.",
+			"lore": "Nine generations have carried it, and the ninth would like something lighter.",
 			"drop_weights": [
 				0,
 				0,
@@ -6787,7 +6787,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Donald lost it once. Briefly.",
+			"lore": "Donald swears it was in his other bag.",
 			"drop_weights": [
 				0,
 				0,
@@ -6829,7 +6829,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Forged from a dragon's claw. The crest still looks angry.",
+			"lore": "Made from one claw. The dragon had others.",
 			"drop_weights": [
 				0,
 				0,
@@ -6877,7 +6877,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Heavy enough to redefine 'block.'",
+			"lore": "There's an arrow slit in it, and a small flag.",
 			"drop_weights": [
 				0,
 				0,
@@ -6924,7 +6924,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Light as a leaf. Doesn't move when hit.",
+			"lore": "A very big leaf.",
 			"drop_weights": [
 				0,
 				0,
@@ -6971,7 +6971,7 @@
 			"evasion": 7,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "A wall, briefly portable.",
+			"lore": "Comes with its own stairs. (The stairs are sold separately.)",
 			"drop_weights": [
 				0,
 				0,
@@ -7018,7 +7018,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Painted concentric. Ranged attackers find it irresistibly aimable-at.",
+			"lore": "A shield with a target painted on it, bought by someone who did not think it through.",
 			"drop_weights": [
 				0,
 				0,
@@ -7060,7 +7060,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Every blow rings out. Half a mile away, things wake up.",
+			"lore": "Dinner is served on every floor at once.",
 			"drop_weights": [
 				0,
 				0,
@@ -7102,7 +7102,7 @@
 			"evasion": 12,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Bears the same crest as the blade. Worn together. Buried apart.",
+			"lore": "He carried it for show and never once needed it.",
 			"drop_weights": [
 				0,
 				0,
@@ -7150,7 +7150,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Half-translucent. Catches things that aren't there yet.",
+			"lore": "You can see straight through it, which makes it hard to trust.",
 			"drop_weights": [
 				0,
 				0,
@@ -7199,7 +7199,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Polished. Dangerous to look into.",
+			"lore": "Basilisks hate this.",
 			"drop_weights": [
 				0,
 				0,
@@ -7247,7 +7247,7 @@
 			"evasion": 18,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Carried to a thousand battles. Always returned home.",
+			"lore": "Brought home from a thousand battles, twice with the hands still in.",
 			"drop_weights": [
 				0,
 				15,
@@ -7302,7 +7302,7 @@
 			"evasion": 10,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Borne in front of the line.",
+			"lore": "Front rank only. The second rank stood behind it.",
 			"drop_weights": [
 				0,
 				0,
@@ -7349,7 +7349,7 @@
 			"evasion": 3,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Cracked, weather-beaten, comfortable.",
+			"lore": "Resoled four times, once with a bit of saddle.",
 			"drop_weights": [
 				70,
 				22,
@@ -7419,7 +7419,7 @@
 			"evasion": 4,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Brass studs. Loud on stone.",
+			"lore": "Good grip, and everyone on the floor knows you have it.",
 			"drop_weights": [
 				55,
 				35,
@@ -7456,7 +7456,7 @@
 			"evasion": 4,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Soles thinner than mood.",
+			"lore": "You can feel every pebble in the Dungeon.",
 			"drop_weights": [
 				80,
 				15,
@@ -7493,7 +7493,7 @@
 			"evasion": 7,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Soft soles, double-stitched. Worn by those who don't want to be heard.",
+			"lore": "Double-stitched soles that don't squeak.",
 			"drop_weights": [
 				8,
 				55,
@@ -7532,7 +7532,7 @@
 			"evasion": 6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Patterned to match the forest floor — and the boots that crossed it.",
+			"lore": "The soles are cut to leave deer tracks.",
 			"drop_weights": [
 				15,
 				65,
@@ -7571,7 +7571,7 @@
 			"evasion": 6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Government issue. Blood-stained at the seams.",
+			"lore": "One size, issued to everyone.",
 			"drop_weights": [
 				12,
 				60,
@@ -7617,7 +7617,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "Iron plates over felt. Heavy enough to be heard.",
+			"lore": "For kicking doors that aren't locked.",
 			"drop_weights": [
 				0,
 				18,
@@ -7662,7 +7662,7 @@
 			"evasion": 10,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Built for the watch. Built for the charge.",
+			"lore": "Padded at the knee for people who stand still for a living.",
 			"drop_weights": [
 				0,
 				12,
@@ -7706,7 +7706,7 @@
 			"evasion": 10,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Lightly enchanted. Each step shorter than the last.",
+			"lore": "Every shoelace is enchanted, including the knots.",
 			"drop_weights": [
 				0,
 				15,
@@ -7747,7 +7747,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "Each step leaves a shallow crater in stone.",
+			"lore": "Please don't jump upstairs.",
 			"drop_weights": [
 				0,
 				0,
@@ -7793,7 +7793,7 @@
 			"evasion": 15,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Lightning never quite catches them.",
+			"lore": "Their first owner outran a thunderstorm to win a bet.",
 			"drop_weights": [
 				0,
 				0,
@@ -7833,7 +7833,7 @@
 			"evasion": 15,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "First through the breach. Last to leave the field.",
+			"lore": "The toes are dented from doors.",
 			"drop_weights": [
 				0,
 				0,
@@ -7877,7 +7877,7 @@
 			"evasion": 24,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Silent on stone, silent on grass, silent on graves.",
+			"lore": "There's a returns label inside with someone else's name on it.",
 			"drop_weights": [
 				0,
 				0,
@@ -7915,7 +7915,7 @@
 			"evasion": 18,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "They lead. The rest of the body follows.",
+			"lore": "The cuffs are lace. Nobody laughs twice.",
 			"drop_weights": [
 				0,
 				0,
@@ -7966,7 +7966,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "When they move, light moves out of the way.",
+			"lore": "Your shadow turns up slightly after you do.",
 			"drop_weights": [
 				0,
 				0,
@@ -8024,7 +8024,7 @@
 			"evasion": 21,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn at the head of the column. Always.",
+			"lore": "Made for a king who marched at the front and complained about it.",
 			"drop_weights": [
 				0,
 				0,
@@ -8068,7 +8068,7 @@
 			"evasion": 36,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "They've left more places than they've entered.",
+			"lore": "Has thirty-one pockets, and there was something in all of them.",
 			"drop_weights": [
 				0,
 				0,
@@ -8128,7 +8128,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "What the wearer steps on does not get up.",
+			"lore": "Somebody has scraped a village off the bottom.",
 			"drop_weights": [
 				0,
 				0,
@@ -8174,7 +8174,7 @@
 			"evasion": 21,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Heels barely brush the ground.",
+			"lore": "You leave no footprints and you never wear out the heels.",
 			"drop_weights": [
 				0,
 				0,
@@ -8212,7 +8212,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Stamped with a rune. The rune doesn't mean anything.",
+			"lore": "The rune on it is a price.",
 			"drop_weights": [
 				55,
 				35,
@@ -8273,7 +8273,7 @@
 			"base_type": "ring_strength",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Heavy enough to feel.",
+			"lore": "Comes off with soap.",
 			"drop_weights": [
 				55,
 				35,
@@ -8334,7 +8334,7 @@
 			"base_type": "ring_strength",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Crude. Almost ceremonial.",
+			"lore": "A child made it, and quite a good one.",
 			"drop_weights": [
 				80,
 				15,
@@ -8393,7 +8393,7 @@
 			"base_type": "ring_evasion",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Bright when new. Green now.",
+			"lore": "Turns your finger green by Thursday.",
 			"drop_weights": [
 				75,
 				18,
@@ -8452,7 +8452,7 @@
 			"base_type": "ring_evasion",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Cool. Fragile-feeling. Doesn't shatter.",
+			"lore": "Dropped six times so far.",
 			"drop_weights": [
 				55,
 				30,
@@ -8513,7 +8513,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A whittled circlet. Splinters more than it should.",
+			"lore": "Whittled on a long watch by somebody bored.",
 			"drop_weights": [
 				80,
 				15,
@@ -8634,7 +8634,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Hammered cold. Will not give.",
+			"lore": "Used to hold a curtain up.",
 			"drop_weights": [
 				15,
 				65,
@@ -8695,7 +8695,7 @@
 			"base_type": "ring_poison",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Cold. Always cold. Even when hot.",
+			"lore": "Stays cold even in the Forge.",
 			"drop_weights": [
 				10,
 				55,
@@ -8820,7 +8820,7 @@
 			"base_type": "ring_slaying",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Edge-tempered. Sharper than it looks.",
+			"lore": "A link from a much larger chain.",
 			"drop_weights": [
 				12,
 				60,
@@ -8881,7 +8881,7 @@
 			"base_type": "ring_poison",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Smells faintly of the sea. Always.",
+			"lore": "Smells of low tide.",
 			"drop_weights": [
 				0,
 				12,
@@ -8943,7 +8943,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Heavy on the finger. Heavier on the mind.",
+			"lore": "You lean to that side a bit.",
 			"drop_weights": [
 				0,
 				12,
@@ -9004,7 +9004,7 @@
 			"base_type": "ring_regen",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Glows faintly at night. Heals the same.",
+			"lore": "Cuts close up faster by moonlight, which is no help down here.",
 			"drop_weights": [
 				0,
 				18,
@@ -9066,7 +9066,7 @@
 			"base_type": "ring_cold",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Cold despite the air.",
+			"lore": "Frosts over in your pocket.",
 			"drop_weights": [
 				0,
 				10,
@@ -9128,7 +9128,7 @@
 			"base_type": "ring_fire",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Warm to the touch.",
+			"lore": "The jeweller keeps his tea warm with one of these.",
 			"drop_weights": [
 				0,
 				10,
@@ -9190,7 +9190,7 @@
 			"base_type": "ring_strength",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "It watches. It doesn't blink.",
+			"lore": "From an actual tiger. It was a glass eye.",
 			"drop_weights": [
 				0,
 				15,
@@ -9252,7 +9252,7 @@
 			"base_type": "ring_evasion",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "The wearer ducks slightly more than necessary.",
+			"lore": "Arrows go wide of it, and you'd be surprised who's behind you.",
 			"drop_weights": [
 				0,
 				12,
@@ -9314,7 +9314,7 @@
 			"base_type": "ring_dexterity",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Green flecks. Always cool.",
+			"lore": "There's a flaw in the stone shaped like a small, cross snake.",
 			"drop_weights": [
 				0,
 				0,
@@ -9378,7 +9378,7 @@
 			"base_type": "ring_stealth",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Old. Yellowed. Forgotten by what made it.",
+			"lore": "Yellow with age, or possibly gravy.",
 			"drop_weights": [
 				0,
 				0,
@@ -9440,7 +9440,7 @@
 			"base_type": "ring_stealth",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Light declines to land on it. So do gazes.",
+			"lore": "People forget you were in the room.",
 			"drop_weights": [
 				0,
 				0,
@@ -9502,7 +9502,7 @@
 			"base_type": "ring_magic",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Catches every color. Spits some back.",
+			"lore": "Bad luck to buy one for yourself, so you're fine.",
 			"drop_weights": [
 				0,
 				0,
@@ -9565,7 +9565,7 @@
 			"base_type": "ring_flight",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Heels barely brush the floor while it's worn.",
+			"lore": "Your heels lift off the floor if you laugh.",
 			"drop_weights": [
 				0,
 				0,
@@ -9626,7 +9626,7 @@
 			"base_type": "ring_strength",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Hot to the touch. Hotter when struck.",
+			"lore": "Warm enough to melt candles, so don't gesture at dinner.",
 			"drop_weights": [
 				0,
 				0,
@@ -9689,7 +9689,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Polished beyond reason. Nobody likes the wearer in dim corridors.",
+			"lore": "You can see the whole corridor in it.",
 			"drop_weights": [
 				0,
 				0,
@@ -9750,7 +9750,7 @@
 			"base_type": "ring_evasion",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Catches every light source on the floor.",
+			"lore": "Two months' salary for an adventurer, or eleven years for a guard.",
 			"drop_weights": [
 				0,
 				0,
@@ -9812,7 +9812,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Inscribed with a name nobody remembers. Lights up around the right person.",
+			"lore": "She said no.",
 			"drop_weights": [
 				0,
 				0,
@@ -9874,7 +9874,7 @@
 			"base_type": "ring_slaying",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Heavy. Worn by people who could afford a target.",
+			"lore": "Worn by people who can afford to be robbed.",
 			"drop_weights": [
 				0,
 				0,
@@ -9937,7 +9937,7 @@
 			"base_type": "ring_magic",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Drained of one mage's worth of magic. Now full of yours.",
+			"lore": "The seer sold it the day before it broke.",
 			"drop_weights": [
 				10,
 				40,
@@ -9998,7 +9998,7 @@
 			"base_type": "ring_magic",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Eight in one. Or one in eight. Depends who's counting.",
+			"lore": "One of a set of eight. Good luck.",
 			"drop_weights": [
 				0,
 				0,
@@ -10062,7 +10062,7 @@
 			"base_type": "ring_regen",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Iridescent. Cool against the skin.",
+			"lore": "An oyster worked on this for thirty years.",
 			"drop_weights": [
 				0,
 				0,
@@ -10125,7 +10125,7 @@
 			"base_type": "ring_protection",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Thick. Indelicate. Effective.",
+			"lore": "Thick enough to use as a nut.",
 			"drop_weights": [
 				0,
 				0,
@@ -10188,7 +10188,7 @@
 			"base_type": "ring_stealth",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "The wearer's shadow does not always follow.",
+			"lore": "Your shadow waves back late.",
 			"drop_weights": [
 				0,
 				15,
@@ -10249,7 +10249,7 @@
 			"base_type": "ring_dexterity",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn by a fist that ended a war.",
+			"lore": "Belonged to a monk who settled a war with one punch and then went home.",
 			"drop_weights": [
 				0,
 				0,
@@ -10312,7 +10312,7 @@
 			"base_type": "amulet_faith",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A face carved into shell. Looks vaguely benevolent.",
+			"lore": "Carved from a shell. The nose has worn off with kissing.",
 			"drop_weights": [
 				55,
 				35,
@@ -10367,7 +10367,7 @@
 			"base_type": "amulet_regen",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Bone wrapped in twine. Bleached by something.",
+			"lore": "The dog wants it back.",
 			"drop_weights": [
 				80,
 				15,
@@ -10422,7 +10422,7 @@
 			"base_type": "amulet_regen",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Endless knot. Heals slow.",
+			"lore": "One piece of string, no ends, and a very smug craftsman.",
 			"drop_weights": [
 				50,
 				35,
@@ -10477,7 +10477,7 @@
 			"base_type": "amulet_reflection",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Hollow lead. Rattles.",
+			"lore": "There's something rattling inside, and nobody has got it open.",
 			"drop_weights": [
 				75,
 				18,
@@ -10530,7 +10530,7 @@
 			"base_type": "amulet_faith",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Worn by pilgrims. Their gods listen back.",
+			"lore": "Tied by pilgrims, one loop for every mile.",
 			"drop_weights": [
 				8,
 				55,
@@ -10587,7 +10587,7 @@
 			"base_type": "amulet_acrobat",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "It tracks across the room. So does its wearer.",
+			"lore": "The eyelid was a later addition.",
 			"drop_weights": [
 				8,
 				50,
@@ -10643,7 +10643,7 @@
 			"base_type": "amulet_rage",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Glows when its wearer is angry. Often.",
+			"lore": "Glows red when you're angry, so everybody knows.",
 			"drop_weights": [
 				12,
 				60,
@@ -10698,7 +10698,7 @@
 			"base_type": "amulet_reflection",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Smooth stone with a hole bored through. Older than language.",
+			"lore": "A piece chipped off a stone circle by a tourist.",
 			"drop_weights": [
 				15,
 				65,
@@ -10753,7 +10753,7 @@
 			"base_type": "amulet_regen",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Living crystal. Drinks light to heal its wearer.",
+			"lore": "Needs a sunny windowsill.",
 			"drop_weights": [
 				0,
 				15,
@@ -10809,7 +10809,7 @@
 			"base_type": "amulet_rage",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Five points. Each one a name burned in.",
+			"lore": "Five points, five names, four crossed out.",
 			"drop_weights": [
 				0,
 				10,
@@ -10865,7 +10865,7 @@
 			"base_type": "amulet_harm",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Always slightly damp. Always. The wearer cuts deeper.",
+			"lore": "Leaves a mark on every shirt.",
 			"drop_weights": [
 				0,
 				18,
@@ -10921,7 +10921,7 @@
 			"base_type": "amulet_guardian",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Smooth as a tide pool. Watches.",
+			"lore": "A thousand years of tides made it this smooth, then somebody drilled it.",
 			"drop_weights": [
 				0,
 				12,
@@ -10976,7 +10976,7 @@
 			"base_type": "amulet_harm",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "It hungers. The wearer's edges sharpen, their guard slips.",
+			"lore": "Your sword arm gets quicker and your shield arm stops bothering.",
 			"drop_weights": [
 				0,
 				0,
@@ -11032,7 +11032,7 @@
 			"base_type": "amulet_faith",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Cast in gold. Probably copies a real face.",
+			"lore": "A saint's face in gold, with the double chin left out.",
 			"drop_weights": [
 				0,
 				0,
@@ -11091,7 +11091,7 @@
 			"base_type": "amulet_acrobat",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "The wearer's center of gravity shifts.",
+			"lore": "You'll stand on one leg better than you ever have.",
 			"drop_weights": [
 				0,
 				0,
@@ -11147,7 +11147,7 @@
 			"base_type": "amulet_guardian",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "A purple sigil floats above the stone, slightly above. Always.",
+			"lore": "The symbol floats just off the stone. You can get a sheet of paper under it.",
 			"drop_weights": [
 				0,
 				0,
@@ -11202,7 +11202,7 @@
 			"base_type": "amulet_rage",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Beats slightly faster than the wearer's heart. Always slightly faster.",
+			"lore": "Has its own pulse, a little faster than yours.",
 			"drop_weights": [
 				0,
 				0,
@@ -11259,7 +11259,7 @@
 			"base_type": "amulet_harm",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "A real finger. Old. Don't ask whose.",
+			"lore": "It's pointing at the person who sold it to you.",
 			"drop_weights": [
 				0,
 				0,
@@ -11315,7 +11315,7 @@
 			"base_type": "amulet_air",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Cool wind around the wearer's neck. Always.",
+			"lore": "There's a breeze around your neck. Bring a scarf.",
 			"drop_weights": [
 				0,
 				15,
@@ -11370,7 +11370,7 @@
 			"base_type": "amulet_vitality",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Worn by those who refused to fall.",
+			"lore": "Full of pressed flowers from three separate funerals, all premature.",
 			"drop_weights": [
 				0,
 				0,
@@ -11482,7 +11482,7 @@
 			"base_type": "amulet_guardian",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Cekugob never died. The amulet is the proof.",
+			"lore": "Cekugob wore it for ninety years to avoid a debt collector.",
 			"drop_weights": [
 				0,
 				0,
@@ -11540,7 +11540,7 @@
 			"base_type": "amulet_vitality",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Bright. Still. Growing slowly.",
+			"lore": "Slightly bigger than it was last week.",
 			"drop_weights": [
 				0,
 				0,
@@ -11596,7 +11596,7 @@
 			"base_type": "amulet_faith",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn by a king who outlived his enemies. Most of them.",
+			"lore": "The portrait is of the king's better-looking brother.",
 			"drop_weights": [
 				0,
 				0,
@@ -11654,7 +11654,7 @@
 			"base_type": "amulet_air",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Four directions held in one circle. Each promises something.",
+			"lore": "North, south, east, and the one that gets under the door.",
 			"drop_weights": [
 				0,
 				0,
@@ -11711,7 +11711,7 @@
 			"base_type": "amulet_reflection",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Five points held tight. Whatever crosses, returns.",
+			"lore": "Drawn on the floor of the last room in the keep, then pried up.",
 			"drop_weights": [
 				0,
 				0,
@@ -11814,7 +11814,7 @@
 			"evasion": 2,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Brass studs at the knuckle. Loud where it lands.",
+			"lore": "Hard to do up buttons in.",
 			"drop_weights": [
 				40,
 				35,
@@ -11908,7 +11908,7 @@
 			"evasion": 5,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Articulated steel — every knuckle covers itself.",
+			"lore": "Every knuckle has its own hinge, and every hinge needs oil.",
 			"drop_weights": [
 				5,
 				40,
@@ -11957,7 +11957,7 @@
 			"evasion": 7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Lighter than they should be. Stronger too.",
+			"lore": "Lined with mole.",
 			"drop_weights": [
 				0,
 				15,
@@ -12057,7 +12057,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Each ring inlaid by hand, said to deflect spite.",
+			"lore": "You could have worn ten rings, but this is tidier.",
 			"drop_weights": [
 				0,
 				0,
@@ -12107,7 +12107,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Fingerprints of an old champion still on the grip.",
+			"lore": "The right one is worn through at the pointing finger.",
 			"drop_weights": [
 				0,
 				0,
@@ -12159,7 +12159,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "The leather hisses faintly, as though it remembers.",
+			"lore": "Your hair will do that until you take them off.",
 			"drop_weights": [
 				0,
 				0,
@@ -12210,7 +12210,7 @@
 			"evasion": 6,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Coarse weave. Keeps the rain out, mostly.",
+			"lore": "Keeps out the rain for the first mile.",
 			"drop_weights": [
 				50,
 				30,
@@ -12258,7 +12258,7 @@
 			"evasion": 5,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Worn in the rain. Still warm enough.",
+			"lore": "There's a map sewn in the lining, of somewhere else.",
 			"drop_weights": [
 				45,
 				32,
@@ -12306,7 +12306,7 @@
 			"evasion": 9,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Hood deep enough to hide a face.",
+			"lore": "A hood deep enough for a face and a snack.",
 			"drop_weights": [
 				10,
 				40,
@@ -12356,7 +12356,7 @@
 			"evasion": 9,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Hood deep enough to hide a face.",
+			"lore": "A hood deep enough for a face and a snack.",
 			"drop_weights": [
 				5,
 				40,
@@ -12406,7 +12406,7 @@
 			"evasion": 14,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Tailored for those who do not wish to be seen.",
+			"lore": "Grey, the exact grey of the wall behind you.",
 			"drop_weights": [
 				0,
 				15,
@@ -12457,7 +12457,7 @@
 			"evasion": 14,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Tailored for those who do not wish to be seen.",
+			"lore": "Grey, the exact grey of the wall behind you.",
 			"drop_weights": [
 				0,
 				10,
@@ -12561,7 +12561,7 @@
 			"evasion": 22,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Silk so fine the wind passes through it twice.",
+			"lore": "Silk, and the one thing he never got blood on.",
 			"drop_weights": [
 				0,
 				0,
@@ -12669,7 +12669,7 @@
 			"speed": 0.65,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Orcish iron, crude and heavy at the head.",
+			"lore": "The handle is somebody's chair leg.",
 			"drop_weights": [
 				10,
 				40,
@@ -12724,7 +12724,7 @@
 			"speed": 0.65,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Steel forged tight — splits more than wood now.",
+			"lore": "Splits logs, given the choice.",
 			"drop_weights": [
 				0,
 				15,
@@ -12780,7 +12780,7 @@
 			"speed": 0.75,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Plain head, plain shaft. Plain damage.",
+			"lore": "A wood axe that joined up.",
 			"drop_weights": [
 				40,
 				35,
@@ -12833,7 +12833,7 @@
 			"speed": 0.75,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Dwarven iron, balanced for both hands or one.",
+			"lore": "One hand for dwarves, two for everyone else.",
 			"drop_weights": [
 				10,
 				40,
@@ -12888,7 +12888,7 @@
 			"speed": 0.75,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Steel run thin enough to whistle on the swing.",
+			"lore": "Ground so thin it whistles.",
 			"drop_weights": [
 				0,
 				15,
@@ -12944,7 +12944,7 @@
 			"speed": 0.75,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Runes dyed dark in the blade — no one remembers their meaning.",
+			"lore": "The runes are a recipe for soup, according to the one dwarf who'll talk about it.",
 			"drop_weights": [
 				0,
 				0,
@@ -13000,7 +13000,7 @@
 			"speed": 1.1,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Two-handed iron. Pretends to nothing.",
+			"lore": "You'll need both hands and some room.",
 			"drop_weights": [
 				10,
 				40,
@@ -13055,7 +13055,7 @@
 			"speed": 1.1,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Steel head and ash haft, balanced cruelly.",
+			"lore": "Steel head, ash haft, and a groove worn where the thumbs go.",
 			"drop_weights": [
 				0,
 				15,
@@ -13111,7 +13111,7 @@
 			"speed": 1.1,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Runes burn cold along the blade in winter air.",
+			"lore": "Frost forms on the runes, and only on the runes.",
 			"drop_weights": [
 				0,
 				0,
@@ -13167,7 +13167,7 @@
 			"speed": 1.1,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Carried into three hundred fights. Still hungry.",
+			"lore": "Three hundred fights, and it's on its fifth handle.",
 			"drop_weights": [
 				0,
 				0,
@@ -13224,7 +13224,7 @@
 			"speed": 1.15,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Wide bite. Wider crater.",
+			"lore": "Built for doors and promoted.",
 			"drop_weights": [
 				10,
 				40,
@@ -13279,7 +13279,7 @@
 			"speed": 1.15,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Steel forged thick — splits shields like kindling.",
+			"lore": "Splits shields along the grain.",
 			"drop_weights": [
 				0,
 				15,
@@ -13335,7 +13335,7 @@
 			"speed": 1.15,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Runed at the throat. The wind groans before it lands.",
+			"lore": "Too heavy to stop once it's moving, so aim first.",
 			"drop_weights": [
 				0,
 				0,
@@ -13391,7 +13391,7 @@
 			"speed": 1.2,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "A cold weight. Nothing struck by it twice.",
+			"lore": "Weighted so it only ever takes one.",
 			"drop_weights": [
 				0,
 				0,
@@ -13447,7 +13447,7 @@
 			"speed": 1.2,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Said to fall by its own will once a name is spoken.",
+			"lore": "The hood it came with had no eyeholes.",
 			"drop_weights": [
 				0,
 				0,
@@ -13503,7 +13503,7 @@
 			"speed": 0.7,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Knotted wood. Crude, certain.",
+			"lore": "A branch, slightly improved.",
 			"drop_weights": [
 				60,
 				25,
@@ -13556,7 +13556,7 @@
 			"speed": 0.7,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A weight that ends arguments.",
+			"lore": "Somebody had a club and a bag of nails.",
 			"drop_weights": [
 				50,
 				30,
@@ -13609,7 +13609,7 @@
 			"speed": 0.8,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Iron flanged. Settles bone disputes.",
+			"lore": "Works on armor by ignoring it.",
 			"drop_weights": [
 				50,
 				30,
@@ -13662,7 +13662,7 @@
 			"speed": 0.8,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Steel head, heavy as a verdict.",
+			"lore": "Kept by the door in several courtrooms.",
 			"drop_weights": [
 				10,
 				40,
@@ -13717,7 +13717,7 @@
 			"speed": 0.8,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Dwarven steel, fluted to crack plate.",
+			"lore": "Fluted to crack plate, and also walnuts.",
 			"drop_weights": [
 				0,
 				15,
@@ -13773,7 +13773,7 @@
 			"speed": 0.85,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Spikes for the spaces armor forgets.",
+			"lore": "The spikes were hand-finished by someone with fewer fingers now.",
 			"drop_weights": [
 				10,
 				40,
@@ -13828,7 +13828,7 @@
 			"speed": 0.85,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Steel and starlight; a heavier kind of light.",
+			"lore": "Polished every morning, hence the name, says the seller.",
 			"drop_weights": [
 				0,
 				15,
@@ -13942,7 +13942,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Heavier than it ought to be. Quieter, too.",
+			"lore": "A morningstar for people who sleep in.",
 			"drop_weights": [
 				0,
 				15,
@@ -14000,7 +14000,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Cools the air around it. Steady. Silent. Inevitable.",
+			"lore": "The chapel bell stops when you carry it past.",
 			"drop_weights": [
 				0,
 				0,
@@ -14056,7 +14056,7 @@
 			"speed": 0.8,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "A hinged answer to a shielded question.",
+			"lore": "Goes round shields, corners and occasionally the owner.",
 			"drop_weights": [
 				10,
 				40,
@@ -14111,7 +14111,7 @@
 			"speed": 1.1,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Two heads, one purpose. Both of them final.",
+			"lore": "A head on each end, so there's no safe way to hold it.",
 			"drop_weights": [
 				0,
 				15,
@@ -14167,7 +14167,7 @@
 			"speed": 0.8,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A hinged answer to a shielded question.",
+			"lore": "Goes round shields, corners and occasionally the owner.",
 			"drop_weights": [
 				0,
 				15,
@@ -14223,7 +14223,7 @@
 			"speed": 0.6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Squared head, square purpose.",
+			"lore": "Cracks plate open like a crab.",
 			"drop_weights": [
 				10,
 				40,
@@ -14278,7 +14278,7 @@
 			"speed": 0.6,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Squared head, square purpose.",
+			"lore": "Cracks plate open like a crab.",
 			"drop_weights": [
 				0,
 				15,
@@ -14334,7 +14334,7 @@
 			"speed": 1.2,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A whole thigh of oak. Listens for ribs.",
+			"lore": "Used to be a gatepost.",
 			"drop_weights": [
 				0,
 				15,
@@ -14390,7 +14390,7 @@
 			"speed": 0.7,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A pole, a point. The simplest mathematics.",
+			"lore": "A stick with a point on it. Armies have been built around these.",
 			"drop_weights": [
 				50,
 				30,
@@ -14443,7 +14443,7 @@
 			"speed": 0.7,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "A pole, a point. The simplest mathematics.",
+			"lore": "A stick with a point on it. Armies have been built around these.",
 			"drop_weights": [
 				10,
 				40,
@@ -14498,7 +14498,7 @@
 			"speed": 0.7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A pole, a point. The simplest mathematics.",
+			"lore": "A stick with a point on it. Armies have been built around these.",
 			"drop_weights": [
 				0,
 				15,
@@ -14554,7 +14554,7 @@
 			"speed": 0.7,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A pole, a point. The simplest mathematics.",
+			"lore": "A stick with a point on it. Armies have been built around these.",
 			"drop_weights": [
 				0,
 				15,
@@ -14610,7 +14610,7 @@
 			"speed": 0.95,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Half axe, half spear, all decision.",
+			"lore": "An axe, a spear and a hook, for soldiers who couldn't decide.",
 			"drop_weights": [
 				10,
 				40,
@@ -14665,7 +14665,7 @@
 			"speed": 0.95,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Half axe, half spear, all decision.",
+			"lore": "An axe, a spear and a hook, for soldiers who couldn't decide.",
 			"drop_weights": [
 				0,
 				15,
@@ -14721,7 +14721,7 @@
 			"speed": 1.05,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "A long blade on a longer haft. Reach kills.",
+			"lore": "A cleaver on a pole, so you can cook from the next room.",
 			"drop_weights": [
 				0,
 				15,
@@ -14777,7 +14777,7 @@
 			"speed": 1.05,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "A long blade on a longer haft. Reach kills.",
+			"lore": "A cleaver on a pole, so you can cook from the next room.",
 			"drop_weights": [
 				0,
 				0,
@@ -14836,7 +14836,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Curved for harvest. Any kind of harvest.",
+			"lore": "Borrowed from a farm and never given back.",
 			"drop_weights": [
 				10,
 				40,
@@ -14893,7 +14893,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Tall, thin, patient. Gathers what was promised.",
+			"lore": "He has a spare.",
 			"drop_weights": [
 				0,
 				0,
@@ -14949,7 +14949,7 @@
 			"speed": 1.0,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Two-handed. Honest about it.",
+			"lore": "Taller than most of the people it's used on.",
 			"drop_weights": [
 				10,
 				40,
@@ -15004,7 +15004,7 @@
 			"speed": 1.0,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Steel run long. Long enough to mind.",
+			"lore": "Two smiths made it, one at each end.",
 			"drop_weights": [
 				0,
 				15,
@@ -15060,7 +15060,7 @@
 			"speed": 1.05,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Heavy steel, balanced against itself.",
+			"lore": "Carried over the shoulder, because no scabbard is that long.",
 			"drop_weights": [
 				0,
 				15,
@@ -15116,7 +15116,7 @@
 			"speed": 1.05,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "A wall of edge, swung like weather.",
+			"lore": "Clears a circle about nine feet across.",
 			"drop_weights": [
 				0,
 				0,
@@ -15174,7 +15174,7 @@
 			"flavor_tags": [
 				"holy"
 			],
-			"lore": "A wall of edge, swung like weather.",
+			"lore": "Clears a circle about nine feet across.",
 			"drop_weights": [
 				0,
 				0,
@@ -15230,7 +15230,7 @@
 			"speed": 1.05,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Two blades fused at the spine. Twice the verdict.",
+			"lore": "Two swords, one hilt, and a smith who was paid for both.",
 			"drop_weights": [
 				0,
 				0,
@@ -15287,7 +15287,7 @@
 			"speed": 1.1,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Three edges nest like petals. Each finds its own.",
+			"lore": "The same smith again, with a better accountant.",
 			"drop_weights": [
 				0,
 				0,
@@ -15343,7 +15343,7 @@
 			"speed": 0.8,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Two ends. Both wrong to stand near.",
+			"lore": "Good for walking, and then good for whoever stops you.",
 			"drop_weights": [
 				50,
 				30,
@@ -15396,7 +15396,7 @@
 			"speed": 0.8,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Two ends. Both wrong to stand near.",
+			"lore": "Good for walking, and then good for whoever stops you.",
 			"drop_weights": [
 				10,
 				40,
@@ -15451,7 +15451,7 @@
 			"speed": 0.95,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Twin blades on a single shaft. Nothing slips between.",
+			"lore": "A blade on each end. Practise outside.",
 			"drop_weights": [
 				0,
 				15,
@@ -15509,7 +15509,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "Forged with care, used with intent.",
+			"lore": "Cracks loud enough to stop a bar fight.",
 			"drop_weights": [
 				10,
 				40,
@@ -15566,7 +15566,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "Made by a hand that knew what it was for.",
+			"lore": "Eight strands of kangaroo, whatever a kangaroo is.",
 			"drop_weights": [
 				0,
 				15,
@@ -15625,7 +15625,7 @@
 				"lightning",
 				"fire"
 			],
-			"lore": "The leather is not leather. The cracking is not air.",
+			"lore": "Made in Pandemonium by someone who was sorry about it afterwards.",
 			"drop_weights": [
 				0,
 				0,
@@ -15682,7 +15682,7 @@
 			"speed": 0.6,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Made by a hand that knew what it was for.",
+			"lore": "Eight strands of kangaroo, whatever a kangaroo is.",
 			"drop_weights": [
 				0,
 				15,
@@ -15738,7 +15738,7 @@
 			"speed": 0.6,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Forged with care, used with intent.",
+			"lore": "Cracks loud enough to stop a bar fight.",
 			"drop_weights": [
 				10,
 				40,
@@ -15793,7 +15793,7 @@
 			"speed": 0.6,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Made by a hand that knew what it was for.",
+			"lore": "Eight strands of kangaroo, whatever a kangaroo is.",
 			"drop_weights": [
 				0,
 				15,
@@ -16107,7 +16107,7 @@
 				"of_crit"
 			],
 			"item_tier": 2,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Halberd",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -16164,7 +16164,7 @@
 				"of_the_cat"
 			],
 			"item_tier": 3,
-			"lore": "Hard to see in dim light, even when held directly before you.",
+			"lore": "Dyed so dark you'll put it down once and lose it.",
 			"name": "Shadowed Green Mask",
 			"rarity": "rare",
 			"slot": "helm",
@@ -16224,7 +16224,7 @@
 				"of_haste"
 			],
 			"item_tier": 2,
-			"lore": "Indigo so dark it reads as black until light hits the right angle.",
+			"lore": "Looks black until you hold it up to a torch.",
 			"name": "Nightblue Metal Staff",
 			"rarity": "uncommon",
 			"slot": "weapon",
@@ -16287,7 +16287,7 @@
 				"of_might"
 			],
 			"item_tier": 2,
-			"lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+			"lore": "Its shadow points the wrong way.",
 			"name": "Voidwrought Broad Axe",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -16336,7 +16336,7 @@
 				"of_swiftness"
 			],
 			"item_tier": 1,
-			"lore": "The metal is warm even at midnight. Undead dare not touch it.",
+			"lore": "Still warm from a sun that isn't ours.",
 			"name": "Sunsteel Worn Sandals",
 			"rarity": "rare",
 			"slot": "boots",
@@ -16402,7 +16402,7 @@
 				"of_executioner"
 			],
 			"item_tier": 3,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Bleeding Stone",
 			"rarity": "epic",
 			"slot": "amulet",
@@ -16465,7 +16465,7 @@
 				"of_crit"
 			],
 			"item_tier": 4,
-			"lore": "Forged in dragonfire, the metal still glows when blood spills near it.",
+			"lore": "Quenched in dragon's blood, and it never quite washed out.",
 			"name": "Crimson Runed Falchion",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -16530,7 +16530,7 @@
 				"of_crit"
 			],
 			"item_tier": 3,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Silver Rapier",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -16594,7 +16594,7 @@
 				"of_crit"
 			],
 			"item_tier": 3,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Steel Spear",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -16663,7 +16663,7 @@
 				"of_haste"
 			],
 			"item_tier": 4,
-			"lore": "Verdigris-greened copper that crackles when storms approach.",
+			"lore": "Goes green at the edges and crackles before a storm.",
 			"name": "Coppersworn Wingband",
 			"rarity": "epic",
 			"slot": "ring",
@@ -16723,7 +16723,7 @@
 				"of_haste"
 			],
 			"item_tier": 1,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Bone Knife",
 			"rarity": "uncommon",
 			"slot": "weapon",
@@ -16795,7 +16795,7 @@
 				"of_haste"
 			],
 			"item_tier": 1,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Copper Ring",
 			"rarity": "uncommon",
 			"slot": "ring",
@@ -16858,7 +16858,7 @@
 				"of_executioner"
 			],
 			"item_tier": 3,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Iron Long Sword",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -16922,7 +16922,7 @@
 				"of_haste"
 			],
 			"item_tier": 3,
-			"lore": "Forged in dragonfire, the metal still glows when blood spills near it.",
+			"lore": "Quenched in dragon's blood, and it never quite washed out.",
 			"name": "Crimson Steel Falchion",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -16971,7 +16971,7 @@
 				"of_haste"
 			],
 			"item_tier": 1,
-			"lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+			"lore": "Its shadow points the wrong way.",
 			"name": "Voidwrought Leather Boots",
 			"rarity": "uncommon",
 			"slot": "boots",
@@ -17028,7 +17028,7 @@
 				"of_finesse"
 			],
 			"item_tier": 1,
-			"lore": "Static raises the hairs on your arm. A faint hum, always present.",
+			"lore": "Struck by lightning once, and it has never settled down.",
 			"name": "Stormtouched Traveler's Cloak",
 			"overlay": "cloak_travelers",
 			"rarity": "rare",
@@ -17090,7 +17090,7 @@
 				"of_might"
 			],
 			"item_tier": 3,
-			"lore": "Cold to the touch. The air around it always tastes of winter.",
+			"lore": "Cold enough that your breath shows.",
 			"name": "Azure Claymore",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -17154,7 +17154,7 @@
 				"of_sharpness"
 			],
 			"item_tier": 2,
-			"lore": "An alloy out of fashion in this century. The shine is unmistakable.",
+			"lore": "This was very fashionable about eighty years ago.",
 			"name": "Rose-gold Warhammer",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -17208,7 +17208,7 @@
 				"of_warding"
 			],
 			"item_tier": 2,
-			"lore": "Bleached past white into a color the eye cannot name.",
+			"lore": "Bleached by something at the bottom of a well.",
 			"name": "Pale Elven Targe",
 			"rarity": "rare",
 			"slot": "shield",
@@ -17270,7 +17270,7 @@
 				"of_executioner"
 			],
 			"item_tier": 2,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Greatsword",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -17339,7 +17339,7 @@
 				"of_regen"
 			],
 			"item_tier": 5,
-			"lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+			"lore": "Its shadow points the wrong way.",
 			"name": "Voidwrought Heartpearl",
 			"rarity": "legendary",
 			"slot": "amulet",
@@ -17390,7 +17390,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 4,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Tower Shield",
 			"rarity": "rare",
 			"slot": "shield",
@@ -17452,7 +17452,7 @@
 				"of_finesse"
 			],
 			"item_tier": 4,
-			"lore": "Verdigris-greened copper that crackles when storms approach.",
+			"lore": "Goes green at the edges and crackles before a storm.",
 			"name": "Coppersworn Katana",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -17502,7 +17502,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 2,
-			"lore": "Bleached past white into a color the eye cannot name.",
+			"lore": "Bleached by something at the bottom of a well.",
 			"name": "Pale Soldier's Greaves",
 			"overlay": "boots_soldier_greaves",
 			"rarity": "uncommon",
@@ -17557,7 +17557,7 @@
 				"of_warding"
 			],
 			"item_tier": 5,
-			"lore": "Volcanic glass, edge-flaked razor-sharp by patient hands.",
+			"lore": "Volcanic glass, so don't run a thumb along it to check.",
 			"name": "Obsidian Phantom Aegis",
 			"overlay": "shield_phantom_aegis",
 			"rarity": "legendary",
@@ -17621,7 +17621,7 @@
 				"of_haste"
 			],
 			"item_tier": 2,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Elven Dagger",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -17675,7 +17675,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 4,
-			"lore": "Shaped from the long bones of something old. It still aches in the cold.",
+			"lore": "Carved from something with very big legs.",
 			"name": "Bone Donald's Shield",
 			"rarity": "epic",
 			"slot": "shield",
@@ -17737,7 +17737,7 @@
 				"of_haste"
 			],
 			"item_tier": 3,
-			"lore": "Carries its own slow heat. Embers drift from it when struck.",
+			"lore": "Sheds sparks when it hits. Keep it off the carpet.",
 			"name": "Embered Steel Falchion",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -17802,7 +17802,7 @@
 				"of_sharpness"
 			],
 			"item_tier": 2,
-			"lore": "Cathedral-gold leaf, beaten thin and prayed over for a hundred years.",
+			"lore": "Gold leaf over something cheaper.",
 			"name": "Gilded Bullwhip",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -17868,7 +17868,7 @@
 				"of_warding"
 			],
 			"item_tier": 5,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Last Line Sigil",
 			"rarity": "epic",
 			"slot": "amulet",
@@ -17918,7 +17918,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 3,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Dwarven Roundel",
 			"rarity": "epic",
 			"slot": "shield",
@@ -17968,7 +17968,7 @@
 				"of_finesse"
 			],
 			"item_tier": 1,
-			"lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+			"lore": "Its shadow points the wrong way.",
 			"name": "Voidwrought Leather Jerkin",
 			"rarity": "uncommon",
 			"slot": "armor",
@@ -18024,7 +18024,7 @@
 				"of_the_cat"
 			],
 			"item_tier": 1,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Traveler's Cloak",
 			"overlay": "cloak_travelers",
 			"rarity": "uncommon",
@@ -18078,7 +18078,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 3,
-			"lore": "Shaped from the long bones of something old. It still aches in the cold.",
+			"lore": "Carved from something with very big legs.",
 			"name": "Bone Elven Shield",
 			"rarity": "rare",
 			"slot": "shield",
@@ -18139,7 +18139,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 3,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Dwarven Gloves",
 			"rarity": "epic",
 			"slot": "gloves",
@@ -18189,7 +18189,7 @@
 				"of_vitality"
 			],
 			"item_tier": 3,
-			"lore": "An alloy out of fashion in this century. The shine is unmistakable.",
+			"lore": "This was very fashionable about eighty years ago.",
 			"name": "Rose-gold Banded Mail",
 			"rarity": "epic",
 			"slot": "armor",
@@ -18239,7 +18239,7 @@
 				"of_vitality"
 			],
 			"item_tier": 3,
-			"lore": "Cathedral-gold leaf, beaten thin and prayed over for a hundred years.",
+			"lore": "Gold leaf over something cheaper.",
 			"name": "Gilded Orcish Platemail",
 			"rarity": "epic",
 			"slot": "armor",
@@ -18295,7 +18295,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 3,
-			"lore": "Indigo so dark it reads as black until light hits the right angle.",
+			"lore": "Looks black until you hold it up to a torch.",
 			"name": "Nightblue Dwarven Gloves",
 			"rarity": "rare",
 			"slot": "gloves",
@@ -18338,7 +18338,7 @@
 				"of_the_cat"
 			],
 			"item_tier": 2,
-			"lore": "Indigo so dark it reads as black until light hits the right angle.",
+			"lore": "Looks black until you hold it up to a torch.",
 			"name": "Nightblue Ranger Boots",
 			"overlay": "boots_ranger",
 			"rarity": "rare",
@@ -18409,7 +18409,7 @@
 				"of_fire_resist"
 			],
 			"item_tier": 4,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Ruby Ring",
 			"rarity": "legendary",
 			"slot": "ring",
@@ -18463,7 +18463,7 @@
 				"of_vitality"
 			],
 			"item_tier": 2,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Etched Helm",
 			"rarity": "rare",
 			"slot": "helm",
@@ -18535,7 +18535,7 @@
 				"of_vitality"
 			],
 			"item_tier": 3,
-			"lore": "Hard to see in dim light, even when held directly before you.",
+			"lore": "Dyed so dark you'll put it down once and lose it.",
 			"name": "Shadowed Moonstone Ring",
 			"rarity": "rare",
 			"slot": "ring",
@@ -18597,7 +18597,7 @@
 				"of_haste"
 			],
 			"item_tier": 5,
-			"lore": "Carries its own slow heat. Embers drift from it when struck.",
+			"lore": "Sheds sparks when it hits. Keep it off the carpet.",
 			"name": "Embered Demon Blade",
 			"rarity": "legendary",
 			"slot": "weapon",
@@ -18661,7 +18661,7 @@
 				"of_crit"
 			],
 			"item_tier": 4,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Steel Long Sword",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -18727,7 +18727,7 @@
 				"of_executioner"
 			],
 			"item_tier": 5,
-			"lore": "Forged in dragonfire, the metal still glows when blood spills near it.",
+			"lore": "Quenched in dragon's blood, and it never quite washed out.",
 			"name": "Crimson Ancient Sword",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -18797,7 +18797,7 @@
 				"of_executioner"
 			],
 			"item_tier": 3,
-			"lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+			"lore": "Its shadow points the wrong way.",
 			"name": "Voidwrought Bleeding Stone",
 			"rarity": "epic",
 			"slot": "amulet",
@@ -18858,7 +18858,7 @@
 				"of_the_cat"
 			],
 			"item_tier": 1,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Stormtouched Traveler's Cloak",
 			"overlay": "cloak_travelers",
 			"rarity": "uncommon",
@@ -18921,7 +18921,7 @@
 				"of_might"
 			],
 			"item_tier": 4,
-			"lore": "Cold to the touch. The air around it always tastes of winter.",
+			"lore": "Cold enough that your breath shows.",
 			"name": "Azure Runed Broad Axe",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -18994,7 +18994,7 @@
 				"of_cold_resist"
 			],
 			"item_tier": 3,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Voidwrought Bleeding Stone",
 			"rarity": "legendary",
 			"slot": "amulet",
@@ -19060,7 +19060,7 @@
 				"of_holy_resist"
 			],
 			"item_tier": 4,
-			"lore": "The metal is warm even at midnight. Undead dare not touch it.",
+			"lore": "Still warm from a sun that isn't ours.",
 			"name": "Sunsteel Bloodstone Pendant",
 			"rarity": "legendary",
 			"slot": "amulet",
@@ -19129,7 +19129,7 @@
 				"of_dark_resist"
 			],
 			"item_tier": 3,
-			"lore": "It is somehow always slightly cooler than its surroundings.",
+			"lore": "Your hand goes through it on the first try.",
 			"name": "Spectral Voidwrought Bleeding Stone",
 			"rarity": "legendary",
 			"slot": "amulet",
@@ -19181,7 +19181,7 @@
 				"of_wisdom"
 			],
 			"item_tier": 2,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Scout's Robe",
 			"rarity": "uncommon",
 			"slot": "armor",
@@ -19243,7 +19243,7 @@
 				"of_finesse"
 			],
 			"item_tier": 4,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Runed Scimitar",
 			"rarity": "legendary",
 			"slot": "weapon",
@@ -19302,7 +19302,7 @@
 				"of_regen"
 			],
 			"item_tier": 3,
-			"lore": "Shaped from the long bones of something old. It still aches in the cold.",
+			"lore": "Carved from something with very big legs.",
 			"name": "Bone Wizard's Hat",
 			"rarity": "rare",
 			"slot": "helm",
@@ -19354,7 +19354,7 @@
 				"of_the_bear"
 			],
 			"item_tier": 3,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Dwarven Roundel",
 			"rarity": "rare",
 			"slot": "shield",
@@ -19418,7 +19418,7 @@
 				"of_crit"
 			],
 			"item_tier": 3,
-			"lore": "An alloy out of fashion in this century. The shine is unmistakable.",
+			"lore": "This was very fashionable about eighty years ago.",
 			"name": "Rose-gold Scimitar",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -19481,7 +19481,7 @@
 				"of_haste"
 			],
 			"item_tier": 1,
-			"lore": "Old blood, deep in the grain. It never dries.",
+			"lore": "Soaked, scrubbed, soaked again and sold as is.",
 			"name": "Bloodstained Bone Knife",
 			"rarity": "uncommon",
 			"slot": "weapon",
@@ -19545,7 +19545,7 @@
 				"of_finesse"
 			],
 			"item_tier": 4,
-			"lore": "A rime of ice will not melt, no matter how warm the room.",
+			"lore": "The ice on it has never melted, even in the Forge.",
 			"name": "Frostbound Elven Broadsword",
 			"rarity": "legendary",
 			"slot": "weapon",
@@ -19617,7 +19617,7 @@
 				"of_haste"
 			],
 			"item_tier": 4,
-			"lore": "Forged in dragonfire, the metal still glows when blood spills near it.",
+			"lore": "Quenched in dragon's blood, and it never quite washed out.",
 			"name": "Crimson Ivory Ring",
 			"rarity": "epic",
 			"slot": "ring",
@@ -19683,7 +19683,7 @@
 				"of_finesse"
 			],
 			"item_tier": 4,
-			"lore": "Carries its own slow heat. Embers drift from it when struck.",
+			"lore": "Sheds sparks when it hits. Keep it off the carpet.",
 			"name": "Embered Verdant Cabochon",
 			"rarity": "epic",
 			"slot": "amulet",
@@ -19761,7 +19761,7 @@
 				"of_crit"
 			],
 			"item_tier": 2,
-			"lore": "Volcanic glass, edge-flaked razor-sharp by patient hands.",
+			"lore": "Volcanic glass, so don't run a thumb along it to check.",
 			"name": "Obsidian Agate Ring",
 			"rarity": "epic",
 			"slot": "ring",
@@ -19828,7 +19828,7 @@
 				"of_haste"
 			],
 			"item_tier": 3,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Wrath Pentacle",
 			"rarity": "rare",
 			"slot": "amulet",
@@ -19877,7 +19877,7 @@
 				"of_finesse"
 			],
 			"item_tier": 1,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Tattered Hide",
 			"rarity": "rare",
 			"slot": "armor",
@@ -19935,7 +19935,7 @@
 				"of_the_cat"
 			],
 			"item_tier": 1,
-			"lore": "Hard to see in dim light, even when held directly before you.",
+			"lore": "Dyed so dark you'll put it down once and lose it.",
 			"name": "Shadowed Leather Cloak",
 			"overlay": "cloak_leather",
 			"rarity": "uncommon",
@@ -20004,7 +20004,7 @@
 				"of_abundance"
 			],
 			"item_tier": 4,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Saintly Visage",
 			"rarity": "legendary",
 			"slot": "amulet",
@@ -20067,7 +20067,7 @@
 				"of_executioner"
 			],
 			"item_tier": 4,
-			"lore": "Damp green spores drift from every notch — they twitch toward warm flesh.",
+			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Runed Bardiche",
 			"rarity": "epic",
 			"slot": "weapon",
@@ -20122,7 +20122,7 @@
 				"of_swiftness"
 			],
 			"item_tier": 4,
-			"lore": "Plain forged iron, but heavier than the metal alone explains.",
+			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Earthshaker Treads",
 			"overlay": "boots_earthshaker",
 			"rarity": "epic",
@@ -20172,7 +20172,7 @@
 				"of_finesse"
 			],
 			"item_tier": 1,
-			"lore": "Carries its own slow heat. Embers drift from it when struck.",
+			"lore": "Sheds sparks when it hits. Keep it off the carpet.",
 			"name": "Embered Orcish Leather",
 			"rarity": "rare",
 			"slot": "armor",
@@ -20234,7 +20234,7 @@
 				"of_sharpness"
 			],
 			"item_tier": 3,
-			"lore": "Forged in dragonfire, the metal still glows when blood spills near it.",
+			"lore": "Quenched in dragon's blood, and it never quite washed out.",
 			"name": "Crimson Giant Club",
 			"rarity": "rare",
 			"slot": "weapon",
@@ -20308,7 +20308,7 @@
 				"of_wisdom"
 			],
 			"item_tier": 4,
-			"lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+			"lore": "Cut from a single piece of jade, with one careful repair.",
 			"name": "Jade-forged Emerald Ring",
 			"rarity": "legendary",
 			"slot": "ring",
@@ -20327,7 +20327,7 @@
 			"evasion": 12,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Stitched from dryad-blessed leaves. The wearer steps on tomorrow's grass.",
+			"lore": "Stitched from dryad leaves, and good until autumn.",
 			"drop_weights": [
 				0,
 				0,
@@ -20363,7 +20363,7 @@
 			"evasion": 24,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "It dries the wood of every forest it walks through.",
+			"lore": "Sticky in summer. Bees follow you.",
 			"drop_weights": [
 				0,
 				0,
@@ -20404,7 +20404,7 @@
 			"evasion": 4,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "The skull beneath remembers older wars. Charging is a virtue.",
+			"lore": "The horns came off a minotaur who was using them at the time.",
 			"drop_weights": [
 				0,
 				0,
@@ -20449,7 +20449,7 @@
 			"speed": 0.85,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Wielded only by the champion. Loaned only to the next.",
+			"lore": "Every champion scratches a name on it, and the list is getting short of room.",
 			"drop_weights": [
 				0,
 				0,
@@ -20484,7 +20484,7 @@
 			"base_type": "ring_regen",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Tightens with each strike upon a single quarry.",
+			"lore": "Squeezes a little more each time you hit the same thing.",
 			"drop_weights": [
 				0,
 				0,
@@ -20531,7 +20531,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Coldblood fangs forged into a coil. Bites the hand it wraps.",
+			"lore": "Put it on fangs outward.",
 			"drop_weights": [
 				0,
 				0,
@@ -20574,7 +20574,7 @@
 			"evasion": 16,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Catches the air the wearer's wings would have, were they still there.",
+			"lore": "Cut with slits for wings, so it's draughty on everyone else.",
 			"drop_weights": [
 				0,
 				0,
@@ -20614,7 +20614,7 @@
 			"evasion": 11,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "The first stroke is the one that breaks the sky.",
+			"lore": "You can still talk in it, but everything sounds like an accusation.",
 			"drop_weights": [
 				0,
 				0,
@@ -20654,7 +20654,7 @@
 			"evasion": 4,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Sloughs and re-knits with each meal. Smells worse than its previous owner.",
+			"lore": "Regrows after every meal, and smells like all of them.",
 			"drop_weights": [
 				0,
 				0,
@@ -20692,7 +20692,7 @@
 			"speed": 1.0,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "It will outlast you, and the troll, and the troll's grandchildren.",
+			"lore": "The troll used it as a pillow.",
 			"drop_weights": [
 				0,
 				0,
@@ -20732,7 +20732,7 @@
 			"base_type": "ring_magic",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Polished smooth in eight grips at once.",
+			"lore": "Sized for a tentacle, so it spins on a finger.",
 			"drop_weights": [
 				0,
 				0,
@@ -20773,7 +20773,7 @@
 			"base_type": "amulet_acrobat",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Each tentacle reads a different sky.",
+			"lore": "Has eight armholes. Pick two.",
 			"drop_weights": [
 				0,
 				0,
@@ -20824,7 +20824,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Brands the air it cuts. Old promise re-renewed.",
+			"lore": "Signs its name on everything it hits.",
 			"drop_weights": [
 				0,
 				0,
@@ -20865,7 +20865,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Worn by every demonspawn who outlived their patron.",
+			"lore": "You'll be brushing it off your shoulders all day.",
 			"drop_weights": [
 				0,
 				0,
@@ -20906,7 +20906,7 @@
 			"flavor_tags": [
 				"vampiric"
 			],
-			"lore": "A fingerbone in red glass. The bone is yours.",
+			"lore": "A fingerbone in red glass. Count yours.",
 			"drop_weights": [
 				0,
 				0,
@@ -20959,7 +20959,7 @@
 			"flavor_tags": [
 				"vampiric"
 			],
-			"lore": "Folded shadow with a salt taste. Closes around the neck like a kiss.",
+			"lore": "Don't chew the collar.",
 			"drop_weights": [
 				0,
 				0,
@@ -21001,7 +21001,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Three sigils per wrap. The sigils outlast the linen.",
+			"lore": "Slightly used, by one careful owner, for three thousand years.",
 			"drop_weights": [
 				0,
 				0,
@@ -21042,7 +21042,7 @@
 			"base_type": "amulet_faith",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Older than the curse. Older than the mummy who carried it.",
+			"lore": "The curse on it expired some time ago. The amulet didn't.",
 			"drop_weights": [
 				0,
 				0,
@@ -21093,7 +21093,7 @@
 			"evasion": 18,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Pinned to the back of every orc warlord. Most are too proud to drop it.",
+			"lore": "Every orc warlord wears one, and they all say theirs is the original.",
 			"drop_weights": [
 				0,
 				0,
@@ -21136,7 +21136,7 @@
 			"speed": 0.7,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Notched once for every farmstead. The notches go around twice.",
+			"lore": "One notch per farmstead, and he ran out of handle.",
 			"drop_weights": [
 				0,
 				12,
@@ -21177,7 +21177,7 @@
 			"evasion": 8,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Each finger underwritten with a verse the wearer half-remembers.",
+			"lore": "There's a verse on each finger, so point carefully.",
 			"drop_weights": [
 				0,
 				0,
@@ -21216,7 +21216,7 @@
 			"evasion": 0,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Becomes the wearer's skin where it touches it. Take it off carefully.",
+			"lore": "Sticks to your skin after an hour. Soak before removing.",
 			"drop_weights": [
 				0,
 				0,
@@ -21256,7 +21256,7 @@
 			"base_type": "amulet_guardian",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Heavy enough that the wearer never quite straightens.",
+			"lore": "Helps you stand up straight by making it the only option.",
 			"drop_weights": [
 				0,
 				0,
@@ -21299,7 +21299,7 @@
 			"base_type": "amulet_acrobat",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Always one coin heavier than you remember leaving it.",
+			"lore": "There's always one more coin in it than you put in.",
 			"drop_weights": [
 				0,
 				12,
@@ -21352,7 +21352,7 @@
 			"speed": 0.45,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Soft on the road. Loud on the kidney.",
+			"lore": "The halflings say it's for cheese.",
 			"drop_weights": [
 				0,
 				0,
@@ -21388,7 +21388,7 @@
 			"evasion": 8,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Patched with whatever the previous owner had no further use for.",
+			"lore": "Every pocket is from a different coat.",
 			"drop_weights": [
 				0,
 				12,
@@ -21423,7 +21423,7 @@
 			"evasion": 8,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Wraps two fingers and a thumb. The other digits do their own work.",
+			"lore": "Leaves two fingers free for being rude.",
 			"drop_weights": [
 				0,
 				0,
@@ -21518,7 +21518,7 @@
 			"speed": 0.4,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Light as a thought. Cuts faster than one.",
+			"lore": "Weighs so little that you'll check it's still there.",
 			"drop_weights": [
 				12,
 				30,
@@ -21623,7 +21623,7 @@
 			"flavor_tags": [
 				"brutal"
 			],
-			"lore": "Self-buff: +20% melee AND spell damage for 4 seconds. The buff window is fixed — Spell Duration does NOT extend it.",
+			"lore": "Self-buff: +20% melee and spell damage for 4 seconds. Spell Duration does not extend it.",
 			"drop_weights": [
 				30,
 				30,
@@ -21723,7 +21723,7 @@
 			"speed": 0.7,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Sigmund swung this in his prime. The prime was brief.",
+			"lore": "He'd like you to know he was winning.",
 			"drop_weights": [
 				40,
 				0,
@@ -21767,7 +21767,7 @@
 			"speed": 0.7,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Smells of mineshaft. Strikes earth like it was promised something.",
+			"lore": "Blork dug forty miles of tunnel with this, in the wrong direction.",
 			"drop_weights": [
 				40,
 				0,
@@ -21809,7 +21809,7 @@
 			"speed": 0.5,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "The blade leads. Eustachio was, quite literally, just along for the ride.",
+			"lore": "The sword leads. Eustachio took lessons for years and still trod on it.",
 			"drop_weights": [
 				35,
 				0,
@@ -21847,7 +21847,7 @@
 			"base_type": "amulet_polymorph",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Its setting is shaped like a pig. The wearer notices things that weren't always pigs.",
+			"lore": "The setting is a small gold pig. The pig used to be a sailor called Brian.",
 			"drop_weights": [
 				0,
 				30,
@@ -21895,7 +21895,7 @@
 			"evasion": 2,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "The wolves recognized them. Grum did not survive that recognition.",
+			"lore": "Made from Grum's favourite wolves, and the other wolves noticed.",
 			"drop_weights": [
 				0,
 				30,
@@ -21933,7 +21933,7 @@
 			"evasion": 1,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Smolders eternally. Psyche believed the smoke kept her sane. It did not.",
+			"lore": "Psyche said the smoke kept her calm. Her neighbours moved.",
 			"drop_weights": [
 				0,
 				25,
@@ -21973,7 +21973,7 @@
 			"evasion": 12,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Each scale grew back twice. The wearer feels the same.",
+			"lore": "Pull off a loose scale and you'll get two back.",
 			"drop_weights": [
 				0,
 				0,
@@ -22020,7 +22020,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Bites cold. Salt. Hums when the wielder steps on wet stone.",
+			"lore": "Still has a bit of fishing net on it, and part of a fisherman.",
 			"drop_weights": [
 				0,
 				0,
@@ -22067,7 +22067,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "Carved from a single tooth. Still drips, faintly, in dry air.",
+			"lore": "Carved from one fang. Aizul has been eating soup.",
 			"drop_weights": [
 				0,
 				0,
@@ -22107,7 +22107,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Boris's piece of himself, neatly preserved. Now yours, if you find a way.",
+			"lore": "Boris will be along to collect it. He always is.",
 			"drop_weights": [
 				0,
 				0,
@@ -22155,7 +22155,7 @@
 			"base_type": "ring_keys",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Heavy with keys. Frederick collected them. Frederick was, eventually, collected.",
+			"lore": "Sixty keys, and Frederick only ever labelled one: \"not this one\".",
 			"drop_weights": [
 				0,
 				0,
@@ -22201,7 +22201,7 @@
 			"evasion": 4,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Five heads. Five jaws. Five voices, none quieting.",
+			"lore": "Five heads on one helmet, all shouting directions.",
 			"drop_weights": [
 				0,
 				0,
@@ -22241,7 +22241,7 @@
 			"base_type": "amulet_strength",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A pierced slug of pig iron. Heavier than it looks.",
+			"lore": "Good for one bridge crossing. The bridge has closed.",
 			"drop_weights": [
 				80,
 				15,
@@ -22291,7 +22291,7 @@
 			"evasion": 7,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Ink-stained at the cuffs. Stitched by someone in a hurry.",
+			"lore": "Ink on the cuffs, and answers inside the hem.",
 			"drop_weights": [
 				55,
 				30,
@@ -22337,7 +22337,7 @@
 			"evasion": 4,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Boiled leather over a willow disc. Tougher than it sounds.",
+			"lore": "Boiled leather on willow, and the padding is mostly old socks.",
 			"drop_weights": [
 				70,
 				25,
@@ -22383,7 +22383,7 @@
 			"evasion": 6,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Wrapped tight around the knuckles. Quiet on the wrist.",
+			"lore": "Three yards of silk and a knot nobody taught you.",
 			"drop_weights": [
 				60,
 				30,
@@ -22428,7 +22428,7 @@
 			"evasion": 7,
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Wrapped each morning, with a prayer pressed into the knot.",
+			"lore": "Prayers written on the inside, in case you forget mid-punch.",
 			"drop_weights": [
 				20,
 				50,
@@ -22471,7 +22471,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Cinders sewn into the lining. Smoulders in the dark.",
+			"lore": "Embers sewn into the lining. Do not store folded.",
 			"drop_weights": [
 				0,
 				0,
@@ -22519,7 +22519,7 @@
 			"evasion": 6,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "Cooled lava cut and bound. Heavier than the wearer's head.",
+			"lore": "Poured, not hammered, and then somebody chipped out the eyes.",
 			"drop_weights": [
 				0,
 				0,
@@ -22565,7 +22565,7 @@
 			"base_type": "amulet_magic_regeneration",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "A facet cut so finely it sings when a spell is spoken near it.",
+			"lore": "Cost four archmages their pensions.",
 			"drop_weights": [
 				0,
 				0,
@@ -22619,7 +22619,7 @@
 			"base_type": "amulet_acrobat",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "A feather pinned in glass. Always pointing into the wind.",
+			"lore": "The feather always points into the wind, which is hard to check underground.",
 			"drop_weights": [
 				0,
 				0,
@@ -22672,7 +22672,7 @@
 			"evasion": 12,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Worn-in soles. Always step on the right side of the doorway.",
+			"lore": "They have found a coin on the pavement every day for years.",
 			"drop_weights": [
 				0,
 				8,
@@ -22717,7 +22717,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "The blade fogs the air around it. Easy to lose grip on a cold morning.",
+			"lore": "Best drawn with gloves on.",
 			"drop_weights": [
 				10,
 				65,
@@ -22765,7 +22765,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "The grim cleaver. Where it lands, the wound never warms.",
+			"lore": "Cleaves clean, and the cut frosts over before it bleeds.",
 			"drop_weights": [
 				0,
 				15,
@@ -22813,7 +22813,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "The haft is rimed thicker than the head. Slow, patient, fatal.",
+			"lore": "Thaw the haft before use.",
 			"drop_weights": [
 				0,
 				0,
@@ -22861,7 +22861,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Touch the haft and your hand sticks to it. Pull, and you leave skin behind.",
+			"lore": "Lick it once and you'll have a story.",
 			"drop_weights": [
 				0,
 				0,
@@ -22910,7 +22910,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "Hollow-ground. The groove holds something that drips slow and green.",
+			"lore": "Hollow down the middle, and it needs topping up.",
 			"drop_weights": [
 				10,
 				65,
@@ -22958,7 +22958,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "The serrations whisper when drawn. Wipe the blade and the whisper does not stop.",
+			"lore": "Wipe it on something you don't like.",
 			"drop_weights": [
 				0,
 				15,
@@ -23007,7 +23007,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "The point bears a fang sigil. Stuck enemies wilt before they bleed out.",
+			"lore": "There's a snake carved on the shaft, in case the smell wasn't enough.",
 			"drop_weights": [
 				0,
 				0,
@@ -23054,7 +23054,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "Braided from briar that never lost its sap. Each lash leaves welts that bloom.",
+			"lore": "Braided from live briar. Water weekly.",
 			"drop_weights": [
 				0,
 				0,
@@ -23201,7 +23201,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Hammered glowing in the lava pit. Each strike remembers the heat.",
+			"lore": "A smith lost his hammer in the lava and improvised.",
 			"drop_weights": [
 				0,
 				0,
@@ -23243,7 +23243,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Last of the bridge-toll keepers. The hammer outlasted the bridge.",
+			"lore": "He had three questions, and this was the fourth.",
 			"drop_weights": [
 				0,
 				0,
@@ -23282,7 +23282,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Worn by the pilgrim who forgot why she came. Cold preserves both questions and answers.",
+			"lore": "A pilgrim walked nine weeks to leave this at the shrine, and it's back on sale.",
 			"drop_weights": [
 				0,
 				0,
@@ -23329,7 +23329,7 @@
 			"base_type": "cloak",
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Stitched from leaves the grove kept after the season. Each one still drinks light.",
+			"lore": "Rustles. Birds have tried to move in.",
 			"drop_weights": [
 				0,
 				15,
@@ -23368,7 +23368,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Dropped in the pool by an aquatic visitor; salt does not weather it.",
+			"lore": "A hermit crab was living in it.",
 			"drop_weights": [
 				0,
 				15,
@@ -23413,7 +23413,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Crowned the most important mound. The chamber accepts no others.",
+			"lore": "Found at the top of the pile, still on.",
 			"drop_weights": [
 				0,
 				0,
@@ -23518,7 +23518,7 @@
 			"spell_cooldown": 10.4,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A shard of something's femur, sharpened and flung. It looks for the next throat on its own.",
+			"lore": "Carved from something with very big legs.",
 			"drop_weights": [
 				30,
 				30,
@@ -23610,7 +23610,7 @@
 			"evasion": 8,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "She knew every animal trail in the forest. Wear her helm; their secrets are yours.",
+			"lore": "She knew every animal in the forest, and owed money to most of them.",
 			"drop_weights": [
 				0,
 				0,
@@ -23657,7 +23657,7 @@
 				"fire",
 				"vampiric"
 			],
-			"lore": "His heart never cooled. Wearing this, neither will yours.",
+			"lore": "Azrael never lit a fire in his life. He just leaned on things.",
 			"drop_weights": [
 				0,
 				0,
@@ -23715,7 +23715,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "He stood frozen for ten thousand years. The cold remembers him still.",
+			"lore": "It took four people and a kettle to get it off him.",
 			"drop_weights": [
 				0,
 				0,
@@ -23761,7 +23761,7 @@
 			"evasion": 3,
 			"item_tier": 3,
 			"flavor_tags": [],
-			"lore": "Stone gauntlets, threaded with old web. The webs hold longer than the stone.",
+			"lore": "He knitted them, out of granite, and won't say how.",
 			"drop_weights": [
 				0,
 				0,
@@ -23807,7 +23807,7 @@
 			"flavor_tags": [
 				"vampiric"
 			],
-			"lore": "Honey clings to the inside. So does whatever the hive intended you to be.",
+			"lore": "A slug's cloak, sticky on both sides.",
 			"drop_weights": [
 				0,
 				0,
@@ -23871,7 +23871,7 @@
 				"fire"
 			],
 			"two_handed": false,
-			"lore": "A simple copper rod, warm to the touch.",
+			"lore": "First-year wand, chewed at one end.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 16,
@@ -23910,7 +23910,7 @@
 				"lightning"
 			],
 			"two_handed": false,
-			"lore": "Brass conducts more than electricity.",
+			"lore": "A curtain rod with a certificate.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 16,
@@ -23952,7 +23952,7 @@
 				"cold"
 			],
 			"two_handed": false,
-			"lore": "Silver does not burn.",
+			"lore": "The case is worth more than the wand.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -23993,7 +23993,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": true,
-			"lore": "Apprentice issue. Heavier than it looks.",
+			"lore": "Apprentice issue. The last apprentice carved a rude word near the top.",
 			"affix_pool": {
 				"of_damage": 22,
 				"of_wisdom": 20,
@@ -24030,7 +24030,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": true,
-			"lore": "Iron banded for striking. Useful when the spells run out.",
+			"lore": "For wizards who have run out of mana and patience.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 20,
@@ -24071,7 +24071,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": true,
-			"lore": "Older than the school that built it.",
+			"lore": "The school that made it has been a pond for two hundred years.",
 			"affix_pool": {
 				"of_damage": 26,
 				"of_wisdom": 22,
@@ -24116,7 +24116,7 @@
 				"holy"
 			],
 			"two_handed": false,
-			"lore": "Authority embodied — the strike of a king.",
+			"lore": "For kings who do their own hitting.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_might": 18,
@@ -24158,7 +24158,7 @@
 				"holy"
 			],
 			"two_handed": false,
-			"lore": "Carries the weight of a thousand judgments.",
+			"lore": "Used to pass sentence, and occasionally to carry it out.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_might": 18,
@@ -24201,7 +24201,7 @@
 				"holy"
 			],
 			"two_handed": false,
-			"lore": "Forged for a king who never lived.",
+			"lore": "Ordered for a coronation that got rained off.",
 			"affix_pool": {
 				"of_damage": 26,
 				"of_might": 20,
@@ -24248,7 +24248,7 @@
 				"cold"
 			],
 			"two_handed": false,
-			"lore": "Useful for seeing what is about to attack you.",
+			"lore": "Shows you what's about to hit you, a second before it does.",
 			"affix_pool": {
 				"of_arcane_pool": 24,
 				"of_wisdom": 22,
@@ -24287,7 +24287,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "Looking into it does not look back.",
+			"lore": "You can see the back of your own head in it.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_arcane_pool": 22,
@@ -24333,7 +24333,7 @@
 				"lightning"
 			],
 			"two_handed": false,
-			"lore": "A flawless lattice. Storms wait inside.",
+			"lore": "There's a storm inside about the size of a plum.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_arcane_pool": 22,
@@ -24380,7 +24380,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "Notes in three different hands. None match the cover.",
+			"lore": "Three people have made notes in it, and they don't get on.",
 			"affix_pool": {
 				"of_wisdom": 22,
 				"of_damage": 18,
@@ -24416,7 +24416,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "The pages turn themselves when no one is watching.",
+			"lore": "The library has written to you about this.",
 			"affix_pool": {
 				"of_damage": 22,
 				"of_wisdom": 18,
@@ -24454,7 +24454,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "Bound in something that was once alive.",
+			"lore": "Bound in leather. The leather has a tattoo.",
 			"affix_pool": {
 				"of_damage": 22,
 				"of_arcane_pool": 16,
@@ -24495,7 +24495,7 @@
 				0,
 				30
 			],
-			"lore": "Memorized by gods. Indexed for everyone else.",
+			"lore": "The gods read the whole library. You get the index.",
 			"implicit_affixes": [
 				"of_damage",
 				"of_quickcast",
@@ -24544,7 +24544,7 @@
 				0,
 				30
 			],
-			"lore": "Olgreb died last. He insisted on it.",
+			"lore": "Olgreb couldn't read, so somebody has drawn a little skull on the dangerous end.",
 			"implicit_affixes": [
 				"of_pestcaller",
 				"of_venom",
@@ -24593,7 +24593,7 @@
 				0,
 				30
 			],
-			"lore": "Branded by lightning. Brands lightning back.",
+			"lore": "Struck by lightning on the anvil, and the smith took the rest of the week off.",
 			"implicit_affixes": [
 				"of_thundercaller",
 				"of_storms",
@@ -24642,7 +24642,7 @@
 				0,
 				30
 			],
-			"lore": "The cold listened to her. It still does.",
+			"lore": "She wintered on the glacier in a summer dress and asked for the window open.",
 			"implicit_affixes": [
 				"of_cryomancer",
 				"of_frost",
@@ -24692,7 +24692,7 @@
 				0,
 				30
 			],
-			"lore": "It is hotter inside than out. Always.",
+			"lore": "Point it away from curtains.",
 			"implicit_affixes": [
 				"of_pyromancer",
 				"of_embers",
@@ -24722,7 +24722,7 @@
 			"base_type": "amulet_ember",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A closed ring of scorched bronze. What it starts, it starts again.",
+			"lore": "Bronze, scorched, and always relighting itself.",
 			"drop_weights": [
 				35,
 				10,
@@ -24761,7 +24761,7 @@
 			"base_type": "helm_prism",
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Cracked through every facet. Light leaves it as every colour at once, and none of them true.",
+			"lore": "Dropped once, in front of everybody.",
 			"drop_weights": [
 				30,
 				12,
@@ -24791,7 +24791,7 @@
 			"base_type": "armor_hollow",
 			"item_tier": 2,
 			"flavor_tags": [],
-			"lore": "Woven for a body that gave up holding anything. The auras do not mind the emptiness; they prefer it.",
+			"lore": "Fits best if you haven't eaten.",
 			"drop_weights": [
 				10,
 				30,
@@ -24822,7 +24822,7 @@
 			"base_type": "ring_flight",
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "The more it claimed, the richer the spoils. Yet no feast could sate its hunger.",
+			"lore": "Had to be cut off the last three owners.",
 			"drop_weights": [
 				0,
 				0,
@@ -24893,7 +24893,7 @@
 			"evasion": 16,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "It drinks from the same well it fills.",
+			"lore": "Pours your mana back in through the top.",
 			"drop_weights": [
 				0,
 				0,
@@ -24943,7 +24943,7 @@
 			"evasion": 22,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Light as a held breath, and about as sturdy.",
+			"lore": "Light, clear and about as sturdy as it sounds.",
 			"drop_weights": [
 				0,
 				0,
@@ -25000,7 +25000,7 @@
 			"base_type": "amulet_vitality",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Those who swore it never struck in anger. Few kept it long.",
+			"lore": "The monks who swore it never hit anyone in anger. One of them kept a list.",
 			"drop_weights": [
 				0,
 				0,
@@ -25065,7 +25065,7 @@
 			"evasion": 11,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Every blow lands like a hammer. Every blow takes as long.",
+			"lore": "They hit like a dropped anvil and arrive about as fast.",
 			"drop_weights": [
 				0,
 				0,
@@ -25123,7 +25123,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "The mountain does not hurry. Neither, now, do you.",
+			"lore": "You'll get there when the mountain does.",
 			"drop_weights": [
 				0,
 				0,
@@ -25173,7 +25173,7 @@
 			"speed": 0.6,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "It spends your luck on every swing and keeps none for the spoils.",
+			"lore": "He bet the sword on the last hand, and here it is.",
 			"drop_weights": [
 				0,
 				0,
@@ -25233,7 +25233,7 @@
 			"evasion": 7,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "Worn open at the chest. Its owners preferred it that way.",
+			"lore": "Worn open at the chest in all weathers.",
 			"drop_weights": [
 				0,
 				0,
@@ -25282,7 +25282,7 @@
 			"base_type": "ring_stealth",
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "It feeds on what you take, and forbids you to mend on your own.",
+			"lore": "Grows into the finger a bit. That's normal.",
 			"drop_weights": [
 				0,
 				0,
@@ -25670,7 +25670,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "The margins are full of corrections, all in the same nervous hand.",
+			"lore": "The margins are full of corrections, all in the same nervous handwriting.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -25709,7 +25709,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "The runes glow only while it is pointed at something.",
+			"lore": "The runes light up when it's pointed at someone, which spoils the surprise.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -25794,7 +25794,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "Steel etched so deep with runes there is barely any steel left.",
+			"lore": "There are so many runes in it that there's hardly any sword left.",
 			"affix_pool": {
 				"of_might": 25,
 				"of_wisdom": 15,
@@ -25839,7 +25839,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": true,
-			"lore": "Leaning on it makes the air hum.",
+			"lore": "Leave it by the door overnight and the milk goes off.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -25882,7 +25882,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "It reads you back.",
+			"lore": "It has notes on you.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -25925,7 +25925,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": true,
-			"lore": "Forged to cut wizards out of their wards. It never learned to stop.",
+			"lore": "Made for cutting wizards out of their wards, like oysters.",
 			"affix_pool": {
 				"of_might": 25,
 				"of_wisdom": 15,
@@ -25971,7 +25971,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "Blank until it touches something. Then it writes down how to undo it.",
+			"lore": "Blank on both sides. Wizards are terrified of it.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -26015,7 +26015,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": true,
-			"lore": "Too heavy to swing without thinking about it. The thinking is what cuts.",
+			"lore": "Too heavy to lift, so its owners learned to think it across the room.",
 			"affix_pool": {
 				"of_might": 25,
 				"of_wisdom": 15,
@@ -26062,7 +26062,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "Its pages are polished silver. Whatever is read at it, it reads back.",
+			"lore": "Every page is polished silver, so spells read themselves back to the caster.",
 			"affix_pool": {
 				"of_damage": 24,
 				"of_wisdom": 18,
@@ -26093,7 +26093,7 @@
 			"speed": 0.55,
 			"item_tier": 4,
 			"flavor_tags": [],
-			"lore": "A balanced blade for the patient duelist. Its point finds the gaps.",
+			"lore": "Comes with a glove, for slapping.",
 			"drop_weights": [
 				0,
 				0,
@@ -26149,7 +26149,7 @@
 			"speed": 0.55,
 			"item_tier": 5,
 			"flavor_tags": [],
-			"lore": "A narrow blade forged for the deepest halls. A precise hand needs no heavier steel.",
+			"lore": "You could stand on it, and people have.",
 			"drop_weights": [
 				0,
 				0,
@@ -26220,7 +26220,7 @@
 				"cold"
 			],
 			"two_handed": false,
-			"lore": "A reinforced focus built for volleys, rather than elaborate incantations.",
+			"lore": "Reinforced for people who cast quickly and hold on too tight.",
 			"affix_pool": {
 				"of_damage": 26,
 				"of_wisdom": 18,
@@ -26265,7 +26265,7 @@
 			},
 			"flavor_tags": [],
 			"two_handed": false,
-			"lore": "A duelist’s focus. Every rune guides another bolt toward its mark.",
+			"lore": "Ten paces, turn, and don't bother with the ten paces.",
 			"affix_pool": {
 				"of_damage": 26,
 				"of_wisdom": 18,
