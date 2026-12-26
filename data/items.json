@@ -15851,7 +15851,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Lobs a fireball at the nearest enemy. Explodes for AoE damage on impact. AoE radius scales with Spell Area.",
+			"lore": "Keep away from curtains.",
 			"drop_weights": [
 				30,
 				30,
@@ -15880,7 +15880,7 @@
 			"name": "Spinning Axes",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/diamond_sawblades.png",
+			"tile": "spells/icons/spinning_axes.png",
 			"base_type": "spell_axes",
 			"primary_stat": "str",
 			"damage_min": 19,
@@ -15889,7 +15889,7 @@
 			"spell_cooldown": 13.8,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Orbits 1+ axes around you for ~2.5s. Each axe damages enemies it touches (per-axe per-enemy cooldown) and leaves them bleeding. +1 axe per Spell Projectile affix.",
+			"lore": "Return to sender.",
 			"drop_weights": [
 				30,
 				30,
@@ -15923,7 +15923,7 @@
 			"flavor_tags": [
 				"holy"
 			],
-			"lore": "Holy-element cone toward the nearest enemy. Damages every enemy caught in the arc. Range scales with Spell Area.",
+			"lore": "Do not look directly at the paladin.",
 			"drop_weights": [
 				30,
 				30,
@@ -15960,7 +15960,7 @@
 			"spell_cooldown": 14.0,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "A lance of light spears forward and slams down as pillars of radiance where it strikes.",
+			"lore": "The temple is missing six of these.",
 			"drop_weights": [
 				30,
 				30,
@@ -15994,7 +15994,7 @@
 			"flavor_tags": [
 				"cold"
 			],
-			"lore": "Radial cold burst around you. Briefly freezes hit enemies. Range scales with Spell Area; freeze duration scales with Spell Duration.",
+			"lore": "Mind the step.",
 			"drop_weights": [
 				30,
 				30,
@@ -16022,7 +16022,7 @@
 			"name": "Drain",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/vampiric_draining.png",
+			"tile": "spells/icons/blood_drain.png",
 			"base_type": "spell_drain",
 			"primary_stat": "int",
 			"damage_min": 30,
@@ -16034,7 +16034,7 @@
 				"dark",
 				"vampiric"
 			],
-			"lore": "Homing dark bolt. Heals you for a portion of damage dealt (% scales with the Drain Buff affix).",
+			"lore": "Tastes of pennies.",
 			"drop_weights": [
 				30,
 				30,
@@ -21555,7 +21555,7 @@
 			"flavor_tags": [
 				"poison"
 			],
-			"lore": "Drops a poison cloud at the nearest enemy. Damages enemies standing in it every tick (cloud duration scales with Spell Duration).",
+			"lore": "Best before: last winter.",
 			"drop_weights": [
 				30,
 				30,
@@ -21589,7 +21589,7 @@
 			"flavor_tags": [
 				"dark"
 			],
-			"lore": "Debuff: cursed enemies take +15% damage from all sources AND lose 50% effective armor for 4s. Targets the closest enemy in range; +1 target per Spell Projectile affix.",
+			"lore": "First you hear the knees.",
 			"drop_weights": [
 				30,
 				30,
@@ -21623,7 +21623,7 @@
 			"flavor_tags": [
 				"brutal"
 			],
-			"lore": "Self-buff: +20% melee and spell damage for 4 seconds. Spell Duration does not extend it.",
+			"lore": "Stubbed a toe on the stairs down.",
 			"drop_weights": [
 				30,
 				30,
@@ -21656,7 +21656,7 @@
 			"flavor_tags": [
 				"arcane"
 			],
-			"lore": "Spawns 1+ orbiting wisps that home into nearby enemies on contact (one hit per wisp). +1 wisp per Spell Projectile affix.",
+			"lore": "It followed someone home from the marsh.",
 			"drop_weights": [
 				30,
 				30,
@@ -21680,7 +21680,7 @@
 			"name": "Fire Cloud",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/sticky_flame.png",
+			"tile": "spells/icons/flame_wave.png",
 			"base_type": "spell_ember_bloom",
 			"primary_stat": "int",
 			"damage_min": 3,
@@ -21691,7 +21691,7 @@
 			"flavor_tags": [
 				"fire"
 			],
-			"lore": "Drops a fire patch on the nearest enemy. Burns enemies standing inside for several seconds (duration scales with Spell Duration).",
+			"lore": "Whoever wrote this tome has no eyebrows in the portrait.",
 			"drop_weights": [
 				30,
 				30,
@@ -23092,7 +23092,7 @@
 			"name": "Cleave",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/rending_blade.png",
+			"tile": "spells/icons/sure_blade.png",
 			"base_type": "spell_cleave",
 			"primary_stat": "str",
 			"damage_min": 41,
@@ -23101,7 +23101,7 @@
 			"spell_cooldown": 9.6,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Heavy STR chop in a wide arc in front of you. One big blow hits every enemy in the cone hard and slows them for a moment.",
+			"lore": "Taught to woodcutters in their second week.",
 			"drop_weights": [
 				30,
 				30,
@@ -23124,7 +23124,7 @@
 			"name": "Static Field",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/fulminant_prism.png",
+			"tile": "spells/icons/conjure_ball_lightning.png",
 			"base_type": "spell_static_field",
 			"primary_stat": "dex",
 			"damage_min": 11,
@@ -23135,7 +23135,7 @@
 			"flavor_tags": [
 				"lightning"
 			],
-			"lore": "Charged air that will not settle. Zaps the closest enemy for as long as the field holds.",
+			"lore": "Everyone's hair stands up just before.",
 			"drop_weights": [
 				30,
 				30,
@@ -23158,7 +23158,7 @@
 			"name": "Grace Aura",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/awaken_armour.png",
+			"tile": "spells/icons/swiftness.png",
 			"base_type": "spell_aura_grace",
 			"primary_stat": "dex",
 			"damage_min": 1,
@@ -23169,7 +23169,7 @@
 			"flavor_tags": [
 				"footwork"
 			],
-			"lore": "Defensive aura. Reserves 10 mana while active; grants +10% evasion. One-per-defensive-lane. Indefinite duration.",
+			"lore": "Copied from a dancing manual.",
 			"drop_weights": [
 				30,
 				30,
@@ -23457,7 +23457,7 @@
 			"flavor_tags": [
 				"wisdom"
 			],
-			"lore": "Defensive aura. Reserves 10 mana while active; -15% incoming spell/elemental damage. One-per-defensive-lane.",
+			"lore": "The page is laminated.",
 			"drop_weights": [
 				30,
 				30,
@@ -23487,7 +23487,7 @@
 			"spell_cooldown": 11.6,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "Lightning bolt to the nearest enemy, then arcs to up to 2 more (additional bounces from Chain Extra Jumps affix). Each bounce deals less damage than the prior.",
+			"lore": "Stand further apart.",
 			"drop_weights": [
 				30,
 				30,
@@ -23509,7 +23509,7 @@
 			"name": "Bone Spear",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/grave_claw.png",
+			"tile": "spells/icons/lehudibs_crystal_spear.png",
 			"base_type": "spell_bone_spear",
 			"primary_stat": "str",
 			"damage_min": 16,

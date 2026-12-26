@@ -84,8 +84,6 @@
     "echo_every_n": "Every {N}-th swing fires a free echo strike.",
     "sundering_per_stack": "Each hit weakens the target's armor by {N}% (stacks up to 2×).",
     "bloodletting_per_stack": "Each hit bleeds the target for {N} damage/sec over 4s.",
-    "spell_fireball_ground": "Fireball: leaves a burning patch on impact.",
-    "spell_iron_dust": "Iron Shot: pierced enemies are slowed for 1.5s.",
     "bleed_on_miss": "On a missed melee swing: 100% chance to apply a 3s bleed (4 dmg/s).",
     "dancing_blade": "On melee hit: 25% chance to fire an extra weapon-damage strike at the same target.",
     "polymorph_first_kill": "First kill each floor splits into a friendly slime (50 ATK, 1 floor lifespan).",
@@ -8937,9 +8935,7 @@
       "loot_quantity_pct": "#ffb266",
       "item_rarity_pct": "#ffb266",
       "move_speed_pct": "#b2ff8c",
-      "xp_gain_gear_pct": "#ccb2ff",
-      "spell_fireball_ground": "#ffd478",
-      "spell_iron_dust": "#ffd478"
+      "xp_gain_gear_pct": "#ccb2ff"
     },
     "damage_colors": {
       "physical": "#ebebd9",

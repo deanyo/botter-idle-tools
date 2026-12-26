@@ -9,7 +9,7 @@
 			],
 			"aura_id": "grace",
 			"school": "physical",
-			"blurb": "Defensive aura. Reserves 10 mana while active; grants +10% evasion. Indefinite duration.",
+			"blurb": "Stays on while its mana is reserved. +10% evasion, and your Dexterity spells deal 20% more damage. Aura Effect raises the evasion.",
 			"class": "utility",
 			"cooldown": 5.2,
 			"damage": 0,
@@ -22,7 +22,7 @@
 			"range_cells": 3,
 			"reservation": 10,
 			"trail_flavor": "footwork",
-			"icon": "awaken_armour.png"
+			"icon": "swiftness.png"
 		},
 		"spell_aura_warding": {
 			"shape": "aura",
@@ -31,7 +31,7 @@
 			],
 			"aura_id": "warding",
 			"school": "arcane",
-			"blurb": "Defensive aura. Reserves 10 mana while active; -15% incoming spell/elemental damage and a recharging 50-point spell shield. Reduction, shield capacity and recharge scale with Aura Effect.",
+			"blurb": "Stays on while its mana is reserved. You take 15% less elemental damage, and a shield that soaks up to 50 spell damage recharges over time. Aura Effect raises all of it.",
 			"class": "utility",
 			"cooldown": 5.2,
 			"damage": 0,
@@ -55,7 +55,7 @@
 				"duration"
 			],
 			"school": "physical",
-			"blurb": "Orbits 1+ axes around you for ~2.5s. Each axe damages enemies it touches (per-axe per-enemy cooldown) and leaves them bleeding. +1 axe per Projectile affix.",
+			"blurb": "Axes circle you for 2.5 seconds, cutting whatever they touch and leaving it bleeding. +1 axe per added Projectile.",
 			"cooldown": 13.8,
 			"damage": 14,
 			"element": "",
@@ -65,7 +65,7 @@
 			"projectile_speed": 0.0,
 			"range_cells": 2,
 			"trail_flavor": "fortified",
-			"icon": "diamond_sawblades.png",
+			"icon": "spinning_axes.png",
 			"shape_params": {
 				"status": {
 					"id": "bleeding",
@@ -99,7 +99,7 @@
 				}
 			},
 			"school": "physical",
-			"blurb": "Heavy STR chop in a wide arc in front of you. One big blow hits every enemy in the cone hard and slows them for a moment.",
+			"blurb": "One heavy blow that hits everything in a wide arc in front of you and slows it for a moment.",
 			"cooldown": 9.6,
 			"damage": 30,
 			"element": "",
@@ -109,7 +109,7 @@
 			"projectile_speed": 0.0,
 			"range_cells": 3,
 			"trail_flavor": "footwork",
-			"icon": "rending_blade.png",
+			"icon": "sure_blade.png",
 			"mint_elements": [
 				"fire",
 				"cold",
@@ -137,7 +137,7 @@
 				"physical_impact": true
 			},
 			"school": "physical",
-			"blurb": "Piercing bone shard that ricochets to up to 4 further enemies, each hop weaker than the last. Never hits the same target twice.",
+			"blurb": "A bone shard that ricochets to up to 4 more enemies, each hit weaker than the last. It never hits the same enemy twice.",
 			"cooldown": 10.4,
 			"damage": 22,
 			"element": "",
@@ -147,7 +147,7 @@
 			"projectile_speed": 360.0,
 			"range_cells": 7,
 			"trail_flavor": "earth",
-			"icon": "grave_claw.png",
+			"icon": "lehudibs_crystal_spear.png",
 			"compose_flavour": "bone",
 			"flavour_elements": [
 				"poison",
@@ -200,7 +200,7 @@
 				"tether": true
 			},
 			"school": "dark",
-			"blurb": "Debuff: cursed enemies take +15% damage from all sources AND lose 50% effective armor for 4s. Targets the closest enemy in range; +1 target per Projectile affix.",
+			"blurb": "Curses the closest enemy for 4 seconds: it takes 15% more damage from everything and loses half its armour. +1 target per added Projectile.",
 			"class": "utility",
 			"cooldown": 12.8,
 			"damage": 1,
@@ -237,7 +237,7 @@
 				}
 			},
 			"school": "dark",
-			"blurb": "Homing dark bolt. Heals you for a portion of damage dealt (% scales with the Drain Buff affix).",
+			"blurb": "A homing dark bolt that heals you for 35% of the damage it deals.",
 			"cooldown": 11.2,
 			"damage": 22,
 			"element": "dark",
@@ -247,7 +247,7 @@
 			"projectile_speed": 280.0,
 			"range_cells": 8,
 			"trail_flavor": "dark",
-			"icon": "vampiric_draining.png"
+			"icon": "blood_drain.png"
 		},
 		"spell_ember_bloom": {
 			"shape": "cloud",
@@ -288,7 +288,7 @@
 			"range_cells": 4,
 			"tick": true,
 			"trail_flavor": "fire",
-			"icon": "sticky_flame.png"
+			"icon": "flame_wave.png"
 		},
 		"spell_fireball": {
 			"shape": "bolt",
@@ -311,7 +311,7 @@
 				}
 			},
 			"school": "fire",
-			"blurb": "Lobs a fireball at the nearest enemy. Explodes for AoE damage on impact. AoE radius scales with Spell Area.",
+			"blurb": "Throws a fireball that explodes, dealing half its damage to enemies next to the target. Spell Area widens the blast.",
 			"cooldown": 11.0,
 			"damage": 18,
 			"element": "fire",
@@ -331,7 +331,7 @@
 				"duration"
 			],
 			"school": "cold",
-			"blurb": "Radial cold burst around you. Briefly freezes hit enemies. Range scales with Spell Area; freeze duration scales with Spell Duration.",
+			"blurb": "Ice bursts out around you, running further along corridors. Enemies are frozen, barely able to move or attack, then slowed as they thaw.",
 			"cooldown": 13.0,
 			"damage": 16,
 			"element": "cold",
@@ -358,7 +358,7 @@
 				"radiance_affix": "spell_radiance"
 			},
 			"school": "holy",
-			"blurb": "A searing fan of holy rays sprays out in a wide cone. Radiant star-flare in front of you.",
+			"blurb": "A long, narrow fan of holy light that strikes every enemy in it. Spell Area widens it.",
 			"cooldown": 12.3,
 			"damage": 26,
 			"element": "holy",
@@ -389,7 +389,7 @@
 				"physical_impact_style": "metal"
 			},
 			"school": "physical",
-			"blurb": "Heavy slow slug that punches through everything in its line, hitting each body once. Every body after the first takes 25% less than the one before, so it rewards a shot lined up down a corridor rather than a lucky angle.",
+			"blurb": "A heavy slug that punches through everything in its line. Each enemy after the first takes 25% less than the one before.",
 			"cooldown": 11.4,
 			"damage": 24,
 			"element": "",
@@ -442,7 +442,7 @@
 				}
 			},
 			"school": "arcane",
-			"blurb": "Pins the target with magic lances. Each hit adds a pin (max 5) and every pin makes the target take +5% damage from your hits for 8s. Every hit refreshes the pins, and they fall out if you stop.",
+			"blurb": "Every hit pins the target. Each pin makes it take 5% more damage from you, up to 5 pins. Pins last 8 seconds, and every hit refreshes them.",
 			"blurb_by_element": {
 				"lightning": "Targets within 4 cells; its chains stay within 4 cells of you and cannot cross walls."
 			},
@@ -509,7 +509,7 @@
 			"range_cells": 2,
 			"tick": true,
 			"trail_flavor": "lightning",
-			"icon": "fulminant_prism.png"
+			"icon": "conjure_ball_lightning.png"
 		},
 		"spell_venom_cloud": {
 			"shape": "cloud",
@@ -540,7 +540,7 @@
 				}
 			},
 			"school": "poison",
-			"blurb": "Drops a poison cloud at the nearest enemy. Damages enemies standing in it every tick (cloud duration scales with Spell Duration).",
+			"blurb": "Throws a flask that breaks into a poison cloud, poisoning everything standing in it. Spell Duration makes it last longer.",
 			"cooldown": 9.2,
 			"damage": 2,
 			"element": "poison",
@@ -563,7 +563,7 @@
 				"duration"
 			],
 			"school": "arcane",
-			"blurb": "Spawns 1+ orbiting wisps that home into nearby enemies on contact (one hit per wisp). +1 wisp per Projectile affix.",
+			"blurb": "A wisp circles you and lunges at enemies nearby, leaving them bleeding. +1 wisp per added Projectile.",
 			"cooldown": 10.0,
 			"damage": 4,
 			"element": "",
@@ -596,7 +596,7 @@
 				"duration"
 			],
 			"school": "fire",
-			"blurb": "Self-buff: +20% melee AND spell damage for 4 seconds. Spell Duration does not extend it.",
+			"blurb": "You deal 20% more melee and spell damage for 4 seconds. Spell Duration does not extend it.",
 			"class": "utility",
 			"cooldown": 12.0,
 			"damage": 0,
@@ -625,7 +625,7 @@
 			},
 			"school": "holy",
 			"compose_flavour": "faith",
-			"blurb": "Pillars of radiance slam down onto everything in front of you.",
+			"blurb": "Pillars of light slam down on everything close by in front of you.",
 			"cooldown": 14.0,
 			"damage": 30,
 			"element": "holy",
