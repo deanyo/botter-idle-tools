@@ -50,7 +50,7 @@
     {
       "id": "bedroll",
       "name": "Bedroll",
-      "desc": "The bot can make camp once per floor when nothing is near. Heals to 75% health, 10% more per rank after the first.",
+      "desc": "The bot can make camp once per floor when nothing is near. Heals to 75% health, 10% more per rank after the first, then keeps healing slowly for two minutes.",
       "stat": "camp_heal_pct",
       "base": 65,
       "per_rank": 10,
