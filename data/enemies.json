@@ -4316,5 +4316,25 @@
         "fraction": 1.0
       }
     ]
+  },
+  "mimic": {
+    "name": "Mimic",
+    "tile": "mimic.png",
+    "hp": 38,
+    "atk": 7,
+    "def": 2,
+    "speed": 0.7,
+    "xp": 22,
+    "min_floor": 1,
+    "tier": 3,
+    "boss": false,
+    "attack_kind": "bite",
+    "locomotion": "scuttle",
+    "damage_split": [
+      {
+        "type": "physical",
+        "fraction": 1.0
+      }
+    ]
   }
 }

@@ -64,6 +64,15 @@
       "per_rank": 250,
       "max_rank": 4,
       "costs": [2000, 6000, 18000, 50000]
+    },
+    {
+      "id": "remote_control",
+      "name": "Remote Control",
+      "desc": "+1 redirect per floor. Click something twice in a run to send the bot to it.",
+      "stat": "redirects",
+      "per_rank": 1,
+      "max_rank": 2,
+      "costs": [10000, 40000]
     }
   ]
 }
