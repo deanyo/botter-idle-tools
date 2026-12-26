@@ -1759,7 +1759,7 @@
       ],
       "ambient_decor": [
         {
-          "id": "orb",
+          "id": "magic_lamp",
           "weight": 30
         },
         {
@@ -3560,10 +3560,6 @@
           "weight": 40
         },
         {
-          "id": "orb",
-          "weight": 20
-        },
-        {
           "id": "ice_block",
           "weight": 60
         },
@@ -4061,9 +4057,8 @@
       "props": [
         "honeycomb",
         "bones",
-        "stump",
         "rock",
-        "blue_bottle"
+        "royal_jelly"
       ],
       "ambient_density": 0.018,
       "layout": "caves_tight",
@@ -4298,7 +4293,7 @@
           "weight": 50
         },
         {
-          "id": "zot_pillar",
+          "id": "lamp",
           "weight": 30
         },
         {
@@ -5635,7 +5630,7 @@
         "bones",
         "broken_column",
         "large_box",
-        "stump",
+        "boulder",
         "rock"
       ],
       "ambient_density": 0.014,
@@ -7156,10 +7151,6 @@
           "weight": 40
         },
         {
-          "id": "orb",
-          "weight": 20
-        },
-        {
           "id": "ice_block",
           "weight": 60
         }
@@ -7281,7 +7272,7 @@
       "props": [
         "rock",
         "boulder",
-        "stump"
+        "bones"
       ],
       "ambient_density": 0.02,
       "layout": "basic",

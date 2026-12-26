@@ -48,6 +48,16 @@
       "costs": [300, 800]
     },
     {
+      "id": "bedroll",
+      "name": "Bedroll",
+      "desc": "The bot can make camp once per floor when nothing is near. Heals to 75% health, 10% more per rank after the first.",
+      "stat": "camp_heal_pct",
+      "base": 65,
+      "per_rank": 10,
+      "max_rank": 3,
+      "costs": [400, 1500, 4000]
+    },
+    {
       "id": "pouch",
       "name": "Pouch",
       "desc": "+10 inventory cap per rank.",

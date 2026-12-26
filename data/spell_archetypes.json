@@ -264,7 +264,7 @@
 				"flavor_default": "fire",
 				"use_preset_key": true,
 				"lob": {
-					"sprite_fallback": "res://assets/tiles/spells/effects/cloud_blastmotes0.png",
+					"sprite_fallback": "res://assets/tiles/spells/effects/flame0.png",
 					"use_resolver": true,
 					"trail": "fire",
 					"speed": 300.0
@@ -484,15 +484,14 @@
 					1.0
 				],
 				"lob": {
-					"sprite": "res://assets/tiles/spells/effects/orb_glow0.png",
-					"scale_boost": 1.3,
-					"additive": true,
+					"sprite": "res://assets/tiles/spells/effects/ball_lightning.png",
+					"scale_boost": 1.0,
+					"additive": false,
 					"speed": 340.0
 				},
 				"burst": "lightning",
-				"flavor_default": "",
+				"flavor_default": "static",
 				"use_preset_key": false,
-				"static_grid": true,
 				"tick_status": {
 					"id": "shocked",
 					"dur": 2.0
