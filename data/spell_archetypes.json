@@ -632,6 +632,347 @@
 			"range_cells": 3,
 			"trail_flavor": "holy",
 			"icon": "holy_pillars.png"
+		},
+		"spell_vortex": {
+			"shape": "storm",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 3.0,
+				"lifetime_base": 4.0
+			},
+			"school": "cold",
+			"blurb": "A freezing storm that drags enemies into its middle for 4 seconds, cutting and slowing them. Bosses are hurt but not moved.",
+			"cooldown": 20.0,
+			"damage": 8,
+			"element": "cold",
+			"mana_cost": 10,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"tick": true,
+			"trail_flavor": "cold",
+			"icon": "polar_vortex.png"
+		},
+		"spell_aura_thorns": {
+			"shape": "aura",
+			"tags": [
+				"aura"
+			],
+			"aura_id": "thorns",
+			"shape_params": {
+				"return_pct": 30.0
+			},
+			"school": "physical",
+			"blurb": "Stays on while its mana is reserved. Whenever an enemy hits you, briars tear into it, plus 30% of the damage you took. Aura Effect raises it.",
+			"cooldown": 5.2,
+			"damage": 4,
+			"element": "",
+			"flavour_elements": [
+				"physical"
+			],
+			"lane": "defensive",
+			"mana_cost": 3,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 3,
+			"reservation": 10,
+			"trail_flavor": "footwork",
+			"icon": "fortress_blast.png"
+		},
+		"spell_corpse_burst": {
+			"shape": "corpses",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 1.5,
+				"corpses": 3,
+				"status": {
+					"id": "poisoned",
+					"dur": 4.0
+				}
+			},
+			"school": "poison",
+			"blurb": "Up to 3 enemies that died near you in the last 5 seconds burst, hurting and poisoning everything around them. +1 corpse per added Projectile.",
+			"cooldown": 8.0,
+			"damage": 18,
+			"element": "poison",
+			"mana_cost": 9,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "poison",
+			"icon": "corpse_rot.png"
+		},
+		"spell_reaper": {
+			"shape": "finisher",
+			"tags": [
+				"cast"
+			],
+			"shape_params": {
+				"below": 0.35,
+				"below_bonus_pct": 150.0,
+				"kill_ready_sec": 1.0
+			},
+			"school": "physical",
+			"blurb": "A reaper steps out behind the most wounded enemy nearby and cuts it down. Below 35% health the cut deals 150% more damage. If the enemy dies, Reaper is ready again in 1 second.",
+			"cooldown": 8.0,
+			"damage": 20,
+			"element": "",
+			"flavour_elements": [
+				"physical"
+			],
+			"mana_cost": 8,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 4,
+			"trail_flavor": "footwork",
+			"icon": "reaper.png"
+		},
+		"spell_dragonflight": {
+			"shape": "charge",
+			"tags": [
+				"cast",
+				"area"
+			],
+			"shape_params": {
+				"flies": true,
+				"half_width": 1.8,
+				"speed": 13.0,
+				"burn_pct": 15.0
+			},
+			"school": "fire",
+			"blurb": "A dragon flies over the most crowded line of enemies, scorching each one and leaving it burning for 3 seconds.",
+			"cooldown": 35.0,
+			"damage": 34,
+			"element": "fire",
+			"mana_cost": 12,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "fire",
+			"icon": "dragonflight.png"
+		},
+		"spell_stampede": {
+			"shape": "charge",
+			"tags": [
+				"cast",
+				"area"
+			],
+			"shape_params": {
+				"half_width": 1.6,
+				"speed": 11.0,
+				"stun_sec": 0.8
+			},
+			"school": "physical",
+			"blurb": "Death yaks charge through you and down the most crowded line of enemies, trampling each one and stunning it for 0.8 seconds. Bosses are trampled but not stunned.",
+			"cooldown": 30.0,
+			"damage": 28,
+			"element": "",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "footwork",
+			"icon": "stampede.png",
+			"flavour_elements": [
+				"physical"
+			]
+		},
+		"spell_grasp": {
+			"shape": "hold",
+			"tags": [
+				"cast",
+				"duration"
+			],
+			"shape_params": {
+				"targets": 4,
+				"lifetime_base": 3.0
+			},
+			"school": "dark",
+			"blurb": "Tentacles tear through the floor under the 4 nearest enemies and hold them in place for 3 seconds, squeezing twice a second. Bosses are squeezed but not held. +1 enemy per added Projectile.",
+			"cooldown": 18.0,
+			"damage": 14,
+			"element": "dark",
+			"mana_cost": 9,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"tick": true,
+			"trail_flavor": "dark",
+			"icon": "grasp.png"
+		},
+		"spell_raise_dead": {
+			"shape": "raise",
+			"tags": [
+				"cast",
+				"duration"
+			],
+			"shape_params": {
+				"thralls": 3,
+				"lifetime_base": 12.0
+			},
+			"school": "dark",
+			"blurb": "Up to 3 enemies that died near you in the last 5 seconds get up as skeletons and fight for you for 12 seconds. +1 skeleton per added Projectile.",
+			"cooldown": 25.0,
+			"damage": 16,
+			"element": "dark",
+			"mana_cost": 11,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "dark",
+			"icon": "raise_dead.png"
+		},
+		"spell_guardian": {
+			"shape": "rescue",
+			"tags": [
+				"cast",
+				"area"
+			],
+			"shape_params": {
+				"below": 0.4,
+				"heal_pct": 30.0,
+				"radius_base": 2.5
+			},
+			"school": "holy",
+			"blurb": "Waits until you drop below 40% health. Then an angel lands on you, heals 30% of your health and smites every enemy crowding you.",
+			"cooldown": 40.0,
+			"damage": 30,
+			"element": "holy",
+			"mana_cost": 8,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 3,
+			"trail_flavor": "holy",
+			"icon": "guardian.png"
+		},
+		"spell_worm": {
+			"shape": "devour",
+			"tags": [
+				"cast"
+			],
+			"shape_params": {
+				"boss_bonus_pct": 50.0
+			},
+			"school": "physical",
+			"blurb": "A worm bursts out of the floor and takes one huge bite of the enemy with the most health left. Bosses take 50% more.",
+			"cooldown": 25.0,
+			"damage": 105,
+			"element": "",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 5,
+			"trail_flavor": "footwork",
+			"icon": "worm.png",
+			"flavour_elements": [
+				"physical"
+			]
+		},
+		"spell_bats": {
+			"shape": "flock",
+			"tags": [
+				"cast"
+			],
+			"shape_params": {
+				"bats": 6,
+				"heal_share_pct": 30.0
+			},
+			"school": "dark",
+			"blurb": "6 bats fly out, bite an enemy each and bring back 30% of the damage they deal as health. +1 bat per added Projectile.",
+			"cooldown": 12.0,
+			"damage": 13,
+			"element": "dark",
+			"mana_cost": 8,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "dark",
+			"icon": "bats.png"
+		},
+		"spell_hydra": {
+			"shape": "turret",
+			"tags": [
+				"cast",
+				"duration"
+			],
+			"shape_params": {
+				"heads": 3,
+				"lifetime_base": 10.0
+			},
+			"school": "poison",
+			"blurb": "A hydra rises beside you for 10 seconds. Each of its 3 heads spits venom at an enemy once a second. +1 head per added Projectile.",
+			"cooldown": 25.0,
+			"damage": 17,
+			"element": "poison",
+			"mana_cost": 11,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "poison",
+			"icon": "hydra.png"
+		},
+		"spell_raiju": {
+			"shape": "leap",
+			"tags": [
+				"cast"
+			],
+			"shape_params": {
+				"leaps": 8
+			},
+			"school": "lightning",
+			"blurb": "A beast made of lightning leaps from enemy to enemy 8 times, striking whatever it lands on. It will come back for the same one.",
+			"cooldown": 20.0,
+			"damage": 17,
+			"element": "lightning",
+			"mana_cost": 9,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "lightning",
+			"icon": "raiju.png"
+		},
+		"spell_second_opinion": {
+			"shape": "twin",
+			"tags": [
+				"cast",
+				"duration"
+			],
+			"shape_params": {
+				"lifetime_base": 12.0
+			},
+			"school": "arcane",
+			"blurb": "A copy of you, dressed exactly as you are, steps out and fights beside you for 12 seconds. Nothing can hurt it.",
+			"cooldown": 28.0,
+			"damage": 24,
+			"element": "",
+			"mana_cost": 11,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "arcane",
+			"icon": "second_opinion.png"
 		}
 	},
 	"_notes_shape_params": "`shape_params` carries the per-archetype knobs its shape's _fire_* body reads. Before S3 these were magic numbers hardcoded in 25 near-duplicate fire bodies; a new archetype is now a JSON entry, not a new function."
