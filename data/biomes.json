@@ -868,7 +868,14 @@
       "enemy_spells": [
         "enemy_bone_spear",
         "enemy_lightning"
-      ]
+      ],
+      "ground_patches": {
+        "style": "ash",
+        "per_100": 0.6,
+        "min": 6,
+        "max": 20,
+        "tone": "#7a4a2a"
+      }
     },
     "lair": {
       "display_name": "the Lair",
@@ -1139,7 +1146,14 @@
       "vision": 12,
       "enemy_spells": [
         "enemy_venom_cloud"
-      ]
+      ],
+      "ground_patches": {
+        "style": "ash",
+        "per_100": 0.6,
+        "min": 6,
+        "max": 20,
+        "tone": "#785832"
+      }
     },
     "forest": {
       "display_name": "the Forest",
@@ -1400,7 +1414,14 @@
       "enemy_spells": [
         "enemy_venom_cloud",
         "enemy_lightning"
-      ]
+      ],
+      "ground_patches": {
+        "style": "ash",
+        "per_100": 0.6,
+        "min": 6,
+        "max": 20,
+        "tone": "#755633"
+      }
     },
     "swamp": {
       "display_name": "the Swamp",
@@ -1699,7 +1720,14 @@
       ],
       "enemy_spells": [
         "enemy_venom_cloud"
-      ]
+      ],
+      "ground_patches": {
+        "style": "ash",
+        "per_100": 0.6,
+        "min": 6,
+        "max": 20,
+        "tone": "#6b451c"
+      }
     },
     "snake": {
       "display_name": "the Snake Pit",
@@ -7197,7 +7225,13 @@
       "fog_edge": "mist",
       "enemy_spells": [
         "enemy_frost_nova"
-      ]
+      ],
+      "ground_patches": {
+        "style": "ice",
+        "per_100": 0.7,
+        "min": 10,
+        "max": 34
+      }
     },
     "portal_volcano": {
       "display_name": "a Volcano",

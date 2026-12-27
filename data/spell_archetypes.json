@@ -973,6 +973,186 @@
 			"range_cells": 7,
 			"trail_flavor": "arcane",
 			"icon": "second_opinion.png"
+		},
+		"spell_aura_furnace": {
+			"shape": "aura",
+			"tags": [
+				"aura",
+				"area"
+			],
+			"shape_params": {
+				"radius_base": 2.3
+			},
+			"school": "fire",
+			"blurb": "Stays on while its mana is reserved. Heat rolls off you every 1.6 seconds and burns every enemy it reaches.",
+			"cooldown": 5.2,
+			"damage": 9,
+			"element": "fire",
+			"mana_cost": 3,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 2,
+			"trail_flavor": "fire",
+			"icon": "furnace.png",
+			"aura_id": "furnace",
+			"reservation": 10
+		},
+		"spell_aura_gaze": {
+			"shape": "aura",
+			"tags": [
+				"aura",
+				"area"
+			],
+			"shape_params": {
+				"radius_base": 5.0,
+				"every": 1.6
+			},
+			"school": "arcane",
+			"blurb": "Stays on while its mana is reserved. An eye hangs over you and stares at every enemy near you. They take 20% more damage from everything.",
+			"cooldown": 5.2,
+			"damage": 3,
+			"element": "",
+			"mana_cost": 3,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 5,
+			"trail_flavor": "arcane",
+			"icon": "evil_eye.png",
+			"aura_id": "gaze",
+			"reservation": 10
+		},
+		"spell_landlord": {
+			"shape": "stamp",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 2.9,
+				"stamps": 3,
+				"stun_sec": 0.7,
+				"ground_sec": 3.0
+			},
+			"school": "physical",
+			"blurb": "A stone giant climbs out of the floor and stamps three times, each wider than the last, hitting and stunning whatever it shakes. The last stamp leaves broken ground that slows enemies for 3 seconds.",
+			"cooldown": 22.0,
+			"damage": 20,
+			"element": "",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 2,
+			"trail_flavor": "footwork",
+			"icon": "landlord.png",
+			"flavour_elements": [
+				"physical"
+			]
+		},
+		"spell_flying_visit": {
+			"shape": "vault",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 2.0,
+				"stun_sec": 0.6,
+				"ground_sec": 3.0
+			},
+			"school": "physical",
+			"blurb": "You jump into the biggest crowd you can see and land on it, hitting and stunning everything around you. The broken ground slows enemies for 3 seconds.",
+			"cooldown": 9.0,
+			"damage": 21,
+			"element": "",
+			"mana_cost": 8,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "footwork",
+			"icon": "flying_visit.png",
+			"flavour_elements": [
+				"physical"
+			]
+		},
+		"spell_dinner_horn": {
+			"shape": "taunt",
+			"tags": [
+				"cast",
+				"duration"
+			],
+			"shape_params": {
+				"lifetime_base": 5.0
+			},
+			"school": "physical",
+			"blurb": "A minotaur sounds a horn and every enemy in sight runs straight at you. For 5 seconds you take 30% less damage, and each enemy that dies feeds you 2% of your health.",
+			"cooldown": 18.0,
+			"damage": 1,
+			"element": "",
+			"mana_cost": 8,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "footwork",
+			"icon": "dinner_horn.png",
+			"flavour_elements": [
+				"physical"
+			]
+		},
+		"spell_old_guard": {
+			"shape": "guard",
+			"tags": [
+				"cast",
+				"duration"
+			],
+			"shape_params": {
+				"lifetime_base": 8.0,
+				"every": 0.9
+			},
+			"school": "physical",
+			"blurb": "Four golden statues hop along at your corners for 8 seconds, bashing whatever comes close. You take 25% less damage while they stand.",
+			"cooldown": 22.0,
+			"damage": 11,
+			"element": "",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 3,
+			"trail_flavor": "footwork",
+			"icon": "old_guard.png",
+			"flavour_elements": [
+				"physical"
+			]
+		},
+		"spell_house_fire": {
+			"shape": "blaze",
+			"tags": [
+				"cast",
+				"area"
+			],
+			"shape_params": {
+				"radius_base": 3.6,
+				"waves": 3
+			},
+			"school": "fire",
+			"blurb": "Fire spins up around you and rolls out in three waves, each reaching further than the last.",
+			"cooldown": 16.0,
+			"damage": 14,
+			"element": "fire",
+			"mana_cost": 10,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 3,
+			"trail_flavor": "brutal",
+			"icon": "house_fire.png"
 		}
 	},
 	"_notes_shape_params": "`shape_params` carries the per-archetype knobs its shape's _fire_* body reads. Before S3 these were magic numbers hardcoded in 25 near-duplicate fire bodies; a new archetype is now a JSON entry, not a new function."
