@@ -230,7 +230,8 @@
 						"lifesteal_pct": 35.0,
 						"lifesteal_buff_bot": true
 					}
-				}
+				},
+				"look": "drain"
 			},
 			"school": "dark",
 			"blurb": "A homing dark bolt that heals you for 35% of the damage it deals.",
@@ -239,7 +240,7 @@
 			"element": "dark",
 			"mana_cost": 8,
 			"primary_stat": "int",
-			"projectile": "res://assets/tiles/spells/effects/blood_arrow2.png",
+			"projectile": "res://assets/tiles/spells/effects/blood_comet_0.png",
 			"projectile_speed": 280.0,
 			"range_cells": 8,
 			"trail_flavor": "dark",
@@ -304,7 +305,8 @@
 				"proj_flags": {
 					"splash_radius_px": 40.0,
 					"splash_frac": 0.5
-				}
+				},
+				"look": "fireball"
 			},
 			"school": "fire",
 			"blurb": "Throws a fireball that explodes, dealing half its damage to enemies next to the target. Spell Area widens the blast.",
@@ -313,7 +315,7 @@
 			"element": "fire",
 			"mana_cost": 9,
 			"primary_stat": "int",
-			"projectile": "res://assets/tiles/projectiles/fireball.png",
+			"projectile": "res://assets/tiles/spells/effects/fire_comet_0.png",
 			"projectile_speed": 320.0,
 			"range_cells": 8,
 			"trail_flavor": "fire",
@@ -380,18 +382,20 @@
 				"physical_impact": true,
 				"proj_flags": {
 					"piercing": true,
-					"pierce_falloff": 0.75
+					"pierce_falloff": 0.75,
+					"shoves": true
 				},
-				"physical_impact_style": "metal"
+				"physical_impact_style": "metal",
+				"look": "cannonball"
 			},
 			"school": "physical",
-			"blurb": "A heavy slug that punches through everything in its line. Each enemy after the first takes 25% less than the one before.",
+			"blurb": "A cannonball that punches through everything in its line, knocking each enemy back a step. Each enemy after the first takes 25% less than the one before. Bosses are hit but not moved.",
 			"cooldown": 11.4,
 			"damage": 24,
 			"element": "",
 			"mana_cost": 10,
 			"primary_stat": "str",
-			"projectile": "res://assets/tiles/projectiles/iron_shot.png",
+			"projectile": "res://assets/tiles/spells/effects/cannonball.png",
 			"projectile_speed": 220.0,
 			"range_cells": 9,
 			"trail_flavor": "iron",
@@ -435,7 +439,8 @@
 				},
 				"chain_reach_by_element": {
 					"lightning": 4
-				}
+				},
+				"look": "lance"
 			},
 			"school": "arcane",
 			"blurb": "Every hit pins the target. Each pin makes it take 5% more damage from you, up to 5 pins. Pins last 8 seconds, and every hit refreshes them.",
@@ -447,7 +452,7 @@
 			"element": "",
 			"mana_cost": 8,
 			"primary_stat": "dex",
-			"projectile": "res://assets/tiles/spells/effects/magic_dart0.png",
+			"projectile": "res://assets/tiles/spells/effects/force_spike_arcane.png",
 			"projectile_speed": 420.0,
 			"range_cells": 9,
 			"trail_flavor": "arcane",
@@ -565,7 +570,7 @@
 			"element": "",
 			"mana_cost": 10,
 			"primary_stat": "int",
-			"projectile": "res://assets/tiles/spells/effects/orb_glow1.png",
+			"projectile": "res://assets/tiles/spells/effects/wisp_arcane.png",
 			"projectile_speed": 220.0,
 			"range_cells": 4,
 			"trail_flavor": "arcane",
