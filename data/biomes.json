@@ -397,7 +397,10 @@
         "orc_wizard",
         "kobold_demonologist",
         "wight",
-        "giant_scorpion"
+        "giant_scorpion",
+        "bat",
+        "ghoul",
+        "giant_rat"
       ],
       "vault_themes": [
         "dungeon",
@@ -937,8 +940,13 @@
         "hippogriff",
         "yak",
         "death_yak",
-        "fire_bat",
-        "dire_elephant"
+        "dire_elephant",
+        "hog",
+        "giant_frog",
+        "spiny_frog",
+        "warg",
+        "basilisk",
+        "catoblepas"
       ],
       "vault_themes": [
         "dungeon",
@@ -1212,16 +1220,20 @@
       ],
       "darkness": 0.3,
       "enemy_pool": [
-        "rat",
         "bat",
         "wolf_spider",
         "wolf",
         "elf",
         "centaur",
-        "deep_elf_knight",
-        "manticore",
         "dryad",
-        "black_bear"
+        "black_bear",
+        "faun",
+        "wandering_mushroom",
+        "spriggan_rider",
+        "spriggan_berserker",
+        "vine_stalker",
+        "satyr",
+        "treant"
       ],
       "vault_themes": [
         "dungeon",
@@ -1487,7 +1499,14 @@
         "ghost",
         "wraith",
         "necrophage",
-        "rotting_devil"
+        "rotting_devil",
+        "giant_toad",
+        "giant_mosquito",
+        "giant_leech",
+        "spiny_frog",
+        "bog_body",
+        "swamp_drake",
+        "steam_dragon"
       ],
       "vault_themes": [
         "dungeon",
@@ -1773,12 +1792,15 @@
         "naga",
         "salamander",
         "komodo_dragon",
-        "hippogriff",
         "sphinx",
         "naga_warrior",
         "naga_mage",
         "naga_ritualist",
-        "naga_sharpshooter"
+        "naga_sharpshooter",
+        "ball_python",
+        "mana_viper",
+        "shock_serpent",
+        "guardian_serpent"
       ],
       "vault_themes": [
         "dungeon",
@@ -2034,13 +2056,16 @@
         "snapping_turtle",
         "alligator_snapping_turtle",
         "crocodile",
-        "manticore",
         "hippogriff",
         "cyclops",
-        "stone_giant",
-        "frost_giant",
         "tengu_warrior",
-        "tengu_conjurer"
+        "tengu_conjurer",
+        "sea_snake",
+        "harpy",
+        "merfolk_fighter",
+        "merfolk_javelineer",
+        "merfolk_aquamancer",
+        "siren"
       ],
       "vault_themes": [
         "dungeon",
@@ -2525,14 +2550,15 @@
         "death_knight",
         "deep_elf_knight",
         "centaur_warrior",
-        "manticore",
         "anubis_guard",
         "vampire_knight",
         "iron_dragon",
         "stone_giant",
         "orc_sorcerer",
         "deep_dwarf",
-        "emperor_scorpion"
+        "vault_guard",
+        "vault_sentinel",
+        "vault_warden"
       ],
       "vault_themes": [
         "dungeon",
@@ -2794,7 +2820,12 @@
         "flying_skull",
         "freezing_wraith",
         "mummy_priest",
-        "phantom"
+        "phantom",
+        "skeletal_warrior",
+        "ghoul",
+        "vampire",
+        "revenant",
+        "necrophage"
       ],
       "vault_themes": [
         "dungeon",
@@ -3040,7 +3071,9 @@
         "lich",
         "flying_skull",
         "mummy_priest",
-        "phantom"
+        "phantom",
+        "guardian_mummy",
+        "ushabti"
       ],
       "vault_themes": [
         "dungeon",
@@ -3324,19 +3357,19 @@
         "hell_hound",
         "fire_giant",
         "fire_dragon",
-        "manticore",
-        "cyclops",
-        "ogre",
-        "troll",
-        "deep_troll",
         "balrug",
-        "rock_troll",
         "iron_troll",
         "red_devil",
         "iron_devil",
         "sun_demon",
         "smoke_demon",
-        "fire_bat"
+        "fire_bat",
+        "imp",
+        "fire_elemental",
+        "salamander_firebrand",
+        "salamander",
+        "molten_gargoyle",
+        "iron_golem"
       ],
       "vault_themes": [
         "dungeon",
@@ -3574,8 +3607,12 @@
         "frost_giant",
         "skeleton",
         "lich",
-        "deep_troll",
-        "freezing_wraith"
+        "freezing_wraith",
+        "white_imp",
+        "polar_bear",
+        "ice_devil",
+        "ice_fiend",
+        "blizzard_demon"
       ],
       "vault_themes": [
         "dungeon",
@@ -3822,7 +3859,11 @@
         "ooze",
         "acid_blob",
         "death_ooze",
-        "azure_jelly"
+        "azure_jelly",
+        "giant_eyeball",
+        "pulsating_lump",
+        "giant_amoeba",
+        "orb_of_eyes"
       ],
       "vault_themes": [
         "dungeon",
@@ -3877,7 +3918,7 @@
       "sigil_set": [],
       "tier": 5,
       "cr_recommended": 1100,
-      "boss_id": "boss_dissolution",
+      "boss_id": "boss_royal_jelly",
       "atmosphere": {
         "kind": "sparks",
         "density": 0.5,
@@ -4056,8 +4097,13 @@
         "butterfly",
         "wolf_spider",
         "giant_cockroach",
-        "wolf",
-        "centaur"
+        "killer_bee",
+        "bee_larva",
+        "yellow_wasp",
+        "soldier_ant",
+        "red_wasp",
+        "queen_bee",
+        "queen_ant"
       ],
       "vault_themes": [
         "dungeon",
@@ -4308,7 +4354,10 @@
         "deep_troll",
         "iron_dragon",
         "tengu_warrior",
-        "tengu_conjurer"
+        "tengu_conjurer",
+        "yaktaur",
+        "yaktaur_captain",
+        "ogre_mage"
       ],
       "vault_themes": [
         "dungeon",
@@ -4390,7 +4439,7 @@
       },
       "tier": 5,
       "cr_recommended": 1100,
-      "boss_id": "boss_killer_klown",
+      "boss_id": "boss_minotaur",
       "atmosphere": {
         "kind": "dust",
         "density": 0.5,
@@ -4563,15 +4612,16 @@
       "enemy_pool": [
         "wraith",
         "lich",
-        "vampire_knight",
-        "death_knight",
-        "deep_troll",
         "balrug",
-        "iron_dragon",
         "iron_devil",
         "smoke_demon",
         "soul_eater",
-        "phantom"
+        "phantom",
+        "chaos_spawn",
+        "unseen_horror",
+        "wretched_star",
+        "starcursed_mass",
+        "starspawn"
       ],
       "vault_themes": [
         "dungeon",
@@ -4824,17 +4874,18 @@
       "darkness": 0.5,
       "enemy_pool": [
         "balrug",
-        "fire_giant",
-        "fire_dragon",
         "lich",
-        "vampire_knight",
-        "deep_troll",
-        "iron_troll",
         "red_devil",
         "iron_devil",
         "sun_demon",
         "smoke_demon",
-        "soul_eater"
+        "soul_eater",
+        "imp",
+        "hellion",
+        "tormentor",
+        "executioner",
+        "pit_fiend",
+        "cacodemon"
       ],
       "vault_themes": [
         "dungeon",
@@ -5101,7 +5152,6 @@
       "enemy_pool": [
         "lich",
         "death_knight",
-        "golden_dragon",
         "iron_dragon",
         "quicksilver_dragon",
         "shadow_dragon",
@@ -5109,10 +5159,12 @@
         "frost_giant",
         "stone_giant",
         "ettin",
-        "minotaur",
         "ancient_lich",
         "blue_devil",
-        "cacodemon"
+        "cacodemon",
+        "storm_dragon",
+        "orb_guardian",
+        "dragon"
       ],
       "vault_themes": [
         "dungeon",
@@ -5355,14 +5407,14 @@
         "deep_elf_mage",
         "deep_elf_pyromancer",
         "deep_elf_sorcerer",
-        "centaur_warrior",
-        "sphinx",
-        "manticore",
         "deep_elf_priest",
         "deep_elf_annihilator",
         "deep_elf_death_mage",
         "deep_elf_high_priest",
-        "deep_elf_master_archer"
+        "deep_elf_master_archer",
+        "deep_elf_soldier",
+        "deep_elf_blademaster",
+        "elf"
       ],
       "vault_themes": [
         "dungeon",
@@ -5631,9 +5683,10 @@
         "wolf_spider",
         "orb_spider",
         "giant_spider",
-        "steam_dragon",
         "giant_scorpion",
-        "emperor_scorpion"
+        "emperor_scorpion",
+        "giant_centipede",
+        "trapdoor_spider"
       ],
       "vault_themes": [
         "dungeon",
@@ -5863,7 +5916,20 @@
         1
       ],
       "darkness": 0.05,
-      "enemy_pool": [],
+      "enemy_pool": [
+        "human_wizard",
+        "orc_priest",
+        "gnoll_shaman",
+        "kobold_demonologist",
+        "necromancer",
+        "cherub",
+        "paladin",
+        "mummy_priest",
+        "naga_ritualist",
+        "orc",
+        "gnoll",
+        "skeleton"
+      ],
       "vault_themes": [
         "dungeon",
         "temple",
@@ -6122,7 +6188,6 @@
         "frost_giant",
         "stone_giant",
         "iron_dragon",
-        "golden_dragon",
         "quicksilver_dragon",
         "shadow_dragon",
         "death_knight",
@@ -6132,7 +6197,10 @@
         "deep_elf_master_archer",
         "rock_troll",
         "iron_troll",
-        "dire_elephant"
+        "hell_knight",
+        "titan",
+        "ettin",
+        "hill_giant"
       ],
       "vault_themes": [
         "dungeon",
@@ -6922,8 +6990,7 @@
         "two_headed_ogre",
         "naga_warrior",
         "orc_knight",
-        "stone_giant",
-        "manticore"
+        "stone_giant"
       ],
       "vault_themes": [
         "portal_bazaar"
@@ -7042,13 +7109,12 @@
       "darkness": 0.35,
       "enemy_pool": [
         "iron_dragon",
-        "golden_dragon",
         "stone_giant",
         "anubis_guard",
         "death_knight",
-        "deep_elf_knight",
         "quicksilver_dragon",
-        "manticore"
+        "vault_guard",
+        "vault_sentinel"
       ],
       "vault_themes": [
         "portal_trove"
@@ -7168,7 +7234,10 @@
         "ice_dragon",
         "wraith",
         "skeleton",
-        "hound"
+        "hound",
+        "white_imp",
+        "polar_bear",
+        "ice_devil"
       ],
       "vault_themes": [
         "portal_ice_cave"
@@ -7286,9 +7355,11 @@
         "hell_hound",
         "fire_giant",
         "fire_dragon",
-        "manticore",
         "red_devil",
-        "smoke_demon"
+        "smoke_demon",
+        "imp",
+        "fire_elemental",
+        "molten_gargoyle"
       ],
       "vault_themes": [
         "portal_volcano"
