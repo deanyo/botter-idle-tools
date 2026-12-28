@@ -145,8 +145,8 @@
     },
     {
       "id": "anchor_hunt",
-      "name": "Anchor Hunt",
-      "desc": "Bought in the Endgame tab. The branch plays at Tier 5 and its boss drops an empowered anchor.",
+      "name": "Boss Hunt",
+      "desc": "Bought in the Endgame tab. The branch plays at Tier 5 and its boss drops an empowered unique.",
       "min_tier": 1,
       "max_tier": 5,
       "requires_cleared": true,
