@@ -6499,6 +6499,765 @@
 			]
 		},
 		{
+			"id": "of_the_broken_storm",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of the Broken Storm",
+			"enchant_prefix": "Bursting",
+			"stat": "spell_vortex_burst_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_vortex"
+			],
+			"tiers": [
+				[
+					100,
+					140
+				],
+				[
+					140,
+					190
+				],
+				[
+					190,
+					250
+				],
+				[
+					250,
+					320
+				],
+				[
+					320,
+					400
+				]
+			]
+		},
+		{
+			"id": "of_the_bramble",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of the Bramble",
+			"enchant_prefix": "Barbed",
+			"stat": "spell_thorn_spread",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_aura_thorns"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_festering",
+			"family": "archetype",
+			"kind": "flat",
+			"name": "of Festering",
+			"enchant_prefix": "Festering",
+			"stat": "spell_corpse_pool_secs",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_corpse_burst"
+			],
+			"tiers": [
+				[
+					2,
+					2
+				],
+				[
+					2,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					4
+				],
+				[
+					4,
+					5
+				]
+			]
+		},
+		{
+			"id": "of_the_long_blade",
+			"family": "archetype",
+			"kind": "flat",
+			"name": "of the Long Blade",
+			"enchant_prefix": "Merciless",
+			"stat": "spell_reap_below_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_reaper"
+			],
+			"tiers": [
+				[
+					45,
+					48
+				],
+				[
+					48,
+					52
+				],
+				[
+					52,
+					57
+				],
+				[
+					57,
+					62
+				],
+				[
+					62,
+					70
+				]
+			]
+		},
+		{
+			"id": "of_scorched_wings",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Scorched Wings",
+			"enchant_prefix": "Scorching",
+			"stat": "spell_lane_burn_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_dragonflight"
+			],
+			"tiers": [
+				[
+					30,
+					45
+				],
+				[
+					45,
+					65
+				],
+				[
+					65,
+					90
+				],
+				[
+					90,
+					120
+				],
+				[
+					120,
+					150
+				]
+			]
+		},
+		{
+			"id": "of_heavy_hooves",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Heavy Hooves",
+			"enchant_prefix": "Staggering",
+			"stat": "spell_stun_dur_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_stampede"
+			],
+			"tiers": [
+				[
+					20,
+					30
+				],
+				[
+					30,
+					45
+				],
+				[
+					45,
+					65
+				],
+				[
+					65,
+					90
+				],
+				[
+					90,
+					120
+				]
+			]
+		},
+		{
+			"id": "of_the_cold_grip",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of the Cold Grip",
+			"enchant_prefix": "Hexing",
+			"stat": "spell_grasp_curse",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_grasp"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_last_orders",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Last Orders",
+			"enchant_prefix": "Volatile",
+			"stat": "spell_thrall_burst_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_raise_dead"
+			],
+			"tiers": [
+				[
+					80,
+					110
+				],
+				[
+					110,
+					150
+				],
+				[
+					150,
+					200
+				],
+				[
+					200,
+					260
+				],
+				[
+					260,
+					320
+				]
+			]
+		},
+		{
+			"id": "of_mercy",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Mercy",
+			"enchant_prefix": "Merciful",
+			"stat": "spell_rescue_heal_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_guardian"
+			],
+			"tiers": [
+				[
+					15,
+					20
+				],
+				[
+					20,
+					30
+				],
+				[
+					30,
+					40
+				],
+				[
+					40,
+					50
+				],
+				[
+					50,
+					60
+				]
+			]
+		},
+		{
+			"id": "of_gorging",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Gorging",
+			"enchant_prefix": "Gorging",
+			"stat": "spell_bite_heal_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_worm"
+			],
+			"tiers": [
+				[
+					5,
+					8
+				],
+				[
+					8,
+					12
+				],
+				[
+					12,
+					16
+				],
+				[
+					16,
+					20
+				],
+				[
+					20,
+					25
+				]
+			]
+		},
+		{
+			"id": "of_the_rabid",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of the Rabid",
+			"enchant_prefix": "Rabid",
+			"stat": "spell_bats_bleed",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_bats"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_the_venom_sac",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of the Venom Sac",
+			"enchant_prefix": "Venomous",
+			"stat": "spell_hydra_poison",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_hydra"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_static_fur",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of Static Fur",
+			"enchant_prefix": "Crackling",
+			"stat": "spell_raiju_shock",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_raiju"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_no_rest",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of No Rest",
+			"enchant_prefix": "Tireless",
+			"stat": "spell_rate_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_second_opinion",
+				"spell_old_guard",
+				"spell_aura_gaze"
+			],
+			"tiers": [
+				[
+					12,
+					16
+				],
+				[
+					16,
+					22
+				],
+				[
+					22,
+					30
+				],
+				[
+					30,
+					40
+				],
+				[
+					40,
+					50
+				]
+			]
+		},
+		{
+			"id": "of_the_open_door",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of the Open Door",
+			"enchant_prefix": "Stoked",
+			"stat": "spell_furnace_burn",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_aura_furnace"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_final_notice",
+			"family": "archetype",
+			"kind": "flat",
+			"name": "of Final Notice",
+			"enchant_prefix": "Insistent",
+			"stat": "spell_extra_stamps",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_landlord"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					2
+				],
+				[
+					2,
+					2
+				]
+			]
+		},
+		{
+			"id": "of_the_hasty_exit",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of the Hasty Exit",
+			"enchant_prefix": "Parting",
+			"stat": "spell_takeoff_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_flying_visit"
+			],
+			"tiers": [
+				[
+					40,
+					50
+				],
+				[
+					50,
+					65
+				],
+				[
+					65,
+					80
+				],
+				[
+					80,
+					100
+				],
+				[
+					100,
+					120
+				]
+			]
+		},
+		{
+			"id": "of_second_helpings",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Second Helpings",
+			"enchant_prefix": "Generous",
+			"stat": "spell_feast_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_dinner_horn"
+			],
+			"tiers": [
+				[
+					40,
+					55
+				],
+				[
+					55,
+					75
+				],
+				[
+					75,
+					100
+				],
+				[
+					100,
+					130
+				],
+				[
+					130,
+					160
+				]
+			]
+		},
+		{
+			"id": "of_live_embers",
+			"family": "archetype",
+			"kind": "flat",
+			"name": "of Live Embers",
+			"enchant_prefix": "Smouldering",
+			"stat": "spell_house_embers_secs",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_house_fire"
+			],
+			"tiers": [
+				[
+					2,
+					2
+				],
+				[
+					2,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					4
+				],
+				[
+					4,
+					5
+				]
+			]
+		},
+		{
+			"id": "of_open_wounds",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of Open Wounds",
+			"enchant_prefix": "Rending",
+			"stat": "spell_cleave_bleed",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_cleave"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_depth",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Depth",
+			"enchant_prefix": "Deepened",
+			"stat": "spell_aura_deep_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_aura_grace",
+				"spell_aura_warding"
+			],
+			"tiers": [
+				[
+					10,
+					14
+				],
+				[
+					14,
+					20
+				],
+				[
+					20,
+					26
+				],
+				[
+					26,
+					33
+				],
+				[
+					33,
+					40
+				]
+			]
+		},
+		{
 			"_doc": "Eternal (Descent-only, #746): rides the extra slot an Eternal item carries. Two upside stats at about 35-40% of a legendary affix each, so the slot is flavour and a modest edge, not a power spike. Never rolls on ordinary drops (AffixSystem.eligible_affixes_for skips the family).",
 			"id": "of_the_endless_deep",
 			"family": "eternal",
@@ -7418,6 +8177,9 @@
 						]
 					]
 				}
+			],
+			"skip_tags": [
+				"harmless"
 			]
 		},
 		{
@@ -7431,7 +8193,8 @@
 			],
 			"spell_tags": [
 				"projectile",
-				"orbit"
+				"orbit",
+				"many"
 			],
 			"tiers": [
 				[

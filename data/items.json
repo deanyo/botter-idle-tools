@@ -23596,7 +23596,9 @@
 			"affix_pool": {
 				"of_damage": 10,
 				"of_crit": 10,
-				"of_quickcast": 10
+				"of_quickcast": 10,
+				"of_multicast": 10,
+				"of_velocity": 10
 			}
 		},
 		{

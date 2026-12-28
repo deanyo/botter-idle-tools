@@ -96,6 +96,11 @@
 					"id": "slowed",
 					"dur": 1.0,
 					"scale_duration": true
+				},
+				"affix_status": {
+					"affix": "spell_cleave_bleed",
+					"id": "bleeding",
+					"bleed_pct": 10
 				}
 			},
 			"school": "physical",
@@ -185,8 +190,9 @@
 			"shape": "curse",
 			"tags": [
 				"cast",
-				"area",
-				"duration"
+				"duration",
+				"many",
+				"harmless"
 			],
 			"shape_params": {
 				"target_mode": "n_nearest",
@@ -227,8 +233,7 @@
 				},
 				"affix_flags": {
 					"spell_ravenous": {
-						"lifesteal_pct": 35.0,
-						"lifesteal_buff_bot": true
+						"lifesteal_pct": 70.0
 					}
 				},
 				"look": "drain"
@@ -377,7 +382,6 @@
 			"shape_params": {
 				"tint_flavor": "iron",
 				"target_mode": "cycle",
-				"single_shot": true,
 				"scale_boost": 1.4,
 				"physical_impact": true,
 				"proj_flags": {
@@ -594,7 +598,8 @@
 			"shape": "buff",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"harmless"
 			],
 			"school": "fire",
 			"blurb": "You deal 20% more melee and spell damage for 4 seconds. Spell Duration does not extend it.",
@@ -695,7 +700,8 @@
 			"tags": [
 				"cast",
 				"area",
-				"duration"
+				"duration",
+				"many"
 			],
 			"shape_params": {
 				"radius_base": 1.5,
@@ -721,7 +727,8 @@
 		"spell_reaper": {
 			"shape": "finisher",
 			"tags": [
-				"cast"
+				"cast",
+				"many"
 			],
 			"shape_params": {
 				"below": 0.35,
@@ -748,7 +755,8 @@
 			"shape": "charge",
 			"tags": [
 				"cast",
-				"area"
+				"area",
+				"many"
 			],
 			"shape_params": {
 				"flies": true,
@@ -773,7 +781,8 @@
 			"shape": "charge",
 			"tags": [
 				"cast",
-				"area"
+				"area",
+				"many"
 			],
 			"shape_params": {
 				"half_width": 1.6,
@@ -800,7 +809,8 @@
 			"shape": "hold",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"many"
 			],
 			"shape_params": {
 				"targets": 4,
@@ -824,7 +834,8 @@
 			"shape": "raise",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"minion"
 			],
 			"shape_params": {
 				"thralls": 3,
@@ -870,7 +881,8 @@
 		"spell_worm": {
 			"shape": "devour",
 			"tags": [
-				"cast"
+				"cast",
+				"many"
 			],
 			"shape_params": {
 				"boss_bonus_pct": 50.0
@@ -894,7 +906,8 @@
 		"spell_bats": {
 			"shape": "flock",
 			"tags": [
-				"cast"
+				"cast",
+				"minion"
 			],
 			"shape_params": {
 				"bats": 6,
@@ -917,7 +930,8 @@
 			"shape": "turret",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"minion"
 			],
 			"shape_params": {
 				"heads": 3,
@@ -939,7 +953,8 @@
 		"spell_raiju": {
 			"shape": "leap",
 			"tags": [
-				"cast"
+				"cast",
+				"chain"
 			],
 			"shape_params": {
 				"leaps": 8
@@ -961,7 +976,8 @@
 			"shape": "twin",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"minion"
 			],
 			"shape_params": {
 				"lifetime_base": 12.0
@@ -1033,7 +1049,8 @@
 			"tags": [
 				"cast",
 				"area",
-				"duration"
+				"duration",
+				"many"
 			],
 			"shape_params": {
 				"radius_base": 2.9,
@@ -1089,7 +1106,8 @@
 			"shape": "taunt",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"harmless"
 			],
 			"shape_params": {
 				"lifetime_base": 5.0
@@ -1114,7 +1132,8 @@
 			"shape": "guard",
 			"tags": [
 				"cast",
-				"duration"
+				"duration",
+				"minion"
 			],
 			"shape_params": {
 				"lifetime_base": 8.0,
@@ -1140,7 +1159,8 @@
 			"shape": "blaze",
 			"tags": [
 				"cast",
-				"area"
+				"area",
+				"many"
 			],
 			"shape_params": {
 				"radius_base": 3.6,
