@@ -4102,7 +4102,6 @@
         "yellow_wasp",
         "soldier_ant",
         "red_wasp",
-        "queen_bee",
         "queen_ant"
       ],
       "vault_themes": [
@@ -4176,7 +4175,7 @@
       "sigil_set": [],
       "tier": 3,
       "cr_recommended": 280,
-      "boss_id": "boss_gastronok",
+      "boss_id": "boss_queen_bee",
       "atmosphere": {
         "kind": "sparks",
         "density": 0.7,
@@ -5738,7 +5737,7 @@
       "sigil_set": [],
       "tier": 3,
       "cr_recommended": 280,
-      "boss_id": "boss_jorgrun",
+      "boss_id": "boss_weaver",
       "atmosphere": {
         "kind": "dust",
         "density": 0.5,

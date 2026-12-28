@@ -6422,5 +6422,63 @@
     },
     "attack_kind": "headbutt",
     "locomotion": "stomp"
+  },
+  "boss_queen_bee": {
+    "name": "The Queen Bee",
+    "tile": "boss_queen_bee.png",
+    "hp": 180,
+    "atk": 22,
+    "def": 7,
+    "speed": 0.55,
+    "xp": 460,
+    "min_floor": 5,
+    "tier": 3,
+    "boss": true,
+    "visual_scale": 1.5,
+    "damage_split": [
+      {
+        "type": "poison",
+        "fraction": 0.65
+      },
+      {
+        "type": "physical",
+        "fraction": 0.35
+      }
+    ],
+    "resistances": {
+      "poison": 75,
+      "fire": -25
+    },
+    "locomotion": "flutter",
+    "attack_kind": "bite"
+  },
+  "boss_weaver": {
+    "name": "The Weaver",
+    "tile": "boss_weaver.png",
+    "hp": 180,
+    "atk": 22,
+    "def": 7,
+    "speed": 0.55,
+    "xp": 460,
+    "min_floor": 5,
+    "tier": 3,
+    "boss": true,
+    "visual_scale": 1.4,
+    "resistances": {
+      "physical": 25,
+      "fire": -25
+    },
+    "attack_kind": "bite",
+    "locomotion": "scuttle",
+    "damage_split": [
+      {
+        "type": "physical",
+        "fraction": 0.6
+      },
+      {
+        "type": "poison",
+        "fraction": 0.4
+      }
+    ]
   }
 }

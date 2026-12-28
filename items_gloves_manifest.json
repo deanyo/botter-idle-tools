@@ -916,7 +916,7 @@
         "sat": 0.6,
         "mode": "colorize"
       },
-      "boss_drop": "boss_jorgrun",
+      "boss_drop": "boss_weaver",
       "biome_pool": [
         "spider"
       ]
