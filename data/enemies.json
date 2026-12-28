@@ -2956,8 +2956,8 @@
     "attack_kind": "tail_whip",
     "locomotion": "slither"
   },
-  "boss_jorgrun": {
-    "name": "Jorgrun the Spider",
+  "jorgrun": {
+    "name": "Jorgrun",
     "tile": "boss_jorgrun.png",
     "hp": 180,
     "atk": 22,
@@ -2966,7 +2966,7 @@
     "xp": 460,
     "min_floor": 5,
     "tier": 3,
-    "boss": true,
+    "boss": false,
     "visual_scale": 1.15,
     "resistances": {
       "physical": 25
@@ -2980,17 +2980,17 @@
       }
     ]
   },
-  "boss_gastronok": {
+  "gastronok": {
     "name": "Gastronok",
     "tile": "boss_gastronok.png",
     "hp": 180,
     "atk": 22,
     "def": 7,
-    "speed": 0.55,
+    "speed": 0.3,
     "xp": 460,
     "min_floor": 5,
     "tier": 3,
-    "boss": true,
+    "boss": false,
     "visual_scale": 1.15,
     "damage_split": [
       {
@@ -3213,17 +3213,17 @@
     "attack_kind": "slam",
     "locomotion": "stomp"
   },
-  "boss_dissolution": {
+  "dissolution": {
     "name": "Dissolution",
     "tile": "boss_dissolution.png",
     "hp": 280,
     "atk": 32,
     "def": 11,
-    "speed": 0.55,
+    "speed": 0.5,
     "xp": 820,
     "min_floor": 9,
     "tier": 5,
-    "boss": true,
+    "boss": false,
     "visual_scale": 1.25,
     "damage_split": [
       {
@@ -3238,8 +3238,8 @@
     },
     "locomotion": "ooze"
   },
-  "boss_killer_klown": {
-    "name": "Killer Klown",
+  "killer_klown": {
+    "name": "The Killer Klown",
     "tile": "boss_killer_klown.png",
     "hp": 280,
     "atk": 32,
@@ -3248,7 +3248,7 @@
     "xp": 820,
     "min_floor": 9,
     "tier": 5,
-    "boss": true,
+    "boss": false,
     "visual_scale": 1.2,
     "damage_split": [
       {
@@ -6478,6 +6478,92 @@
       {
         "type": "poison",
         "fraction": 0.4
+      }
+    ]
+  },
+  "maurice": {
+    "name": "Maurice",
+    "tile": "maurice.png",
+    "hp": 60,
+    "atk": 10,
+    "def": 3,
+    "speed": 1.1,
+    "xp": 40,
+    "min_floor": 2,
+    "tier": 2,
+    "boss": false,
+    "attack_kind": "slash",
+    "locomotion": "walk",
+    "damage_split": [
+      {
+        "type": "physical",
+        "fraction": 1.0
+      }
+    ]
+  },
+  "prince_ribbit": {
+    "name": "Prince Ribbit",
+    "tile": "prince_ribbit.png",
+    "hp": 60,
+    "atk": 12,
+    "def": 3,
+    "speed": 0.8,
+    "xp": 40,
+    "min_floor": 2,
+    "tier": 2,
+    "boss": false,
+    "resistances": {
+      "poison": 25
+    },
+    "attack_kind": "bite",
+    "locomotion": "walk",
+    "damage_split": [
+      {
+        "type": "physical",
+        "fraction": 1.0
+      }
+    ]
+  },
+  "grinder": {
+    "name": "Grinder",
+    "tile": "grinder.png",
+    "hp": 60,
+    "atk": 12,
+    "def": 3,
+    "speed": 0.95,
+    "xp": 40,
+    "min_floor": 2,
+    "tier": 2,
+    "boss": false,
+    "resistances": {
+      "dark": 25
+    },
+    "attack_kind": "slash",
+    "locomotion": "walk",
+    "damage_split": [
+      {
+        "type": "physical",
+        "fraction": 1.0
+      }
+    ]
+  },
+  "donald": {
+    "name": "Donald",
+    "tile": "donald.png",
+    "hp": 60,
+    "atk": 12,
+    "def": 4,
+    "speed": 0.9,
+    "xp": 40,
+    "min_floor": 2,
+    "tier": 2,
+    "boss": false,
+    "attack_kind": "slash",
+    "locomotion": "walk",
+    "damage_split": [
+      {
+        "type": "physical",
+        "fraction": 1.0
       }
     ]
   }

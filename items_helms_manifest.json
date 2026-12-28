@@ -2339,6 +2339,55 @@
         "of_growth": 4
       },
       "inn_find": "move"
+    },
+    {
+      "id": "jorgrun_masons_cap",
+      "name": "Mason's Cap",
+      "slot": "helm",
+      "rarity": "rare",
+      "tile": "helmet_2.png",
+      "base_type": "helmet",
+      "armor": 7,
+      "evasion": 2,
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "He built the wall first and worked out which side he was on later.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_the_bear",
+        "of_might"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 18,
+        "of_vitality": 18,
+        "of_the_bear": 22,
+        "of_the_cat": 14,
+        "of_damage": 12,
+        "of_quickcast": 12,
+        "of_resonance": 12,
+        "of_crit": 12,
+        "of_executioner": 8,
+        "of_arcane_flow": 3,
+        "of_thrift": 3,
+        "of_item_rarity": 5,
+        "of_growth": 4
+      },
+      "default_tint": {
+        "hue": 30.0,
+        "sat": 0.35,
+        "mode": "colorize"
+      },
+      "encounter": "jorgrun"
     }
   ]
 }

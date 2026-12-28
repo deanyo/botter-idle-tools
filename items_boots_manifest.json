@@ -1228,6 +1228,45 @@
         "of_swiftness": 4
       },
       "inn_find": "dog"
+    },
+    {
+      "id": "gastronok_slow_road",
+      "name": "Slow Road",
+      "slot": "boots",
+      "rarity": "rare",
+      "tile": "boots_4_green.png",
+      "base_type": "leather_boots",
+      "armor": 4,
+      "evasion": 2,
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "One boot. It fits both feet.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_regen",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_finesse": 22,
+        "of_might": 12,
+        "of_wisdom": 10,
+        "of_vitality": 14,
+        "of_the_bear": 16,
+        "of_the_cat": 26,
+        "of_haste": 26,
+        "of_regen": 10,
+        "of_avarice": 5,
+        "of_swiftness": 4
+      },
+      "encounter": "gastronok"
     }
   ]
 }

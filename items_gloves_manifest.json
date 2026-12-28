@@ -888,7 +888,7 @@
       "evasion": 3,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "He knitted them, out of granite, and won't say how.",
+      "lore": "He knitted them out of granite. They were cut from a cocoon, still on him.",
       "drop_weights": [
         0,
         0,
@@ -1031,6 +1031,56 @@
         "mode": "colorize",
         "colorize_strength": 1
       }
+    },
+    {
+      "id": "maurice_sticky_fingers",
+      "name": "Sticky Fingers",
+      "slot": "gloves",
+      "rarity": "rare",
+      "tile": "glove_5.png",
+      "base_type": "gloves",
+      "armor": 2,
+      "evasion": 5,
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "There's a receipt in the left one. It's yours.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_avarice",
+        "of_item_rarity"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 18,
+        "of_wisdom": 10,
+        "of_the_bear": 14,
+        "of_the_cat": 16,
+        "of_sharpness": 14,
+        "of_embers": 10,
+        "of_frost": 10,
+        "of_storms": 10,
+        "of_devotion": 8,
+        "of_venom": 8,
+        "of_shadows": 8,
+        "of_runes": 8,
+        "of_crit": 18,
+        "of_haste": 18,
+        "of_lifesteal": 10,
+        "of_damage": 10,
+        "of_velocity": 12,
+        "of_executioner": 8,
+        "of_item_rarity": 5,
+        "of_avarice": 5
+      },
+      "encounter": "maurice"
     }
   ]
 }
