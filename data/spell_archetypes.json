@@ -167,7 +167,8 @@
 			"shape": "arc",
 			"tags": [
 				"cast",
-				"chain"
+				"chain",
+				"ground"
 			],
 			"school": "lightning",
 			"blurb": "Lightning strikes within 3 cells, then arcs to another enemy (extra hits from projectile and chain bonuses). Jumps travel up to 3 cells, stay within 4 cells of you and cannot cross walls. Each bounce deals less damage.",
@@ -221,7 +222,8 @@
 				"cast",
 				"projectile",
 				"chain",
-				"fork"
+				"fork",
+				"ground"
 			],
 			"shape_params": {
 				"tint_flavor": "vampiric",
@@ -942,7 +944,8 @@
 			"shape": "leap",
 			"tags": [
 				"cast",
-				"chain"
+				"chain",
+				"ground"
 			],
 			"shape_params": {
 				"leaps": 8
@@ -1199,7 +1202,8 @@
 			"tags": [
 				"cast",
 				"area",
-				"chain"
+				"chain",
+				"ground"
 			],
 			"shape_params": {
 				"radius_base": 1.8
@@ -1225,7 +1229,8 @@
 			"tags": [
 				"cast",
 				"area",
-				"many"
+				"many",
+				"ground"
 			],
 			"shape_params": {
 				"figure": "bear",
@@ -1251,7 +1256,8 @@
 			"tags": [
 				"cast",
 				"chain",
-				"area"
+				"area",
+				"ground"
 			],
 			"shape_params": {
 				"hits": 5,
@@ -1276,7 +1282,8 @@
 			"tags": [
 				"cast",
 				"area",
-				"many"
+				"many",
+				"ground"
 			],
 			"shape_params": {
 				"figure": "slug",

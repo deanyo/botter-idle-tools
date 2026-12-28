@@ -8649,7 +8649,8 @@
 				"spell"
 			],
 			"spell_tags": [
-				"duration"
+				"duration",
+				"ground"
 			],
 			"tiers": [
 				[
