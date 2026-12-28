@@ -271,10 +271,6 @@
 					"trail": "fire",
 					"speed": 300.0
 				},
-				"tick_status": {
-					"id": "burning",
-					"dur": 4.0
-				},
 				"burst": "fire",
 				"drift": "flat"
 			},
@@ -496,11 +492,7 @@
 				},
 				"burst": "lightning",
 				"flavor_default": "static",
-				"use_preset_key": false,
-				"tick_status": {
-					"id": "shocked",
-					"dur": 2.0
-				}
+				"use_preset_key": false
 			},
 			"school": "lightning",
 			"blurb": "Lobs a charged orb at an enemy within 2 cells that bursts into a crackling static field, zapping everything standing in it.",
@@ -538,11 +530,7 @@
 					"brighten_green": 0.15,
 					"speed": 320.0
 				},
-				"burst": "poison",
-				"tick_status": {
-					"id": "poisoned",
-					"dur": 2.0
-				}
+				"burst": "poison"
 			},
 			"school": "poison",
 			"blurb": "Throws a flask that breaks into a poison cloud, poisoning everything standing in it. Spell Duration makes it last longer.",
