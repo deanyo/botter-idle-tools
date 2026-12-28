@@ -197,7 +197,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -256,7 +257,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -315,7 +317,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -376,7 +379,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -437,7 +441,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -498,7 +503,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -559,7 +565,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -621,7 +628,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -683,7 +691,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -745,7 +754,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -807,7 +817,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -869,7 +880,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -931,7 +943,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -993,7 +1006,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1055,7 +1069,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1117,7 +1132,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1178,7 +1194,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1241,7 +1258,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1305,7 +1323,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1367,7 +1386,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1430,7 +1450,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1493,7 +1514,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1555,7 +1577,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1619,7 +1642,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1682,7 +1706,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1743,7 +1768,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1806,7 +1832,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1867,7 +1894,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1928,7 +1956,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1991,7 +2020,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2052,7 +2082,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2115,7 +2146,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2177,7 +2209,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2238,7 +2271,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2278,7 +2312,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "ring_flight",
       "default_tint": {
@@ -2345,7 +2380,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "ring_evasion",
       "default_tint": {
@@ -2414,7 +2450,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "ring_strength",
       "default_tint": {
@@ -2487,7 +2524,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "ring_regen",
       "default_tint": {
@@ -2557,7 +2595,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "ring_stealth",
       "default_tint": {
@@ -2629,7 +2668,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "ring_dexterity",
       "default_tint": {
@@ -2706,7 +2746,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_res": 2,
-        "of_poison_resist": 34
+        "of_poison_resist": 34,
+        "of_reaction": 6
       },
       "base_type": "ring_dexterity",
       "default_tint": {
@@ -2777,7 +2818,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 90,
@@ -2825,7 +2867,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_res": 2,
-        "of_cold_resist": 16
+        "of_cold_resist": 16,
+        "of_reaction": 6
       }
     },
     {
@@ -2866,7 +2909,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2906,7 +2950,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "boss_drop": "boss_frederick",
       "biome_pool": [
@@ -2954,7 +2999,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "vault_drop": "shoals_tide_pool_5x5"
     },
@@ -3019,7 +3065,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 342,
@@ -3088,7 +3135,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 130,
@@ -3218,7 +3266,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "encounter": "prince_ribbit"
     },
@@ -3281,7 +3330,8 @@
         "of_str_pct": 4,
         "of_dex_pct": 4,
         "of_int_pct": 4,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "encounter": "grinder"
     },
@@ -3348,6 +3398,80 @@
         "of_max_res": 2
       },
       "inn_find": "door"
+    },
+    {
+      "id": "the_encore",
+      "name": "The Encore",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "the_encore.png",
+      "base_type": "ring",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "He took the silence as a yes.",
+      "drop_weights": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_encore",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_eustachio",
+      "biome_pool": [
+        "dungeon_dark"
+      ]
+    },
+    {
+      "id": "the_small_print",
+      "name": "The Small Print",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "the_small_print.png",
+      "base_type": "ring",
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "By picking this up you have agreed to it.",
+      "drop_weights": [
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_small_print",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_psyche",
+      "biome_pool": [
+        "temple"
+      ]
     }
   ]
 }

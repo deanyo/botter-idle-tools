@@ -7282,7 +7282,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"overlay": "glove_4_gauntlets",
 			"default_tint": {
@@ -7950,7 +7951,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8261,7 +8263,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8322,7 +8325,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8381,7 +8385,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8440,7 +8445,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8501,7 +8507,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8560,7 +8567,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8622,7 +8630,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8683,7 +8692,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8746,7 +8756,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8808,7 +8819,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8869,7 +8881,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8931,7 +8944,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -8992,7 +9006,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9054,7 +9069,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9116,7 +9132,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9178,7 +9195,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9240,7 +9258,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9302,7 +9321,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9366,7 +9386,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9428,7 +9449,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9490,7 +9512,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9553,7 +9576,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9614,7 +9638,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9677,7 +9702,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9738,7 +9764,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9800,7 +9827,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9862,7 +9890,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9925,7 +9954,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -9986,7 +10016,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10050,7 +10081,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10113,7 +10145,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10176,7 +10209,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10237,7 +10271,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10300,7 +10335,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10355,7 +10391,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10410,7 +10447,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10465,7 +10503,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10518,7 +10557,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10575,7 +10615,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10631,7 +10672,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10686,7 +10728,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10741,7 +10784,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10797,7 +10841,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10853,7 +10898,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10909,7 +10955,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -10964,7 +11011,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11020,7 +11068,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11079,7 +11128,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11135,7 +11185,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11190,7 +11241,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11247,7 +11299,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11303,7 +11356,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11358,7 +11412,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11415,7 +11470,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11470,7 +11526,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11528,7 +11585,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11584,7 +11642,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11642,7 +11701,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11699,7 +11759,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11754,7 +11815,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11800,7 +11862,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11846,7 +11909,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11894,7 +11958,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11943,7 +12008,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -11993,7 +12059,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -12043,7 +12110,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -12093,7 +12161,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -12143,7 +12212,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -12196,7 +12266,8 @@
 				"of_executioner": 8,
 				"of_item_rarity": 5,
 				"of_avarice": 5,
-				"of_lightning_resist": 18
+				"of_lightning_resist": 18,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -16377,7 +16448,8 @@
 				"of_int_pct": 4,
 				"of_max_health": 5,
 				"of_max_res": 2,
-				"of_poison_resist": 34
+				"of_poison_resist": 34,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
@@ -16641,7 +16713,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "ring_flight",
 			"default_tint": {
@@ -16771,7 +16844,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "ring_evasion",
 			"default_tint": {
@@ -17315,7 +17389,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_vitality",
 			"default_tint": {
@@ -17844,7 +17919,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_reflection",
 			"default_tint": {
@@ -18110,7 +18186,8 @@
 				"of_quickcast": 18,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"armor": 5,
 			"base_type": "gloves",
@@ -18269,7 +18346,8 @@
 				"of_quickcast": 14,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"armor": 5,
 			"base_type": "gloves",
@@ -18383,7 +18461,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "ring_strength",
 			"default_tint": {
@@ -18510,7 +18589,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "ring_regen",
 			"default_tint": {
@@ -18772,7 +18852,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
@@ -18968,7 +19049,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
@@ -19035,7 +19117,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
@@ -19104,7 +19187,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
@@ -19592,7 +19676,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "ring_stealth",
 			"default_tint": {
@@ -19658,7 +19743,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_acrobat",
 			"default_tint": {
@@ -19730,7 +19816,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "ring_dexterity",
 			"default_tint": {
@@ -19800,7 +19887,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_rage",
 			"default_tint": {
@@ -19977,7 +20065,8 @@
 				"of_int_pct": 4,
 				"of_max_health": 5,
 				"of_max_res": 2,
-				"of_poison_resist": 34
+				"of_poison_resist": 34,
+				"of_reaction": 6
 			},
 			"base_type": "amulet_faith",
 			"default_tint": {
@@ -20282,7 +20371,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_res": 2,
-				"of_poison_resist": 34
+				"of_poison_resist": 34,
+				"of_reaction": 6
 			},
 			"base_type": "ring_dexterity",
 			"default_tint": {
@@ -20512,7 +20602,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 90,
@@ -20560,7 +20651,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_res": 2,
-				"of_cold_resist": 16
+				"of_cold_resist": 16,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -20761,7 +20853,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -20805,7 +20898,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -20938,7 +21032,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 0,
@@ -21074,7 +21169,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 40,
@@ -21197,7 +21293,8 @@
 				"of_damage": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 270,
@@ -21287,7 +21384,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -21330,7 +21428,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 55,
@@ -21444,7 +21543,8 @@
 				"of_velocity": 10,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 25,
@@ -21877,7 +21977,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"boss_drop": "boss_kirke",
 			"biome_pool": [
@@ -21915,7 +22016,8 @@
 				"of_sharpness": 16,
 				"of_haste": 10,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"boss_drop": "boss_grum",
 			"biome_pool": [
@@ -22139,7 +22241,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"boss_drop": "boss_boris",
 			"biome_pool": [
@@ -22183,7 +22286,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"boss_drop": "boss_frederick",
 			"biome_pool": [
@@ -22277,7 +22381,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -22414,7 +22519,8 @@
 				"of_velocity": 16,
 				"of_executioner": 10,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -22455,7 +22561,8 @@
 				"of_velocity": 12,
 				"of_lifesteal": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -22599,7 +22706,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 200,
@@ -22653,7 +22761,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 195,
@@ -23316,7 +23425,8 @@
 				"of_int_pct": 4,
 				"of_max_health": 5,
 				"of_max_res": 2,
-				"of_cold_resist": 20
+				"of_cold_resist": 20,
+				"of_reaction": 6
 			},
 			"vault_drop": "glacier_ice_shrine_5x5"
 		},
@@ -23398,7 +23508,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"vault_drop": "shoals_tide_pool_5x5"
 		},
@@ -23692,7 +23803,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 12.0,
@@ -23784,7 +23896,8 @@
 				"of_avarice": 5,
 				"of_finesse": 10,
 				"of_crit": 10,
-				"of_haste": 10
+				"of_haste": 10,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 30.0,
@@ -24751,7 +24864,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			}
 		},
 		{
@@ -24876,7 +24990,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 342,
@@ -25048,7 +25163,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 95,
@@ -25104,7 +25220,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 20,
@@ -25336,7 +25453,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"default_tint": {
 				"hue": 130,
@@ -25389,7 +25507,8 @@
 				"of_velocity": 16,
 				"of_executioner": 10,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"overlay": "glove_3_old",
 			"default_tint": {
@@ -28845,7 +28964,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"encounter": "killer_klown"
 		},
@@ -28902,7 +29022,8 @@
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
 				"of_max_health": 5,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"encounter": "dissolution"
 		},
@@ -28952,7 +29073,8 @@
 				"of_velocity": 12,
 				"of_executioner": 8,
 				"of_item_rarity": 5,
-				"of_avarice": 5
+				"of_avarice": 5,
+				"of_reaction": 6
 			},
 			"encounter": "maurice"
 		},
@@ -29015,7 +29137,8 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"encounter": "prince_ribbit"
 		},
@@ -29078,9 +29201,566 @@
 				"of_str_pct": 4,
 				"of_dex_pct": 4,
 				"of_int_pct": 4,
-				"of_max_res": 2
+				"of_max_res": 2,
+				"of_reaction": 6
 			},
 			"encounter": "grinder"
+		},
+		{
+			"id": "slaughterhouse_boots",
+			"name": "Slaughterhouse Boots",
+			"slot": "boots",
+			"rarity": "epic",
+			"tile": "slaughterhouse_boots.png",
+			"base_type": "leather_boots",
+			"armor": 4,
+			"evasion": 3,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "The left one squelches.",
+			"drop_weights": [
+				30,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_red_floor",
+				"of_might"
+			],
+			"affix_pool": {
+				"of_swiftness": 16,
+				"of_vitality": 12,
+				"of_the_cat": 12,
+				"of_might": 12,
+				"of_finesse": 12,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_sigmund",
+			"biome_pool": [
+				"dungeon"
+			]
+		},
+		{
+			"id": "lamp_oil",
+			"name": "Lamp Oil",
+			"slot": "shield",
+			"rarity": "epic",
+			"tile": "lamp_oil.png",
+			"base_type": "buckler",
+			"armor": 3,
+			"evasion": 2,
+			"block_chance": 5,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "Do not store near the hay.",
+			"drop_weights": [
+				30,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_lamp_oil",
+				"of_embers"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_sigmund",
+			"biome_pool": [
+				"dungeon"
+			]
+		},
+		{
+			"id": "getaway_cloak",
+			"name": "Getaway Cloak",
+			"slot": "cloak",
+			"rarity": "epic",
+			"tile": "getaway_cloak.png",
+			"base_type": "cloak",
+			"armor": 1,
+			"evasion": 7,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "Torn on the same window twice.",
+			"drop_weights": [
+				30,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_way_out",
+				"of_the_cat"
+			],
+			"affix_pool": {
+				"of_the_cat": 18,
+				"of_finesse": 16,
+				"of_vitality": 12,
+				"of_resonance": 10,
+				"of_warding": 8,
+				"of_might": 8
+			},
+			"boss_drop": "boss_eustachio",
+			"biome_pool": [
+				"dungeon_dark"
+			]
+		},
+		{
+			"id": "the_encore",
+			"name": "The Encore",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "the_encore.png",
+			"base_type": "ring",
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "He took the silence as a yes.",
+			"drop_weights": [
+				30,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_encore",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_eustachio",
+			"biome_pool": [
+				"dungeon_dark"
+			]
+		},
+		{
+			"id": "dented_miners_helm",
+			"name": "Dented Miner's Helm",
+			"slot": "helm",
+			"rarity": "epic",
+			"tile": "dented_miners_helm.png",
+			"base_type": "helm",
+			"armor": 5,
+			"evasion": 0,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "The dent is on the inside.",
+			"drop_weights": [
+				30,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_miners_swing",
+				"of_might"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_blork",
+			"biome_pool": [
+				"mines"
+			]
+		},
+		{
+			"id": "canary_lantern",
+			"name": "Canary Lantern",
+			"slot": "amulet",
+			"rarity": "epic",
+			"tile": "canary_lantern.png",
+			"base_type": "amulet",
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "Canary sold separately.",
+			"drop_weights": [
+				30,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_canary",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_blork",
+			"biome_pool": [
+				"mines"
+			]
+		},
+		{
+			"id": "swineherds_crook",
+			"name": "Swineherd's Crook",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "swineherds_crook.png",
+			"base_type": "staff",
+			"weapon_class": "caster",
+			"damage_min": 12,
+			"damage_max": 20,
+			"speed": 0.85,
+			"damage_type": "arcane",
+			"two_handed": true,
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "Also works on sailors.",
+			"drop_weights": [
+				0,
+				30,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_odd_flock",
+				"of_wisdom"
+			],
+			"affix_pool": {
+				"of_wisdom": 22,
+				"of_damage": 18,
+				"of_resonance": 14,
+				"of_quickcast": 12,
+				"of_lingering": 10,
+				"of_arcane_pool": 1,
+				"of_arcane_flow": 1
+			},
+			"boss_drop": "boss_kirke",
+			"biome_pool": [
+				"lair"
+			]
+		},
+		{
+			"id": "mixed_drink",
+			"name": "Mixed Drink",
+			"slot": "amulet",
+			"rarity": "legendary",
+			"tile": "mixed_drink.png",
+			"base_type": "amulet",
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "Kirke says it's mostly grape.",
+			"drop_weights": [
+				0,
+				30,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_mixed_drink",
+				"of_wisdom"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_kirke",
+			"biome_pool": [
+				"lair"
+			]
+		},
+		{
+			"id": "rain_barrel_lid",
+			"name": "Rain Barrel Lid",
+			"slot": "shield",
+			"rarity": "epic",
+			"tile": "rain_barrel_lid.png",
+			"base_type": "buckler",
+			"armor": 12,
+			"evasion": 3,
+			"block_chance": 11,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "The barrel is full of leaves now.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_leaky_lid",
+				"of_vitality"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_erolcha",
+			"biome_pool": [
+				"forest"
+			]
+		},
+		{
+			"id": "storm_struck_branch",
+			"name": "Storm-Struck Branch",
+			"slot": "weapon",
+			"rarity": "legendary",
+			"tile": "storm_struck_branch.png",
+			"base_type": "wand",
+			"weapon_class": "caster",
+			"damage_min": 8,
+			"damage_max": 14,
+			"speed": 0.55,
+			"damage_type": "lightning",
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "From the only burnt tree in the wood.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_long_strike",
+				"of_storms"
+			],
+			"affix_pool": {
+				"of_wisdom": 22,
+				"of_damage": 18,
+				"of_resonance": 14,
+				"of_quickcast": 12,
+				"of_lingering": 10,
+				"of_arcane_pool": 1,
+				"of_arcane_flow": 1
+			},
+			"boss_drop": "boss_erolcha",
+			"biome_pool": [
+				"forest"
+			]
+		},
+		{
+			"id": "kennel_cleaver",
+			"name": "Kennel Cleaver",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "kennel_cleaver.png",
+			"base_type": "hand_axe",
+			"weapon_class": "1H",
+			"damage_min": 19,
+			"damage_max": 36,
+			"speed": 0.65,
+			"damage_type": "physical",
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "Nine wolves get through a cow a day.",
+			"drop_weights": [
+				0,
+				30,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_kennel_cleaver",
+				"of_crit"
+			],
+			"affix_pool": {
+				"of_might": 22,
+				"of_sharpness": 16,
+				"of_crit": 14,
+				"of_haste": 10,
+				"of_executioner": 10,
+				"of_damage": 10,
+				"of_brawler": 8
+			},
+			"boss_drop": "boss_grum",
+			"biome_pool": [
+				"orc"
+			]
+		},
+		{
+			"id": "winter_pelt",
+			"name": "Winter Pelt",
+			"slot": "cloak",
+			"rarity": "legendary",
+			"tile": "winter_pelt.png",
+			"base_type": "cloak",
+			"armor": 3,
+			"evasion": 9,
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "Don't wear it near the wolves.",
+			"drop_weights": [
+				0,
+				30,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_cold_blood",
+				"of_cold_resist"
+			],
+			"affix_pool": {
+				"of_the_cat": 18,
+				"of_finesse": 16,
+				"of_vitality": 12,
+				"of_resonance": 10,
+				"of_warding": 8,
+				"of_might": 8
+			},
+			"boss_drop": "boss_grum",
+			"biome_pool": [
+				"orc"
+			]
+		},
+		{
+			"id": "collection_plate",
+			"name": "Collection Plate",
+			"slot": "shield",
+			"rarity": "epic",
+			"tile": "collection_plate.png",
+			"base_type": "buckler",
+			"armor": 9,
+			"evasion": 3,
+			"block_chance": 9,
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "Two coins and a button.",
+			"drop_weights": [
+				0,
+				30,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_collection",
+				"of_vitality"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_psyche",
+			"biome_pool": [
+				"temple"
+			]
+		},
+		{
+			"id": "the_small_print",
+			"name": "The Small Print",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "the_small_print.png",
+			"base_type": "ring",
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "By picking this up you have agreed to it.",
+			"drop_weights": [
+				0,
+				30,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_small_print",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_psyche",
+			"biome_pool": [
+				"temple"
+			]
 		}
 	]
 }

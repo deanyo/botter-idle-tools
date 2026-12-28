@@ -1267,6 +1267,44 @@
         "of_swiftness": 4
       },
       "encounter": "gastronok"
+    },
+    {
+      "id": "slaughterhouse_boots",
+      "name": "Slaughterhouse Boots",
+      "slot": "boots",
+      "rarity": "epic",
+      "tile": "slaughterhouse_boots.png",
+      "base_type": "leather_boots",
+      "armor": 4,
+      "evasion": 3,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "The left one squelches.",
+      "drop_weights": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_red_floor",
+        "of_might"
+      ],
+      "affix_pool": {
+        "of_swiftness": 16,
+        "of_vitality": 12,
+        "of_the_cat": 12,
+        "of_might": 12,
+        "of_finesse": 12,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_sigmund",
+      "biome_pool": [
+        "dungeon"
+      ]
     }
   ]
 }

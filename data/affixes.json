@@ -18,6 +18,7 @@
 			"of_haste",
 			"of_crit",
 			"of_executioner",
+			"of_reaction",
 			"of_lifesteal",
 			"of_resonance",
 			"of_velocity",
@@ -2099,6 +2100,40 @@
 				[
 					18,
 					26
+				]
+			]
+		},
+		{
+			"id": "of_reaction",
+			"family": "generic",
+			"kind": "pct",
+			"name": "Reaction Damage",
+			"stat": "reaction_damage_pct",
+			"applies_to": [
+				"amulet",
+				"ring",
+				"gloves"
+			],
+			"tiers": [
+				[
+					6,
+					10
+				],
+				[
+					10,
+					16
+				],
+				[
+					16,
+					24
+				],
+				[
+					24,
+					34
+				],
+				[
+					34,
+					46
 				]
 			]
 		},
@@ -9310,6 +9345,468 @@
 				[
 					30,
 					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_red_floor",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Red Floor",
+			"stat": "ue_blood_weapon",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_lamp_oil",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Lamp Oil",
+			"stat": "ue_blood_burns",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_way_out",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Way Out",
+			"stat": "ue_dodge_charge",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_encore",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Encore",
+			"stat": "ue_reaction_cooldown",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_miners_swing",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Miner's Swing",
+			"stat": "ue_blow_breaks",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_canary",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Canary",
+			"stat": "ue_poison_fuse",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_odd_flock",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Odd Flock",
+			"stat": "ue_kill_runes",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_mixed_drink",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Mixed Drink",
+			"stat": "ue_mixed_ground",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_leaky_lid",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Leaky Lid",
+			"stat": "ue_block_puddle",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_long_strike",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Long Strike",
+			"stat": "ue_far_lightning",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_kennel_cleaver",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Messy Cut",
+			"stat": "ue_crit_blood",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_cold_blood",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Cold Blood",
+			"stat": "ue_blood_freezes",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_collection",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Collection",
+			"stat": "ue_crowd_hallow",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_small_print",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Small Print",
+			"stat": "ue_curse_again",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
 				]
 			],
 			"unique_only": true

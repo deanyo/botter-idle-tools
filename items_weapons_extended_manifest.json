@@ -6373,6 +6373,133 @@
       },
       "inn_find": "book",
       "overlay": "tome_purple"
+    },
+    {
+      "id": "swineherds_crook",
+      "name": "Swineherd's Crook",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "swineherds_crook.png",
+      "base_type": "staff",
+      "weapon_class": "caster",
+      "damage_min": 12,
+      "damage_max": 20,
+      "speed": 0.85,
+      "damage_type": "arcane",
+      "two_handed": true,
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "Also works on sailors.",
+      "drop_weights": [
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_odd_flock",
+        "of_wisdom"
+      ],
+      "affix_pool": {
+        "of_wisdom": 22,
+        "of_damage": 18,
+        "of_resonance": 14,
+        "of_quickcast": 12,
+        "of_lingering": 10,
+        "of_arcane_pool": 1,
+        "of_arcane_flow": 1
+      },
+      "boss_drop": "boss_kirke",
+      "biome_pool": [
+        "lair"
+      ]
+    },
+    {
+      "id": "storm_struck_branch",
+      "name": "Storm-Struck Branch",
+      "slot": "weapon",
+      "rarity": "legendary",
+      "tile": "storm_struck_branch.png",
+      "base_type": "wand",
+      "weapon_class": "caster",
+      "damage_min": 8,
+      "damage_max": 14,
+      "speed": 0.55,
+      "damage_type": "lightning",
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "From the only burnt tree in the wood.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_long_strike",
+        "of_storms"
+      ],
+      "affix_pool": {
+        "of_wisdom": 22,
+        "of_damage": 18,
+        "of_resonance": 14,
+        "of_quickcast": 12,
+        "of_lingering": 10,
+        "of_arcane_pool": 1,
+        "of_arcane_flow": 1
+      },
+      "boss_drop": "boss_erolcha",
+      "biome_pool": [
+        "forest"
+      ]
+    },
+    {
+      "id": "kennel_cleaver",
+      "name": "Kennel Cleaver",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "kennel_cleaver.png",
+      "base_type": "hand_axe",
+      "weapon_class": "1H",
+      "damage_min": 19,
+      "damage_max": 36,
+      "speed": 0.65,
+      "damage_type": "physical",
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "Nine wolves get through a cow a day.",
+      "drop_weights": [
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_kennel_cleaver",
+        "of_crit"
+      ],
+      "affix_pool": {
+        "of_might": 22,
+        "of_sharpness": 16,
+        "of_crit": 14,
+        "of_haste": 10,
+        "of_executioner": 10,
+        "of_damage": 10,
+        "of_brawler": 8
+      },
+      "boss_drop": "boss_grum",
+      "biome_pool": [
+        "orc"
+      ]
     }
   ]
 }

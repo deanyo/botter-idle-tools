@@ -175,7 +175,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -228,7 +229,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -283,7 +285,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -338,7 +341,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -393,7 +397,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -448,7 +453,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -505,7 +511,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -561,7 +568,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -617,7 +625,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -673,7 +682,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -728,7 +738,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -784,7 +795,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -843,7 +855,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -899,7 +912,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -955,7 +969,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1010,7 +1025,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1066,7 +1082,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1121,7 +1138,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1179,7 +1197,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1236,7 +1255,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1291,7 +1311,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1348,7 +1369,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1403,7 +1425,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1461,7 +1484,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1518,7 +1542,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1574,7 +1599,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -1610,7 +1636,8 @@
         "of_int_pct": 4,
         "of_max_health": 5,
         "of_max_res": 2,
-        "of_poison_resist": 34
+        "of_poison_resist": 34,
+        "of_reaction": 6
       },
       "base_type": "amulet_harm",
       "default_tint": {
@@ -1678,7 +1705,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_vitality",
       "default_tint": {
@@ -1742,7 +1770,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_reflection",
       "default_tint": {
@@ -1809,7 +1838,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_harm",
       "default_tint": {
@@ -1878,7 +1908,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_harm",
       "default_tint": {
@@ -1945,7 +1976,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_harm",
       "default_tint": {
@@ -2014,7 +2046,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_harm",
       "default_tint": {
@@ -2080,7 +2113,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_acrobat",
       "default_tint": {
@@ -2144,7 +2178,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "base_type": "amulet_rage",
       "default_tint": {
@@ -2213,7 +2248,8 @@
         "of_int_pct": 4,
         "of_max_health": 5,
         "of_max_res": 2,
-        "of_poison_resist": 34
+        "of_poison_resist": 34,
+        "of_reaction": 6
       },
       "base_type": "amulet_faith",
       "default_tint": {
@@ -2289,7 +2325,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2335,7 +2372,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 0,
@@ -2384,7 +2422,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 40,
@@ -2432,7 +2471,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2475,7 +2515,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 55,
@@ -2522,7 +2563,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "boss_drop": "boss_kirke",
       "biome_pool": [
@@ -2572,7 +2614,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "boss_drop": "boss_boris",
       "biome_pool": [
@@ -2624,7 +2667,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2670,7 +2714,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 200,
@@ -2724,7 +2769,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 195,
@@ -2777,7 +2823,8 @@
         "of_int_pct": 4,
         "of_max_health": 5,
         "of_max_res": 2,
-        "of_cold_resist": 20
+        "of_cold_resist": 20,
+        "of_reaction": 6
       },
       "vault_drop": "glacier_ice_shrine_5x5"
     },
@@ -2826,7 +2873,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 12.0,
@@ -2874,7 +2922,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       }
     },
     {
@@ -2932,7 +2981,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "default_tint": {
         "hue": 95,
@@ -3392,7 +3442,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "encounter": "killer_klown"
     },
@@ -3449,7 +3500,8 @@
         "of_dex_pct": 4,
         "of_int_pct": 4,
         "of_max_health": 5,
-        "of_max_res": 2
+        "of_max_res": 2,
+        "of_reaction": 6
       },
       "encounter": "dissolution"
     },
@@ -3510,6 +3562,80 @@
         "of_max_res": 2
       },
       "inn_find": "honey"
+    },
+    {
+      "id": "canary_lantern",
+      "name": "Canary Lantern",
+      "slot": "amulet",
+      "rarity": "epic",
+      "tile": "canary_lantern.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Canary sold separately.",
+      "drop_weights": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_canary",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_blork",
+      "biome_pool": [
+        "mines"
+      ]
+    },
+    {
+      "id": "mixed_drink",
+      "name": "Mixed Drink",
+      "slot": "amulet",
+      "rarity": "legendary",
+      "tile": "mixed_drink.png",
+      "base_type": "amulet",
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "Kirke says it's mostly grape.",
+      "drop_weights": [
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_mixed_drink",
+        "of_wisdom"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_kirke",
+      "biome_pool": [
+        "lair"
+      ]
     }
   ]
 }

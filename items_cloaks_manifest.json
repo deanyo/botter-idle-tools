@@ -1472,6 +1472,82 @@
         "of_abundance": 4
       },
       "inn_find": "parcel"
+    },
+    {
+      "id": "getaway_cloak",
+      "name": "Getaway Cloak",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "getaway_cloak.png",
+      "base_type": "cloak",
+      "armor": 1,
+      "evasion": 7,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Torn on the same window twice.",
+      "drop_weights": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_way_out",
+        "of_the_cat"
+      ],
+      "affix_pool": {
+        "of_the_cat": 18,
+        "of_finesse": 16,
+        "of_vitality": 12,
+        "of_resonance": 10,
+        "of_warding": 8,
+        "of_might": 8
+      },
+      "boss_drop": "boss_eustachio",
+      "biome_pool": [
+        "dungeon_dark"
+      ]
+    },
+    {
+      "id": "winter_pelt",
+      "name": "Winter Pelt",
+      "slot": "cloak",
+      "rarity": "legendary",
+      "tile": "winter_pelt.png",
+      "base_type": "cloak",
+      "armor": 3,
+      "evasion": 9,
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "Don't wear it near the wolves.",
+      "drop_weights": [
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_cold_blood",
+        "of_cold_resist"
+      ],
+      "affix_pool": {
+        "of_the_cat": 18,
+        "of_finesse": 16,
+        "of_vitality": 12,
+        "of_resonance": 10,
+        "of_warding": 8,
+        "of_might": 8
+      },
+      "boss_drop": "boss_grum",
+      "biome_pool": [
+        "orc"
+      ]
     }
   ]
 }
