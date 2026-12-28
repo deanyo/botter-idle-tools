@@ -107,254 +107,73 @@
 </header>
 <main>
   <div class="intro">
-    <strong>Spell Reaction Chart.</strong> Botter's status-combo system,
-    DOS2-style: one element hitting an enemy that already carries a status
-    triggers a <strong>reaction</strong>. Because the bot plays itself, you
-    author combos at the <em>loadout</em> screen — equip spells whose
-    statuses feed each other — and read the payoff in the combat log/VFX.
-    This is the ratified core (see <code>docs/spell-mechanical-diversity-plan.md</code>);
-    it's the design spec for Phase-3 combat, not all shipped yet.
-    Read the grid: <strong>row = the element you hit with</strong>,
-    <strong>column = the status already on the target</strong>, cell = the
-    reaction. Click any reaction for detail.
+    <strong>Ground reactions.</strong> Spells leave ground behind, and when two
+    different grounds touch they react, once, from where they meet. Hitting an
+    enemy never sets one off. <strong>Row = already there</strong>,
+    <strong>column = what lands on it</strong>. Click one for detail.
   </div>
-
   <div class="grid-wrap"><table class="grid" id="grid"></table></div>
-  <div class="legend" id="legend"></div>
-
-  <h2>The core reactions</h2>
+  <h2>What each one does</h2>
   <div class="cards" id="cards"></div>
-
-  <h2 class="sec">Which school applies which status</h2>
+  <h2 class="sec">Which spells leave what</h2>
   <table class="applier-table" id="applierTable"></table>
-
-  <h2 class="sec">Planned — not yet built</h2>
-  <div class="cards" id="plannedCards"></div>
-
-  <div class="note">
-    <b>Design status:</b> this is the ratified matrix from a multi-agent
-    design + adversarial review pass (2026-07-14). Magnitudes are BANDS
-    flagged to a later balance pass, never final numbers. Build order,
-    performance guardrails (spatial grid, reaction-depth anti-cascade,
-    hard-CC cooldowns), and the cut reactions (Thermal Shock, Deep Freeze,
-    etc.) live in the design doc.
-  </div>
 </main>
 
 <script src="portal_nav.js" defer></script>
 <script>
-// ============================================================
-// SOURCE OF TRUTH — the ratified reaction matrix.
-// Mirrors docs/spell-mechanical-diversity-plan.md "THE RATIFIED
-// REACTION MATRIX". Keep the two in sync: if a reaction changes here,
-// change the doc, and vice versa.
-// ============================================================
-
-// Element / status display colors (match the in-game school + status tints).
-const EL = {
-  fire:      { label: "Fire",      color: "#ff7a33" },
-  physical:  { label: "Physical",  color: "#c8c4a8" },
-  lightning: { label: "Lightning", color: "#ffe066" },
-  holy:      { label: "Holy",      color: "#fff0b0" },
-  arcane:    { label: "Arcane",    color: "#c76bff" },
-  dark:      { label: "Dark",      color: "#9b59d0" },
-  cold:      { label: "Cold",      color: "#8fd8ff" },
-  poison:    { label: "Poison",    color: "#8fe06f" },
-  kill:      { label: "On kill",   color: "#f06464" },
+// Mirrors SETS_OFF in project/scripts/ground_spill.gd and the table at the top of
+// project/scripts/ground_reactions.gd. Change them together.
+const G = {
+  fire: ["Fire", "#ff7a33"], poison: ["Poison", "#8fe06f"], storm: ["Charged", "#7fd8ff"], ice: ["Ice", "#cdefff"],
+  water: ["Water", "#5f9fff"], blood: ["Blood", "#d8324a"], broken: ["Broken", "#b8b4a4"], dark: ["Cursed", "#a86bff"],
+  holy: ["Hallowed", "#fff0b0"], arcane: ["Runes", "#d86bf0"], blow: ["Heavy blow", "#d8d0c0"],
 };
-const ST = {
-  wet:      { label: "Wet",      color: "#5fbfff" },
-  poisoned: { label: "Poisoned", color: "#8fe06f" },
-  frozen:   { label: "Frozen",   color: "#8fd8ff" },
-  shocked:  { label: "Shocked",  color: "#ffe066" },
-  cursed:   { label: "Cursed",   color: "#c76bff" },
-  dot:      { label: "Any DoT",  color: "#ff9a66" },
-};
-
-// The teachable core — 6 reactions. Grid position = [trigger element][target status].
-const MATRIX = [
-  {
-    id: "ignite", name: "Ignite", kind: "AoE burst", flagship: true, fun: 5,
-    trigger: "fire", target: "poisoned",
-    combo: "<b>Fire</b> hit on a <b>poisoned</b> enemy",
-    effect: "Consumes the poison → AoE fire burst (poison-derived, hard-capped ~200) and applies burning to survivors.",
-    spread: "AoE, ≤6 nearest, 1 generation (no chain).",
-    perf: "Gated on the enemy spatial grid (AoE); reaction-depth guard stops Ignite→Ignite cascades.",
-  },
-  {
-    id: "shatter", name: "Shatter", kind: "ST burst", flagship: true, fun: 5,
-    trigger: "physical", target: "frozen",
-    combo: "<b>Physical</b> hit on a <b>frozen</b> enemy",
-    effect: "Consumes the freeze → armour-ignoring burst, 25-30% of max HP (cap ~250). Splinter shards to ≤3 nearby.",
-    spread: "Single-target + ≤3 shards. Per-target cooldown so the freeze→shatter conveyor can't repeat every cycle.",
-    perf: "Single-target core ships first; shards gate on the spatial grid. O(1) frozen check.",
-  },
-  {
-    id: "chain_overload", name: "Chain Overload", kind: "Chain + stun", flagship: true, fun: 4,
-    trigger: "lightning", target: "shocked",
-    combo: "<b>Lightning</b> hit on a <b>shocked</b> enemy",
-    effect: "Extra chain jumps (hard-capped 6 total) AND a short stun as the escalation — one reaction, merged from two.",
-    spread: "Chaining, ≤6 total jumps (reuses the existing hop-capped loop with a per-cast budget).",
-    perf: "Reuses the bounded chain loop; shocked read is O(1). Stun carries a per-target cooldown.",
-  },
-  {
-    id: "doom", name: "Doom", kind: "On-death nova", flagship: true, fun: 5,
-    trigger: "kill", target: "cursed",
-    combo: "Any <b>kill</b> of a <b>cursed</b> enemy",
-    effect: "Dark nova to ≤5 nearby + curse spreads to ≤3 of them. Curse is the passive amplifier; Doom is its death payoff.",
-    spread: "AoE on death, 1 generation, per-frame budget ≤8 detonations.",
-    perf: "Deferred queue — fires AFTER the enemy loop, never mid-iteration. Gated on the spatial grid.",
-  },
-  {
-    id: "purge", name: "Purge", kind: "ST burst", flagship: false, fun: 4,
-    trigger: "holy", target: "cursed",
-    combo: "<b>Holy</b> hit on a <b>cursed</b> enemy",
-    effect: "Consumes the curse → holy burst (cap ~200). If it kills, Doom does NOT fire — the RPS counter to a dark build.",
-    spread: "Single-target. Consumes curse before damage resolves, so Doom's death check sees no curse.",
-    perf: "O(1). Dark wants curse to persist for Doom; holy cashes it out — element choice is board-state dependent.",
-  },
-  {
-    id: "unravel", name: "Arcane Unravel", kind: "Detonator", flagship: false, fun: 5,
-    trigger: "arcane", target: "dot",
-    combo: "<b>Arcane</b> hit on any DoT (<b>burning / poisoned / bleeding</b>)",
-    effect: "Consumes the remaining DoT → instant burst ≤100% of what's left (a real burst-vs-sustained tradeoff). Combos with fire, poison AND physical.",
-    spread: "Single-target. Per-target cooldown so apply→Unravel→reapply can't be pumped.",
-    perf: "Derives remaining = ceil((expires−now)/interval)×amount (no ticks_left field exists). Consuming the DoT removes the tick object.",
-  },
-  // --- The AMPLIFIER layer (wet) — DOS2's connective tissue. NOT a
-  // consume-and-burst reaction: wet makes the NEXT cold/lightning hit
-  // land harder. Folded into Cold, not a 9th school.
-  {
-    id: "electrocute", name: "Electrocute", kind: "Amplifier", flagship: false, fun: 4, amp: true,
-    trigger: "lightning", target: "wet",
-    combo: "<b>Lightning</b> hit on a <b>wet</b> enemy",
-    effect: "The iconic water-electrifies combo: a wet target takes bonus lightning AND escalates shock→STUN in a single hit (no second-hit setup needed).",
-    spread: "Single-target. Presence-triggered (wet present → escalate), no counter. Stun carries the hard-CC cooldown.",
-    perf: "O(1) wet check in the amp block; bonus rides the global post-amp damage clamp.",
-  },
-  {
-    id: "deepchill", name: "Deep Chill", kind: "Amplifier", flagship: false, fun: 4, amp: true,
-    trigger: "cold", target: "wet",
-    combo: "<b>Cold</b> hit on a <b>wet</b> enemy",
-    effect: "Wet fast-tracks the chill→freeze ladder — a wet target freezes in one hit instead of laddering up. This is the SETUP that feeds the flagship Shatter loop.",
-    spread: "Single-target. Consumes wet → applies frozen (subject to the hard-CC cooldown).",
-    perf: "O(1). 'Soak, freeze, shatter' is the Cold build's marquee chain; wet is its opener.",
-  },
+// id, name, [pairs, either way round], what happens
+const R = [
+  ["blast", "Poison Blast", [["poison","fire"],["poison","storm"]], "Poison with no pool behind it blows up under everyone on it."],
+  ["flash", "Flashfire", [["poison","fire"]], "A poison pool burns off at once for more than twice what it still owed, plus the blast that lit it."],
+  ["toxic", "Toxic Arc", [["poison","storm"]], "Every arc of a lightning pool poisons its target."],
+  ["over", "Overload", [["storm","fire"],["storm","dark"],["storm","holy"],["storm","broken"],["storm","poison"]], "Charged ground discharges, hurting and briefly stunning everyone on it."],
+  ["wild", "Wildfire", [["storm","fire"]], "Every arc of a lightning pool sets its target alight."],
+  ["curse", "Curse Break", [["dark","holy"],["dark","fire"],["dark","storm"],["dark","ice"],["dark","poison"]], "Cursed ground bursts under everyone on it."],
+  ["rupt", "Rupture", [["blood","storm"]], "The charge runs through all the blood. Whoever is on it also takes the bleed they had left."],
+  ["live", "Live Water", [["water","storm"]], "The charge runs through all the water."],
+  ["liveice", "Live Ice", [["ice","storm"]], "The charge runs through the whole sheet."],
+  ["shat", "Shatter", [["ice","blow"],["ice","broken"]], "The ice breaks up under everyone on it."],
+  ["thaw", "Thaw", [["ice","fire"]], "Ice melts to a puddle and the fire goes out in steam."],
+  ["over2", "Freeze Over", [["water","ice"],["blood","ice"]], "It is ice for a few seconds, and holds whoever is standing in it."],
+  ["steam", "Steam", [["water","fire"]], "Fire goes out and blinds whoever is in it."],
+  ["taint", "Tainted Water", [["water","poison"],["blood","poison"]], "The poison spreads through it."],
+  ["black", "Black Ice", [["ice","poison"]], "Whoever is frozen on it is poisoned too."],
+  ["magma", "Magma", [["broken","fire"]], "Fire sinks into the cracks and burns longer."],
+  ["seep", "Seep", [["broken","poison"]], "Poison sinks into the cracks and lasts longer."],
+  ["earth", "Earthed", [["broken","storm"]], "A lightning pool discharges more than twice what it still owed."],
 ];
-
-const APPLIERS = [
-  ["fire", "burning", "damaging clock + the Ignite detonator"],
-  ["cold", "chilled → frozen · wet", "the freeze half of Shatter + the wet amplifier"],
-  ["lightning", "shocked", "amp + chain (Chain Overload)"],
-  ["poison", "poisoned", "fuel — cashed out by fire (Ignite) / arcane (Unravel)"],
-  ["physical", "bleeding / sunder", "the Shatter trigger + DoT fuel"],
-  ["holy", "holy_mark / blinded", "anti-curse Purge + execute-setter"],
-  ["dark", "cursed", "passive amplifier + the Doom death payoff"],
-  ["arcane", "(detonator)", "universal Unravel — cashes out any DoT"],
+const LEAVES = [
+  ["fire", "Ember Bloom, Fireball, fire variants of area spells"], ["poison", "Venom Cloud (a pool), Corpse Burst, The Hydra, Slow Poison"],
+  ["storm", "Static Field (a pool), Chain Lightning, Raiju, Wet Floor (with its own puddle)"], ["ice", "Frost Nova, Cold Shoulder, Snowball, and water or blood that froze"],
+  ["blood", "Any bleeding enemy, and more when it dies. Fire dries it up"], ["broken", "The Landlord, Flying Visit"],
+  ["dark", "Curse, Something Below, Drain, and any cursed enemy that dies"], ["water", "The map's own water, and melted ice"],
+  ["holy", "Holy Cow. Heals the bot for each enemy a reaction hits on it. Other holy spells leave nothing, but break curses where they land"], ["arcane", "Riddle, or Copycat with no other ground nearby. Reactions hit 50% harder on it"], ["blow", "Cleave, Axes, Stampede, Flying Visit, The Worm"],
 ];
-
-// Mined from DOS2's full surface/status table — deferred to later sessions,
-// NOT part of the ratified core above. Shown so the visible artifact
-// reflects what's planned, clearly marked as future.
-const PLANNED = [
-  {
-    name: "Decaying", kind: "Anti-heal curse", where: "Dark expansion",
-    what: "A curse that INVERTS healing into damage (regen, lifesteal, heal-on-hit all flip sign). The roster's missing anti-heal counter.",
-    dep: "COUPLED: needs healer / active-regen / lifesteal enemy archetypes added first — else it counters nothing.",
-  },
-  {
-    name: "Necrofire", kind: "Behaviour affix", where: "Behaviour-gear",
-    what: "Unquenchable spreading burn — a unique fire item: 'your Ignites leave Necrofire, can't be cleansed, spreads on death.' Turns Ignite into a persistent-DoT build.",
-    dep: "Rides the spread hop-cap + reaction-depth guards like any spread.",
-  },
-  {
-    name: "Web / Root", kind: "Control status", where: "Poison/Physical trapper",
-    what: "Immobilize that STILL lets the target attack — distinct from freeze/stun (which stop everything). Fills a control gap for a trapper flavor.",
-    dep: "New STATUS_DEFS entry; movement-gate reads it in pathfinding/AI.",
-  },
-  {
-    name: "Blessed cleanse", kind: "Guardian aura", where: "Holy pillar",
-    what: "Auras that cleanse debuffs + apply haste/regen/fortify. The good half of DOS2's Blessed tier.",
-    dep: "Folds into the Holy Guardian pillar — lower priority (overlaps existing aura plans).",
-  },
-];
-
-// --- render the grid ---
-const ROWS = ["fire","physical","lightning","cold","holy","arcane","kill"];
-const COLS = ["wet","poisoned","frozen","shocked","cursed","dot"];
-function dot(color){ return `<span class="el-dot" style="background:${color}"></span>`; }
-
-function buildGrid(){
-  const t = document.getElementById("grid");
-  let head = `<thead><tr><th class="rowhead"></th>`;
-  for (const c of COLS) head += `<th>${dot(ST[c].color)} ${ST[c].label}</th>`;
-  head += `</tr></thead>`;
-  let body = "<tbody>";
-  for (const r of ROWS){
-    body += `<tr><th class="rowhead">${EL[r].label} ${dot(EL[r].color)}</th>`;
-    for (const c of COLS){
-      const rx = MATRIX.find(m => m.trigger === r && m.target === c);
-      if (rx){
-        body += `<td class="cell"><div class="rx${rx.amp?' amp':''}" data-id="${rx.id}">
-          <span class="name">${rx.name}</span>
-          <span class="kind">${rx.kind}</span></div></td>`;
-      } else {
-        body += `<td class="cell empty"></td>`;
-      }
-    }
-    body += `</tr>`;
-  }
-  body += "</tbody>";
-  t.innerHTML = head + body;
-  t.querySelectorAll(".rx").forEach(el => el.addEventListener("click", () => {
-    const card = document.getElementById("card-" + el.dataset.id);
-    if (card){ card.scrollIntoView({behavior:"smooth", block:"center"});
-      card.style.transition="box-shadow .2s"; card.style.boxShadow="0 0 0 2px var(--accent)";
-      setTimeout(()=>card.style.boxShadow="", 900); }
-  }));
-}
-
-function buildLegend(){
-  const l = document.getElementById("legend");
-  l.innerHTML = "<span><b style='color:var(--accent)'>Flagship</b> = a build's marquee combo</span>"
-    + "<span><b style='color:#5fbfff'>Amplifier</b> = makes the next hit harder (not a burst)</span>"
-    + ROWS.map(r => `<span>${dot(EL[r].color)} ${EL[r].label}</span>`).join("");
-}
-
-function buildCards(){
-  const c = document.getElementById("cards");
-  c.innerHTML = MATRIX.map(m => `
-    <div class="rcard ${m.flagship?'flagship':''}${m.amp?' amp':''}" id="card-${m.id}">
-      <span class="fun">${'★'.repeat(m.fun)}</span>
-      <h3>${m.name}${m.flagship?'<span class="tag flag">flagship</span>':(m.amp?'<span class="tag amp">amplifier</span>':`<span class="tag">${m.kind}</span>`)}</h3>
-      <div class="combo">${dot(EL[m.trigger].color)} ${m.combo}</div>
-      <div class="row"><span class="lbl">Effect</span><span class="val">${m.effect}</span></div>
-      <div class="row"><span class="lbl">Spread</span><span class="val">${m.spread}</span></div>
-      <div class="row"><span class="lbl">Perf</span><span class="val">${m.perf}</span></div>
-    </div>`).join("");
-}
-
-function buildAppliers(){
-  const t = document.getElementById("applierTable");
-  let h = "<tr><th>School</th><th>Applies</th><th>Role in the web</th></tr>";
-  for (const [s, applies, role] of APPLIERS){
-    h += `<tr><td class="school" style="color:${EL[s]?EL[s].color:'#fff'}">${EL[s]?EL[s].label:s}</td><td>${applies}</td><td style="color:var(--muted)">${role}</td></tr>`;
-  }
-  t.innerHTML = h;
-}
-
-function buildPlanned(){
-  const c = document.getElementById("plannedCards");
-  c.innerHTML = PLANNED.map(p => `
-    <div class="rcard planned">
-      <span class="fun" style="color:var(--muted)">${p.where}</span>
-      <h3>${p.name}<span class="tag">${p.kind}</span></h3>
-      <div class="row"><span class="lbl">What</span><span class="val">${p.what}</span></div>
-      <div class="row"><span class="lbl">Note</span><span class="val" style="color:var(--muted)">${p.dep}</span></div>
-    </div>`).join("");
-}
-
-buildGrid(); buildLegend(); buildCards(); buildAppliers(); buildPlanned();
+const dot = k => `<span class="el-dot" style="background:${G[k][1]}"></span>`;
+const at = (a, b) => R.filter(r => r[2].some(p => (p[0] === a && p[1] === b) || (p[0] === b && p[1] === a)));
+const ROWS = Object.keys(G).filter(k => k !== "holy" && k !== "blow" && k !== "arcane"), COLS = Object.keys(G).filter(k => k !== "arcane");
+document.getElementById("grid").innerHTML = `<thead><tr><th class="rowhead"></th>${COLS.map(c => `<th>${dot(c)} ${G[c][0]}</th>`).join("")}</tr></thead><tbody>`
+  + ROWS.map(r => `<tr><th class="rowhead">${G[r][0]} ${dot(r)}</th>` + COLS.map(c => at(r, c).length
+    ? `<td class="cell">${at(r, c).map(x => `<div class="rx" data-id="${x[0]}"><span class="name">${x[1]}</span></div>`).join("")}</td>`
+    : `<td class="cell empty"></td>`).join("") + "</tr>").join("") + "</tbody>";
+document.querySelectorAll(".rx").forEach(el => el.addEventListener("click", () => {
+  const card = document.getElementById("card-" + el.dataset.id);
+  card.scrollIntoView({behavior: "smooth", block: "center"});
+  card.style.boxShadow = "0 0 0 2px var(--accent)";
+  setTimeout(() => card.style.boxShadow = "", 900);
+}));
+document.getElementById("cards").innerHTML = R.map(r => `<div class="rcard" id="card-${r[0]}"><h3>${r[1]}</h3>
+  <div class="combo">${r[2].map(p => `${dot(p[0])} ${G[p[0]][0]} + ${dot(p[1])} ${G[p[1]][0]}`).join("<br>")}</div>
+  <div class="row"><span class="val">${r[3]}</span></div></div>`).join("");
+document.getElementById("applierTable").innerHTML = "<tr><th>Ground</th><th>Left by</th></tr>"
+  + LEAVES.map(([k, t]) => `<tr><td class="school" style="color:${G[k][1]}">${G[k][0]}</td><td>${t}</td></tr>`).join("");
 </script>
 </body>
 </html>

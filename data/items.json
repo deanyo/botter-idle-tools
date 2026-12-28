@@ -27037,6 +27037,279 @@
 			}
 		},
 		{
+			"id": "spell_riddle",
+			"name": "Riddle",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/riddle.png",
+			"base_type": "spell_riddle",
+			"primary_stat": "int",
+			"damage_min": 24,
+			"damage_max": 30,
+			"damage_type": "arcane",
+			"spell_cooldown": 20.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"arcane"
+			],
+			"lore": "What has four legs and is standing on your foot?",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 290.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
+			"id": "spell_copycat",
+			"name": "Copycat",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/copycat.png",
+			"base_type": "spell_copycat",
+			"primary_stat": "dex",
+			"damage_min": 24,
+			"damage_max": 30,
+			"damage_type": "arcane",
+			"spell_cooldown": 12.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"arcane"
+			],
+			"lore": "\"I was about to do that.\"",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 290.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
+			"id": "spell_cold_shoulder",
+			"name": "Cold Shoulder",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/cold_shoulder.png",
+			"base_type": "spell_cold_shoulder",
+			"primary_stat": "str",
+			"damage_min": 33,
+			"damage_max": 42,
+			"damage_type": "cold",
+			"spell_cooldown": 18.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"cold"
+			],
+			"lore": "It was aiming for somebody else.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 195.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
+			"id": "spell_snowball",
+			"name": "Snowball",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/snowball.png",
+			"base_type": "spell_snowball",
+			"primary_stat": "dex",
+			"damage_min": 17,
+			"damage_max": 21,
+			"damage_type": "cold",
+			"spell_cooldown": 14.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"cold"
+			],
+			"lore": "Started at the top of the stairs.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 195.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
+			"id": "spell_slow_poison",
+			"name": "Slow Poison",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/slow_poison.png",
+			"base_type": "spell_slow_poison",
+			"primary_stat": "int",
+			"damage_min": 24,
+			"damage_max": 30,
+			"damage_type": "poison",
+			"spell_cooldown": 16.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"poison"
+			],
+			"lore": "Allow five to seven working days.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 110.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
+			"id": "spell_wet_floor",
+			"name": "Wet Floor",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/wet_floor.png",
+			"base_type": "spell_wet_floor",
+			"primary_stat": "int",
+			"damage_min": 13,
+			"damage_max": 16,
+			"damage_type": "lightning",
+			"spell_cooldown": 18.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"lightning"
+			],
+			"lore": "The sign is at the other end.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 210.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
+			"id": "spell_holy_cow",
+			"name": "Holy Cow",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/holy_cow.png",
+			"base_type": "spell_holy_cow",
+			"primary_stat": "str",
+			"damage_min": 42,
+			"damage_max": 54,
+			"damage_type": "holy",
+			"spell_cooldown": 22.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"holy"
+			],
+			"lore": "Do not milk.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			},
+			"default_tint": {
+				"hue": 45.0,
+				"sat": 0.85,
+				"mode": "colorize"
+			}
+		},
+		{
 			"id": "inn_cheese",
 			"name": "The Rat's Cheese",
 			"slot": "amulet",

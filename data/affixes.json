@@ -9313,6 +9313,223 @@
 				]
 			],
 			"unique_only": true
+		},
+		{
+			"id": "of_harder_questions",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Harder Questions",
+			"enchant_prefix": "Puzzling",
+			"stat": "spell_ground_boost_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_riddle",
+				"spell_holy_cow"
+			],
+			"tiers": [
+				[
+					20,
+					30
+				],
+				[
+					30,
+					40
+				],
+				[
+					40,
+					55
+				],
+				[
+					55,
+					75
+				],
+				[
+					75,
+					100
+				]
+			]
+		},
+		{
+			"id": "of_the_second_draft",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of the Second Draft",
+			"enchant_prefix": "Improved",
+			"stat": "spell_copy_worth_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_copycat"
+			],
+			"tiers": [
+				[
+					15,
+					25
+				],
+				[
+					25,
+					35
+				],
+				[
+					35,
+					50
+				],
+				[
+					50,
+					70
+				],
+				[
+					70,
+					100
+				]
+			]
+		},
+		{
+			"id": "of_deep_winter",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Deep Winter",
+			"enchant_prefix": "Wintry",
+			"stat": "spell_bear_freeze_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_cold_shoulder"
+			],
+			"tiers": [
+				[
+					20,
+					30
+				],
+				[
+					30,
+					45
+				],
+				[
+					45,
+					65
+				],
+				[
+					65,
+					90
+				],
+				[
+					90,
+					120
+				]
+			]
+		},
+		{
+			"id": "of_packed_snow",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Packed Snow",
+			"enchant_prefix": "Packed",
+			"stat": "spell_snowball_growth_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_snowball"
+			],
+			"tiers": [
+				[
+					20,
+					30
+				],
+				[
+					30,
+					45
+				],
+				[
+					45,
+					60
+				],
+				[
+					60,
+					80
+				],
+				[
+					80,
+					110
+				]
+			]
+		},
+		{
+			"id": "of_the_slime_trail",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of the Slime Trail",
+			"enchant_prefix": "Slimy",
+			"stat": "spell_slug_poison",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_slow_poison"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_loose_wiring",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of Loose Wiring",
+			"enchant_prefix": "Miswired",
+			"stat": "spell_eel_shock",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_wet_floor"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
 		}
 	]
 }

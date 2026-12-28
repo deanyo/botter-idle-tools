@@ -1178,6 +1178,185 @@
 			"range_cells": 3,
 			"trail_flavor": "brutal",
 			"icon": "house_fire.png"
+		},
+		"spell_riddle": {
+			"shape": "visitor",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 2.6,
+				"figure": "sphinx"
+			},
+			"school": "arcane",
+			"blurb": "A sphinx rises in the thickest crowd, hits everything around it and leaves runes for 10 seconds. Reactions hit enemies on the runes 50% harder.",
+			"cooldown": 20.0,
+			"damage": 20,
+			"element": "",
+			"mana_cost": 10,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "arcane",
+			"icon": "riddle.png",
+			"flavour_elements": [
+				"arcane"
+			]
+		},
+		"spell_copycat": {
+			"shape": "pounce",
+			"tags": [
+				"cast",
+				"area",
+				"chain"
+			],
+			"shape_params": {
+				"radius_base": 1.8
+			},
+			"school": "arcane",
+			"blurb": "A cat pounces on the thickest crowd, hitting everything there, and copies the ground nearest you under them. With no ground to copy it leaves runes. +1 pounce per Chain.",
+			"cooldown": 12.0,
+			"damage": 20,
+			"element": "",
+			"mana_cost": 9,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "arcane",
+			"icon": "copycat.png",
+			"flavour_elements": [
+				"arcane"
+			]
+		},
+		"spell_cold_shoulder": {
+			"shape": "march",
+			"tags": [
+				"cast",
+				"area",
+				"many"
+			],
+			"shape_params": {
+				"figure": "bear",
+				"half_width": 1.2,
+				"speed": 9.0,
+				"freeze_sec": 1.0
+			},
+			"school": "cold",
+			"blurb": "A polar bear slides down the most crowded line of enemies, hitting each one and freezing it for 1 second. It leaves ice behind it.",
+			"cooldown": 18.0,
+			"damage": 28,
+			"element": "cold",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "cold",
+			"icon": "cold_shoulder.png"
+		},
+		"spell_snowball": {
+			"shape": "roll",
+			"tags": [
+				"cast",
+				"chain",
+				"area"
+			],
+			"shape_params": {
+				"hits": 5,
+				"growth": 0.25,
+				"radius_base": 1.6
+			},
+			"school": "cold",
+			"blurb": "A snowball rolls over up to 5 enemies, growing 25% with each one, then bursts into ice. +1 enemy per Chain.",
+			"cooldown": 14.0,
+			"damage": 14,
+			"element": "cold",
+			"mana_cost": 9,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "cold",
+			"icon": "snowball.png"
+		},
+		"spell_slow_poison": {
+			"shape": "march",
+			"tags": [
+				"cast",
+				"area",
+				"many"
+			],
+			"shape_params": {
+				"figure": "slug",
+				"half_width": 1.2,
+				"speed": 2.2,
+				"again_sec": 0.7
+			},
+			"school": "poison",
+			"blurb": "A giant slug crawls down the most crowded line of enemies, hitting whatever it touches every 0.7 seconds. It leaves poisoned ground behind it.",
+			"cooldown": 16.0,
+			"damage": 20,
+			"element": "poison",
+			"mana_cost": 10,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "poison",
+			"icon": "slow_poison.png"
+		},
+		"spell_wet_floor": {
+			"shape": "eel",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 2.2,
+				"lifetime_base": 4.4
+			},
+			"school": "lightning",
+			"blurb": "An electric eel lands in the thickest crowd with its own puddle. For 4 seconds it zaps everything in the puddle, and in any water or blood that touches it.",
+			"cooldown": 18.0,
+			"damage": 11,
+			"element": "lightning",
+			"mana_cost": 10,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "lightning",
+			"icon": "wet_floor.png"
+		},
+		"spell_holy_cow": {
+			"shape": "visitor",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 2.4,
+				"figure": "cow",
+				"falls": true
+			},
+			"school": "holy",
+			"blurb": "A holy cow drops onto the thickest crowd, hitting everything around it, and leaves hallowed ground for 8 seconds. Each enemy a reaction hits there heals you for 1% of your health.",
+			"cooldown": 22.0,
+			"damage": 36,
+			"element": "holy",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "holy",
+			"icon": "holy_cow.png"
 		}
 	},
 	"_notes_shape_params": "`shape_params` carries the per-archetype knobs its shape's _fire_* body reads. Before S3 these were magic numbers hardcoded in 25 near-duplicate fire bodies; a new archetype is now a JSON entry, not a new function."

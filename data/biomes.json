@@ -873,7 +873,7 @@
         "enemy_lightning"
       ],
       "ground_patches": {
-        "style": "ash",
+        "style": "cracked",
         "per_100": 0.6,
         "min": 6,
         "max": 20,
@@ -1156,7 +1156,7 @@
         "enemy_venom_cloud"
       ],
       "ground_patches": {
-        "style": "ash",
+        "style": "cracked",
         "per_100": 0.6,
         "min": 6,
         "max": 20,
@@ -1428,7 +1428,7 @@
         "enemy_lightning"
       ],
       "ground_patches": {
-        "style": "ash",
+        "style": "cracked",
         "per_100": 0.6,
         "min": 6,
         "max": 20,
@@ -1741,7 +1741,7 @@
         "enemy_venom_cloud"
       ],
       "ground_patches": {
-        "style": "ash",
+        "style": "cracked",
         "per_100": 0.6,
         "min": 6,
         "max": 20,
