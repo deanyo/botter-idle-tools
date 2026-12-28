@@ -2388,6 +2388,50 @@
         "mode": "colorize"
       },
       "encounter": "jorgrun"
+    },
+    {
+      "id": "inn_bucket",
+      "name": "The Spare Bucket",
+      "slot": "helm",
+      "rarity": "rare",
+      "tile": "inn_bucket.png",
+      "base_type": "helmet",
+      "armor": 12,
+      "evasion": 5,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Previously a frog.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_the_bear",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 18,
+        "of_vitality": 18,
+        "of_the_bear": 22,
+        "of_the_cat": 14,
+        "of_damage": 12,
+        "of_quickcast": 12,
+        "of_resonance": 12,
+        "of_crit": 12,
+        "of_executioner": 8,
+        "of_arcane_flow": 3,
+        "of_thrift": 3,
+        "of_item_rarity": 5,
+        "of_growth": 4
+      },
+      "inn_find": "leak"
     }
   ]
 }

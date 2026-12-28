@@ -1842,6 +1842,51 @@
       },
       "inn_find": "breakfast",
       "block_chance": 8
+    },
+    {
+      "id": "inn_lid",
+      "name": "The Coffin Lid",
+      "slot": "shield",
+      "rarity": "epic",
+      "tile": "inn_lid.png",
+      "base_type": "tower_shield",
+      "armor": 26,
+      "evasion": 8,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "Return to sender.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_dark_resist",
+        "of_the_bear",
+        "of_warding"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 8,
+        "of_wisdom": 10,
+        "of_the_bear": 30,
+        "of_fire_resist": 14,
+        "of_cold_resist": 14,
+        "of_lightning_resist": 14,
+        "of_holy_resist": 8,
+        "of_poison_resist": 10,
+        "of_dark_resist": 8,
+        "of_arcane_resist": 8,
+        "of_warding": 8,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "coffin",
+      "block_chance": 25
     }
   ]
 }

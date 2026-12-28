@@ -1421,6 +1421,57 @@
         "of_abundance": 4
       },
       "inn_find": "foot"
+    },
+    {
+      "id": "inn_cocoon",
+      "name": "An Opened Cocoon",
+      "slot": "cloak",
+      "rarity": "rare",
+      "tile": "inn_cocoon.png",
+      "base_type": "cloak",
+      "armor": 2,
+      "evasion": 15,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Sleeps one.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_poison_resist",
+        "of_regen"
+      ],
+      "affix_pool": {
+        "of_might": 10,
+        "of_finesse": 12,
+        "of_wisdom": 14,
+        "of_vitality": 18,
+        "of_the_bear": 12,
+        "of_the_cat": 22,
+        "of_fire_resist": 14,
+        "of_cold_resist": 14,
+        "of_lightning_resist": 14,
+        "of_holy_resist": 8,
+        "of_poison_resist": 10,
+        "of_dark_resist": 8,
+        "of_arcane_resist": 8,
+        "of_resonance": 12,
+        "of_lingering": 14,
+        "of_haste": 10,
+        "of_regen": 8,
+        "of_plunder": 8,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_abundance": 4
+      },
+      "inn_find": "parcel"
     }
   ]
 }
