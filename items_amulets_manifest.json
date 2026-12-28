@@ -132,7 +132,7 @@
       "base_type": "amulet_regen",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Bone wrapped in twine. Bleached by something.",
+      "lore": "The dog wants it back.",
       "drop_weights": [
         80,
         15,
@@ -187,7 +187,7 @@
       "base_type": "amulet_reflection",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Hollow lead. Rattles.",
+      "lore": "There's something rattling inside, and nobody has got it open.",
       "drop_weights": [
         75,
         18,
@@ -240,7 +240,7 @@
       "base_type": "amulet_faith",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "A face carved into shell. Looks vaguely benevolent.",
+      "lore": "Carved from a shell. The nose has worn off with kissing.",
       "drop_weights": [
         55,
         35,
@@ -295,7 +295,7 @@
       "base_type": "amulet_regen",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Endless knot. Heals slow.",
+      "lore": "One piece of string, no ends, and a very smug craftsman.",
       "drop_weights": [
         50,
         35,
@@ -350,7 +350,7 @@
       "base_type": "amulet_reflection",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Smooth stone with a hole bored through. Older than language.",
+      "lore": "A piece chipped off a stone circle by a tourist.",
       "drop_weights": [
         15,
         65,
@@ -405,7 +405,7 @@
       "base_type": "amulet_rage",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Glows when its wearer is angry. Often.",
+      "lore": "Glows red when you're angry, so everybody knows.",
       "drop_weights": [
         12,
         60,
@@ -460,7 +460,7 @@
       "base_type": "amulet_faith",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Worn by pilgrims. Their gods listen back.",
+      "lore": "Tied by pilgrims, one loop for every mile.",
       "drop_weights": [
         8,
         55,
@@ -517,7 +517,7 @@
       "base_type": "amulet_acrobat",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "It tracks across the room. So does its wearer.",
+      "lore": "The eyelid was a later addition.",
       "drop_weights": [
         8,
         50,
@@ -573,7 +573,7 @@
       "base_type": "amulet_harm",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Always slightly damp. Always. The wearer cuts deeper.",
+      "lore": "Leaves a mark on every shirt.",
       "drop_weights": [
         0,
         18,
@@ -629,7 +629,7 @@
       "base_type": "amulet_regen",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Living crystal. Drinks light to heal its wearer.",
+      "lore": "Needs a sunny windowsill.",
       "drop_weights": [
         0,
         15,
@@ -685,7 +685,7 @@
       "base_type": "amulet_guardian",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Smooth as a tide pool. Watches.",
+      "lore": "A thousand years of tides made it this smooth, then somebody drilled it.",
       "drop_weights": [
         0,
         12,
@@ -740,7 +740,7 @@
       "base_type": "amulet_rage",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Five points. Each one a name burned in.",
+      "lore": "Five points, five names, four crossed out.",
       "drop_weights": [
         0,
         10,
@@ -796,7 +796,7 @@
       "base_type": "amulet_faith",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Cast in gold. Probably copies a real face.",
+      "lore": "A saint's face in gold, with the double chin left out.",
       "drop_weights": [
         0,
         0,
@@ -855,7 +855,7 @@
       "base_type": "amulet_acrobat",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "The wearer's center of gravity shifts.",
+      "lore": "You'll stand on one leg better than you ever have.",
       "drop_weights": [
         0,
         0,
@@ -911,7 +911,7 @@
       "base_type": "amulet_harm",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "It hungers. The wearer's edges sharpen, their guard slips.",
+      "lore": "Your sword arm gets quicker and your shield arm stops bothering.",
       "drop_weights": [
         0,
         0,
@@ -967,7 +967,7 @@
       "base_type": "amulet_guardian",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "A purple sigil floats above the stone, slightly above. Always.",
+      "lore": "The symbol floats just off the stone. You can get a sheet of paper under it.",
       "drop_weights": [
         0,
         0,
@@ -1022,7 +1022,7 @@
       "base_type": "amulet_vitality",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Bright. Still. Growing slowly.",
+      "lore": "Slightly bigger than it was last week.",
       "drop_weights": [
         0,
         0,
@@ -1078,7 +1078,7 @@
       "base_type": "amulet_reflection",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Five points held tight. Whatever crosses, returns.",
+      "lore": "Drawn on the floor of the last room in the keep, then pried up.",
       "drop_weights": [
         0,
         0,
@@ -1133,7 +1133,7 @@
       "base_type": "amulet_faith",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn by a king who outlived his enemies. Most of them.",
+      "lore": "The portrait is of the king's better-looking brother.",
       "drop_weights": [
         0,
         0,
@@ -1191,7 +1191,7 @@
       "base_type": "amulet_vitality",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Worn by those who refused to fall.",
+      "lore": "Full of pressed flowers from three separate funerals, all premature.",
       "drop_weights": [
         0,
         0,
@@ -1248,7 +1248,7 @@
       "base_type": "amulet_air",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Cool wind around the wearer's neck. Always.",
+      "lore": "There's a breeze around your neck. Bring a scarf.",
       "drop_weights": [
         0,
         15,
@@ -1303,7 +1303,7 @@
       "base_type": "amulet_rage",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Beats slightly faster than the wearer's heart. Always slightly faster.",
+      "lore": "Has its own pulse, a little faster than yours.",
       "drop_weights": [
         0,
         0,
@@ -1415,7 +1415,7 @@
       "base_type": "amulet_guardian",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Cekugob never died. The amulet is the proof.",
+      "lore": "Cekugob wore it for ninety years to avoid a debt collector.",
       "drop_weights": [
         0,
         0,
@@ -1473,7 +1473,7 @@
       "base_type": "amulet_air",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Four directions held in one circle. Each promises something.",
+      "lore": "North, south, east, and the one that gets under the door.",
       "drop_weights": [
         0,
         0,
@@ -1530,7 +1530,7 @@
       "base_type": "amulet_harm",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "A real finger. Old. Don't ask whose.",
+      "lore": "It's pointing at the person who sold it to you.",
       "drop_weights": [
         0,
         0,
@@ -1635,7 +1635,7 @@
         "of_executioner"
       ],
       "item_tier": 3,
-      "lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+      "lore": "Cut from a single piece of jade, with one careful repair.",
       "name": "Jade-forged Bleeding Stone",
       "rarity": "epic",
       "slot": "amulet",
@@ -1702,7 +1702,7 @@
         "of_regen"
       ],
       "item_tier": 5,
-      "lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+      "lore": "Its shadow points the wrong way.",
       "name": "Voidwrought Heartpearl",
       "rarity": "legendary",
       "slot": "amulet",
@@ -1766,7 +1766,7 @@
         "of_warding"
       ],
       "item_tier": 5,
-      "lore": "Damp green spores drift from every notch \u2014 they twitch toward warm flesh.",
+      "lore": "Left in a swamp for a century. The moss is load-bearing.",
       "name": "Mossy Last Line Sigil",
       "rarity": "epic",
       "slot": "amulet",
@@ -1834,7 +1834,7 @@
         "of_executioner"
       ],
       "item_tier": 3,
-      "lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+      "lore": "Its shadow points the wrong way.",
       "name": "Voidwrought Bleeding Stone",
       "rarity": "epic",
       "slot": "amulet",
@@ -1904,7 +1904,7 @@
         "of_cold_resist"
       ],
       "item_tier": 3,
-      "lore": "A rime of ice will not melt, no matter how warm the room.",
+      "lore": "The ice on it has never melted, even in the Forge.",
       "name": "Frostbound Voidwrought Bleeding Stone",
       "rarity": "legendary",
       "slot": "amulet",
@@ -1970,7 +1970,7 @@
         "of_holy_resist"
       ],
       "item_tier": 4,
-      "lore": "The metal is warm even at midnight. Undead dare not touch it.",
+      "lore": "Still warm from a sun that isn't ours.",
       "name": "Sunsteel Bloodstone Pendant",
       "rarity": "legendary",
       "slot": "amulet",
@@ -2039,7 +2039,7 @@
         "of_dark_resist"
       ],
       "item_tier": 3,
-      "lore": "It is somehow always slightly cooler than its surroundings.",
+      "lore": "Your hand goes through it on the first try.",
       "name": "Spectral Voidwrought Bleeding Stone",
       "rarity": "legendary",
       "slot": "amulet",
@@ -2084,7 +2084,7 @@
       },
       "base_type": "amulet_acrobat",
       "default_tint": {
-        "hue": 15.2,
+        "hue": 240.0,
         "mode": "shimmer",
         "sat": 1.162
       },
@@ -2105,7 +2105,7 @@
         "of_finesse"
       ],
       "item_tier": 4,
-      "lore": "Carries its own slow heat. Embers drift from it when struck.",
+      "lore": "Sheds sparks when it hits. Keep it off the carpet.",
       "name": "Embered Verdant Cabochon",
       "rarity": "epic",
       "slot": "amulet",
@@ -2172,7 +2172,7 @@
         "of_haste"
       ],
       "item_tier": 3,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Wrath Pentacle",
       "rarity": "rare",
       "slot": "amulet",
@@ -2217,7 +2217,7 @@
       },
       "base_type": "amulet_faith",
       "default_tint": {
-        "hue": 154.4,
+        "hue": 105.0,
         "mode": "shimmer",
         "sat": 1.083
       },
@@ -2240,7 +2240,7 @@
         "of_abundance"
       ],
       "item_tier": 4,
-      "lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+      "lore": "Cut from a single piece of jade, with one careful repair.",
       "name": "Jade-forged Saintly Visage",
       "rarity": "legendary",
       "slot": "amulet",
@@ -2257,7 +2257,7 @@
       "base_type": "amulet_acrobat",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Each tentacle reads a different sky.",
+      "lore": "Has eight armholes. Pick two.",
       "drop_weights": [
         0,
         0,
@@ -2303,7 +2303,7 @@
       "flavor_tags": [
         "vampiric"
       ],
-      "lore": "A fingerbone in red glass. The bone is yours.",
+      "lore": "A fingerbone in red glass. Count yours.",
       "drop_weights": [
         0,
         0,
@@ -2352,7 +2352,7 @@
       "base_type": "amulet_faith",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Older than the curse. Older than the mummy who carried it.",
+      "lore": "The curse on it expired some time ago. The amulet didn't.",
       "drop_weights": [
         0,
         0,
@@ -2401,7 +2401,7 @@
       "base_type": "amulet_guardian",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Heavy enough that the wearer never quite straightens.",
+      "lore": "Helps you stand up straight by making it the only option.",
       "drop_weights": [
         0,
         0,
@@ -2444,7 +2444,7 @@
       "base_type": "amulet_acrobat",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Always one coin heavier than you remember leaving it.",
+      "lore": "There's always one more coin in it than you put in.",
       "drop_weights": [
         0,
         12,
@@ -2492,7 +2492,7 @@
       "base_type": "amulet_polymorph",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Its setting is shaped like a pig. The wearer notices things that weren't always pigs.",
+      "lore": "The setting is a small gold pig. The pig used to be a sailor called Brian.",
       "drop_weights": [
         0,
         30,
@@ -2540,7 +2540,7 @@
       "flavor_tags": [
         "dark"
       ],
-      "lore": "Boris's piece of himself, neatly preserved. Now yours, if you find a way.",
+      "lore": "Boris will be along to collect it. He always is.",
       "drop_weights": [
         0,
         0,
@@ -2588,7 +2588,7 @@
       "base_type": "amulet_strength",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "A pierced slug of pig iron. Heavier than it looks.",
+      "lore": "Good for one bridge crossing. The bridge has closed.",
       "drop_weights": [
         80,
         15,
@@ -2636,7 +2636,7 @@
       "base_type": "amulet_magic_regeneration",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "A facet cut so finely it sings when a spell is spoken near it.",
+      "lore": "Cost four archmages their pensions.",
       "drop_weights": [
         0,
         0,
@@ -2690,7 +2690,7 @@
       "base_type": "amulet_acrobat",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "A feather pinned in glass. Always pointing into the wind.",
+      "lore": "The feather always points into the wind, which is hard to check underground.",
       "drop_weights": [
         0,
         0,
@@ -2743,7 +2743,7 @@
       "flavor_tags": [
         "cold"
       ],
-      "lore": "Worn by the pilgrim who forgot why she came. Cold preserves both questions and answers.",
+      "lore": "A pilgrim walked nine weeks to leave this at the shrine, and it's back on sale.",
       "drop_weights": [
         0,
         0,
@@ -2793,7 +2793,7 @@
         "fire",
         "vampiric"
       ],
-      "lore": "His heart never cooled. Wearing this, neither will yours.",
+      "lore": "Azrael never lit a fire in his life. He just leaned on things.",
       "drop_weights": [
         0,
         0,
@@ -2847,7 +2847,7 @@
       "base_type": "amulet_ember",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "A closed ring of scorched bronze. What it starts, it starts again.",
+      "lore": "Bronze, scorched, and always relighting itself.",
       "drop_weights": [
         35,
         10,
@@ -2886,7 +2886,7 @@
       "base_type": "amulet_vitality",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Those who swore it never struck in anger. Few kept it long.",
+      "lore": "The monks who swore it never hit anyone in anger. One of them kept a list.",
       "drop_weights": [
         0,
         0,
@@ -2939,6 +2939,405 @@
         "sat": 1.2,
         "mode": "normal"
       }
+    },
+    {
+      "id": "inn_cheese",
+      "name": "The Rat's Cheese",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_cheese.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "One careful previous owner.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_regen",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "rat"
+    },
+    {
+      "id": "inn_soup",
+      "name": "Cold Soup",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_soup.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Ordered in the spring. Leek.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_cold_resist",
+        "of_lingering"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "soup"
+    },
+    {
+      "id": "inn_change",
+      "name": "Somebody Else's Change",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_change.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "He was counting it when you walked in.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_plunder",
+        "of_avarice"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "change"
+    },
+    {
+      "id": "inn_key",
+      "name": "The Way Out",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_key.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "It doesn't fit any door in the inn. I've tried them.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_swiftness",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "maze"
+    },
+    {
+      "id": "inn_fire",
+      "name": "Family Fire",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_fire.png",
+      "base_type": "amulet_ember",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "It has your grandmother's laugh.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_embers",
+        "of_fire_resist"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "flame"
+    },
+    {
+      "id": "inn_eye",
+      "name": "The Cat's Other Eye",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_eye.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "It shuts when you're not looking.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_crit",
+        "of_finesse"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "wink"
+    },
+    {
+      "id": "inn_shiny",
+      "name": "Finders Keepers",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_shiny.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "The shopkeeper has described one just like it, twice.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_item_rarity",
+        "of_plunder"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 18,
+        "of_vitality": 14,
+        "of_damage": 16,
+        "of_resonance": 14,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_quickcast": 14,
+        "of_crit": 14,
+        "of_haste": 14,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_plunder": 8,
+        "of_executioner": 8,
+        "of_warding": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "shiny"
     }
   ]
 }

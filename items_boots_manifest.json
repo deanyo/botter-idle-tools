@@ -92,7 +92,7 @@
       "evasion": 4,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Soles thinner than mood.",
+      "lore": "You can feel every pebble in the Dungeon.",
       "drop_weights": [
         80,
         15,
@@ -164,7 +164,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Cracked, weather-beaten, comfortable.",
+      "lore": "Resoled four times, once with a bit of saddle.",
       "drop_weights": [
         70,
         22,
@@ -199,7 +199,7 @@
       "evasion": 4,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Brass studs. Loud on stone.",
+      "lore": "Good grip, and everyone on the floor knows you have it.",
       "drop_weights": [
         55,
         35,
@@ -236,7 +236,7 @@
       "evasion": 6,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Patterned to match the forest floor \u2014 and the boots that crossed it.",
+      "lore": "The soles are cut to leave deer tracks.",
       "drop_weights": [
         15,
         65,
@@ -275,7 +275,7 @@
       "evasion": 6,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Government issue. Blood-stained at the seams.",
+      "lore": "One size, issued to everyone.",
       "drop_weights": [
         12,
         60,
@@ -319,7 +319,7 @@
       "evasion": 7,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Soft soles, double-stitched. Worn by those who don't want to be heard.",
+      "lore": "Double-stitched soles that don't squeak.",
       "drop_weights": [
         8,
         55,
@@ -360,7 +360,7 @@
       "flavor_tags": [
         "lightning"
       ],
-      "lore": "Iron plates over felt. Heavy enough to be heard.",
+      "lore": "For kicking doors that aren't locked.",
       "drop_weights": [
         0,
         18,
@@ -405,7 +405,7 @@
       "evasion": 10,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Lightly enchanted. Each step shorter than the last.",
+      "lore": "Every shoelace is enchanted, including the knots.",
       "drop_weights": [
         0,
         15,
@@ -444,7 +444,7 @@
       "evasion": 10,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Built for the watch. Built for the charge.",
+      "lore": "Padded at the knee for people who stand still for a living.",
       "drop_weights": [
         0,
         12,
@@ -488,7 +488,7 @@
       "evasion": 15,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "First through the breach. Last to leave the field.",
+      "lore": "The toes are dented from doors.",
       "drop_weights": [
         0,
         0,
@@ -532,7 +532,7 @@
       "evasion": 15,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Lightning never quite catches them.",
+      "lore": "Their first owner outran a thunderstorm to win a bet.",
       "drop_weights": [
         0,
         0,
@@ -574,7 +574,7 @@
       "flavor_tags": [
         "lightning"
       ],
-      "lore": "Each step leaves a shallow crater in stone.",
+      "lore": "Please don't jump upstairs.",
       "drop_weights": [
         0,
         0,
@@ -620,7 +620,7 @@
       "evasion": 21,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Heels barely brush the ground.",
+      "lore": "You leave no footprints and you never wear out the heels.",
       "drop_weights": [
         0,
         0,
@@ -660,7 +660,7 @@
       "evasion": 21,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn at the head of the column. Always.",
+      "lore": "Made for a king who marched at the front and complained about it.",
       "drop_weights": [
         0,
         0,
@@ -704,7 +704,7 @@
       "evasion": 24,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Silent on stone, silent on grass, silent on graves.",
+      "lore": "There's a returns label inside with someone else's name on it.",
       "drop_weights": [
         0,
         0,
@@ -744,7 +744,7 @@
       "flavor_tags": [
         "lightning"
       ],
-      "lore": "What the wearer steps on does not get up.",
+      "lore": "Somebody has scraped a village off the bottom.",
       "drop_weights": [
         0,
         0,
@@ -790,7 +790,7 @@
       "evasion": 24,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Crackles when struck. Doesn't always wait to be struck.",
+      "lore": "Shaking hands is a bad idea for the first hour.",
       "drop_weights": [
         0,
         0,
@@ -864,7 +864,7 @@
         "of_swiftness"
       ],
       "item_tier": 1,
-      "lore": "The metal is warm even at midnight. Undead dare not touch it.",
+      "lore": "Still warm from a sun that isn't ours.",
       "name": "Sunsteel Worn Sandals",
       "rarity": "rare",
       "slot": "boots",
@@ -911,7 +911,7 @@
         "of_haste"
       ],
       "item_tier": 1,
-      "lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+      "lore": "Its shadow points the wrong way.",
       "name": "Voidwrought Leather Boots",
       "rarity": "uncommon",
       "slot": "boots",
@@ -959,7 +959,7 @@
         "of_the_bear"
       ],
       "item_tier": 2,
-      "lore": "Bleached past white into a color the eye cannot name.",
+      "lore": "Bleached by something at the bottom of a well.",
       "name": "Pale Soldier's Greaves",
       "overlay": "boots_soldier_greaves",
       "rarity": "uncommon",
@@ -1003,7 +1003,7 @@
         "of_the_cat"
       ],
       "item_tier": 2,
-      "lore": "Indigo so dark it reads as black until light hits the right angle.",
+      "lore": "Looks black until you hold it up to a torch.",
       "name": "Nightblue Ranger Boots",
       "overlay": "boots_ranger",
       "rarity": "rare",
@@ -1056,7 +1056,7 @@
         "of_swiftness"
       ],
       "item_tier": 4,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Earthshaker Treads",
       "overlay": "boots_earthshaker",
       "rarity": "epic",
@@ -1076,7 +1076,7 @@
       "evasion": 12,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Stitched from dryad-blessed leaves. The wearer steps on tomorrow's grass.",
+      "lore": "Stitched from dryad leaves, and good until autumn.",
       "drop_weights": [
         0,
         0,
@@ -1112,7 +1112,7 @@
       "evasion": 12,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Worn-in soles. Always step on the right side of the doorway.",
+      "lore": "They have found a coin on the pavement every day for years.",
       "drop_weights": [
         0,
         8,
@@ -1154,7 +1154,7 @@
       "flavor_tags": [
         "lightning"
       ],
-      "lore": "The mountain does not hurry. Neither, now, do you.",
+      "lore": "You'll get there when the mountain does.",
       "drop_weights": [
         0,
         0,
@@ -1189,6 +1189,45 @@
         "mode": "normal"
       },
       "overlay": "boots_earthshaker"
+    },
+    {
+      "id": "inn_boots",
+      "name": "The Trainer's Boots",
+      "slot": "boots",
+      "rarity": "uncommon",
+      "tile": "boots_brown.png",
+      "base_type": "leather_boots",
+      "armor": 4,
+      "evasion": 4,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Buried twice. Chewed throughout.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_swiftness",
+        "of_the_cat"
+      ],
+      "affix_pool": {
+        "of_finesse": 22,
+        "of_might": 12,
+        "of_wisdom": 10,
+        "of_vitality": 14,
+        "of_the_bear": 16,
+        "of_the_cat": 26,
+        "of_haste": 26,
+        "of_regen": 10,
+        "of_avarice": 5,
+        "of_swiftness": 4
+      },
+      "inn_find": "dog"
     }
   ]
 }

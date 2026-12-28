@@ -22,7 +22,7 @@
       "evasion": 18,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Carried to a thousand battles. Always returned home.",
+      "lore": "Brought home from a thousand battles, twice with the hands still in.",
       "drop_weights": [
         0,
         15,
@@ -77,7 +77,7 @@
       "evasion": 18,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "They lead. The rest of the body follows.",
+      "lore": "The cuffs are lace. Nobody laughs twice.",
       "drop_weights": [
         0,
         0,
@@ -172,7 +172,7 @@
       "evasion": 2,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Brass studs at the knuckle. Loud where it lands.",
+      "lore": "Hard to do up buttons in.",
       "drop_weights": [
         40,
         35,
@@ -266,7 +266,7 @@
       "evasion": 5,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Articulated steel \u2014 every knuckle covers itself.",
+      "lore": "Every knuckle has its own hinge, and every hinge needs oil.",
       "drop_weights": [
         5,
         40,
@@ -315,7 +315,7 @@
       "evasion": 7,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Lighter than they should be. Stronger too.",
+      "lore": "Lined with mole.",
       "drop_weights": [
         0,
         15,
@@ -415,7 +415,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Each ring inlaid by hand, said to deflect spite.",
+      "lore": "You could have worn ten rings, but this is tidier.",
       "drop_weights": [
         0,
         0,
@@ -465,7 +465,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Fingerprints of an old champion still on the grip.",
+      "lore": "The right one is worn through at the pointing finger.",
       "drop_weights": [
         0,
         0,
@@ -517,7 +517,7 @@
       "flavor_tags": [
         "lightning"
       ],
-      "lore": "The leather hisses faintly, as though it remembers.",
+      "lore": "Your hair will do that until you take them off.",
       "drop_weights": [
         0,
         0,
@@ -610,7 +610,7 @@
         "of_the_bear"
       ],
       "item_tier": 3,
-      "lore": "A rime of ice will not melt, no matter how warm the room.",
+      "lore": "The ice on it has never melted, even in the Forge.",
       "name": "Frostbound Dwarven Gloves",
       "rarity": "epic",
       "slot": "gloves",
@@ -667,7 +667,7 @@
         "of_the_bear"
       ],
       "item_tier": 3,
-      "lore": "Indigo so dark it reads as black until light hits the right angle.",
+      "lore": "Looks black until you hold it up to a torch.",
       "name": "Nightblue Dwarven Gloves",
       "rarity": "rare",
       "slot": "gloves",
@@ -685,7 +685,7 @@
       "evasion": 8,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Each finger underwritten with a verse the wearer half-remembers.",
+      "lore": "There's a verse on each finger, so point carefully.",
       "drop_weights": [
         0,
         0,
@@ -724,7 +724,7 @@
       "evasion": 8,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Wraps two fingers and a thumb. The other digits do their own work.",
+      "lore": "Leaves two fingers free for being rude.",
       "drop_weights": [
         0,
         0,
@@ -764,7 +764,7 @@
       "evasion": 2,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "The wolves recognized them. Grum did not survive that recognition.",
+      "lore": "Made from Grum's favourite wolves, and the other wolves noticed.",
       "drop_weights": [
         0,
         30,
@@ -802,7 +802,7 @@
       "evasion": 6,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Wrapped tight around the knuckles. Quiet on the wrist.",
+      "lore": "Three yards of silk and a knot nobody taught you.",
       "drop_weights": [
         60,
         30,
@@ -847,7 +847,7 @@
       "evasion": 7,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Wrapped each morning, with a prayer pressed into the knot.",
+      "lore": "Prayers written on the inside, in case you forget mid-punch.",
       "drop_weights": [
         20,
         50,
@@ -888,7 +888,7 @@
       "evasion": 3,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Stone gauntlets, threaded with old web. The webs hold longer than the stone.",
+      "lore": "He knitted them, out of granite, and won't say how.",
       "drop_weights": [
         0,
         0,
@@ -932,7 +932,7 @@
       "evasion": 11,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Every blow lands like a hammer. Every blow takes as long.",
+      "lore": "They hit like a dropped anvil and arrive about as fast.",
       "drop_weights": [
         0,
         0,

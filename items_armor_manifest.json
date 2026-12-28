@@ -189,7 +189,7 @@
       "evasion": 5,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Mended often. Keeps falling apart.",
+      "lore": "More patch than robe by now.",
       "drop_weights": [
         80,
         15,
@@ -274,7 +274,7 @@
       "evasion": 2,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Iron rivets in a leather grid. Doesn't catch on fences.",
+      "lore": "The rivets stop blades. The leather stops the rivets.",
       "drop_weights": [
         55,
         35,
@@ -315,7 +315,7 @@
       "evasion": 2,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Cheap and reliable. Heavy on the shoulders.",
+      "lore": "Iron plates sewn into a coat by somebody paid per plate.",
       "drop_weights": [
         50,
         35,
@@ -356,7 +356,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Dyed in grass-shadow. Nobody sees it coming.",
+      "lore": "Grass-green, so the scouts in the snow had a hard winter.",
       "drop_weights": [
         15,
         65,
@@ -402,7 +402,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Each ring closed cleanly. A craftsman's pride.",
+      "lore": "Eleven thousand rings, closed by one very patient dwarf.",
       "drop_weights": [
         12,
         60,
@@ -443,7 +443,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Lighter than air, by all accounts.",
+      "lore": "Supple, green and cut for someone with no shoulders.",
       "drop_weights": [
         8,
         55,
@@ -484,7 +484,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Not pretty. Not subtle. Stops things.",
+      "lore": "Some of the rings are door hinges.",
       "drop_weights": [
         12,
         55,
@@ -525,7 +525,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Each scale overlaps the next. Almost fish.",
+      "lore": "Rust starts under the arms.",
       "drop_weights": [
         5,
         50,
@@ -567,7 +567,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Strips of steel over linen. A compromise that works.",
+      "lore": "Steel strips riveted to linen, for people who couldn't afford plate.",
       "drop_weights": [
         0,
         18,
@@ -609,7 +609,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Bands ring against each other when you walk.",
+      "lore": "You can hear it coming from two rooms away.",
       "drop_weights": [
         0,
         15,
@@ -651,7 +651,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Mithril-scaled, light as silk, strong as steel.",
+      "lore": "Mithril scales sewn on silk, one at a time.",
       "drop_weights": [
         0,
         12,
@@ -693,7 +693,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "It bleeds when struck. The bleeding stops on its own.",
+      "lore": "Cuts in it close up overnight, sometimes around a finger.",
       "drop_weights": [
         0,
         8,
@@ -735,7 +735,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Forged plates. Heavy. Honest.",
+      "lore": "Takes twenty minutes and a friend to put on.",
       "drop_weights": [
         0,
         0,
@@ -777,7 +777,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Always damp. Smells faintly of bog.",
+      "lore": "Smells of bog, and after a day so do you.",
       "drop_weights": [
         0,
         0,
@@ -826,7 +826,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Cold to the touch. Colder when struck.",
+      "lore": "Wear something thick underneath.",
       "drop_weights": [
         0,
         0,
@@ -859,7 +859,7 @@
         "of_max_health": 5
       },
       "default_tint": {
-        "hue": 200,
+        "hue": 0,
         "sat": 1.1,
         "mode": "normal"
       }
@@ -875,7 +875,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Warm where you wear it. Warmer where it strikes.",
+      "lore": "Never needs drying.",
       "drop_weights": [
         0,
         0,
@@ -907,9 +907,10 @@
         "of_max_health": 5
       },
       "default_tint": {
-        "hue": 0,
+        "hue": 5,
         "sat": 1.2,
-        "mode": "normal"
+        "mode": "colorize",
+        "colorize_strength": 1.0
       }
     },
     {
@@ -923,7 +924,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "The colors shift with what's looking at it.",
+      "lore": "Changes colour to match whatever is about to hit you.",
       "drop_weights": [
         0,
         0,
@@ -971,7 +972,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Built around the spine of something that never stopped flying.",
+      "lore": "One scale is missing over the heart, same as on the wyrm.",
       "drop_weights": [
         0,
         0,
@@ -1013,7 +1014,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Light bends around it. So do gazes.",
+      "lore": "Hard to find in the wardrobe.",
       "drop_weights": [
         0,
         0,
@@ -1056,7 +1057,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Each scale catches the sun. Catches the spell, too.",
+      "lore": "Worth more than the vault it was kept in.",
       "drop_weights": [
         0,
         0,
@@ -1088,7 +1089,7 @@
         "of_max_health": 5
       },
       "default_tint": {
-        "hue": 45,
+        "hue": 0,
         "sat": 1.15,
         "mode": "normal"
       }
@@ -1104,7 +1105,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn by saints, briefly. Always returned.",
+      "lore": "Four saints have worn it. The stains are communion wine, officially.",
       "drop_weights": [
         0,
         0,
@@ -1154,7 +1155,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Living crystal grown over a hauberk. Hums in melee.",
+      "lore": "Living crystal, grown over a suit of mail by someone with a lot of time.",
       "drop_weights": [
         0,
         0,
@@ -1196,7 +1197,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn by a king who refused to take it off.",
+      "lore": "He gave away the kingdom and kept the armor.",
       "drop_weights": [
         0,
         0,
@@ -1239,7 +1240,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Anyone who wears it makes one terrible decision. They survive it.",
+      "lore": "The last owner is remembered for one decision.",
       "drop_weights": [
         0,
         0,
@@ -1281,7 +1282,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Bad things happen near it. Worse things happen when struck.",
+      "lore": "Embroidered with a constellation that has since exploded.",
       "drop_weights": [
         0,
         0,
@@ -1323,7 +1324,7 @@
       "evasion": 1,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Cured rough. Smells like a forge.",
+      "lore": "Cured in something the orcs won't discuss.",
       "drop_weights": [
         70,
         22,
@@ -1362,7 +1363,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Hammered hot, riveted cold. Effective.",
+      "lore": "Hammered hot and handed over hot.",
       "drop_weights": [
         15,
         60,
@@ -1403,7 +1404,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Looks like it was bashed into shape. It was.",
+      "lore": "Beaten into shape over the previous owner.",
       "drop_weights": [
         0,
         18,
@@ -1445,7 +1446,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Raw hide, still healing slowly. So is the wearer.",
+      "lore": "Still healing where it was cut. Trim it every few weeks.",
       "drop_weights": [
         10,
         50,
@@ -1487,7 +1488,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Dappled jade. Worn by a wyrm who poisoned cities.",
+      "lore": "The dragon poisoned two cities before somebody thought of a longer spear.",
       "drop_weights": [
         0,
         0,
@@ -1520,7 +1521,7 @@
         "of_max_health": 5
       },
       "default_tint": {
-        "hue": 120,
+        "hue": 0,
         "sat": 1.1,
         "mode": "normal"
       }
@@ -1536,7 +1537,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Patchwork brown. Spat sticky napalm.",
+      "lore": "The mottled dragon spat burning tar. Some of it is still on here.",
       "drop_weights": [
         0,
         0,
@@ -1579,7 +1580,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Spectral wyrm. Spell-thirsty even in death.",
+      "lore": "The dragon had been dead for a century when they took it, and it complained.",
       "drop_weights": [
         0,
         0,
@@ -1628,7 +1629,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Liquid sheen. Always slightly off-pace with the rest of the world.",
+      "lore": "It pours itself on.",
       "drop_weights": [
         0,
         0,
@@ -1671,7 +1672,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Lighter than the mail. Darker than the void.",
+      "lore": "Nobody has seen a shadow dragon, though several people have been eaten by one.",
       "drop_weights": [
         0,
         0,
@@ -1719,7 +1720,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Fades in and out of solid the longer the wearer stands still.",
+      "lore": "Fades out if you stand still, which has made it hard to sell.",
       "drop_weights": [
         0,
         0,
@@ -1762,7 +1763,7 @@
       "evasion": 12,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Light enough to be silly. Strong enough to be feared.",
+      "lore": "Pink, unless you say so out loud.",
       "drop_weights": [
         0,
         0,
@@ -1809,7 +1810,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Hot to the touch. Cold to the things hitting it.",
+      "lore": "Wash cold.",
       "drop_weights": [
         0,
         0,
@@ -1851,7 +1852,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn by the wyrm who claimed the title. Briefly.",
+      "lore": "The Dragon King reigned for one long weekend.",
       "drop_weights": [
         0,
         0,
@@ -1893,7 +1894,7 @@
       "evasion": 12,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Worn by Zhor, who could not be found. Or hurt.",
+      "lore": "Zhor had one good coat and three hundred enemies.",
       "drop_weights": [
         0,
         0,
@@ -1937,7 +1938,7 @@
       "flavor_tags": [
         "dark"
       ],
-      "lore": "Dimmer than the room around it. Always.",
+      "lore": "Dropped on a dark floor once and not found until spring.",
       "drop_weights": [
         0,
         0,
@@ -2009,7 +2010,7 @@
         "of_finesse"
       ],
       "item_tier": 1,
-      "lore": "Smithed somewhere between worlds. The shadow it casts is wrong.",
+      "lore": "Its shadow points the wrong way.",
       "name": "Voidwrought Leather Jerkin",
       "rarity": "uncommon",
       "slot": "armor",
@@ -2058,7 +2059,7 @@
         "of_vitality"
       ],
       "item_tier": 3,
-      "lore": "An alloy out of fashion in this century. The shine is unmistakable.",
+      "lore": "This was very fashionable about eighty years ago.",
       "name": "Rose-gold Banded Mail",
       "rarity": "epic",
       "slot": "armor",
@@ -2108,7 +2109,7 @@
         "of_vitality"
       ],
       "item_tier": 3,
-      "lore": "Cathedral-gold leaf, beaten thin and prayed over for a hundred years.",
+      "lore": "Gold leaf over something cheaper.",
       "name": "Gilded Orcish Platemail",
       "rarity": "epic",
       "slot": "armor",
@@ -2159,7 +2160,7 @@
         "of_wisdom"
       ],
       "item_tier": 2,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Scout's Robe",
       "rarity": "uncommon",
       "slot": "armor",
@@ -2208,7 +2209,7 @@
         "of_finesse"
       ],
       "item_tier": 1,
-      "lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+      "lore": "Cut from a single piece of jade, with one careful repair.",
       "name": "Jade-forged Tattered Hide",
       "rarity": "rare",
       "slot": "armor",
@@ -2257,7 +2258,7 @@
         "of_finesse"
       ],
       "item_tier": 1,
-      "lore": "Carries its own slow heat. Embers drift from it when struck.",
+      "lore": "Sheds sparks when it hits. Keep it off the carpet.",
       "name": "Embered Orcish Leather",
       "rarity": "rare",
       "slot": "armor",
@@ -2276,7 +2277,7 @@
       "evasion": 4,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Sloughs and re-knits with each meal. Smells worse than its previous owner.",
+      "lore": "Regrows after every meal, and smells like all of them.",
       "drop_weights": [
         0,
         0,
@@ -2313,7 +2314,7 @@
       "flavor_tags": [
         "dark"
       ],
-      "lore": "Three sigils per wrap. The sigils outlast the linen.",
+      "lore": "Slightly used, by one careful owner, for three thousand years.",
       "drop_weights": [
         0,
         0,
@@ -2356,7 +2357,7 @@
       "evasion": 0,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Becomes the wearer's skin where it touches it. Take it off carefully.",
+      "lore": "Sticks to your skin after an hour. Soak before removing.",
       "drop_weights": [
         0,
         0,
@@ -2398,7 +2399,7 @@
       "evasion": 8,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Patched with whatever the previous owner had no further use for.",
+      "lore": "Every pocket is from a different coat.",
       "drop_weights": [
         0,
         12,
@@ -2431,7 +2432,7 @@
       "base_type": "armor_hollow",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Woven for a body that gave up holding anything. The auras do not mind the emptiness; they prefer it.",
+      "lore": "Fits best if you haven't eaten.",
       "drop_weights": [
         10,
         30,
@@ -2464,7 +2465,7 @@
       "evasion": 7,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn open at the chest. Its owners preferred it that way.",
+      "lore": "Worn open at the chest in all weathers.",
       "drop_weights": [
         0,
         0,

@@ -108,7 +108,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Dented in too many places to count.",
+      "lore": "The dents are all on the same side.",
       "drop_weights": [
         80,
         15,
@@ -148,7 +148,7 @@
       "evasion": 4,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Soft leather. Better than nothing.",
+      "lore": "Better than hair.",
       "drop_weights": [
         80,
         15,
@@ -188,7 +188,7 @@
       "evasion": 2,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Cold iron. Better than soft leather.",
+      "lore": "Cold in the morning and loud in the rain.",
       "drop_weights": [
         70,
         20,
@@ -228,7 +228,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Quilted layers absorb the worst of it.",
+      "lore": "Meant to go under a helmet. You don't have a helmet.",
       "drop_weights": [
         55,
         30,
@@ -271,7 +271,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "A flourish that announces a fight.",
+      "lore": "The feather is from a tengu, who was not asked.",
       "drop_weights": [
         50,
         35,
@@ -314,7 +314,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Drawn close, the wearer's face becomes weather.",
+      "lore": "There's half a sandwich in the lining.",
       "drop_weights": [
         45,
         35,
@@ -356,7 +356,7 @@
       "evasion": 5,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "A common soldier's helm. Practical to a fault.",
+      "lore": "Also a kettle.",
       "drop_weights": [
         15,
         65,
@@ -441,7 +441,7 @@
       "evasion": 5,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "So light you forget it isn't your own scalp.",
+      "lore": "Has holes cut for the ears, too high up for yours.",
       "drop_weights": [
         8,
         55,
@@ -484,7 +484,7 @@
       "evasion": 5,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "The runes don't quite stay still in lamplight.",
+      "lore": "Runes for luck on the front, the owner's address on the back.",
       "drop_weights": [
         5,
         50,
@@ -527,7 +527,7 @@
       "evasion": 7,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Heavy and hot. Worth it when the blow comes.",
+      "lore": "You can see about a third of the fight.",
       "drop_weights": [
         0,
         18,
@@ -576,7 +576,7 @@
       "evasion": 7,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "All eyes, no expression. Effective.",
+      "lore": "Whoever is in there, they had soup for lunch.",
       "drop_weights": [
         0,
         15,
@@ -625,7 +625,7 @@
       "evasion": 7,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Only the truly wise wear something this silly.",
+      "lore": "A wide brim, for reading in the rain.",
       "drop_weights": [
         0,
         10,
@@ -713,7 +713,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "It looks at the battlefield differently.",
+      "lore": "The slit was cut narrow so he couldn't see the odds.",
       "drop_weights": [
         0,
         0,
@@ -757,7 +757,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Cold cloth. Things see less of you while you wear it.",
+      "lore": "Goes cold when something dead walks in, so in here it's always cold.",
       "drop_weights": [
         0,
         0,
@@ -800,7 +800,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Carved from a wyrm too old to remember its hatchling name.",
+      "lore": "Carved from the skull of a wyrm that died of old age, whatever the carver says.",
       "drop_weights": [
         0,
         0,
@@ -843,7 +843,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "The bindings hum when spells fly nearby.",
+      "lore": "Wrapped in copper wire by a mage who'd been struck by lightning twice.",
       "drop_weights": [
         0,
         0,
@@ -937,7 +937,7 @@
       "evasion": 16,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "It refracts more than light.",
+      "lore": "Casts little rainbows, which undermines the effect.",
       "drop_weights": [
         0,
         0,
@@ -981,7 +981,7 @@
       "evasion": 16,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Rests just above the head. Doesn't ask permission.",
+      "lore": "Floats a hand's width above your head. Mind the doorways.",
       "drop_weights": [
         0,
         0,
@@ -1026,7 +1026,7 @@
       "evasion": 18,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "It thinks for you. You don't always agree.",
+      "lore": "It came up with this description.",
       "drop_weights": [
         0,
         0,
@@ -1115,7 +1115,7 @@
       "evasion": 18,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Worn by the last knight to challenge the wyrm. Briefly worn by the wyrm afterward.",
+      "lore": "Worn by the last knight to challenge the wyrm, then for a while by the wyrm.",
       "drop_weights": [
         0,
         0,
@@ -1164,7 +1164,7 @@
       "evasion": 18,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "It remembers every order it ever wore.",
+      "lore": "Four enormous gems, and one of them is glass.",
       "drop_weights": [
         0,
         0,
@@ -1209,7 +1209,7 @@
       "evasion": 18,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Six hands forged it. Five of them disagreed.",
+      "lore": "Designed by six councillors, which is why it has two fronts.",
       "drop_weights": [
         0,
         0,
@@ -1259,7 +1259,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Bells included. They jingle even on the dead.",
+      "lore": "The bells were the king's idea.",
       "drop_weights": [
         40,
         35,
@@ -1303,7 +1303,7 @@
       "evasion": 7,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "The mask sees what the wearer hasn't. Yet.",
+      "lore": "Somebody painted the eyes in after it was finished.",
       "drop_weights": [
         0,
         12,
@@ -1346,7 +1346,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "It sees in the dark. It sees the dark.",
+      "lore": "Issued to the night shift.",
       "drop_weights": [
         0,
         0,
@@ -1394,7 +1394,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Worn by mountain-thanes who never quite died.",
+      "lore": "Every dent has a name, and the thanes will tell you all of them.",
       "drop_weights": [
         0,
         0,
@@ -1444,7 +1444,7 @@
       "evasion": 16,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Issued to the lieutenants of the gate. Returned, mostly.",
+      "lore": "Belongs to the Vaults. There's a form to fill in.",
       "drop_weights": [
         0,
         0,
@@ -1492,7 +1492,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Pointier than the regulation hat. Worn by the difficult professors.",
+      "lore": "Two inches taller than the dean's, which was raised at a meeting.",
       "drop_weights": [
         0,
         0,
@@ -1621,7 +1621,7 @@
         "of_the_cat"
       ],
       "item_tier": 3,
-      "lore": "Hard to see in dim light, even when held directly before you.",
+      "lore": "Dyed so dark you'll put it down once and lose it.",
       "name": "Shadowed Green Mask",
       "rarity": "rare",
       "slot": "helm",
@@ -1675,7 +1675,7 @@
         "of_vitality"
       ],
       "item_tier": 2,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Etched Helm",
       "rarity": "rare",
       "slot": "helm",
@@ -1732,7 +1732,7 @@
         "of_regen"
       ],
       "item_tier": 3,
-      "lore": "Shaped from the long bones of something old. It still aches in the cold.",
+      "lore": "Carved from something with very big legs.",
       "name": "Bone Wizard's Hat",
       "rarity": "rare",
       "slot": "helm",
@@ -1750,7 +1750,7 @@
       "evasion": 4,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "The skull beneath remembers older wars. Charging is a virtue.",
+      "lore": "The horns came off a minotaur who was using them at the time.",
       "drop_weights": [
         0,
         0,
@@ -1792,7 +1792,7 @@
       "evasion": 11,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "The first stroke is the one that breaks the sky.",
+      "lore": "You can still talk in it, but everything sounds like an accusation.",
       "drop_weights": [
         0,
         0,
@@ -1834,7 +1834,7 @@
       "flavor_tags": [
         "fire"
       ],
-      "lore": "Worn by every demonspawn who outlived their patron.",
+      "lore": "You'll be brushing it off your shoulders all day.",
       "drop_weights": [
         0,
         0,
@@ -1875,7 +1875,7 @@
       "evasion": 1,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Smolders eternally. Psyche believed the smoke kept her sane. It did not.",
+      "lore": "Psyche said the smoke kept her calm. Her neighbours moved.",
       "drop_weights": [
         0,
         25,
@@ -1915,7 +1915,7 @@
       "evasion": 4,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Five heads. Five jaws. Five voices, none quieting.",
+      "lore": "Five heads on one helmet, all shouting directions.",
       "drop_weights": [
         0,
         0,
@@ -1957,7 +1957,7 @@
       "evasion": 6,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Cooled lava cut and bound. Heavier than the wearer's head.",
+      "lore": "Poured, not hammered, and then somebody chipped out the eyes.",
       "drop_weights": [
         0,
         0,
@@ -2005,7 +2005,7 @@
       "flavor_tags": [
         "dark"
       ],
-      "lore": "Crowned the most important mound. The chamber accepts no others.",
+      "lore": "Found at the top of the pile, still on.",
       "drop_weights": [
         0,
         0,
@@ -2044,7 +2044,7 @@
       "evasion": 8,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "She knew every animal trail in the forest. Wear her helm; their secrets are yours.",
+      "lore": "She knew every animal in the forest, and owed money to most of them.",
       "drop_weights": [
         0,
         0,
@@ -2088,7 +2088,7 @@
       "base_type": "helm_prism",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Cracked through every facet. Light leaves it as every colour at once, and none of them true.",
+      "lore": "Dropped once, in front of everybody.",
       "drop_weights": [
         30,
         12,
@@ -2120,7 +2120,7 @@
       "evasion": 16,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "It drinks from the same well it fills.",
+      "lore": "Pours your mana back in through the top.",
       "drop_weights": [
         0,
         0,
@@ -2251,6 +2251,94 @@
         "mode": "colorize",
         "colorize_strength": 0.4
       }
+    },
+    {
+      "id": "inn_hat",
+      "name": "A Slightly Chewed Hat",
+      "slot": "helm",
+      "rarity": "uncommon",
+      "tile": "inn_hat.png",
+      "base_type": "wizard_hat",
+      "armor": 2,
+      "evasion": 3,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "The last wizard was more than slightly.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_wisdom",
+        "of_arcane_flow"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 18,
+        "of_vitality": 18,
+        "of_the_bear": 22,
+        "of_the_cat": 14,
+        "of_damage": 12,
+        "of_quickcast": 12,
+        "of_resonance": 12,
+        "of_crit": 12,
+        "of_executioner": 8,
+        "of_arcane_flow": 3,
+        "of_thrift": 3,
+        "of_item_rarity": 5,
+        "of_growth": 4
+      },
+      "inn_find": "mimic"
+    },
+    {
+      "id": "inn_crown",
+      "name": "The General's Crown",
+      "slot": "helm",
+      "rarity": "uncommon",
+      "tile": "inn_crown.png",
+      "base_type": "crown",
+      "armor": 5,
+      "evasion": 1,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "He said it was only a game. Then he asked for it back.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_might",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 18,
+        "of_vitality": 18,
+        "of_the_bear": 22,
+        "of_the_cat": 14,
+        "of_damage": 12,
+        "of_quickcast": 12,
+        "of_resonance": 12,
+        "of_crit": 12,
+        "of_executioner": 8,
+        "of_arcane_flow": 3,
+        "of_thrift": 3,
+        "of_item_rarity": 5,
+        "of_growth": 4
+      },
+      "inn_find": "move"
     }
   ]
 }

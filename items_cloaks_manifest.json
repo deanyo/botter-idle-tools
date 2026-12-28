@@ -22,7 +22,7 @@
       "evasion": 36,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Stitched from a thousand rats. They were a problem first.",
+      "lore": "It took a hundred rats and one very odd weekend.",
       "drop_weights": [
         0,
         15,
@@ -75,7 +75,7 @@
       "evasion": 36,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Twilight clings to it. So does whatever's hunting you.",
+      "lore": "Visible from a long way off, which the seller described as a feature.",
       "drop_weights": [
         0,
         0,
@@ -132,7 +132,7 @@
       "flavor_tags": [
         "lightning"
       ],
-      "lore": "When they move, light moves out of the way.",
+      "lore": "Your shadow turns up slightly after you do.",
       "drop_weights": [
         0,
         0,
@@ -190,7 +190,7 @@
       "evasion": 36,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "They've left more places than they've entered.",
+      "lore": "Has thirty-one pockets, and there was something in all of them.",
       "drop_weights": [
         0,
         0,
@@ -248,7 +248,7 @@
       "evasion": 6,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Coarse weave. Keeps the rain out, mostly.",
+      "lore": "Keeps out the rain for the first mile.",
       "drop_weights": [
         50,
         30,
@@ -296,7 +296,7 @@
       "evasion": 5,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Worn in the rain. Still warm enough.",
+      "lore": "There's a map sewn in the lining, of somewhere else.",
       "drop_weights": [
         45,
         32,
@@ -344,7 +344,7 @@
       "evasion": 9,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Hood deep enough to hide a face.",
+      "lore": "A hood deep enough for a face and a snack.",
       "drop_weights": [
         10,
         40,
@@ -394,7 +394,7 @@
       "evasion": 9,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Hood deep enough to hide a face.",
+      "lore": "A hood deep enough for a face and a snack.",
       "drop_weights": [
         5,
         40,
@@ -444,7 +444,7 @@
       "evasion": 14,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Tailored for those who do not wish to be seen.",
+      "lore": "Grey, the exact grey of the wall behind you.",
       "drop_weights": [
         0,
         15,
@@ -495,7 +495,7 @@
       "evasion": 14,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Tailored for those who do not wish to be seen.",
+      "lore": "Grey, the exact grey of the wall behind you.",
       "drop_weights": [
         0,
         10,
@@ -599,7 +599,7 @@
       "evasion": 22,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Silk so fine the wind passes through it twice.",
+      "lore": "Silk, and the one thing he never got blood on.",
       "drop_weights": [
         0,
         0,
@@ -690,7 +690,7 @@
         "of_finesse"
       ],
       "item_tier": 1,
-      "lore": "Static raises the hairs on your arm. A faint hum, always present.",
+      "lore": "Struck by lightning once, and it has never settled down.",
       "name": "Stormtouched Traveler's Cloak",
       "overlay": "cloak_travelers",
       "rarity": "rare",
@@ -747,7 +747,7 @@
         "of_the_cat"
       ],
       "item_tier": 1,
-      "lore": "Damp green spores drift from every notch \u2014 they twitch toward warm flesh.",
+      "lore": "Left in a swamp for a century. The moss is load-bearing.",
       "name": "Mossy Traveler's Cloak",
       "overlay": "cloak_travelers",
       "rarity": "uncommon",
@@ -810,7 +810,7 @@
         "of_the_cat"
       ],
       "item_tier": 1,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Stormtouched Traveler's Cloak",
       "overlay": "cloak_travelers",
       "rarity": "uncommon",
@@ -869,7 +869,7 @@
         "of_the_cat"
       ],
       "item_tier": 1,
-      "lore": "Hard to see in dim light, even when held directly before you.",
+      "lore": "Dyed so dark you'll put it down once and lose it.",
       "name": "Shadowed Leather Cloak",
       "overlay": "cloak_leather",
       "rarity": "uncommon",
@@ -889,7 +889,7 @@
       "evasion": 24,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "It dries the wood of every forest it walks through.",
+      "lore": "Sticky in summer. Bees follow you.",
       "drop_weights": [
         0,
         0,
@@ -930,7 +930,7 @@
       "evasion": 16,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Catches the air the wearer's wings would have, were they still there.",
+      "lore": "Cut with slits for wings, so it's draughty on everyone else.",
       "drop_weights": [
         0,
         0,
@@ -972,7 +972,7 @@
       "flavor_tags": [
         "vampiric"
       ],
-      "lore": "Folded shadow with a salt taste. Closes around the neck like a kiss.",
+      "lore": "Don't chew the collar.",
       "drop_weights": [
         0,
         0,
@@ -1012,7 +1012,7 @@
       "evasion": 18,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Pinned to the back of every orc warlord. Most are too proud to drop it.",
+      "lore": "Every orc warlord wears one, and they all say theirs is the original.",
       "drop_weights": [
         0,
         0,
@@ -1052,7 +1052,7 @@
       "evasion": 12,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Each scale grew back twice. The wearer feels the same.",
+      "lore": "Pull off a loose scale and you'll get two back.",
       "drop_weights": [
         0,
         0,
@@ -1094,7 +1094,7 @@
       "evasion": 7,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Ink-stained at the cuffs. Stitched by someone in a hurry.",
+      "lore": "Ink on the cuffs, and answers inside the hem.",
       "drop_weights": [
         55,
         30,
@@ -1142,7 +1142,7 @@
       "flavor_tags": [
         "fire"
       ],
-      "lore": "Cinders sewn into the lining. Smoulders in the dark.",
+      "lore": "Embers sewn into the lining. Do not store folded.",
       "drop_weights": [
         0,
         0,
@@ -1188,7 +1188,7 @@
       "base_type": "cloak",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Stitched from leaves the grove kept after the season. Each one still drinks light.",
+      "lore": "Rustles. Birds have tried to move in.",
       "drop_weights": [
         0,
         15,
@@ -1229,7 +1229,7 @@
       "flavor_tags": [
         "cold"
       ],
-      "lore": "He stood frozen for ten thousand years. The cold remembers him still.",
+      "lore": "It took four people and a kettle to get it off him.",
       "drop_weights": [
         0,
         0,
@@ -1277,7 +1277,7 @@
       "flavor_tags": [
         "vampiric"
       ],
-      "lore": "Honey clings to the inside. So does whatever the hive intended you to be.",
+      "lore": "A slug's cloak, sticky on both sides.",
       "drop_weights": [
         0,
         0,
@@ -1323,7 +1323,7 @@
       "evasion": 22,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Light as a held breath, and about as sturdy.",
+      "lore": "Light, clear and about as sturdy as it sounds.",
       "drop_weights": [
         0,
         0,
@@ -1370,6 +1370,57 @@
         "sat": 1.2,
         "mode": "normal"
       }
+    },
+    {
+      "id": "inn_linen",
+      "name": "The Spare Linen",
+      "slot": "cloak",
+      "rarity": "uncommon",
+      "tile": "inn_linen.png",
+      "base_type": "cloak",
+      "armor": 3,
+      "evasion": 5,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "About four thousand years old. Hand wash.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_regen",
+        "of_dark_resist"
+      ],
+      "affix_pool": {
+        "of_might": 10,
+        "of_finesse": 12,
+        "of_wisdom": 14,
+        "of_vitality": 18,
+        "of_the_bear": 12,
+        "of_the_cat": 22,
+        "of_fire_resist": 14,
+        "of_cold_resist": 14,
+        "of_lightning_resist": 14,
+        "of_holy_resist": 8,
+        "of_poison_resist": 10,
+        "of_dark_resist": 8,
+        "of_arcane_resist": 8,
+        "of_resonance": 12,
+        "of_lingering": 14,
+        "of_haste": 10,
+        "of_regen": 8,
+        "of_plunder": 8,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_swiftness": 4,
+        "of_abundance": 4
+      },
+      "inn_find": "foot"
     }
   ]
 }

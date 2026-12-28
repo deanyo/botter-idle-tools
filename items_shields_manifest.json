@@ -93,7 +93,7 @@
       "evasion": 3,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Round, plain, splintery.",
+      "lore": "A barrel lid with ambitions.",
       "drop_weights": [
         80,
         15,
@@ -184,7 +184,7 @@
       "evasion": 2,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Worn down by decades of arrow strikes.",
+      "lore": "There are eleven arrowheads still in it.",
       "drop_weights": [
         55,
         35,
@@ -278,7 +278,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Light. Almost silly. The dents tell another story.",
+      "lore": "Light enough that it blows away if you put it down outside.",
       "drop_weights": [
         10,
         60,
@@ -325,7 +325,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Iron rim welded over wood. Twice the weight, twice the life.",
+      "lore": "A wooden buckler with an iron rim, added after the first axe.",
       "drop_weights": [
         15,
         65,
@@ -372,7 +372,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Standard issue. Never quite clean.",
+      "lore": "Standard issue, one per guard, deducted from wages.",
       "drop_weights": [
         12,
         60,
@@ -419,7 +419,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Gilt with leaves. Holds blows lightly.",
+      "lore": "Gilded with oak leaves that turn red in autumn.",
       "drop_weights": [
         0,
         18,
@@ -467,7 +467,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Stout, riveted, slightly grumpy.",
+      "lore": "Dwarves call this a dinner plate.",
       "drop_weights": [
         0,
         15,
@@ -510,7 +510,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Engraved against magic. The runes sting when struck.",
+      "lore": "The runes were copied from a church bell.",
       "drop_weights": [
         0,
         12,
@@ -557,7 +557,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Tall as a person. Heavy as a person.",
+      "lore": "Doubles as a door if you find yourself short of one.",
       "drop_weights": [
         0,
         12,
@@ -604,7 +604,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "A wall, briefly portable.",
+      "lore": "Comes with its own stairs. (The stairs are sold separately.)",
       "drop_weights": [
         0,
         0,
@@ -651,7 +651,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Light as a leaf. Doesn't move when hit.",
+      "lore": "A very big leaf.",
       "drop_weights": [
         0,
         0,
@@ -698,7 +698,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Forged from a dragon's claw. The crest still looks angry.",
+      "lore": "Made from one claw. The dragon had others.",
       "drop_weights": [
         0,
         0,
@@ -746,7 +746,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Heavy enough to redefine 'block.'",
+      "lore": "There's an arrow slit in it, and a small flag.",
       "drop_weights": [
         0,
         0,
@@ -793,7 +793,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Half-translucent. Catches things that aren't there yet.",
+      "lore": "You can see straight through it, which makes it hard to trust.",
       "drop_weights": [
         0,
         0,
@@ -842,7 +842,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Borne in front of the line.",
+      "lore": "Front rank only. The second rank stood behind it.",
       "drop_weights": [
         0,
         0,
@@ -889,7 +889,7 @@
       "evasion": 10,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Polished. Dangerous to look into.",
+      "lore": "Basilisks hate this.",
       "drop_weights": [
         0,
         0,
@@ -937,7 +937,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Painted concentric. Ranged attackers find it irresistibly aimable-at.",
+      "lore": "A shield with a target painted on it, bought by someone who did not think it through.",
       "drop_weights": [
         0,
         0,
@@ -979,7 +979,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Every blow rings out. Half a mile away, things wake up.",
+      "lore": "Dinner is served on every floor at once.",
       "drop_weights": [
         0,
         0,
@@ -1021,7 +1021,7 @@
       "evasion": 3,
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Filigreed silver vines. The vines grow if you stop looking.",
+      "lore": "The silver vines have grown over the maker's name.",
       "drop_weights": [
         8,
         55,
@@ -1068,7 +1068,7 @@
       "evasion": 5,
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Heavier than its size. Heavier than its weight.",
+      "lore": "The size of a pie and the weight of the oven.",
       "drop_weights": [
         0,
         12,
@@ -1116,7 +1116,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Donald lost it once. Briefly.",
+      "lore": "Donald swears it was in his other bag.",
       "drop_weights": [
         0,
         0,
@@ -1158,7 +1158,7 @@
       "evasion": 7,
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Forged in deep halls. Inherited.",
+      "lore": "Nine generations have carried it, and the ninth would like something lighter.",
       "drop_weights": [
         0,
         0,
@@ -1205,7 +1205,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Bears the same crest as the blade. Worn together. Buried apart.",
+      "lore": "He carried it for show and never once needed it.",
       "drop_weights": [
         0,
         0,
@@ -1253,7 +1253,7 @@
       "evasion": 12,
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn by spell-eaters. Charred at the cuffs.",
+      "lore": "Scorched, frozen, struck by lightning and still under warranty.",
       "drop_weights": [
         0,
         0,
@@ -1337,7 +1337,7 @@
         "of_warding"
       ],
       "item_tier": 2,
-      "lore": "Bleached past white into a color the eye cannot name.",
+      "lore": "Bleached by something at the bottom of a well.",
       "name": "Pale Elven Targe",
       "rarity": "rare",
       "slot": "shield",
@@ -1389,7 +1389,7 @@
         "of_the_bear"
       ],
       "item_tier": 4,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Tower Shield",
       "rarity": "rare",
       "slot": "shield",
@@ -1445,7 +1445,7 @@
         "of_warding"
       ],
       "item_tier": 5,
-      "lore": "Volcanic glass, edge-flaked razor-sharp by patient hands.",
+      "lore": "Volcanic glass, so don't run a thumb along it to check.",
       "name": "Obsidian Phantom Aegis",
       "overlay": "shield_phantom_aegis",
       "rarity": "legendary",
@@ -1499,7 +1499,7 @@
         "of_the_bear"
       ],
       "item_tier": 4,
-      "lore": "Shaped from the long bones of something old. It still aches in the cold.",
+      "lore": "Carved from something with very big legs.",
       "name": "Bone Donald's Shield",
       "rarity": "epic",
       "slot": "shield",
@@ -1549,7 +1549,7 @@
         "of_the_bear"
       ],
       "item_tier": 3,
-      "lore": "A rime of ice will not melt, no matter how warm the room.",
+      "lore": "The ice on it has never melted, even in the Forge.",
       "name": "Frostbound Dwarven Roundel",
       "rarity": "epic",
       "slot": "shield",
@@ -1603,7 +1603,7 @@
         "of_the_bear"
       ],
       "item_tier": 3,
-      "lore": "Shaped from the long bones of something old. It still aches in the cold.",
+      "lore": "Carved from something with very big legs.",
       "name": "Bone Elven Shield",
       "rarity": "rare",
       "slot": "shield",
@@ -1656,7 +1656,7 @@
         "of_the_bear"
       ],
       "item_tier": 3,
-      "lore": "Plain forged iron, but heavier than the metal alone explains.",
+      "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Dwarven Roundel",
       "rarity": "rare",
       "slot": "shield",
@@ -1676,7 +1676,7 @@
       "evasion": 4,
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Boiled leather over a willow disc. Tougher than it sounds.",
+      "lore": "Boiled leather on willow, and the padding is mostly old socks.",
       "drop_weights": [
         70,
         25,
@@ -1709,6 +1709,138 @@
         "mode": "colorize",
         "colorize_strength": 0.4
       },
+      "block_chance": 8
+    },
+    {
+      "id": "inn_feathers",
+      "name": "First Feathers",
+      "slot": "shield",
+      "rarity": "uncommon",
+      "tile": "inn_feathers.png",
+      "base_type": "buckler",
+      "armor": 1,
+      "evasion": 9,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "The chick has asked for one back.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_finesse",
+        "of_cold_resist"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 8,
+        "of_wisdom": 10,
+        "of_the_bear": 30,
+        "of_fire_resist": 14,
+        "of_cold_resist": 14,
+        "of_lightning_resist": 14,
+        "of_holy_resist": 8,
+        "of_poison_resist": 10,
+        "of_dark_resist": 8,
+        "of_arcane_resist": 8,
+        "of_warding": 8,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "egg",
+      "block_chance": 3
+    },
+    {
+      "id": "inn_mirror",
+      "name": "Nobody's Mirror",
+      "slot": "shield",
+      "rarity": "uncommon",
+      "tile": "inn_mirror.png",
+      "base_type": "buckler",
+      "armor": 5,
+      "evasion": 3,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "You look well in it, probably.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_dark_resist",
+        "of_arcane_resist"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 8,
+        "of_wisdom": 10,
+        "of_the_bear": 30,
+        "of_fire_resist": 14,
+        "of_cold_resist": 14,
+        "of_lightning_resist": 14,
+        "of_holy_resist": 8,
+        "of_poison_resist": 10,
+        "of_dark_resist": 8,
+        "of_arcane_resist": 8,
+        "of_warding": 8,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "mirror",
+      "block_chance": 7
+    },
+    {
+      "id": "inn_plate",
+      "name": "The Plate",
+      "slot": "shield",
+      "rarity": "uncommon",
+      "tile": "inn_plate.png",
+      "base_type": "buckler",
+      "armor": 5,
+      "evasion": 2,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Some egg on it still.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_max_health",
+        "of_the_bear"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 8,
+        "of_wisdom": 10,
+        "of_the_bear": 30,
+        "of_fire_resist": 14,
+        "of_cold_resist": 14,
+        "of_lightning_resist": 14,
+        "of_holy_resist": 8,
+        "of_poison_resist": 10,
+        "of_dark_resist": 8,
+        "of_arcane_resist": 8,
+        "of_warding": 8,
+        "of_max_health": 5,
+        "of_max_res": 2
+      },
+      "inn_find": "breakfast",
       "block_chance": 8
     }
   ]

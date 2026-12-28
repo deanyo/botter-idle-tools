@@ -150,7 +150,7 @@
       "base_type": "ring_protection",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "A whittled circlet. Splinters more than it should.",
+      "lore": "Whittled on a long watch by somebody bored.",
       "drop_weights": [
         80,
         15,
@@ -209,7 +209,7 @@
       "base_type": "ring_strength",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Crude. Almost ceremonial.",
+      "lore": "A child made it, and quite a good one.",
       "drop_weights": [
         80,
         15,
@@ -268,7 +268,7 @@
       "base_type": "ring_evasion",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Bright when new. Green now.",
+      "lore": "Turns your finger green by Thursday.",
       "drop_weights": [
         75,
         18,
@@ -327,7 +327,7 @@
       "base_type": "ring_protection",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Stamped with a rune. The rune doesn't mean anything.",
+      "lore": "The rune on it is a price.",
       "drop_weights": [
         55,
         35,
@@ -388,7 +388,7 @@
       "base_type": "ring_strength",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Heavy enough to feel.",
+      "lore": "Comes off with soap.",
       "drop_weights": [
         55,
         35,
@@ -449,7 +449,7 @@
       "base_type": "ring_protection",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Hammered cold. Will not give.",
+      "lore": "Used to hold a curtain up.",
       "drop_weights": [
         15,
         65,
@@ -510,7 +510,7 @@
       "base_type": "ring_slaying",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Edge-tempered. Sharper than it looks.",
+      "lore": "A link from a much larger chain.",
       "drop_weights": [
         12,
         60,
@@ -695,7 +695,7 @@
       "base_type": "ring_regen",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Glows faintly at night. Heals the same.",
+      "lore": "Cuts close up faster by moonlight, which is no help down here.",
       "drop_weights": [
         0,
         18,
@@ -757,7 +757,7 @@
       "base_type": "ring_strength",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "It watches. It doesn't blink.",
+      "lore": "From an actual tiger. It was a glass eye.",
       "drop_weights": [
         0,
         15,
@@ -819,7 +819,7 @@
       "base_type": "ring_evasion",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "The wearer ducks slightly more than necessary.",
+      "lore": "Arrows go wide of it, and you'd be surprised who's behind you.",
       "drop_weights": [
         0,
         12,
@@ -881,7 +881,7 @@
       "base_type": "ring_poison",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Smells faintly of the sea. Always.",
+      "lore": "Smells of low tide.",
       "drop_weights": [
         0,
         12,
@@ -943,7 +943,7 @@
       "base_type": "ring_fire",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Warm to the touch.",
+      "lore": "The jeweller keeps his tea warm with one of these.",
       "drop_weights": [
         0,
         10,
@@ -1005,7 +1005,7 @@
       "base_type": "ring_cold",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Cold despite the air.",
+      "lore": "Frosts over in your pocket.",
       "drop_weights": [
         0,
         10,
@@ -1067,7 +1067,7 @@
       "base_type": "ring_stealth",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Old. Yellowed. Forgotten by what made it.",
+      "lore": "Yellow with age, or possibly gravy.",
       "drop_weights": [
         0,
         0,
@@ -1129,7 +1129,7 @@
       "base_type": "ring_protection",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Polished beyond reason. Nobody likes the wearer in dim corridors.",
+      "lore": "You can see the whole corridor in it.",
       "drop_weights": [
         0,
         0,
@@ -1190,7 +1190,7 @@
       "base_type": "ring_strength",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Hot to the touch. Hotter when struck.",
+      "lore": "Warm enough to melt candles, so don't gesture at dinner.",
       "drop_weights": [
         0,
         0,
@@ -1253,7 +1253,7 @@
       "base_type": "ring_dexterity",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Green flecks. Always cool.",
+      "lore": "There's a flaw in the stone shaped like a small, cross snake.",
       "drop_weights": [
         0,
         0,
@@ -1317,7 +1317,7 @@
       "base_type": "ring_evasion",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Catches every light source on the floor.",
+      "lore": "Two months' salary for an adventurer, or eleven years for a guard.",
       "drop_weights": [
         0,
         0,
@@ -1379,7 +1379,7 @@
       "base_type": "ring_regen",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Iridescent. Cool against the skin.",
+      "lore": "An oyster worked on this for thirty years.",
       "drop_weights": [
         0,
         0,
@@ -1442,7 +1442,7 @@
       "base_type": "ring_slaying",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Heavy. Worn by people who could afford a target.",
+      "lore": "Worn by people who can afford to be robbed.",
       "drop_weights": [
         0,
         0,
@@ -1505,7 +1505,7 @@
       "base_type": "ring_protection",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Inscribed with a name nobody remembers. Lights up around the right person.",
+      "lore": "She said no.",
       "drop_weights": [
         0,
         0,
@@ -1567,7 +1567,7 @@
       "base_type": "ring_magic",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Eight in one. Or one in eight. Depends who's counting.",
+      "lore": "One of a set of eight. Good luck.",
       "drop_weights": [
         0,
         0,
@@ -1631,7 +1631,7 @@
       "base_type": "ring_protection",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Thick. Indelicate. Effective.",
+      "lore": "Thick enough to use as a nut.",
       "drop_weights": [
         0,
         0,
@@ -1694,7 +1694,7 @@
       "base_type": "ring_stealth",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "The wearer's shadow does not always follow.",
+      "lore": "Your shadow waves back late.",
       "drop_weights": [
         0,
         15,
@@ -1755,7 +1755,7 @@
       "base_type": "ring_dexterity",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "Worn by a fist that ended a war.",
+      "lore": "Belonged to a monk who settled a war with one punch and then went home.",
       "drop_weights": [
         0,
         0,
@@ -1818,7 +1818,7 @@
       "base_type": "ring_magic",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Drained of one mage's worth of magic. Now full of yours.",
+      "lore": "The seer sold it the day before it broke.",
       "drop_weights": [
         10,
         40,
@@ -1879,7 +1879,7 @@
       "base_type": "ring_evasion",
       "item_tier": 1,
       "flavor_tags": [],
-      "lore": "Cool. Fragile-feeling. Doesn't shatter.",
+      "lore": "Dropped six times so far.",
       "drop_weights": [
         55,
         30,
@@ -1940,7 +1940,7 @@
       "base_type": "ring_poison",
       "item_tier": 2,
       "flavor_tags": [],
-      "lore": "Cold. Always cold. Even when hot.",
+      "lore": "Stays cold even in the Forge.",
       "drop_weights": [
         10,
         55,
@@ -2003,7 +2003,7 @@
       "base_type": "ring_protection",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Heavy on the finger. Heavier on the mind.",
+      "lore": "You lean to that side a bit.",
       "drop_weights": [
         0,
         12,
@@ -2064,7 +2064,7 @@
       "base_type": "ring_magic",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Catches every color. Spits some back.",
+      "lore": "Bad luck to buy one for yourself, so you're fine.",
       "drop_weights": [
         0,
         0,
@@ -2127,7 +2127,7 @@
       "base_type": "ring_stealth",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Light declines to land on it. So do gazes.",
+      "lore": "People forget you were in the room.",
       "drop_weights": [
         0,
         0,
@@ -2189,7 +2189,7 @@
       "base_type": "ring_flight",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Heels barely brush the floor while it's worn.",
+      "lore": "Your heels lift off the floor if you laugh.",
       "drop_weights": [
         0,
         0,
@@ -2300,7 +2300,7 @@
         "of_haste"
       ],
       "item_tier": 4,
-      "lore": "Verdigris-greened copper that crackles when storms approach.",
+      "lore": "Goes green at the edges and crackles before a storm.",
       "name": "Coppersworn Wingband",
       "rarity": "epic",
       "slot": "ring",
@@ -2369,7 +2369,7 @@
         "of_haste"
       ],
       "item_tier": 1,
-      "lore": "Damp green spores drift from every notch \u2014 they twitch toward warm flesh.",
+      "lore": "Left in a swamp for a century. The moss is load-bearing.",
       "name": "Mossy Copper Ring",
       "rarity": "uncommon",
       "slot": "ring",
@@ -2440,7 +2440,7 @@
         "of_fire_resist"
       ],
       "item_tier": 4,
-      "lore": "A rime of ice will not melt, no matter how warm the room.",
+      "lore": "The ice on it has never melted, even in the Forge.",
       "name": "Frostbound Ruby Ring",
       "rarity": "legendary",
       "slot": "ring",
@@ -2512,7 +2512,7 @@
         "of_vitality"
       ],
       "item_tier": 3,
-      "lore": "Hard to see in dim light, even when held directly before you.",
+      "lore": "Dyed so dark you'll put it down once and lose it.",
       "name": "Shadowed Moonstone Ring",
       "rarity": "rare",
       "slot": "ring",
@@ -2561,8 +2561,8 @@
       },
       "base_type": "ring_stealth",
       "default_tint": {
-        "hue": 355.8,
-        "mode": "normal",
+        "hue": 355.0,
+        "mode": "colorize",
         "sat": 1.042
       },
       "drop_weights": [
@@ -2582,7 +2582,7 @@
         "of_haste"
       ],
       "item_tier": 4,
-      "lore": "Forged in dragonfire, the metal still glows when blood spills near it.",
+      "lore": "Quenched in dragon's blood, and it never quite washed out.",
       "name": "Crimson Ivory Ring",
       "rarity": "epic",
       "slot": "ring",
@@ -2660,7 +2660,7 @@
         "of_crit"
       ],
       "item_tier": 2,
-      "lore": "Volcanic glass, edge-flaked razor-sharp by patient hands.",
+      "lore": "Volcanic glass, so don't run a thumb along it to check.",
       "name": "Obsidian Agate Ring",
       "rarity": "epic",
       "slot": "ring",
@@ -2710,7 +2710,7 @@
       },
       "base_type": "ring_dexterity",
       "default_tint": {
-        "hue": 147.4,
+        "hue": 25.0,
         "mode": "shimmer",
         "sat": 0.884
       },
@@ -2732,7 +2732,7 @@
         "of_wisdom"
       ],
       "item_tier": 4,
-      "lore": "Carved from one piece of imperial jade. Fault-lines make patterns.",
+      "lore": "Cut from a single piece of jade, with one careful repair.",
       "name": "Jade-forged Emerald Ring",
       "rarity": "legendary",
       "slot": "ring",
@@ -2749,7 +2749,7 @@
       "base_type": "ring_regen",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Tightens with each strike upon a single quarry.",
+      "lore": "Squeezes a little more each time you hit the same thing.",
       "drop_weights": [
         0,
         0,
@@ -2796,7 +2796,7 @@
       "flavor_tags": [
         "cold"
       ],
-      "lore": "Coldblood fangs forged into a coil. Bites the hand it wraps.",
+      "lore": "Put it on fangs outward.",
       "drop_weights": [
         0,
         0,
@@ -2837,7 +2837,7 @@
       "base_type": "ring_magic",
       "item_tier": 3,
       "flavor_tags": [],
-      "lore": "Polished smooth in eight grips at once.",
+      "lore": "Sized for a tentacle, so it spins on a finger.",
       "drop_weights": [
         0,
         0,
@@ -2878,7 +2878,7 @@
       "base_type": "ring_keys",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "Heavy with keys. Frederick collected them. Frederick was, eventually, collected.",
+      "lore": "Sixty keys, and Frederick only ever labelled one: \"not this one\".",
       "drop_weights": [
         0,
         0,
@@ -2924,7 +2924,7 @@
       "flavor_tags": [
         "cold"
       ],
-      "lore": "Dropped in the pool by an aquatic visitor; salt does not weather it.",
+      "lore": "A hermit crab was living in it.",
       "drop_weights": [
         0,
         15,
@@ -2967,7 +2967,7 @@
       "base_type": "ring_flight",
       "item_tier": 4,
       "flavor_tags": [],
-      "lore": "The more it claimed, the richer the spoils. Yet no feast could sate its hunger.",
+      "lore": "Had to be cut off the last three owners.",
       "drop_weights": [
         0,
         0,
@@ -3036,7 +3036,7 @@
       "base_type": "ring_stealth",
       "item_tier": 5,
       "flavor_tags": [],
-      "lore": "It feeds on what you take, and forbids you to mend on your own.",
+      "lore": "Grows into the finger a bit. That's normal.",
       "drop_weights": [
         0,
         0,
@@ -3095,6 +3095,69 @@
         "sat": 1.2,
         "mode": "normal"
       }
+    },
+    {
+      "id": "inn_ring",
+      "name": "Last Orders",
+      "slot": "ring",
+      "rarity": "uncommon",
+      "tile": "inn_ring.png",
+      "base_type": "ring",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "It was at the bottom of the eighth.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_multicast",
+        "of_arcane_flow"
+      ],
+      "affix_pool": {
+        "of_might": 16,
+        "of_finesse": 16,
+        "of_wisdom": 16,
+        "of_vitality": 14,
+        "of_quickcast": 14,
+        "of_resonance": 12,
+        "of_lingering": 12,
+        "of_velocity": 10,
+        "of_multicast": 8,
+        "of_chains": 5,
+        "of_damage": 14,
+        "of_embers": 10,
+        "of_frost": 10,
+        "of_storms": 10,
+        "of_devotion": 8,
+        "of_venom": 8,
+        "of_shadows": 8,
+        "of_runes": 8,
+        "of_fire_resist": 8,
+        "of_cold_resist": 8,
+        "of_lightning_resist": 8,
+        "of_crit": 16,
+        "of_haste": 16,
+        "of_lifesteal": 10,
+        "of_regen": 10,
+        "of_executioner": 8,
+        "of_arcane_flow": 3,
+        "of_arcane_pool": 3,
+        "of_item_rarity": 5,
+        "of_avarice": 5,
+        "of_growth": 4,
+        "of_abundance": 4,
+        "of_str_pct": 4,
+        "of_dex_pct": 4,
+        "of_int_pct": 4,
+        "of_max_res": 2
+      },
+      "inn_find": "mugs"
     }
   ]
 }
