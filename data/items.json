@@ -3900,12 +3900,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"overlay": "urand_pondering_new",
-			"default_tint": {
-				"hue": 270,
-				"sat": 1.0,
-				"mode": "normal"
-			}
+			"overlay": "head_etheric_cage"
 		},
 		{
 			"id": "faerie_dragon",
@@ -4700,7 +4695,7 @@
 			"name": "Battered Skullcap",
 			"slot": "helm",
 			"rarity": "common",
-			"tile": "cap_1.png",
+			"tile": "cap_1_battered.png",
 			"base_type": "skullcap",
 			"armor": 4,
 			"evasion": 3,
@@ -4733,7 +4728,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_brown_gold"
 		},
 		{
 			"id": "iron_skullcap",
@@ -4773,7 +4769,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_iron_1"
 		},
 		{
 			"id": "jesters_cap",
@@ -4817,14 +4814,14 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"overlay": "helm_jesters_cap"
+			"overlay": "head_clown_2"
 		},
 		{
 			"id": "leather_cap",
 			"name": "Leather Cap",
 			"slot": "helm",
 			"rarity": "common",
-			"tile": "cap_2.png",
+			"tile": "cap_1.png",
 			"base_type": "cap",
 			"armor": 3,
 			"evasion": 4,
@@ -4857,14 +4854,15 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_brown_gold"
 		},
 		{
 			"id": "padded_coif",
 			"name": "Padded Coif",
 			"slot": "helm",
 			"rarity": "uncommon",
-			"tile": "cap_jester.png",
+			"tile": "cap_2.png",
 			"base_type": "cap",
 			"armor": 4,
 			"evasion": 3,
@@ -4900,7 +4898,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"overlay": "helm_padded_coif"
+			"overlay": "head_coif_darkred"
 		},
 		{
 			"id": "plumed_helm",
@@ -4943,14 +4941,15 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_plume_pink"
 		},
 		{
 			"id": "ranger_hood",
 			"name": "Ranger's Hood",
 			"slot": "helm",
 			"rarity": "uncommon",
-			"tile": "hat_1.png",
+			"tile": "cap_2_green.png",
 			"base_type": "hood",
 			"armor": 4,
 			"evasion": 3,
@@ -4985,7 +4984,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_hood_green"
 		},
 		{
 			"id": "crested_helm",
@@ -5028,7 +5028,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_iron_2"
 		},
 		{
 			"id": "elven_helm",
@@ -5071,7 +5072,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_elven_brown"
 		},
 		{
 			"id": "etched_helm",
@@ -5114,7 +5116,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_fhelm_gray_3"
 		},
 		{
 			"id": "kettle_helm",
@@ -5156,7 +5159,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_wing_silver"
 		},
 		{
 			"id": "champion_helm",
@@ -5200,7 +5204,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_isildur"
 		},
 		{
 			"id": "green_mask",
@@ -5243,7 +5248,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_helm_green"
 		},
 		{
 			"id": "knights_helm",
@@ -5287,12 +5293,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 220,
-				"sat": 0.6,
-				"mode": "colorize",
-				"colorize_strength": 0.35
-			}
+			"overlay": "head_iron_3"
 		},
 		{
 			"id": "visored_basinet",
@@ -5335,12 +5336,6 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 0.7,
-				"mode": "colorize",
-				"colorize_strength": 0.4
 			}
 		},
 		{
@@ -5385,7 +5380,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_wizard_lavender"
 		},
 		{
 			"id": "dragonbone_helm",
@@ -5428,7 +5424,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_fhelm_gray_3"
 		},
 		{
 			"id": "ego_etched_great_helm",
@@ -5473,11 +5470,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 50,
-				"sat": 1.1,
-				"mode": "normal"
-			}
+			"overlay": "head_yellow_wing"
 		},
 		{
 			"id": "ego_thane",
@@ -5522,12 +5515,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 280,
-				"sat": 1.1,
-				"mode": "colorize",
-				"colorize_strength": 0.35
-			}
+			"overlay": "head_helm_green"
 		},
 		{
 			"id": "ego_visor",
@@ -5571,11 +5559,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 180,
-				"sat": 1.1,
-				"mode": "normal"
-			}
+			"overlay": "head_plume_gilt"
 		},
 		{
 			"id": "spectres_cowl",
@@ -5618,7 +5602,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_wizard_bluegold"
 		},
 		{
 			"id": "warlords_visor",
@@ -5662,7 +5647,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_full_black"
 		},
 		{
 			"id": "wizard_hat_2",
@@ -5706,7 +5692,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_wizard_jade"
 		},
 		{
 			"id": "cornuthaum",
@@ -5750,7 +5737,8 @@
 				"of_thrift": 2,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_cone_blue"
 		},
 		{
 			"id": "crown_of_dyrovepreva",
@@ -5795,14 +5783,15 @@
 				"of_thrift": 6,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_dyrovepreva_new"
 		},
 		{
 			"id": "crystal_crown",
 			"name": "Crystal Crown",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "helmet_art_2.png",
+			"tile": "urand_dyrovepreva_old.png",
 			"base_type": "crown",
 			"armor": 21,
 			"evasion": 16,
@@ -5839,7 +5828,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_dyrovepreva_old"
 		},
 		{
 			"id": "ego_warden",
@@ -5883,18 +5873,14 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.1,
-				"mode": "normal"
-			}
+			"overlay": "head_cheek_red"
 		},
 		{
 			"id": "halo_of_ascension",
 			"name": "Ascendant Halo",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "helmet_art_3.png",
+			"tile": "urand_eternal_torment.png",
 			"base_type": "crown",
 			"armor": 21,
 			"evasion": 16,
@@ -5932,7 +5918,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_eternal_torment"
 		},
 		{
 			"id": "hat_of_pondering",
@@ -5977,7 +5964,8 @@
 				"of_thrift": 2,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_wizard_navy"
 		},
 		{
 			"id": "helm_of_high_council",
@@ -6023,11 +6011,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 45,
-				"sat": 1.2,
-				"mode": "normal"
-			}
+			"overlay": "head_wizard_lightgreen"
 		},
 		{
 			"id": "helm_of_the_dragon",
@@ -6072,11 +6056,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 30,
-				"sat": 1.2,
-				"mode": "normal"
-			}
+			"overlay": "head_dragon_blue"
 		},
 		{
 			"id": "kings_diadem",
@@ -6121,7 +6101,8 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			}
+			},
+			"overlay": "head_crown_ruby"
 		},
 		{
 			"id": "iron_buckler",
@@ -16241,7 +16222,8 @@
 			"slot": "helm",
 			"tile": "green_mask.png",
 			"unique": false,
-			"recolor_of": "green_mask"
+			"recolor_of": "green_mask",
+			"overlay": "head_helm_green"
 		},
 		{
 			"affix_pool": {
@@ -18516,16 +18498,6 @@
 			},
 			"armor": 7,
 			"base_type": "helmet",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18548,7 +18520,8 @@
 			"slot": "helm",
 			"tile": "helmet_2_etched.png",
 			"unique": false,
-			"recolor_of": "etched_helm"
+			"recolor_of": "etched_helm",
+			"overlay": "head_fhelm_gray_3"
 		},
 		{
 			"affix_pool": {
@@ -19359,16 +19332,6 @@
 			},
 			"armor": 10,
 			"base_type": "wizard_hat",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.95,
-					0.92,
-					0.78
-				]
-			},
 			"drop_weights": [
 				3,
 				25,
@@ -19390,8 +19353,9 @@
 			"name": "Bone Wizard's Hat",
 			"rarity": "rare",
 			"slot": "helm",
-			"tile": "wizard_hat_1.png",
-			"unique": false
+			"tile": "wizard_hat_1_bone.png",
+			"unique": false,
+			"overlay": "head_wizard_bone"
 		},
 		{
 			"affix_pool": {
@@ -20488,7 +20452,7 @@
 			"name": "Horn-Bound Helm",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "crested_helmet.png",
+			"tile": "helmet_4.png",
 			"base_type": "great_helm",
 			"armor": 14,
 			"evasion": 4,
@@ -20519,11 +20483,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 25,
-				"sat": 1.0,
-				"mode": "normal"
-			}
+			"overlay": "head_horn_gray"
 		},
 		{
 			"id": "minotaur_champion_blade",
@@ -20733,7 +20693,8 @@
 				"hue": 200,
 				"sat": 0.9,
 				"mode": "normal"
-			}
+			},
+			"overlay": "head_plume_pink"
 		},
 		{
 			"id": "troll_hide_armor",
@@ -20951,7 +20912,7 @@
 			"name": "Ashen Crown",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "helmet_art_3.png",
+			"tile": "helmet_4_ashen.png",
 			"base_type": "crown",
 			"armor": 8,
 			"evasion": 8,
@@ -20983,11 +20944,7 @@
 				"of_growth": 4,
 				"of_fire_resist": 18
 			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 0.0,
-				"mode": "normal"
-			}
+			"overlay": "head_black_horn_2"
 		},
 		{
 			"id": "vampire_sangromancer_locket",
@@ -22062,7 +22019,8 @@
 			"boss_drop": "boss_psyche",
 			"biome_pool": [
 				"temple"
-			]
+			],
+			"overlay": "head_brown_gold"
 		},
 		{
 			"id": "lernaean_hydra_cloak",
@@ -22299,7 +22257,7 @@
 			"name": "Tiamat's Five Heads",
 			"slot": "helm",
 			"rarity": "legendary",
-			"tile": "crested_helmet.png",
+			"tile": "urand_dragonmask_tiamat.png",
 			"base_type": "helm",
 			"armor": 12,
 			"evasion": 4,
@@ -22334,7 +22292,8 @@
 			"boss_drop": "boss_tiamat",
 			"biome_pool": [
 				"zot"
-			]
+			],
+			"overlay": "head_dragon_violet"
 		},
 		{
 			"id": "iron_token",
@@ -22620,7 +22579,7 @@
 			"name": "Basalt Visor",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "helmet_4_visor.png",
+			"tile": "helmet_4_visor_basalt.png",
 			"base_type": "helmet",
 			"armor": 18,
 			"evasion": 6,
@@ -22657,11 +22616,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 0.0,
-				"mode": "normal"
-			}
+			"overlay": "head_full_black"
 		},
 		{
 			"id": "elf_archmagi_focus",
@@ -23518,7 +23473,7 @@
 			"name": "Bone Chamber Helm",
 			"slot": "helm",
 			"rarity": "legendary",
-			"tile": "helm_crested.png",
+			"tile": "helmet_4.png",
 			"base_type": "helm",
 			"item_tier": 5,
 			"flavor_tags": [
@@ -23550,7 +23505,8 @@
 				"of_dark_resist": 16,
 				"of_arcane_resist": 16
 			},
-			"vault_drop": "crypt_bone_chamber_5x5"
+			"vault_drop": "crypt_bone_chamber_5x5",
+			"overlay": "head_horn_evil"
 		},
 		{
 			"id": "spell_aura_warding",
@@ -23717,7 +23673,7 @@
 			"name": "Erolcha's Wildwood Helm",
 			"slot": "helm",
 			"rarity": "legendary",
-			"tile": "elven_leather_helm.png",
+			"tile": "elven_leather_helm_green.png",
 			"base_type": "helm",
 			"armor": 5,
 			"evasion": 8,
@@ -23748,15 +23704,11 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 105.0,
-				"sat": 0.85,
-				"mode": "colorize"
-			},
 			"boss_drop": "boss_erolcha",
 			"biome_pool": [
 				"forest"
-			]
+			],
+			"overlay": "head_feather_green"
 		},
 		{
 			"id": "azrael_inferno_pendant",
@@ -23994,7 +23946,8 @@
 				"of_quickcast": 10,
 				"of_pyromancer": 24
 			},
-			"enchant_chance": 0.1
+			"enchant_chance": 0.1,
+			"overlay": "held_rod_ruby_old"
 		},
 		{
 			"id": "brass_wand",
@@ -24016,11 +23969,6 @@
 				10,
 				0
 			],
-			"default_tint": {
-				"hue": 50.0,
-				"sat": 0.85,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"lightning"
 			],
@@ -24036,7 +23984,8 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_damage"
-			]
+			],
+			"overlay": "held_rod_moon_old"
 		},
 		{
 			"id": "silver_wand",
@@ -24058,11 +24007,6 @@
 				25,
 				10
 			],
-			"default_tint": {
-				"hue": 200.0,
-				"sat": 0.4,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"cold"
 			],
@@ -24079,7 +24023,8 @@
 			"implicit_affixes": [
 				"of_damage",
 				"of_quickcast"
-			]
+			],
+			"overlay": "held_rod_aries_new"
 		},
 		{
 			"id": "ash_staff",
@@ -24222,11 +24167,6 @@
 				10,
 				0
 			],
-			"default_tint": {
-				"hue": 50.0,
-				"sat": 0.5,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"holy"
 			],
@@ -24242,14 +24182,15 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_zealot"
-			]
+			],
+			"overlay": "held_rod_ruby_new"
 		},
 		{
 			"id": "gold_sceptre",
 			"name": "Gilded Sceptre",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "casters/sceptre_2.png",
+			"tile": "casters/sceptre_2_gold.png",
 			"base_type": "sceptre",
 			"weapon_class": "caster",
 			"damage_min": 10,
@@ -24264,11 +24205,6 @@
 				25,
 				10
 			],
-			"default_tint": {
-				"hue": 45.0,
-				"sat": 1.0,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"holy"
 			],
@@ -24285,7 +24221,8 @@
 			"implicit_affixes": [
 				"of_zealot",
 				"of_damage"
-			]
+			],
+			"overlay": "held_sceptre_gold"
 		},
 		{
 			"id": "ornate_sceptre",
@@ -24307,11 +24244,6 @@
 				35,
 				25
 			],
-			"default_tint": {
-				"hue": 40.0,
-				"sat": 0.85,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"holy"
 			],
@@ -24332,7 +24264,8 @@
 				"of_zealot",
 				"of_damage",
 				"of_might"
-			]
+			],
+			"overlay": "held_rod_blue_new"
 		},
 		{
 			"id": "scrying_orb",
@@ -24354,11 +24287,6 @@
 				0,
 				0
 			],
-			"default_tint": {
-				"hue": 200.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"cold"
 			],
@@ -24373,14 +24301,15 @@
 				"of_frost": 24,
 				"of_cryomancer": 24
 			},
-			"enchant_chance": 0.1
+			"enchant_chance": 0.1,
+			"overlay": "held_orb_pink"
 		},
 		{
 			"id": "shadow_orb",
 			"name": "Shadow Orb",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "casters/orb_2.png",
+			"tile": "casters/orb_2_violet.png",
 			"base_type": "orb",
 			"weapon_class": "caster",
 			"damage_min": 5,
@@ -24395,11 +24324,6 @@
 				25,
 				10
 			],
-			"default_tint": {
-				"hue": 290.0,
-				"sat": 0.75,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "You can see the back of your own head in it.",
@@ -24417,7 +24341,8 @@
 			"implicit_affixes": [
 				"of_arcane_pool",
 				"of_wisdom"
-			]
+			],
+			"overlay": "held_orb_violet"
 		},
 		{
 			"id": "crystal_orb_caster",
@@ -24439,11 +24364,6 @@
 				35,
 				25
 			],
-			"default_tint": {
-				"hue": 200.0,
-				"sat": 0.5,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"lightning"
 			],
@@ -24466,7 +24386,8 @@
 				"of_arcane_pool",
 				"of_wisdom",
 				"of_quickcast"
-			]
+			],
+			"overlay": "held_orb_indigo"
 		},
 		{
 			"id": "dogeared_tome",
@@ -24488,11 +24409,6 @@
 				0,
 				0
 			],
-			"default_tint": {
-				"hue": 30.0,
-				"sat": 0.6,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "Three people have made notes in it, and they don't get on.",
@@ -24502,7 +24418,8 @@
 				"of_arcane_flow": 14,
 				"of_arcane_pool": 12
 			},
-			"enchant_chance": 0.1
+			"enchant_chance": 0.1,
+			"overlay": "held_book_teal"
 		},
 		{
 			"id": "indigo_tome",
@@ -24524,11 +24441,6 @@
 				10,
 				0
 			],
-			"default_tint": {
-				"hue": 270.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "The library has written to you about this.",
@@ -24540,7 +24452,8 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_wisdom"
-			]
+			],
+			"overlay": "held_book_navy"
 		},
 		{
 			"id": "necronomicon",
@@ -24562,11 +24475,6 @@
 				25,
 				10
 			],
-			"default_tint": {
-				"hue": 0.0,
-				"sat": 0.0,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "Bound in leather. The leather has a tattoo.",
@@ -24581,7 +24489,8 @@
 			"implicit_affixes": [
 				"of_wisdom",
 				"of_damage"
-			]
+			],
+			"overlay": "held_book_black"
 		},
 		{
 			"id": "sif_muna_index",
@@ -24628,14 +24537,15 @@
 				"of_crit": 10
 			},
 			"enchant_chance": 0.0,
-			"unique": true
+			"unique": true,
+			"overlay": "held_book_teal"
 		},
 		{
 			"id": "olgreb_death_wand",
 			"name": "Olgreb's Death Wand",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/wand_copper.png",
+			"tile": "casters/wand_copper_venom.png",
 			"base_type": "wand",
 			"weapon_class": "caster",
 			"damage_min": 6,
@@ -24643,11 +24553,6 @@
 			"speed": 0.5,
 			"damage_type": "poison",
 			"item_tier": 4,
-			"default_tint": {
-				"hue": 110.0,
-				"sat": 0.85,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"poison"
 			],
@@ -24677,7 +24582,8 @@
 				"of_pestcaller": 26
 			},
 			"enchant_chance": 0.0,
-			"unique": true
+			"unique": true,
+			"overlay": "held_rod_emerald_old"
 		},
 		{
 			"id": "brand_of_the_storm",
@@ -24726,7 +24632,8 @@
 				"of_thundercaller": 26
 			},
 			"enchant_chance": 0.0,
-			"unique": true
+			"unique": true,
+			"overlay": "held_rod_blue_new"
 		},
 		{
 			"id": "frostbinder_staff",
@@ -24783,7 +24690,7 @@
 			"name": "Gehenna's Reach",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/orb_crystal.png",
+			"tile": "casters/orb_crystal_ember.png",
 			"base_type": "orb",
 			"weapon_class": "caster",
 			"damage_min": 8,
@@ -24791,11 +24698,6 @@
 			"speed": 0.5,
 			"damage_type": "fire",
 			"item_tier": 4,
-			"default_tint": {
-				"hue": 10.0,
-				"sat": 1.0,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"fire"
 			],
@@ -24826,7 +24728,8 @@
 				"of_pyromancer": 26
 			},
 			"enchant_chance": 0.0,
-			"unique": true
+			"unique": true,
+			"overlay": "held_orb_ember"
 		},
 		{
 			"id": "emberloop_torc",
@@ -25004,7 +24907,7 @@
 			"name": "Siphoning Diadem",
 			"slot": "helm",
 			"rarity": "legendary",
-			"tile": "helmet_art_2.png",
+			"tile": "helmet_art_1_violet.png",
 			"base_type": "crown",
 			"armor": 21,
 			"evasion": 16,
@@ -25043,11 +24946,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 1.2,
-				"mode": "normal"
-			}
+			"overlay": "head_crown_violet"
 		},
 		{
 			"id": "glasswing_mantle",
@@ -25683,7 +25582,7 @@
 				"sat": 1,
 				"mode": "normal"
 			},
-			"overlay": "helmet_4_visor"
+			"overlay": "head_clown_2"
 		},
 		{
 			"id": "community_punk_pop_cap_of_redemption",
@@ -25801,7 +25700,8 @@
 				"of_resonance": 10,
 				"of_arcane_pool": 10
 			},
-			"enchant_chance": 0.1
+			"enchant_chance": 0.1,
+			"overlay": "held_book_yellow_dim"
 		},
 		{
 			"id": "runed_wand",
@@ -25844,7 +25744,8 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_velocity"
-			]
+			],
+			"overlay": "held_rod_blue_old"
 		},
 		{
 			"id": "grimoire_of_lances",
@@ -26107,7 +26008,8 @@
 				"uq_unwritten",
 				"of_mystic"
 			],
-			"unique": true
+			"unique": true,
+			"overlay": "held_book_white"
 		},
 		{
 			"id": "voidsplitter",
@@ -26198,7 +26100,8 @@
 				"uq_mirrorward",
 				"of_arcane_resist"
 			],
-			"unique": true
+			"unique": true,
+			"overlay": "held_book_slate"
 		},
 		{
 			"id": "dueling_rapier",
@@ -26357,7 +26260,8 @@
 			"implicit_affixes": [
 				"of_multicast"
 			],
-			"unique": false
+			"unique": false,
+			"overlay": "held_rod_aries_new"
 		},
 		{
 			"id": "duelist_wand",
@@ -26405,7 +26309,8 @@
 			"implicit_affixes": [
 				"of_chains"
 			],
-			"unique": false
+			"unique": false,
+			"overlay": "held_rod_blue_old"
 		},
 		{
 			"id": "spell_vortex",
@@ -27899,7 +27804,8 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"inn_find": "mimic"
+			"inn_find": "mimic",
+			"overlay": "head_wizard_navy"
 		},
 		{
 			"id": "inn_soup",
@@ -29077,7 +28983,8 @@
 				"sat": 0.35,
 				"mode": "colorize"
 			},
-			"encounter": "jorgrun"
+			"encounter": "jorgrun",
+			"overlay": "head_wing_silver"
 		},
 		{
 			"id": "klown_red_nose",

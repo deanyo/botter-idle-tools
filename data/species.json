@@ -183,6 +183,16 @@
       "name": "Octopode",
       "tagline": "Lucky scavenger with odd gear slots",
       "sprite": "octopode_1.png",
+      "grip": [
+        -2,
+        -5
+      ],
+      "grip_front": [
+        0,
+        12,
+        6,
+        3
+      ],
       "lore": "Eight tentacles and no body to hang armor on, so they wear rings. They also find things other people missed.",
       "hp_pct": -5,
       "atk_pct": 0,
