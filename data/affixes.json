@@ -11485,7 +11485,8 @@
 				"spell"
 			],
 			"base_types": [
-				"spell_meteor"
+				"spell_meteor",
+				"spell_breath"
 			],
 			"tiers": [
 				[
@@ -11507,6 +11508,186 @@
 				[
 					90,
 					120
+				]
+			]
+		},
+		{
+			"id": "of_going_on",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Going On",
+			"enchant_prefix": "Long-winded",
+			"stat": "spell_ray_secs_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_prose"
+			],
+			"tiers": [
+				[
+					10,
+					15
+				],
+				[
+					15,
+					25
+				],
+				[
+					25,
+					35
+				],
+				[
+					35,
+					50
+				],
+				[
+					50,
+					70
+				]
+			]
+		},
+		{
+			"id": "of_loose_threads",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Loose Threads",
+			"enchant_prefix": "Frayed",
+			"stat": "spell_rift_pull_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_tear"
+			],
+			"tiers": [
+				[
+					10,
+					15
+				],
+				[
+					15,
+					25
+				],
+				[
+					25,
+					35
+				],
+				[
+					35,
+					45
+				],
+				[
+					45,
+					60
+				]
+			]
+		},
+		{
+			"id": "of_the_forked_road",
+			"family": "archetype",
+			"kind": "flat",
+			"name": "of the Forked Road",
+			"enchant_prefix": "Forking",
+			"stat": "spell_column_forks",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_big_bolt"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					2
+				],
+				[
+					2,
+					3
+				],
+				[
+					3,
+					4
+				],
+				[
+					4,
+					6
+				]
+			]
+		},
+		{
+			"id": "of_generous_donors",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Generous Donors",
+			"enchant_prefix": "Donated",
+			"stat": "spell_pulse_heal_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_blood_drive"
+			],
+			"tiers": [
+				[
+					15,
+					25
+				],
+				[
+					25,
+					40
+				],
+				[
+					40,
+					60
+				],
+				[
+					60,
+					80
+				],
+				[
+					80,
+					110
+				]
+			]
+		},
+		{
+			"id": "of_heartburn",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Heartburn",
+			"enchant_prefix": "Churning",
+			"stat": "spell_jet_secs_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_reflux"
+			],
+			"tiers": [
+				[
+					10,
+					15
+				],
+				[
+					15,
+					25
+				],
+				[
+					25,
+					35
+				],
+				[
+					35,
+					50
+				],
+				[
+					50,
+					70
 				]
 			]
 		}

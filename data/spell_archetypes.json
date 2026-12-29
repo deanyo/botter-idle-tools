@@ -1120,7 +1120,7 @@
 				"lifetime_base": 5.0
 			},
 			"school": "physical",
-			"blurb": "A minotaur blows a horn once a second for 5 seconds, each time dragging every enemy in sight 2 tiles closer. Until he stops you take 30% less damage, and each enemy that dies goes in his pot and feeds you 2% of your health. Bosses are not dragged.",
+			"blurb": "You put a pot of soup down beside you. Its smell drags every enemy in sight 2 tiles closer once a second for 5 seconds. Until it's gone you take 30% less damage, and each enemy that dies goes in the pot and feeds you 2% of your health. Bosses are not dragged.",
 			"cooldown": 18.0,
 			"damage": 1,
 			"element": "",
@@ -1130,7 +1130,7 @@
 			"projectile_speed": 0.0,
 			"range_cells": 8,
 			"trail_flavor": "footwork",
-			"icon": "dinner_horn.png",
+			"icon": "soups_on.png",
 			"flavour_elements": [
 				"physical"
 			],
@@ -1702,6 +1702,166 @@
 			"range_cells": 8,
 			"trail_flavor": "cold",
 			"icon": "iceberg.png"
+		},
+		"spell_prose": {
+			"shape": "ray",
+			"tags": [
+				"cast",
+				"area",
+				"duration",
+				"many"
+			],
+			"shape_params": {
+				"reach": 9.0,
+				"thin": 0.34,
+				"thick": 0.95,
+				"secs": 2.2
+			},
+			"school": "arcane",
+			"blurb": "You plant your feet and sweep a beam across the crowd, hitting 4 times a second. It gets thicker the longer it goes on, and leaves runes wherever it has been.",
+			"cooldown": 26.0,
+			"damage": 36,
+			"element": "",
+			"mana_cost": 14,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "wisdom",
+			"icon": "searing_ray.png",
+			"per": "per hit"
+		},
+		"spell_tear": {
+			"shape": "rift",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 1.9,
+				"pull": 4.6,
+				"secs": 1.7
+			},
+			"school": "dark",
+			"blurb": "A black tear opens in the air and drags enemies to it, hurting them on the way. Then it slams shut on everyone who got there.",
+			"cooldown": 28.0,
+			"damage": 96,
+			"element": "dark",
+			"mana_cost": 14,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "dark",
+			"icon": "malign_gateway.png",
+			"per": "when it shuts"
+		},
+		"spell_big_bolt": {
+			"shape": "column",
+			"tags": [
+				"cast",
+				"area",
+				"many",
+				"ground"
+			],
+			"shape_params": {
+				"radius_base": 1.7,
+				"fork_cells": 5.0,
+				"forks": 7
+			},
+			"school": "lightning",
+			"blurb": "One enormous bolt hits the thickest crowd. 7 forks run out along the floor from it, and deal half as much to whoever it missed.",
+			"cooldown": 26.0,
+			"damage": 88,
+			"element": "lightning",
+			"mana_cost": 14,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "lightning",
+			"icon": "bolt_thunder.png",
+			"per": "in the middle"
+		},
+		"spell_breath": {
+			"shape": "torrent",
+			"tags": [
+				"cast",
+				"area",
+				"duration",
+				"many"
+			],
+			"shape_params": {
+				"reach": 7.0,
+				"spread": 0.62,
+				"secs": 1.5,
+				"burns": 4.0
+			},
+			"school": "fire",
+			"blurb": "You breathe out a wall of fire that rolls down the room and round corners, hitting everyone in it up to 5 times. The floor burns for 4 seconds after.",
+			"cooldown": 26.0,
+			"damage": 25,
+			"element": "fire",
+			"mana_cost": 14,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "fire",
+			"icon": "bolt_of_fire.png",
+			"per": "per hit"
+		},
+		"spell_blood_drive": {
+			"shape": "pulse",
+			"tags": [
+				"cast",
+				"area",
+				"ground"
+			],
+			"shape_params": {
+				"radius_base": 4.5,
+				"heal_pct": 2.0
+			},
+			"school": "dark",
+			"blurb": "Blood bursts out of every enemy near you and flies back to you. Each one heals you for 2% of your health. Bleeding enemies take 50% more and heal you twice as much.",
+			"cooldown": 24.0,
+			"damage": 54,
+			"element": "dark",
+			"mana_cost": 12,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 4,
+			"trail_flavor": "dark",
+			"icon": "sublimation_of_blood.png",
+			"per": "per enemy"
+		},
+		"spell_reflux": {
+			"shape": "jet",
+			"tags": [
+				"cast",
+				"area",
+				"duration",
+				"many"
+			],
+			"shape_params": {
+				"radius_base": 1.2,
+				"secs": 2.4
+			},
+			"school": "poison",
+			"blurb": "You bring up a jet of venom that comes down on one enemy after another. It poisons them, knocks each back a step and poisons the floor.",
+			"cooldown": 26.0,
+			"damage": 11,
+			"element": "poison",
+			"mana_cost": 14,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "poison",
+			"icon": "bolt_corrosive.png",
+			"per": "per hit"
 		}
 	},
 	"_notes_shape_params": "`shape_params` carries the per-archetype knobs its shape's _fire_* body reads. Before S3 these were magic numbers hardcoded in 25 near-duplicate fire bodies; a new archetype is now a JSON entry, not a new function."

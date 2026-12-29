@@ -26252,10 +26252,10 @@
 		},
 		{
 			"id": "spell_dinner_horn",
-			"name": "Dinner Horn",
+			"name": "Soup's On",
 			"slot": "spell",
 			"rarity": "common",
-			"tile": "spells/icons/dinner_horn.png",
+			"tile": "spells/icons/soups_on.png",
 			"base_type": "spell_dinner_horn",
 			"primary_stat": "str",
 			"damage_min": 1,
@@ -26264,7 +26264,7 @@
 			"spell_cooldown": 18.0,
 			"item_tier": 1,
 			"flavor_tags": [],
-			"lore": "He only knows the one note.",
+			"lore": "Nobody asks what's in it until after.",
 			"drop_weights": [
 				30,
 				30,
@@ -30715,6 +30715,210 @@
 			"biome_pool": [
 				"zot"
 			]
+		},
+		{
+			"id": "spell_prose",
+			"name": "Purple Prose",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/searing_ray.png",
+			"base_type": "spell_prose",
+			"primary_stat": "int",
+			"damage_min": 42,
+			"damage_max": 53,
+			"damage_type": "arcane",
+			"spell_cooldown": 26.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"arcane"
+			],
+			"lore": "It goes on a bit.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_tear",
+			"name": "Tear Here",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/malign_gateway.png",
+			"base_type": "spell_tear",
+			"primary_stat": "int",
+			"damage_min": 113,
+			"damage_max": 140,
+			"damage_type": "dark",
+			"spell_cooldown": 28.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"dark"
+			],
+			"lore": "Perforated for your convenience.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_big_bolt",
+			"name": "Bolt from the Blue",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/bolt_thunder.png",
+			"base_type": "spell_big_bolt",
+			"primary_stat": "dex",
+			"damage_min": 104,
+			"damage_max": 128,
+			"damage_type": "lightning",
+			"spell_cooldown": 26.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"lightning"
+			],
+			"lore": "There's no sky down here either.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_breath",
+			"name": "Morning Breath",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/bolt_of_fire.png",
+			"base_type": "spell_breath",
+			"primary_stat": "dex",
+			"damage_min": 30,
+			"damage_max": 36,
+			"damage_type": "fire",
+			"spell_cooldown": 26.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"fire"
+			],
+			"lore": "The dragon sends its apologies.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_blood_drive",
+			"name": "Blood Drive",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/sublimation_of_blood.png",
+			"base_type": "spell_blood_drive",
+			"primary_stat": "dex",
+			"damage_min": 64,
+			"damage_max": 79,
+			"damage_type": "dark",
+			"spell_cooldown": 24.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"dark"
+			],
+			"lore": "Everyone gives. No biscuits.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_reflux",
+			"name": "Acid Reflux",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/bolt_corrosive.png",
+			"base_type": "spell_reflux",
+			"primary_stat": "str",
+			"damage_min": 13,
+			"damage_max": 16,
+			"damage_type": "poison",
+			"spell_cooldown": 26.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"poison"
+			],
+			"lore": "Should have chewed.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
 		}
 	]
 }
