@@ -168,7 +168,7 @@
 			"name": "Rusty Dagger",
 			"slot": "weapon",
 			"rarity": "common",
-			"tile": "dagger_3.png",
+			"tile": "dagger_3_copper.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 4,
@@ -177,6 +177,7 @@
 			"speed": 0.5,
 			"item_tier": 1,
 			"flavor_tags": [],
+			"rust_pct": 5,
 			"lore": "A battered blade, more rust than iron.",
 			"drop_weights": [
 				80,
@@ -2618,6 +2619,7 @@
 			"slot": "armor",
 			"rarity": "uncommon",
 			"tile": "ring_mail_1_new.png",
+			"overlay": "ring_mail_1_new_leather",
 			"base_type": "ring_mail",
 			"armor": 9,
 			"evasion": 2,
@@ -2736,7 +2738,7 @@
 			"name": "Patchwork Robe",
 			"slot": "armor",
 			"rarity": "common",
-			"tile": "robe_1_old.png",
+			"tile": "robe_1_old_leather.png",
 			"base_type": "robe",
 			"armor": 5,
 			"evasion": 5,
@@ -2770,11 +2772,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 280,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -2783,6 +2780,7 @@
 			"slot": "armor",
 			"rarity": "uncommon",
 			"tile": "studded_leather_armor.png",
+			"overlay": "studded_leather_armor_leather",
 			"base_type": "studded",
 			"armor": 9,
 			"evasion": 2,
@@ -3027,6 +3025,7 @@
 			"slot": "armor",
 			"rarity": "rare",
 			"tile": "scale_mail_1_new.png",
+			"overlay": "scale_mail_1_new_silver",
 			"base_type": "scale_mail",
 			"armor": 14,
 			"evasion": 3,
@@ -3068,7 +3067,7 @@
 			"name": "Scout's Robe",
 			"slot": "armor",
 			"rarity": "uncommon",
-			"tile": "robe_1_new.png",
+			"tile": "robe_1_new_forest.png",
 			"base_type": "robe",
 			"armor": 12,
 			"evasion": 3,
@@ -3102,11 +3101,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 110,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -3115,6 +3109,7 @@
 			"slot": "armor",
 			"rarity": "rare",
 			"tile": "troll_hide.png",
+			"overlay": "troll_hide_forest",
 			"base_type": "troll_leather",
 			"armor": 14,
 			"evasion": 3,
@@ -3199,6 +3194,7 @@
 			"slot": "armor",
 			"rarity": "rare",
 			"tile": "elven_scalemail.png",
+			"overlay": "elven_scalemail_silver",
 			"base_type": "scale_mail",
 			"armor": 19,
 			"evasion": 5,
@@ -3325,6 +3321,7 @@
 			"slot": "armor",
 			"rarity": "epic",
 			"tile": "troll_leather_armor.png",
+			"overlay": "troll_leather_armor_forest",
 			"base_type": "troll_leather",
 			"armor": 21,
 			"evasion": 5,
@@ -3366,7 +3363,7 @@
 			"name": "Fire Dragon Armor",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "blue_dragon_scale_mail_new.png",
+			"tile": "blue_dragon_scale_mail_new_blood.png",
 			"base_type": "dragon_scales",
 			"armor": 30,
 			"evasion": 7,
@@ -3402,12 +3399,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 5,
-				"sat": 1.2,
-				"mode": "colorize",
-				"colorize_strength": 1.0
 			}
 		},
 		{
@@ -3514,6 +3505,7 @@
 			"slot": "armor",
 			"rarity": "epic",
 			"tile": "mottled_dragon_armor_new.png",
+			"overlay": "mottled_dragon_armor_new_void",
 			"base_type": "dragon_scales",
 			"armor": 30,
 			"evasion": 7,
@@ -3646,7 +3638,7 @@
 			"name": "Swamp Dragon Armor",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "swamp_dragon_armor_new.png",
+			"tile": "swamp_dragon_armor_new_moss.png",
 			"base_type": "dragon_scales",
 			"armor": 30,
 			"evasion": 7,
@@ -3683,11 +3675,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 85,
-				"sat": 0.95,
-				"mode": "normal"
 			}
 		},
 		{
@@ -3696,6 +3683,7 @@
 			"slot": "armor",
 			"rarity": "epic",
 			"tile": "scale_mail_3.png",
+			"overlay": "scale_mail_3_copper",
 			"base_type": "scale_mail",
 			"armor": 30,
 			"evasion": 7,
@@ -3738,6 +3726,7 @@
 			"slot": "armor",
 			"rarity": "epic",
 			"tile": "urand_zhor.png",
+			"overlay": "urand_zhor_blood",
 			"base_type": "leather",
 			"armor": 48,
 			"evasion": 12,
@@ -3822,6 +3811,7 @@
 			"slot": "armor",
 			"rarity": "legendary",
 			"tile": "urand_dragon_king.png",
+			"overlay": "urand_dragon_king_gold",
 			"base_type": "robe",
 			"armor": 48,
 			"evasion": 12,
@@ -3907,7 +3897,7 @@
 			"name": "Faerie Dragon Hide",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "urand_faerie.png",
+			"tile": "urand_faerie_rose.png",
 			"base_type": "dragon_scales",
 			"armor": 48,
 			"evasion": 12,
@@ -3942,11 +3932,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 320,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -4003,6 +3988,7 @@
 			"slot": "armor",
 			"rarity": "legendary",
 			"tile": "urand_lear.png",
+			"overlay": "urand_lear_leather",
 			"base_type": "chain_mail",
 			"armor": 48,
 			"evasion": 12,
@@ -4045,7 +4031,8 @@
 			"name": "Lightning Scales",
 			"slot": "boots",
 			"rarity": "legendary",
-			"tile": "urand_lightning_scales.png",
+			"tile": "urand_lightning_scales_storm.png",
+			"overlay": "boots_iron_2_storm",
 			"base_type": "iron_boots",
 			"armor": 18,
 			"evasion": 24,
@@ -4077,12 +4064,6 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"overlay": "boots_iron_2",
-			"default_tint": {
-				"hue": 210,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -4090,7 +4071,7 @@
 			"name": "Pearl Dragon Armor",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "pearl_dragon_armor.png",
+			"tile": "pearl_dragon_armor_bone.png",
 			"base_type": "dragon_scales",
 			"armor": 42,
 			"evasion": 10,
@@ -4127,12 +4108,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 0.5,
-				"mode": "colorize",
-				"colorize_strength": 0.35
 			}
 		},
 		{
@@ -4141,6 +4116,7 @@
 			"slot": "armor",
 			"rarity": "epic",
 			"tile": "quicksilver_dragon_scale_mail.png",
+			"overlay": "quicksilver_dragon_scale_mail_sky",
 			"base_type": "dragon_scales",
 			"armor": 42,
 			"evasion": 10,
@@ -4364,6 +4340,7 @@
 			"slot": "armor",
 			"rarity": "legendary",
 			"tile": "urand_night_new.png",
+			"overlay": "urand_night_new_dusk",
 			"base_type": "robe",
 			"armor": 48,
 			"evasion": 12,
@@ -4408,6 +4385,7 @@
 			"slot": "shield",
 			"rarity": "legendary",
 			"tile": "urand_resistance.png",
+			"overlay": "held_shield_of_resistance",
 			"base_type": "kite_shield",
 			"armor": 36,
 			"evasion": 12,
@@ -4445,13 +4423,7 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"block_chance": 20,
-			"overlay": "urand_gong",
-			"default_tint": {
-				"hue": 110,
-				"sat": 1.2,
-				"mode": "normal"
-			}
+			"block_chance": 20
 		},
 		{
 			"id": "salamander_hide",
@@ -4543,7 +4515,7 @@
 			"name": "Shadow Dragon Scales",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "shadow_dragon_scales.png",
+			"tile": "shadow_dragon_scales_dusk.png",
 			"base_type": "dragon_scales",
 			"armor": 42,
 			"evasion": 10,
@@ -4579,11 +4551,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 270,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -4591,7 +4558,7 @@
 			"name": "Silver Dragon Armor",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "silver_dragon_scale_mail_new.png",
+			"tile": "silver_dragon_scale_mail_new_silver.png",
 			"base_type": "dragon_scales",
 			"armor": 42,
 			"evasion": 10,
@@ -4627,12 +4594,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 1.0,
-				"mode": "colorize",
-				"colorize_strength": 0.45
 			}
 		},
 		{
@@ -4640,7 +4601,8 @@
 			"name": "Starlight Cloak",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "urand_starlight.png",
+			"tile": "urand_starlight_silver.png",
+			"overlay": "cloak_3_silver",
 			"base_type": "cloak",
 			"armor": 6,
 			"evasion": 36,
@@ -4682,12 +4644,6 @@
 				"of_swiftness": 4,
 				"of_abundance": 4,
 				"of_plunder": 4
-			},
-			"overlay": "cloak_3",
-			"default_tint": {
-				"hue": 200,
-				"sat": 0.5,
-				"mode": "normal"
 			}
 		},
 		{
@@ -4696,6 +4652,7 @@
 			"slot": "helm",
 			"rarity": "common",
 			"tile": "cap_1_battered.png",
+			"overlay": "head_brown_gold_leather",
 			"base_type": "skullcap",
 			"armor": 4,
 			"evasion": 3,
@@ -4728,8 +4685,7 @@
 				"of_thrift": 3,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			},
-			"overlay": "head_brown_gold"
+			}
 		},
 		{
 			"id": "iron_skullcap",
@@ -6109,7 +6065,8 @@
 			"name": "Iron Buckler",
 			"slot": "shield",
 			"rarity": "common",
-			"tile": "buckler_1_new.png",
+			"tile": "buckler_1_new_iron.png",
+			"overlay": "held_buckler_round_3_iron",
 			"base_type": "buckler",
 			"armor": 7,
 			"evasion": 1,
@@ -6142,12 +6099,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 220,
-				"sat": 0.5,
-				"mode": "colorize",
-				"colorize_strength": 0.4
-			},
 			"block_chance": 9
 		},
 		{
@@ -6156,6 +6107,7 @@
 			"slot": "shield",
 			"rarity": "uncommon",
 			"tile": "shield_2_kite.png",
+			"overlay": "held_shield_knight_blue",
 			"base_type": "kite_shield",
 			"armor": 7,
 			"evasion": 2,
@@ -6190,11 +6142,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 90,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 20
 		},
 		{
@@ -6203,6 +6150,7 @@
 			"slot": "shield",
 			"rarity": "uncommon",
 			"tile": "shield_3_round.png",
+			"overlay": "held_boromir",
 			"base_type": "round_shield",
 			"armor": 7,
 			"evasion": 2,
@@ -6237,11 +6185,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 180,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 15
 		},
 		{
@@ -6250,6 +6193,7 @@
 			"slot": "shield",
 			"rarity": "common",
 			"tile": "buckler_1_old.png",
+			"overlay": "held_buckler_round_3",
 			"base_type": "buckler",
 			"armor": 5,
 			"evasion": 3,
@@ -6282,11 +6226,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 30,
-				"sat": 1.0,
-				"mode": "colorize"
-			},
 			"block_chance": 7
 		},
 		{
@@ -6295,6 +6234,7 @@
 			"slot": "shield",
 			"rarity": "rare",
 			"tile": "elven_buckler_1.png",
+			"overlay": "held_buckler_round_2_copper",
 			"base_type": "buckler",
 			"armor": 10,
 			"evasion": 3,
@@ -6329,11 +6269,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 290,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 8
 		},
 		{
@@ -6342,6 +6277,7 @@
 			"slot": "shield",
 			"rarity": "rare",
 			"tile": "elven_buckler_2.png",
+			"overlay": "held_gil-galad",
 			"base_type": "buckler",
 			"armor": 10,
 			"evasion": 3,
@@ -6376,11 +6312,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 110,
-				"sat": 1.2,
-				"mode": "normal"
-			},
 			"block_chance": 8
 		},
 		{
@@ -6389,6 +6320,7 @@
 			"slot": "shield",
 			"rarity": "uncommon",
 			"tile": "shield_1.png",
+			"overlay": "held_shield_kite_2",
 			"base_type": "kite_shield",
 			"armor": 9,
 			"evasion": 3,
@@ -6423,11 +6355,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 20
 		},
 		{
@@ -6436,6 +6363,7 @@
 			"slot": "shield",
 			"rarity": "uncommon",
 			"tile": "buckler_2_new.png",
+			"overlay": "held_buckler_spiral",
 			"base_type": "buckler",
 			"armor": 9,
 			"evasion": 3,
@@ -6470,11 +6398,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 30,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 8
 		},
 		{
@@ -6483,6 +6406,7 @@
 			"slot": "shield",
 			"rarity": "rare",
 			"tile": "dwarven_buckler_1.png",
+			"overlay": "held_shield_round_1_iron",
 			"base_type": "buckler",
 			"armor": 14,
 			"evasion": 5,
@@ -6525,7 +6449,8 @@
 			"name": "Dwarven Roundel",
 			"slot": "shield",
 			"rarity": "rare",
-			"tile": "dwarven_buckler_2.png",
+			"tile": "dwarven_buckler_2_copper.png",
+			"overlay": "held_shield_round_6_copper",
 			"base_type": "buckler",
 			"armor": 14,
 			"evasion": 5,
@@ -6561,11 +6486,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 30,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 8
 		},
 		{
@@ -6574,6 +6494,7 @@
 			"slot": "shield",
 			"rarity": "rare",
 			"tile": "shield_1_elven.png",
+			"overlay": "held_shield_middle_unicorn",
 			"base_type": "round_shield",
 			"armor": 14,
 			"evasion": 5,
@@ -6609,11 +6530,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 130,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 15
 		},
 		{
@@ -6622,6 +6538,7 @@
 			"slot": "shield",
 			"rarity": "rare",
 			"tile": "large_shield_1_new.png",
+			"overlay": "held_shield_long_red",
 			"base_type": "kite_shield",
 			"armor": 14,
 			"evasion": 5,
@@ -6656,11 +6573,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 20
 		},
 		{
@@ -6668,7 +6580,8 @@
 			"name": "Spellward Kite",
 			"slot": "shield",
 			"rarity": "rare",
-			"tile": "shield_2_new.png",
+			"tile": "shield_2_new_void.png",
+			"overlay": "held_lshield_spiral_void",
 			"base_type": "kite_shield",
 			"armor": 14,
 			"evasion": 5,
@@ -6703,11 +6616,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 260,
-				"sat": 1.2,
-				"mode": "normal"
-			},
 			"block_chance": 20
 		},
 		{
@@ -6716,6 +6624,7 @@
 			"slot": "shield",
 			"rarity": "epic",
 			"tile": "shield_dd_scion.png",
+			"overlay": "held_shield_dd_scion",
 			"base_type": "tower_shield",
 			"armor": 22,
 			"evasion": 7,
@@ -6749,11 +6658,6 @@
 				"of_warding": 8,
 				"of_max_health": 5,
 				"of_max_res": 2
-			},
-			"default_tint": {
-				"hue": 280.0,
-				"sat": 1.1,
-				"mode": "normal"
 			},
 			"block_chance": 25
 		},
@@ -6805,6 +6709,7 @@
 			"slot": "shield",
 			"rarity": "epic",
 			"tile": "shield_3.png",
+			"overlay": "held_shield_kite_2_void",
 			"base_type": "kite_shield",
 			"armor": 22,
 			"evasion": 7,
@@ -6839,12 +6744,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.2,
-				"mode": "normal"
-			},
-			"overlay": "shield_dragoncrest",
 			"block_chance": 20
 		},
 		{
@@ -6853,6 +6752,7 @@
 			"slot": "shield",
 			"rarity": "epic",
 			"tile": "large_shield_3_new.png",
+			"overlay": "held_lshield_gold",
 			"base_type": "tower_shield",
 			"armor": 22,
 			"evasion": 7,
@@ -6887,11 +6787,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 30.0,
-				"sat": 1.15,
-				"mode": "normal"
-			},
 			"block_chance": 25
 		},
 		{
@@ -6899,7 +6794,8 @@
 			"name": "Spriggan Shield",
 			"slot": "shield",
 			"rarity": "epic",
-			"tile": "shield_4_spriggan.png",
+			"tile": "shield_4_spriggan_moss.png",
+			"overlay": "held_shield_spriggan_moss",
 			"base_type": "buckler",
 			"armor": 22,
 			"evasion": 7,
@@ -6934,11 +6830,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 60,
-				"sat": 1.2,
-				"mode": "normal"
-			},
 			"block_chance": 8
 		},
 		{
@@ -6947,6 +6838,7 @@
 			"slot": "shield",
 			"rarity": "rare",
 			"tile": "large_shield_2_new.png",
+			"overlay": "held_shield_long_cross_iron",
 			"base_type": "tower_shield",
 			"armor": 20,
 			"evasion": 7,
@@ -6981,11 +6873,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 200.0,
-				"sat": 1.1,
-				"mode": "normal"
-			},
 			"block_chance": 25
 		},
 		{
@@ -6994,6 +6881,7 @@
 			"slot": "shield",
 			"rarity": "legendary",
 			"tile": "urand_bullseye.png",
+			"overlay": "held_bullseye",
 			"base_type": "round_shield",
 			"armor": 36,
 			"evasion": 12,
@@ -7036,6 +6924,7 @@
 			"slot": "shield",
 			"rarity": "legendary",
 			"tile": "urand_gong.png",
+			"overlay": "held_gong",
 			"base_type": "buckler",
 			"armor": 36,
 			"evasion": 12,
@@ -7078,6 +6967,7 @@
 			"slot": "shield",
 			"rarity": "legendary",
 			"tile": "lshield_dd_dk.png",
+			"overlay": "held_shield_large_dd_dk",
 			"base_type": "tower_shield",
 			"armor": 36,
 			"evasion": 12,
@@ -7114,8 +7004,8 @@
 				"of_max_res": 2
 			},
 			"default_tint": {
-				"hue": 320.0,
-				"sat": 1.2,
+				"hue": 0,
+				"sat": 1.0,
 				"mode": "shimmer"
 			},
 			"block_chance": 25
@@ -7125,7 +7015,8 @@
 			"name": "Phantom Aegis",
 			"slot": "shield",
 			"rarity": "epic",
-			"tile": "shield_3.png",
+			"tile": "shield_3_rose.png",
+			"overlay": "held_lshield_spiral_rose",
 			"base_type": "round_shield",
 			"armor": 31,
 			"evasion": 10,
@@ -7161,12 +7052,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 270,
-				"sat": 1.1,
-				"mode": "normal"
-			},
-			"overlay": "shield_phantom_aegis",
 			"block_chance": 15
 		},
 		{
@@ -7175,6 +7060,7 @@
 			"slot": "shield",
 			"rarity": "epic",
 			"tile": "shield_of_reflection.png",
+			"overlay": "held_shield_middle_gray",
 			"base_type": "kite_shield",
 			"armor": 31,
 			"evasion": 10,
@@ -7209,12 +7095,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 1.0,
-				"mode": "colorize",
-				"colorize_strength": 0.45
-			},
 			"block_chance": 20
 		},
 		{
@@ -7222,7 +7102,8 @@
 			"name": "War Gauntlets",
 			"slot": "gloves",
 			"rarity": "rare",
-			"tile": "urand_war.png",
+			"tile": "urand_war_silver.png",
+			"overlay": "glove_4_gauntlets_silver",
 			"base_type": "gloves",
 			"armor": 12,
 			"evasion": 18,
@@ -7265,12 +7146,6 @@
 				"of_item_rarity": 5,
 				"of_avarice": 5,
 				"of_reaction": 6
-			},
-			"overlay": "glove_4_gauntlets",
-			"default_tint": {
-				"hue": 0,
-				"sat": 0.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -7279,6 +7154,7 @@
 			"slot": "shield",
 			"rarity": "epic",
 			"tile": "shield_dd.png",
+			"overlay": "held_shield_skull",
 			"base_type": "tower_shield",
 			"armor": 31,
 			"evasion": 10,
@@ -7313,11 +7189,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 0.0,
-				"sat": 1.2,
-				"mode": "normal"
-			},
 			"block_chance": 25
 		},
 		{
@@ -7326,6 +7197,7 @@
 			"slot": "boots",
 			"rarity": "common",
 			"tile": "boots_1_brown_new.png",
+			"overlay": "boots_1_brown_new_leather",
 			"base_type": "leather_boots",
 			"armor": 4,
 			"evasion": 3,
@@ -7361,6 +7233,7 @@
 			"slot": "boots",
 			"rarity": "common",
 			"tile": "boots_3_stripe_old.png",
+			"overlay": "boots_3_stripe_old_leather",
 			"base_type": "shoes",
 			"armor": 2,
 			"evasion": 5,
@@ -7396,6 +7269,7 @@
 			"slot": "boots",
 			"rarity": "uncommon",
 			"tile": "boots_2_jackboots.png",
+			"overlay": "boots_2_jackboots_copper",
 			"base_type": "leather_boots",
 			"armor": 3,
 			"evasion": 4,
@@ -7433,6 +7307,7 @@
 			"slot": "boots",
 			"rarity": "common",
 			"tile": "low_boots.png",
+			"overlay": "low_boots_copper",
 			"base_type": "sandals",
 			"armor": 3,
 			"evasion": 4,
@@ -7470,6 +7345,7 @@
 			"slot": "boots",
 			"rarity": "rare",
 			"tile": "boots_3_stripe_new.png",
+			"overlay": "boots_ranger_leather",
 			"base_type": "leather_boots",
 			"armor": 5,
 			"evasion": 7,
@@ -7500,15 +7376,15 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"overlay": "boots_ranger"
+			}
 		},
 		{
 			"id": "scouts_treads",
 			"name": "Scout's Treads",
 			"slot": "boots",
 			"rarity": "uncommon",
-			"tile": "boots_4_green.png",
+			"tile": "boots_4_green_moss.png",
+			"overlay": "boots_scouts_moss",
 			"base_type": "leather_boots",
 			"armor": 5,
 			"evasion": 6,
@@ -7539,15 +7415,15 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"overlay": "boots_scouts"
+			}
 		},
 		{
 			"id": "soldier_greaves",
 			"name": "Soldier's Greaves",
 			"slot": "boots",
 			"rarity": "uncommon",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_iron.png",
+			"overlay": "boots_soldier_greaves_iron",
 			"base_type": "greaves",
 			"armor": 5,
 			"evasion": 6,
@@ -7577,21 +7453,15 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 0.8,
-				"mode": "colorize",
-				"colorize_strength": 0.45
-			},
-			"overlay": "boots_soldier_greaves"
+			}
 		},
 		{
 			"id": "ironshod_boots",
 			"name": "Ironshod Boots",
 			"slot": "boots",
 			"rarity": "rare",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_storm.png",
+			"overlay": "boots_ironshod_storm",
 			"base_type": "iron_boots",
 			"armor": 7,
 			"evasion": 10,
@@ -7625,20 +7495,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_lightning_resist": 26
-			},
-			"default_tint": {
-				"hue": 220,
-				"sat": 1.1,
-				"mode": "normal"
-			},
-			"overlay": "boots_ironshod"
+			}
 		},
 		{
 			"id": "sentinel_greaves",
 			"name": "Sentinel Greaves",
 			"slot": "boots",
 			"rarity": "rare",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_blood.png",
+			"overlay": "boots_sentinel_blood",
 			"base_type": "greaves",
 			"armor": 7,
 			"evasion": 10,
@@ -7669,13 +7534,7 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"default_tint": {
-				"hue": 10,
-				"sat": 1.1,
-				"mode": "normal"
-			},
-			"overlay": "boots_sentinel"
+			}
 		},
 		{
 			"id": "swiftstep_boots",
@@ -7721,7 +7580,8 @@
 			"name": "Earthshaker Treads",
 			"slot": "boots",
 			"rarity": "epic",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_copper.png",
+			"overlay": "boots_earthshaker_copper",
 			"base_type": "treads",
 			"armor": 11,
 			"evasion": 15,
@@ -7756,20 +7616,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_lightning_resist": 26
-			},
-			"default_tint": {
-				"hue": 30,
-				"sat": 1.0,
-				"mode": "colorize"
-			},
-			"overlay": "boots_earthshaker"
+			}
 		},
 		{
 			"id": "stormrunner_boots",
 			"name": "Stormrunner Boots",
 			"slot": "boots",
 			"rarity": "epic",
-			"tile": "boots_4_green.png",
+			"tile": "boots_4_green_storm.png",
+			"overlay": "boots_stormrunner_storm",
 			"base_type": "leather_boots",
 			"armor": 11,
 			"evasion": 15,
@@ -7801,15 +7656,15 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"overlay": "boots_stormrunner"
+			}
 		},
 		{
 			"id": "vanguard_sabatons",
 			"name": "Vanguard Sabatons",
 			"slot": "boots",
 			"rarity": "epic",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_navy.png",
+			"overlay": "boots_vanguard_navy",
 			"base_type": "greaves",
 			"armor": 11,
 			"evasion": 15,
@@ -7840,13 +7695,7 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"default_tint": {
-				"hue": 220,
-				"sat": 1.2,
-				"mode": "normal"
-			},
-			"overlay": "boots_vanguard"
+			}
 		},
 		{
 			"id": "assassins_boots",
@@ -7854,6 +7703,7 @@
 			"slot": "boots",
 			"rarity": "legendary",
 			"tile": "urand_assassin.png",
+			"overlay": "urand_assassin_obsidian",
 			"base_type": "shoes",
 			"armor": 18,
 			"evasion": 24,
@@ -7892,6 +7742,7 @@
 			"slot": "gloves",
 			"rarity": "legendary",
 			"tile": "urand_fencer_new.png",
+			"overlay": "urand_fencer_new_silver",
 			"base_type": "gloves",
 			"armor": 12,
 			"evasion": 18,
@@ -8001,7 +7852,8 @@
 			"name": "Kingsmarch Greaves",
 			"slot": "boots",
 			"rarity": "epic",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_gold.png",
+			"overlay": "boots_march_of_kings_gold",
 			"base_type": "greaves",
 			"armor": 16,
 			"evasion": 21,
@@ -8032,20 +7884,15 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"default_tint": {
-				"hue": 50,
-				"sat": 1.1,
-				"mode": "normal"
-			},
-			"overlay": "boots_march_of_kings"
+			}
 		},
 		{
 			"id": "cloak_of_the_thief",
 			"name": "Thief's Cloak",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "urand_thief.png",
+			"tile": "urand_thief_obsidian.png",
+			"overlay": "cloak_2_obsidian",
 			"base_type": "cloak",
 			"armor": 6,
 			"evasion": 36,
@@ -8090,12 +7937,6 @@
 				"of_swiftness": 4,
 				"of_abundance": 4,
 				"of_plunder": 4
-			},
-			"overlay": "cloak_2",
-			"default_tint": {
-				"hue": 0,
-				"sat": 0.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -8103,7 +7944,8 @@
 			"name": "Apocalypse Treads",
 			"slot": "boots",
 			"rarity": "legendary",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_ember.png",
+			"overlay": "boots_apocalypse_ember",
 			"base_type": "treads",
 			"armor": 18,
 			"evasion": 24,
@@ -8138,20 +7980,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_lightning_resist": 26
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.0,
-				"mode": "colorize"
-			},
-			"overlay": "boots_apocalypse"
+			}
 		},
 		{
 			"id": "windwalker_boots",
 			"name": "Windwalkers",
 			"slot": "boots",
 			"rarity": "epic",
-			"tile": "boots_3_stripe_new.png",
+			"tile": "boots_3_stripe_new_sky.png",
+			"overlay": "boots_windwalker_sky",
 			"base_type": "treads",
 			"armor": 16,
 			"evasion": 21,
@@ -8183,8 +8020,7 @@
 				"of_regen": 10,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"overlay": "boots_windwalker"
+			}
 		},
 		{
 			"id": "brass_ring",
@@ -11853,6 +11689,7 @@
 			"slot": "gloves",
 			"rarity": "common",
 			"tile": "glove_2_old.png",
+			"overlay": "glove_2_old_blood",
 			"base_type": "gloves",
 			"armor": 3,
 			"evasion": 2,
@@ -11900,6 +11737,7 @@
 			"slot": "gloves",
 			"rarity": "uncommon",
 			"tile": "glove_2_new.png",
+			"overlay": "glove_2_new_teal",
 			"base_type": "gloves",
 			"armor": 3,
 			"evasion": 5,
@@ -11999,6 +11837,7 @@
 			"slot": "gloves",
 			"rarity": "rare",
 			"tile": "glove_1_new.png",
+			"overlay": "glove_1_new_leather",
 			"base_type": "gloves",
 			"armor": 5,
 			"evasion": 7,
@@ -12050,6 +11889,7 @@
 			"slot": "gloves",
 			"rarity": "rare",
 			"tile": "glove_3_old.png",
+			"overlay": "glove_3_old_silver",
 			"base_type": "gloves",
 			"armor": 5,
 			"evasion": 7,
@@ -12152,6 +11992,7 @@
 			"slot": "gloves",
 			"rarity": "epic",
 			"tile": "glove_4_new.png",
+			"overlay": "glove_4_new_obsidian",
 			"base_type": "gloves",
 			"armor": 7,
 			"evasion": 11,
@@ -12256,7 +12097,8 @@
 			"name": "Leather Cloak",
 			"slot": "cloak",
 			"rarity": "common",
-			"tile": "cloak_1_leather.png",
+			"tile": "cloak_1_leather_leather.png",
+			"overlay": "cloak_leather_leather",
 			"base_type": "cloak",
 			"armor": 1,
 			"evasion": 6,
@@ -12296,8 +12138,7 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_leather"
+			}
 		},
 		{
 			"id": "travelers_cloak",
@@ -12305,6 +12146,7 @@
 			"slot": "cloak",
 			"rarity": "common",
 			"tile": "cloak_2.png",
+			"overlay": "cloak_travelers_silver",
 			"base_type": "cloak",
 			"armor": 2,
 			"evasion": 5,
@@ -12344,15 +12186,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_travelers"
+			}
 		},
 		{
 			"id": "wool_cloak",
 			"name": "Wool Cloak",
 			"slot": "cloak",
 			"rarity": "uncommon",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_bone.png",
+			"overlay": "cloak_wool_bone",
 			"base_type": "cloak",
 			"armor": 2,
 			"evasion": 9,
@@ -12394,8 +12236,7 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_wool"
+			}
 		},
 		{
 			"id": "hooded_cloak",
@@ -12403,6 +12244,7 @@
 			"slot": "cloak",
 			"rarity": "uncommon",
 			"tile": "cloak_4.png",
+			"overlay": "cloak_hooded_wine",
 			"base_type": "cloak",
 			"armor": 2,
 			"evasion": 9,
@@ -12444,15 +12286,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_hooded"
+			}
 		},
 		{
 			"id": "woven_cloak",
 			"name": "Woven Cloak",
 			"slot": "cloak",
 			"rarity": "rare",
-			"tile": "cloak_2.png",
+			"tile": "cloak_2_leather.png",
+			"overlay": "cloak_woven_leather",
 			"base_type": "cloak",
 			"armor": 2,
 			"evasion": 14,
@@ -12495,15 +12337,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_woven"
+			}
 		},
 		{
 			"id": "rangers_cloak",
 			"name": "Ranger's Cloak",
 			"slot": "cloak",
 			"rarity": "rare",
-			"tile": "cloak_4.png",
+			"tile": "cloak_4_forest.png",
+			"overlay": "cloak_rangers_forest",
 			"base_type": "cloak",
 			"armor": 2,
 			"evasion": 14,
@@ -12547,15 +12389,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_rangers"
+			}
 		},
 		{
 			"id": "silken_cloak",
 			"name": "Silken Cloak",
 			"slot": "cloak",
 			"rarity": "epic",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_rose.png",
+			"overlay": "cloak_silken_rose",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 22,
@@ -12599,15 +12441,15 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_silken"
+			}
 		},
 		{
 			"id": "warlord_cloak",
 			"name": "Warlord's Cloak",
 			"slot": "cloak",
 			"rarity": "epic",
-			"tile": "cloak_1_leather.png",
+			"tile": "cloak_1_leather_blood.png",
+			"overlay": "cloak_warlord_blood",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 22,
@@ -12651,8 +12493,7 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_warlord"
+			}
 		},
 		{
 			"id": "hand_axe",
@@ -16138,9 +15979,9 @@
 			"damage_min": 37,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 132.4,
-				"mode": "shimmer",
-				"sat": 0.8
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -16164,7 +16005,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.95,
-			"tile": "halberd_1.png",
+			"tile": "halberd_1_jade.png",
 			"unique": false,
 			"weapon_class": "2H",
 			"recolor_of": "halberd"
@@ -16193,11 +16034,6 @@
 			},
 			"armor": 10,
 			"base_type": "hood",
-			"default_tint": {
-				"hue": 282.6,
-				"mode": "normal",
-				"sat": 0.66
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16220,10 +16056,10 @@
 			"name": "Shadowed Green Mask",
 			"rarity": "rare",
 			"slot": "helm",
-			"tile": "green_mask.png",
+			"tile": "green_mask_dusk.png",
+			"overlay": "head_helm_green_dusk",
 			"unique": false,
-			"recolor_of": "green_mask",
-			"overlay": "head_helm_green"
+			"recolor_of": "green_mask"
 		},
 		{
 			"affix_pool": {
@@ -16258,11 +16094,6 @@
 			"damage_max": 43,
 			"damage_min": 25,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 223.4,
-				"mode": "normal",
-				"sat": 1.048
-			},
 			"drop_weights": [
 				25,
 				60,
@@ -16282,7 +16113,7 @@
 			"rarity": "uncommon",
 			"slot": "weapon",
 			"speed": 0.8,
-			"tile": "quarterstaff_3.png",
+			"tile": "quarterstaff_3_navy.png",
 			"unique": false,
 			"weapon_class": "2H"
 		},
@@ -16318,11 +16149,6 @@
 			"damage_max": 80,
 			"damage_min": 46,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 290.0,
-				"mode": "normal",
-				"sat": 0.966
-			},
 			"drop_weights": [
 				25,
 				60,
@@ -16345,7 +16171,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 1.15,
-			"tile": "broad_axe_1.png",
+			"tile": "broad_axe_1_void.png",
 			"unique": false,
 			"weapon_class": "2H"
 		},
@@ -16366,9 +16192,9 @@
 			"armor": 3,
 			"base_type": "sandals",
 			"default_tint": {
-				"hue": 45.5,
-				"mode": "shimmer",
-				"sat": 0.991
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -16393,7 +16219,7 @@
 			"name": "Sunsteel Worn Sandals",
 			"rarity": "rare",
 			"slot": "boots",
-			"tile": "low_boots.png",
+			"tile": "low_boots_gold.png",
 			"unique": false,
 			"recolor_of": "worn_sandals"
 		},
@@ -16435,9 +16261,9 @@
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
-				"hue": 146.7,
-				"mode": "shimmer",
-				"sat": 0.939
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -16460,7 +16286,7 @@
 			"name": "Jade-forged Bleeding Stone",
 			"rarity": "epic",
 			"slot": "amulet",
-			"tile": "stone_2_red.png",
+			"tile": "stone_2_red_jade.png",
 			"unique": false,
 			"recolor_of": "stone_2_red"
 		},
@@ -16496,11 +16322,6 @@
 			"damage_max": 82,
 			"damage_min": 45,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 355.0,
-				"mode": "colorize",
-				"sat": 1.177
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16524,7 +16345,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 0.65,
-			"tile": "falchion_5.png",
+			"tile": "falchion_5_blood.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "runed_falchion"
@@ -16561,11 +16382,6 @@
 			"damage_max": 43,
 			"damage_min": 19,
 			"damage_type": "holy",
-			"default_tint": {
-				"hue": 118.2,
-				"mode": "normal",
-				"sat": 0.696
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16589,7 +16405,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.55,
-			"tile": "rapier_2.png",
+			"tile": "rapier_2_moss.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "silver_rapier"
@@ -16626,11 +16442,6 @@
 			"damage_max": 53,
 			"damage_min": 29,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 119.0,
-				"mode": "normal",
-				"sat": 0.636
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16653,7 +16464,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.7,
-			"tile": "spear_3.png",
+			"tile": "spear_3_moss.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "steel_spear"
@@ -16699,11 +16510,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "ring_flight",
-			"default_tint": {
-				"hue": 26.0,
-				"mode": "normal",
-				"sat": 0.752
-			},
 			"drop_weights": [
 				0,
 				3,
@@ -16722,7 +16528,7 @@
 			"name": "Coppersworn Wingband",
 			"rarity": "epic",
 			"slot": "ring",
-			"tile": "ring_gold_white.png",
+			"tile": "ring_gold_white_copper.png",
 			"unique": false
 		},
 		{
@@ -16757,11 +16563,6 @@
 			"damage_max": 8,
 			"damage_min": 4,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 114.3,
-				"mode": "normal",
-				"sat": 0.863
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16783,7 +16584,7 @@
 			"rarity": "uncommon",
 			"slot": "weapon",
 			"speed": 0.5,
-			"tile": "knife.png",
+			"tile": "knife_moss.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "bone_knife"
@@ -16830,11 +16631,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "ring_evasion",
-			"default_tint": {
-				"hue": 95.0,
-				"mode": "normal",
-				"sat": 0.667
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16855,7 +16651,7 @@
 			"name": "Mossy Copper Ring",
 			"rarity": "uncommon",
 			"slot": "ring",
-			"tile": "copper.png",
+			"tile": "copper_moss.png",
 			"unique": false,
 			"recolor_of": "copper_ring"
 		},
@@ -16892,9 +16688,9 @@
 			"damage_min": 29,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 130.7,
-				"mode": "shimmer",
-				"sat": 0.858
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -16919,7 +16715,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 0.7,
-			"tile": "long_sword_1_new.png",
+			"tile": "long_sword_1_new_jade.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "iron_longsword"
@@ -16956,11 +16752,6 @@
 			"damage_max": 53,
 			"damage_min": 29,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 351.7,
-				"mode": "normal",
-				"sat": 1.171
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -16983,7 +16774,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.65,
-			"tile": "falchion_3.png",
+			"tile": "falchion_3_blood.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "steel_falchion"
@@ -17005,11 +16796,6 @@
 			},
 			"armor": 3,
 			"base_type": "leather_boots",
-			"default_tint": {
-				"hue": 280.7,
-				"mode": "normal",
-				"sat": 0.976
-			},
 			"drop_weights": [
 				60,
 				12,
@@ -17031,7 +16817,7 @@
 			"name": "Voidwrought Leather Boots",
 			"rarity": "uncommon",
 			"slot": "boots",
-			"tile": "boots_1_brown_new.png",
+			"tile": "boots_1_brown_new_void.png",
 			"unique": false
 		},
 		{
@@ -17062,9 +16848,9 @@
 			"armor": 1,
 			"base_type": "cloak",
 			"default_tint": {
-				"hue": 248.7,
-				"mode": "shimmer",
-				"sat": 1.079
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				60,
@@ -17086,10 +16872,10 @@
 			"item_tier": 1,
 			"lore": "Struck by lightning once, and it has never settled down.",
 			"name": "Stormtouched Traveler's Cloak",
-			"overlay": "cloak_travelers",
 			"rarity": "rare",
 			"slot": "cloak",
-			"tile": "cloak_2.png",
+			"tile": "cloak_2_storm.png",
+			"overlay": "cloak_travelers_storm",
 			"unique": false
 		},
 		{
@@ -17124,11 +16910,6 @@
 			"damage_max": 100,
 			"damage_min": 57,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 206.0,
-				"mode": "normal",
-				"sat": 1.07
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -17151,7 +16932,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 1.05,
-			"tile": "claymore.png",
+			"tile": "claymore_sky.png",
 			"unique": false,
 			"weapon_class": "2H",
 			"recolor_of": "claymore"
@@ -17189,9 +16970,9 @@
 			"damage_min": 12,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 335.8,
-				"mode": "shimmer",
-				"sat": 0.762
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -17215,7 +16996,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.6,
-			"tile": "hammer_2_new.png",
+			"tile": "hammer_2_new_rosegold.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "warhammer"
@@ -17239,16 +17020,6 @@
 			},
 			"armor": 10,
 			"base_type": "buckler",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.92,
-					0.92,
-					0.96
-				]
-			},
 			"drop_weights": [
 				25,
 				60,
@@ -17268,7 +17039,8 @@
 			"name": "Pale Elven Targe",
 			"rarity": "rare",
 			"slot": "shield",
-			"tile": "elven_buckler_2.png",
+			"tile": "elven_buckler_2_bone.png",
+			"overlay": "held_shield_round_white_bone",
 			"unique": false,
 			"block_chance": 8
 		},
@@ -17305,9 +17077,9 @@
 			"damage_min": 34,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 141.1,
-				"mode": "shimmer",
-				"sat": 1.011
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -17331,7 +17103,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 1.0,
-			"tile": "greatsword_1_new.png",
+			"tile": "greatsword_1_new_jade.png",
 			"unique": false,
 			"weapon_class": "2H",
 			"recolor_of": "greatsword"
@@ -17375,11 +17147,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "amulet_vitality",
-			"default_tint": {
-				"hue": 284.9,
-				"mode": "normal",
-				"sat": 0.916
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -17400,7 +17167,7 @@
 			"name": "Voidwrought Heartpearl",
 			"rarity": "legendary",
 			"slot": "amulet",
-			"tile": "crystal_white.png",
+			"tile": "crystal_white_void.png",
 			"unique": false
 		},
 		{
@@ -17422,16 +17189,6 @@
 			},
 			"armor": 20,
 			"base_type": "tower_shield",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -17451,7 +17208,8 @@
 			"name": "Ironclad Tower Shield",
 			"rarity": "rare",
 			"slot": "shield",
-			"tile": "large_shield_2_new.png",
+			"tile": "large_shield_2_new_obsidian.png",
+			"overlay": "held_shield_long_cross_obsidian",
 			"unique": false,
 			"recolor_of": "tower_shield",
 			"block_chance": 25
@@ -17488,11 +17246,6 @@
 			"damage_max": 65,
 			"damage_min": 38,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 27.6,
-				"mode": "normal",
-				"sat": 0.794
-			},
 			"drop_weights": [
 				0,
 				3,
@@ -17514,7 +17267,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 0.6,
-			"tile": "katana.png",
+			"tile": "katana_copper.png",
 			"unique": false,
 			"weapon_class": "1H"
 		},
@@ -17534,16 +17287,6 @@
 			},
 			"armor": 5,
 			"base_type": "greaves",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.92,
-					0.92,
-					0.96
-				]
-			},
 			"drop_weights": [
 				25,
 				60,
@@ -17561,10 +17304,10 @@
 			"item_tier": 2,
 			"lore": "Bleached by something at the bottom of a well.",
 			"name": "Pale Soldier's Greaves",
-			"overlay": "boots_soldier_greaves",
 			"rarity": "uncommon",
 			"slot": "boots",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_bone.png",
+			"overlay": "boots_soldier_greaves_bone",
 			"unique": false
 		},
 		{
@@ -17586,16 +17329,6 @@
 			},
 			"armor": 31,
 			"base_type": "round_shield",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.15,
-					0.13,
-					0.18
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -17616,10 +17349,10 @@
 			"item_tier": 5,
 			"lore": "Volcanic glass, so don't run a thumb along it to check.",
 			"name": "Obsidian Phantom Aegis",
-			"overlay": "shield_phantom_aegis",
 			"rarity": "legendary",
 			"slot": "shield",
-			"tile": "shield_3.png",
+			"tile": "shield_3_obsidian.png",
+			"overlay": "held_lshield_spiral_obsidian",
 			"unique": false,
 			"recolor_of": "phantom_aegis",
 			"block_chance": 15
@@ -17657,9 +17390,9 @@
 			"damage_min": 6,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 209.9,
-				"mode": "shimmer",
-				"sat": 0.791
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -17683,7 +17416,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.5,
-			"tile": "elven_dagger.png",
+			"tile": "elven_dagger_frost.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "elven_dagger"
@@ -17707,16 +17440,6 @@
 			},
 			"armor": 22,
 			"base_type": "kite_shield",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.95,
-					0.92,
-					0.78
-				]
-			},
 			"drop_weights": [
 				0,
 				3,
@@ -17736,7 +17459,8 @@
 			"name": "Bone Donald's Shield",
 			"rarity": "epic",
 			"slot": "shield",
-			"tile": "shield_donald.png",
+			"tile": "shield_donald_bone.png",
+			"overlay": "held_shield_donald_bone",
 			"unique": false,
 			"block_chance": 20
 		},
@@ -17773,9 +17497,9 @@
 			"damage_min": 29,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 17.3,
-				"mode": "shimmer",
-				"sat": 0.957
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -17799,7 +17523,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.65,
-			"tile": "falchion_3.png",
+			"tile": "falchion_3_ember.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "steel_falchion"
@@ -17837,9 +17561,9 @@
 			"damage_min": 12,
 			"damage_type": "lightning",
 			"default_tint": {
-				"hue": 51.9,
-				"mode": "shimmer",
-				"sat": 0.913
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				25,
@@ -17864,7 +17588,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.6,
-			"tile": "bullwhip_old.png",
+			"tile": "bullwhip_old_gold.png",
 			"unique": false,
 			"weapon_class": "1H"
 		},
@@ -17905,11 +17629,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "amulet_reflection",
-			"default_tint": {
-				"hue": 119.0,
-				"mode": "normal",
-				"sat": 0.647
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -17930,7 +17649,7 @@
 			"name": "Mossy Last Line Sigil",
 			"rarity": "epic",
 			"slot": "amulet",
-			"tile": "penta_green.png",
+			"tile": "penta_green_moss.png",
 			"unique": false,
 			"recolor_of": "penta_green"
 		},
@@ -17954,9 +17673,9 @@
 			"armor": 14,
 			"base_type": "buckler",
 			"default_tint": {
-				"hue": 205.5,
-				"mode": "shimmer",
-				"sat": 0.921
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -17980,7 +17699,8 @@
 			"name": "Frostbound Dwarven Roundel",
 			"rarity": "epic",
 			"slot": "shield",
-			"tile": "dwarven_buckler_2.png",
+			"tile": "dwarven_buckler_2_frost.png",
+			"overlay": "held_shield_round_6_frost",
 			"unique": false,
 			"recolor_of": "dwarven_buckler_2",
 			"block_chance": 8
@@ -18004,11 +17724,6 @@
 			},
 			"armor": 8,
 			"base_type": "leather",
-			"default_tint": {
-				"hue": 299.7,
-				"mode": "normal",
-				"sat": 1.139
-			},
 			"drop_weights": [
 				60,
 				12,
@@ -18030,7 +17745,7 @@
 			"name": "Voidwrought Leather Jerkin",
 			"rarity": "uncommon",
 			"slot": "armor",
-			"tile": "leather_armor_1.png",
+			"tile": "leather_armor_1_void.png",
 			"unique": false
 		},
 		{
@@ -18060,11 +17775,6 @@
 			},
 			"armor": 1,
 			"base_type": "cloak",
-			"default_tint": {
-				"hue": 107.1,
-				"mode": "normal",
-				"sat": 0.793
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18084,10 +17794,10 @@
 			"item_tier": 1,
 			"lore": "Left in a swamp for a century. The moss is load-bearing.",
 			"name": "Mossy Traveler's Cloak",
-			"overlay": "cloak_travelers",
 			"rarity": "uncommon",
 			"slot": "cloak",
-			"tile": "cloak_2.png",
+			"tile": "cloak_2_moss.png",
+			"overlay": "cloak_travelers_moss",
 			"unique": false,
 			"recolor_of": "travelers_cloak"
 		},
@@ -18110,16 +17820,6 @@
 			},
 			"armor": 14,
 			"base_type": "round_shield",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.95,
-					0.92,
-					0.78
-				]
-			},
 			"drop_weights": [
 				3,
 				25,
@@ -18140,7 +17840,8 @@
 			"name": "Bone Elven Shield",
 			"rarity": "rare",
 			"slot": "shield",
-			"tile": "shield_1_elven.png",
+			"tile": "shield_1_elven_bone.png",
+			"overlay": "held_shield_middle_unicorn_bone",
 			"unique": false,
 			"block_chance": 15
 		},
@@ -18174,9 +17875,9 @@
 			"armor": 5,
 			"base_type": "gloves",
 			"default_tint": {
-				"hue": 190.4,
-				"mode": "shimmer",
-				"sat": 0.805
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -18202,7 +17903,7 @@
 			"name": "Frostbound Dwarven Gloves",
 			"rarity": "epic",
 			"slot": "gloves",
-			"tile": "glove_1_new.png",
+			"tile": "glove_1_new_frost.png",
 			"unique": false,
 			"recolor_of": "dwarven_gloves"
 		},
@@ -18226,9 +17927,9 @@
 			"armor": 19,
 			"base_type": "banded_mail",
 			"default_tint": {
-				"hue": 332.9,
-				"mode": "shimmer",
-				"sat": 0.843
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -18252,7 +17953,7 @@
 			"name": "Rose-gold Banded Mail",
 			"rarity": "epic",
 			"slot": "armor",
-			"tile": "banded_mail_1.png",
+			"tile": "banded_mail_1_rosegold.png",
 			"unique": false,
 			"recolor_of": "banded_mail"
 		},
@@ -18276,9 +17977,9 @@
 			"armor": 19,
 			"base_type": "plate",
 			"default_tint": {
-				"hue": 44.7,
-				"mode": "shimmer",
-				"sat": 0.931
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				3,
@@ -18302,7 +18003,7 @@
 			"name": "Gilded Orcish Platemail",
 			"rarity": "epic",
 			"slot": "armor",
-			"tile": "orcish_platemail.png",
+			"tile": "orcish_platemail_gold.png",
 			"unique": false
 		},
 		{
@@ -18333,11 +18034,6 @@
 			},
 			"armor": 5,
 			"base_type": "gloves",
-			"default_tint": {
-				"hue": 222.4,
-				"mode": "normal",
-				"sat": 1.003
-			},
 			"drop_weights": [
 				3,
 				25,
@@ -18359,7 +18055,7 @@
 			"name": "Nightblue Dwarven Gloves",
 			"rarity": "rare",
 			"slot": "gloves",
-			"tile": "glove_1_new.png",
+			"tile": "glove_1_new_navy.png",
 			"unique": false
 		},
 		{
@@ -18377,11 +18073,6 @@
 			},
 			"armor": 5,
 			"base_type": "leather_boots",
-			"default_tint": {
-				"hue": 221.8,
-				"mode": "normal",
-				"sat": 1.083
-			},
 			"drop_weights": [
 				25,
 				60,
@@ -18400,10 +18091,10 @@
 			"item_tier": 2,
 			"lore": "Looks black until you hold it up to a torch.",
 			"name": "Nightblue Ranger Boots",
-			"overlay": "boots_ranger",
 			"rarity": "rare",
 			"slot": "boots",
-			"tile": "boots_3_stripe_new.png",
+			"tile": "boots_3_stripe_new_navy.png",
+			"overlay": "boots_ranger_navy",
 			"unique": false
 		},
 		{
@@ -18448,9 +18139,9 @@
 			},
 			"base_type": "ring_strength",
 			"default_tint": {
-				"hue": 216.7,
-				"mode": "shimmer",
-				"sat": 0.881
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -18474,7 +18165,7 @@
 			"name": "Frostbound Ruby Ring",
 			"rarity": "legendary",
 			"slot": "ring",
-			"tile": "ruby.png",
+			"tile": "ruby_frost.png",
 			"unique": false,
 			"recolor_of": "ruby_ring"
 		},
@@ -18566,11 +18257,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "ring_regen",
-			"default_tint": {
-				"hue": 271.7,
-				"mode": "normal",
-				"sat": 0.645
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18592,7 +18278,7 @@
 			"name": "Shadowed Moonstone Ring",
 			"rarity": "rare",
 			"slot": "ring",
-			"tile": "moonstone.png",
+			"tile": "moonstone_dusk.png",
 			"unique": false,
 			"recolor_of": "moonstone_ring"
 		},
@@ -18629,9 +18315,9 @@
 			"damage_min": 122,
 			"damage_type": "fire",
 			"default_tint": {
-				"hue": 16.8,
-				"mode": "shimmer",
-				"sat": 1.128
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -18655,7 +18341,7 @@
 			"rarity": "legendary",
 			"slot": "weapon",
 			"speed": 0.9,
-			"tile": "demon_blade.png",
+			"tile": "demon_blade_ember.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "demon_blade"
@@ -18692,11 +18378,6 @@
 			"damage_max": 74,
 			"damage_min": 40,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 113.8,
-				"mode": "normal",
-				"sat": 0.774
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18719,7 +18400,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 0.7,
-			"tile": "long_sword_2.png",
+			"tile": "long_sword_2_moss.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "steel_longsword"
@@ -18756,11 +18437,6 @@
 			"damage_max": 115,
 			"damage_min": 63,
 			"damage_type": "dark",
-			"default_tint": {
-				"hue": 330.0,
-				"mode": "normal",
-				"sat": 1.228
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18785,7 +18461,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 0.7,
-			"tile": "ancient_sword.png",
+			"tile": "ancient_sword_blood.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "ancient_sword"
@@ -18829,11 +18505,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "amulet_harm",
-			"default_tint": {
-				"hue": 302.3,
-				"mode": "normal",
-				"sat": 1.084
-			},
 			"drop_weights": [
 				3,
 				25,
@@ -18855,7 +18526,7 @@
 			"name": "Voidwrought Bleeding Stone",
 			"rarity": "epic",
 			"slot": "amulet",
-			"tile": "stone_2_red.png",
+			"tile": "stone_2_red_void.png",
 			"unique": false
 		},
 		{
@@ -18885,16 +18556,6 @@
 			},
 			"armor": 1,
 			"base_type": "cloak",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18914,10 +18575,10 @@
 			"item_tier": 1,
 			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Stormtouched Traveler's Cloak",
-			"overlay": "cloak_travelers",
 			"rarity": "uncommon",
 			"slot": "cloak",
-			"tile": "cloak_2.png",
+			"tile": "cloak_2_iron.png",
+			"overlay": "cloak_travelers_iron",
 			"unique": false,
 			"recolor_of": "travelers_cloak_stormtouched"
 		},
@@ -18953,11 +18614,6 @@
 			"damage_max": 194,
 			"damage_min": 112,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 211.9,
-				"mode": "normal",
-				"sat": 1.093
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -18980,7 +18636,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 1.15,
-			"tile": "broad_axe_5.png",
+			"tile": "broad_axe_5_sky.png",
 			"unique": false,
 			"weapon_class": "2H",
 			"recolor_of": "runed_broad_axe"
@@ -19027,9 +18683,9 @@
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
-				"hue": 195.5,
-				"mode": "shimmer",
-				"sat": 0.993
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				3,
@@ -19053,7 +18709,7 @@
 			"name": "Frostbound Voidwrought Bleeding Stone",
 			"rarity": "legendary",
 			"slot": "amulet",
-			"tile": "stone_2_red.png",
+			"tile": "stone_2_red_frost.png",
 			"unique": false,
 			"recolor_of": "stone_2_red_voidwrought"
 		},
@@ -19095,9 +18751,9 @@
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
-				"hue": 43.9,
-				"mode": "shimmer",
-				"sat": 0.845
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -19120,7 +18776,7 @@
 			"name": "Sunsteel Bloodstone Pendant",
 			"rarity": "legendary",
 			"slot": "amulet",
-			"tile": "crystal_red.png",
+			"tile": "crystal_red_gold.png",
 			"unique": false,
 			"recolor_of": "crystal_red"
 		},
@@ -19165,9 +18821,9 @@
 			},
 			"base_type": "amulet_harm",
 			"default_tint": {
-				"hue": 198.2,
-				"mode": "shimmer",
-				"sat": 0.689
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				3,
@@ -19190,7 +18846,7 @@
 			"name": "Spectral Voidwrought Bleeding Stone",
 			"rarity": "legendary",
 			"slot": "amulet",
-			"tile": "stone_2_red.png",
+			"tile": "stone_2_red_silver.png",
 			"unique": false,
 			"recolor_of": "stone_2_red_voidwrought"
 		},
@@ -19213,16 +18869,6 @@
 			},
 			"armor": 12,
 			"base_type": "robe",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19242,7 +18888,7 @@
 			"name": "Ironclad Scout's Robe",
 			"rarity": "uncommon",
 			"slot": "armor",
-			"tile": "robe_1_new.png",
+			"tile": "robe_1_new_iron.png",
 			"unique": false,
 			"recolor_of": "scout_robe"
 		},
@@ -19279,9 +18925,9 @@
 			"damage_min": 37,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 211.4,
-				"mode": "shimmer",
-				"sat": 0.979
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -19305,7 +18951,7 @@
 			"rarity": "legendary",
 			"slot": "weapon",
 			"speed": 0.6,
-			"tile": "scimitar_2.png",
+			"tile": "scimitar_2_frost.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "runed_scimitar"
@@ -19376,16 +19022,6 @@
 			},
 			"armor": 14,
 			"base_type": "buckler",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19406,7 +19042,8 @@
 			"name": "Ironclad Dwarven Roundel",
 			"rarity": "rare",
 			"slot": "shield",
-			"tile": "dwarven_buckler_2.png",
+			"tile": "dwarven_buckler_2_iron.png",
+			"overlay": "held_shield_round_6_iron",
 			"unique": false,
 			"recolor_of": "dwarven_buckler_2",
 			"block_chance": 8
@@ -19444,9 +19081,9 @@
 			"damage_min": 24,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 338.4,
-				"mode": "shimmer",
-				"sat": 0.731
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -19471,7 +19108,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 0.6,
-			"tile": "scimitar_1_new.png",
+			"tile": "scimitar_1_new_rosegold.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "scimitar"
@@ -19508,11 +19145,6 @@
 			"damage_max": 8,
 			"damage_min": 4,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 350.2,
-				"mode": "normal",
-				"sat": 0.909
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19534,7 +19166,7 @@
 			"rarity": "uncommon",
 			"slot": "weapon",
 			"speed": 0.5,
-			"tile": "knife.png",
+			"tile": "knife_blood.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "bone_knife"
@@ -19572,9 +19204,9 @@
 			"damage_min": 45,
 			"damage_type": "physical",
 			"default_tint": {
-				"hue": 194.9,
-				"mode": "shimmer",
-				"sat": 0.81
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -19598,7 +19230,7 @@
 			"rarity": "legendary",
 			"slot": "weapon",
 			"speed": 0.7,
-			"tile": "elven_broadsword.png",
+			"tile": "elven_broadsword_frost.png",
 			"unique": false,
 			"weapon_class": "1H",
 			"recolor_of": "elven_broadsword"
@@ -19644,11 +19276,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "ring_stealth",
-			"default_tint": {
-				"hue": 355.0,
-				"mode": "colorize",
-				"sat": 1.042
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19670,7 +19297,7 @@
 			"name": "Crimson Ivory Ring",
 			"rarity": "epic",
 			"slot": "ring",
-			"tile": "ring_ivory.png",
+			"tile": "ring_ivory_blood.png",
 			"unique": false,
 			"recolor_of": "ivory_ring"
 		},
@@ -19712,9 +19339,9 @@
 			},
 			"base_type": "amulet_acrobat",
 			"default_tint": {
-				"hue": 240.0,
-				"mode": "shimmer",
-				"sat": 1.162
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -19737,7 +19364,7 @@
 			"name": "Embered Verdant Cabochon",
 			"rarity": "epic",
 			"slot": "amulet",
-			"tile": "stone_2_green.png",
+			"tile": "stone_2_green_ember.png",
 			"unique": false,
 			"recolor_of": "stone_2_green"
 		},
@@ -19784,16 +19411,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "ring_dexterity",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.15,
-					0.13,
-					0.18
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19816,7 +19433,7 @@
 			"name": "Obsidian Agate Ring",
 			"rarity": "epic",
 			"slot": "ring",
-			"tile": "agate.png",
+			"tile": "agate_obsidian.png",
 			"unique": false,
 			"recolor_of": "agate_ring"
 		},
@@ -19855,16 +19472,6 @@
 				"of_reaction": 6
 			},
 			"base_type": "amulet_rage",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19884,7 +19491,7 @@
 			"name": "Ironclad Wrath Pentacle",
 			"rarity": "rare",
 			"slot": "amulet",
-			"tile": "penta_orange.png",
+			"tile": "penta_orange_iron.png",
 			"unique": false,
 			"recolor_of": "penta_orange"
 		},
@@ -19908,9 +19515,9 @@
 			"armor": 8,
 			"base_type": "leather",
 			"default_tint": {
-				"hue": 148.1,
-				"mode": "shimmer",
-				"sat": 0.979
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -19933,7 +19540,7 @@
 			"name": "Jade-forged Tattered Hide",
 			"rarity": "rare",
 			"slot": "armor",
-			"tile": "animal_skin_1_new.png",
+			"tile": "animal_skin_1_new_jade.png",
 			"unique": false,
 			"recolor_of": "tattered_hide"
 		},
@@ -19965,11 +19572,6 @@
 			},
 			"armor": 1,
 			"base_type": "cloak",
-			"default_tint": {
-				"hue": 272.6,
-				"mode": "normal",
-				"sat": 0.66
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -19989,10 +19591,10 @@
 			"item_tier": 1,
 			"lore": "Dyed so dark you'll put it down once and lose it.",
 			"name": "Shadowed Leather Cloak",
-			"overlay": "cloak_leather",
 			"rarity": "uncommon",
 			"slot": "cloak",
-			"tile": "cloak_1_leather.png",
+			"tile": "cloak_1_leather_dusk.png",
+			"overlay": "cloak_leather_dusk",
 			"unique": false,
 			"recolor_of": "leather_cloak"
 		},
@@ -20034,9 +19636,9 @@
 			},
 			"base_type": "amulet_faith",
 			"default_tint": {
-				"hue": 105.0,
-				"mode": "shimmer",
-				"sat": 1.083
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -20061,7 +19663,7 @@
 			"name": "Jade-forged Saintly Visage",
 			"rarity": "legendary",
 			"slot": "amulet",
-			"tile": "face_1_gold.png",
+			"tile": "face_1_gold_jade.png",
 			"unique": false,
 			"recolor_of": "face_amulet_gold"
 		},
@@ -20097,11 +19699,6 @@
 			"damage_max": 187,
 			"damage_min": 104,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 97.4,
-				"mode": "normal",
-				"sat": 0.739
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -20125,7 +19722,7 @@
 			"rarity": "epic",
 			"slot": "weapon",
 			"speed": 1.05,
-			"tile": "bardiche_4.png",
+			"tile": "bardiche_4_moss.png",
 			"unique": false,
 			"weapon_class": "2H",
 			"recolor_of": "runed_bardiche"
@@ -20146,16 +19743,6 @@
 			},
 			"armor": 11,
 			"base_type": "treads",
-			"default_tint": {
-				"hue": 0.0,
-				"mode": "colorize",
-				"sat": 1.0,
-				"target_rgb": [
-					0.55,
-					0.58,
-					0.62
-				]
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -20177,10 +19764,10 @@
 			"item_tier": 4,
 			"lore": "Plated in iron by a smith who charged by weight.",
 			"name": "Ironclad Earthshaker Treads",
-			"overlay": "boots_earthshaker",
 			"rarity": "epic",
 			"slot": "boots",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_iron.png",
+			"overlay": "boots_earthshaker_iron",
 			"unique": false,
 			"recolor_of": "earthshaker_treads"
 		},
@@ -20204,9 +19791,9 @@
 			"armor": 8,
 			"base_type": "leather",
 			"default_tint": {
-				"hue": 27.9,
-				"mode": "shimmer",
-				"sat": 1.166
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -20229,7 +19816,7 @@
 			"name": "Embered Orcish Leather",
 			"rarity": "rare",
 			"slot": "armor",
-			"tile": "orcish_leather_armor.png",
+			"tile": "orcish_leather_armor_ember.png",
 			"unique": false,
 			"recolor_of": "orcish_leather"
 		},
@@ -20265,11 +19852,6 @@
 			"damage_max": 112,
 			"damage_min": 64,
 			"damage_type": "physical",
-			"default_tint": {
-				"hue": 351.3,
-				"mode": "normal",
-				"sat": 1.066
-			},
 			"drop_weights": [
 				0,
 				0,
@@ -20292,7 +19874,7 @@
 			"rarity": "rare",
 			"slot": "weapon",
 			"speed": 1.2,
-			"tile": "giant_club_new.png",
+			"tile": "giant_club_new_blood.png",
 			"unique": false,
 			"weapon_class": "2H",
 			"recolor_of": "giant_club"
@@ -20340,9 +19922,9 @@
 			},
 			"base_type": "ring_dexterity",
 			"default_tint": {
-				"hue": 25.0,
-				"mode": "shimmer",
-				"sat": 0.884
+				"hue": 0,
+				"sat": 1.0,
+				"mode": "shimmer"
 			},
 			"drop_weights": [
 				0,
@@ -20366,7 +19948,7 @@
 			"name": "Jade-forged Emerald Ring",
 			"rarity": "legendary",
 			"slot": "ring",
-			"tile": "emerald.png",
+			"tile": "emerald_jade.png",
 			"unique": false,
 			"recolor_of": "emerald_ring"
 		},
@@ -20375,7 +19957,7 @@
 			"name": "Leaf-Light Slippers",
 			"slot": "boots",
 			"rarity": "rare",
-			"tile": "boots_4_green.png",
+			"tile": "boots_4_green_venom.png",
 			"base_type": "sandals",
 			"armor": 2,
 			"evasion": 12,
@@ -20411,7 +19993,7 @@
 			"name": "Fey-Sap Cloak",
 			"slot": "cloak",
 			"rarity": "epic",
-			"tile": "cloak_4.png",
+			"tile": "cloak_4_venom.png",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 24,
@@ -20440,11 +20022,6 @@
 				"of_swiftness": 4,
 				"of_abundance": 4,
 				"of_plunder": 4
-			},
-			"default_tint": {
-				"hue": 100,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -20490,7 +20067,7 @@
 			"name": "Champion's Blade",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "executioner_axe_5.png",
+			"tile": "executioner_axe_5_blood.png",
 			"base_type": "executioner_axe",
 			"weapon_class": "2H",
 			"damage_min": 58,
@@ -20530,7 +20107,7 @@
 			"name": "Coiled Ring",
 			"slot": "ring",
 			"rarity": "rare",
-			"tile": "ring_twisted.png",
+			"tile": "ring_twisted_venom.png",
 			"base_type": "ring_regen",
 			"item_tier": 3,
 			"flavor_tags": [],
@@ -20564,11 +20141,6 @@
 				"of_int_pct": 4,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 90,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -20576,7 +20148,7 @@
 			"name": "Frostfang Ring",
 			"slot": "ring",
 			"rarity": "epic",
-			"tile": "ring_sapphire.png",
+			"tile": "ring_sapphire_frost.png",
 			"base_type": "ring_cold",
 			"item_tier": 4,
 			"flavor_tags": [
@@ -20620,7 +20192,7 @@
 			"name": "Windborn Cloak",
 			"slot": "cloak",
 			"rarity": "rare",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_teal.png",
 			"base_type": "cloak",
 			"armor": 1,
 			"evasion": 16,
@@ -20648,11 +20220,6 @@
 				"of_swiftness": 4,
 				"of_abundance": 4,
 				"of_plunder": 4
-			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -20660,7 +20227,8 @@
 			"name": "Sky-Striker Beak Helm",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "plumed_helmet.png",
+			"tile": "plumed_helmet_sky.png",
+			"overlay": "head_plume_pink_sky",
 			"base_type": "helmet",
 			"armor": 9,
 			"evasion": 11,
@@ -20688,20 +20256,14 @@
 				"of_thrift": 1,
 				"of_item_rarity": 5,
 				"of_growth": 4
-			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 0.9,
-				"mode": "normal"
-			},
-			"overlay": "head_plume_pink"
+			}
 		},
 		{
 			"id": "troll_hide_armor",
 			"name": "Troll-Hide Armor",
 			"slot": "armor",
 			"rarity": "rare",
-			"tile": "troll_hide.png",
+			"tile": "troll_hide_moss.png",
 			"base_type": "troll_leather",
 			"armor": 18,
 			"evasion": 4,
@@ -20736,7 +20298,7 @@
 			"name": "Crusher",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "giant_club_new.png",
+			"tile": "giant_club_new_moss.png",
 			"base_type": "giant_club",
 			"weapon_class": "2H",
 			"damage_min": 65,
@@ -20769,11 +20331,6 @@
 				"of_finesse": 10,
 				"of_damage": 10,
 				"of_brawler": 9
-			},
-			"default_tint": {
-				"hue": 25,
-				"sat": 0.9,
-				"mode": "normal"
 			}
 		},
 		{
@@ -20781,7 +20338,7 @@
 			"name": "Octopode's Coral",
 			"slot": "ring",
 			"rarity": "rare",
-			"tile": "coral.png",
+			"tile": "coral_void.png",
 			"base_type": "ring_magic",
 			"item_tier": 3,
 			"flavor_tags": [],
@@ -20868,7 +20425,7 @@
 			"name": "Hellsigil Brand",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "demon_blade.png",
+			"tile": "demon_blade_blood.png",
 			"base_type": "long_sword",
 			"weapon_class": "1H",
 			"damage_min": 32,
@@ -20900,11 +20457,6 @@
 				"of_executioner": 8,
 				"of_embers": 16,
 				"of_pyromancer": 16
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -20951,7 +20503,7 @@
 			"name": "Sangromancer's Locket",
 			"slot": "amulet",
 			"rarity": "epic",
-			"tile": "urand_brooch_of_shielding_new.png",
+			"tile": "urand_brooch_of_shielding_new_blood.png",
 			"base_type": "amulet_rage",
 			"item_tier": 3,
 			"flavor_tags": [
@@ -20991,11 +20543,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.3,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21003,7 +20550,7 @@
 			"name": "Nightshade Cloak",
 			"slot": "cloak",
 			"rarity": "rare",
-			"tile": "cloak_2.png",
+			"tile": "cloak_2_dusk.png",
 			"base_type": "cloak",
 			"armor": 2,
 			"evasion": 14,
@@ -21033,11 +20580,6 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_plunder": 4
-			},
-			"default_tint": {
-				"hue": 270,
-				"sat": 0.7,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21045,7 +20587,7 @@
 			"name": "Tomb Wrappings",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "urand_misfortune.png",
+			"tile": "urand_misfortune_bone.png",
 			"base_type": "robe",
 			"armor": 6,
 			"evasion": 18,
@@ -21078,11 +20620,6 @@
 				"of_max_health": 5,
 				"of_dark_resist": 16,
 				"of_arcane_resist": 16
-			},
-			"default_tint": {
-				"hue": 40,
-				"sat": 0.6,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21090,7 +20627,7 @@
 			"name": "Pharaoh's Relic Amulet",
 			"slot": "amulet",
 			"rarity": "rare",
-			"tile": "urand_finger.png",
+			"tile": "urand_finger_bone.png",
 			"base_type": "amulet_faith",
 			"item_tier": 3,
 			"flavor_tags": [],
@@ -21128,11 +20665,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 40,
-				"sat": 0.7,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21140,7 +20672,7 @@
 			"name": "Beogh's Banner",
 			"slot": "cloak",
 			"rarity": "epic",
-			"tile": "cloak_1_leather.png",
+			"tile": "cloak_1_leather_copper.png",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 18,
@@ -21168,11 +20700,6 @@
 				"of_swiftness": 4,
 				"of_abundance": 4,
 				"of_plunder": 4
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.3,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21180,7 +20707,7 @@
 			"name": "Raider's Hand-Axe",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "hand_axe_3.png",
+			"tile": "hand_axe_3_iron.png",
 			"base_type": "hand_axe",
 			"weapon_class": "1H",
 			"damage_min": 26,
@@ -21212,11 +20739,6 @@
 				"of_sharpness": 10,
 				"of_finesse": 10,
 				"of_brawler": 5
-			},
-			"default_tint": {
-				"hue": 100,
-				"sat": 0.7,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21224,7 +20746,7 @@
 			"name": "Grimoire-Bound Gloves",
 			"slot": "gloves",
 			"rarity": "epic",
-			"tile": "glove_4_gauntlets.png",
+			"tile": "glove_4_gauntlets_void.png",
 			"base_type": "gloves",
 			"armor": 3,
 			"evasion": 8,
@@ -21252,11 +20774,6 @@
 				"of_item_rarity": 5,
 				"of_avarice": 5,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 270,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21264,7 +20781,7 @@
 			"name": "Stoneflesh Plate",
 			"slot": "armor",
 			"rarity": "epic",
-			"tile": "urand_lear.png",
+			"tile": "urand_lear_stone.png",
 			"base_type": "plate",
 			"armor": 30,
 			"evasion": 0,
@@ -21294,11 +20811,6 @@
 				"of_lightning_resist": 10,
 				"of_finesse": 10,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 0.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21350,7 +20862,7 @@
 			"name": "Luck-Bound Sling Bag",
 			"slot": "amulet",
 			"rarity": "rare",
-			"tile": "urand_finger.png",
+			"tile": "urand_finger_forest.png",
 			"base_type": "amulet_acrobat",
 			"item_tier": 2,
 			"flavor_tags": [],
@@ -21387,11 +20899,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 55,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21399,7 +20906,7 @@
 			"name": "Quiet Road Knife",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "urand_knife_of_accuracy.png",
+			"tile": "urand_knife_of_accuracy_moss.png",
 			"base_type": "knife",
 			"weapon_class": "1H",
 			"damage_min": 24,
@@ -21473,7 +20980,7 @@
 			"name": "Throwing Hand",
 			"slot": "gloves",
 			"rarity": "rare",
-			"tile": "glove_3_new.png",
+			"tile": "glove_3_new_leather.png",
 			"base_type": "gloves",
 			"armor": 2,
 			"evasion": 8,
@@ -21502,11 +21009,6 @@
 				"of_item_rarity": 5,
 				"of_avarice": 5,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 25,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21514,7 +21016,7 @@
 			"name": "Toxic Splintered Tooth",
 			"slot": "weapon",
 			"rarity": "uncommon",
-			"tile": "spwpn_vampires_tooth.png",
+			"tile": "spwpn_vampires_tooth_venom.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 6,
@@ -21554,11 +21056,6 @@
 				"hue": 115,
 				"sat": 1,
 				"mode": "normal"
-			},
-			"default_tint": {
-				"hue": 125,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -21566,7 +21063,7 @@
 			"name": "Wisp-Lance",
 			"slot": "weapon",
 			"rarity": "uncommon",
-			"tile": "urand_spriggans_knife_new.png",
+			"tile": "urand_spriggans_knife_new_teal.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 8,
@@ -21771,7 +21268,7 @@
 			"name": "Sigmund's Sickle",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "scythe_3.png",
+			"tile": "scythe_3_obsidian.png",
 			"base_type": "scythe",
 			"weapon_class": "2H",
 			"damage_min": 6,
@@ -21815,7 +21312,7 @@
 			"name": "Blork's Pickaxe",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "ankus.png",
+			"tile": "ankus_iron.png",
 			"base_type": "mace",
 			"weapon_class": "1H",
 			"damage_min": 7,
@@ -21857,7 +21354,7 @@
 			"name": "Eustachio's Dancing Sword",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "long_sword_1_new.png",
+			"tile": "long_sword_1_new_sky.png",
 			"base_type": "long_sword",
 			"weapon_class": "1H",
 			"damage_min": 6,
@@ -21900,7 +21397,7 @@
 			"name": "Kirke's Pendant",
 			"slot": "amulet",
 			"rarity": "legendary",
-			"tile": "stone_1_cyan.png",
+			"tile": "stone_1_cyan_rose.png",
 			"base_type": "amulet_polymorph",
 			"item_tier": 2,
 			"flavor_tags": [],
@@ -21947,7 +21444,7 @@
 			"name": "Grum's Wolfclaw Gauntlets",
 			"slot": "gloves",
 			"rarity": "rare",
-			"tile": "glove_4_gauntlets.png",
+			"tile": "glove_4_gauntlets_leather.png",
 			"base_type": "gauntlets",
 			"armor": 4,
 			"evasion": 2,
@@ -22027,7 +21524,7 @@
 			"name": "Lernaean Hydra-Scale Cloak",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_venom.png",
 			"base_type": "cloak",
 			"armor": 6,
 			"evasion": 12,
@@ -22069,7 +21566,7 @@
 			"name": "Ilsuiw's Mermaid Trident",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "spear_3.png",
+			"tile": "spear_3_teal.png",
 			"base_type": "spear",
 			"weapon_class": "1H",
 			"damage_min": 12,
@@ -22116,7 +21613,7 @@
 			"name": "Aizul's Snake-Fang Knife",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "dagger_3.png",
+			"tile": "dagger_3_venom.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 5,
@@ -22161,7 +21658,7 @@
 			"name": "Boris's Necromantic Phylactery",
 			"slot": "amulet",
 			"rarity": "legendary",
-			"tile": "bone_gray.png",
+			"tile": "bone_gray_void.png",
 			"base_type": "amulet_phylactery",
 			"item_tier": 4,
 			"flavor_tags": [
@@ -22212,7 +21709,7 @@
 			"name": "Frederick's Vault-Key Ring",
 			"slot": "ring",
 			"rarity": "legendary",
-			"tile": "ring_gold_white.png",
+			"tile": "ring_gold_white_silver.png",
 			"base_type": "ring_keys",
 			"item_tier": 4,
 			"flavor_tags": [],
@@ -22349,7 +21846,7 @@
 			"name": "Student's Mantle",
 			"slot": "cloak",
 			"rarity": "common",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_iron.png",
 			"base_type": "cloak",
 			"armor": 0,
 			"evasion": 7,
@@ -22395,7 +21892,8 @@
 			"name": "Padded Targe",
 			"slot": "shield",
 			"rarity": "common",
-			"tile": "buckler_2_new.png",
+			"tile": "buckler_2_new_leather.png",
+			"overlay": "held_buckler_spiral_leather",
 			"base_type": "buckler",
 			"armor": 4,
 			"evasion": 4,
@@ -22428,12 +21926,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2
 			},
-			"default_tint": {
-				"hue": 28,
-				"sat": 0.7,
-				"mode": "colorize",
-				"colorize_strength": 0.4
-			},
 			"block_chance": 8
 		},
 		{
@@ -22441,7 +21933,7 @@
 			"name": "Silk Handwraps",
 			"slot": "gloves",
 			"rarity": "common",
-			"tile": "glove_3_old.png",
+			"tile": "glove_3_old_bone.png",
 			"base_type": "gloves",
 			"armor": 1,
 			"evasion": 6,
@@ -22487,7 +21979,7 @@
 			"name": "Acolyte's Handwraps",
 			"slot": "gloves",
 			"rarity": "uncommon",
-			"tile": "glove_3_new.png",
+			"tile": "glove_3_new_blood.png",
 			"base_type": "gloves",
 			"armor": 2,
 			"evasion": 7,
@@ -22529,7 +22021,7 @@
 			"name": "Pyre-Stitched Mantle",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "cloak_4.png",
+			"tile": "cloak_4_ember.png",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 14,
@@ -22562,12 +22054,6 @@
 				"of_swiftness": 4,
 				"of_abundance": 4,
 				"of_plunder": 4
-			},
-			"default_tint": {
-				"hue": 5,
-				"sat": 1.5,
-				"mode": "colorize",
-				"colorize_strength": 0.65
 			},
 			"biome_pool": [
 				"forge",
@@ -22623,7 +22109,7 @@
 			"name": "Archmagi's Focus",
 			"slot": "amulet",
 			"rarity": "legendary",
-			"tile": "crystal_white.png",
+			"tile": "crystal_white_sky.png",
 			"base_type": "amulet_magic_regeneration",
 			"item_tier": 5,
 			"flavor_tags": [],
@@ -22664,11 +22150,6 @@
 				"of_max_res": 2,
 				"of_reaction": 6
 			},
-			"default_tint": {
-				"hue": 200,
-				"sat": 0.8,
-				"mode": "normal"
-			},
 			"biome_pool": [
 				"elf"
 			]
@@ -22678,7 +22159,7 @@
 			"name": "Galewing Pendant",
 			"slot": "amulet",
 			"rarity": "epic",
-			"tile": "urand_air_new.png",
+			"tile": "urand_air_new_teal.png",
 			"base_type": "amulet_acrobat",
 			"item_tier": 4,
 			"flavor_tags": [],
@@ -22718,11 +22199,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 195,
-				"sat": 0.9,
-				"mode": "normal"
 			}
 		},
 		{
@@ -22730,7 +22206,7 @@
 			"name": "Lucky Treads",
 			"slot": "boots",
 			"rarity": "rare",
-			"tile": "boots_3_stripe_new.png",
+			"tile": "boots_3_stripe_new_forest.png",
 			"base_type": "sandals",
 			"armor": 5,
 			"evasion": 12,
@@ -22758,11 +22234,6 @@
 				"of_regen": 8,
 				"of_avarice": 5,
 				"of_swiftness": 4
-			},
-			"default_tint": {
-				"hue": 50,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -22770,7 +22241,7 @@
 			"name": "Frost Dagger",
 			"slot": "weapon",
 			"rarity": "uncommon",
-			"tile": "dagger_3.png",
+			"tile": "dagger_3_frost.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 10,
@@ -22806,11 +22277,6 @@
 				"of_damage": 8,
 				"of_brawler": 11,
 				"of_cryomancer": 30
-			},
-			"default_tint": {
-				"hue": 195,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -22818,7 +22284,7 @@
 			"name": "Frostgrim",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "battle_axe_3.png",
+			"tile": "battle_axe_3_frost.png",
 			"base_type": "battle_axe",
 			"weapon_class": "2H",
 			"damage_min": 60,
@@ -22854,11 +22320,6 @@
 				"of_executioner": 10,
 				"of_brawler": 12,
 				"of_cryomancer": 35
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -22866,7 +22327,7 @@
 			"name": "Glacial Bardiche",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "bardiche_4.png",
+			"tile": "bardiche_4_frost.png",
 			"base_type": "bardiche",
 			"weapon_class": "2H",
 			"damage_min": 95,
@@ -22902,11 +22363,6 @@
 				"of_executioner": 12,
 				"of_brawler": 14,
 				"of_cryomancer": 38
-			},
-			"default_tint": {
-				"hue": 205,
-				"sat": 1.0,
-				"mode": "normal"
 			}
 		},
 		{
@@ -22914,7 +22370,7 @@
 			"name": "Rime Spear",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "spear_5.png",
+			"tile": "spear_5_frost.png",
 			"base_type": "spear",
 			"weapon_class": "1H",
 			"damage_min": 50,
@@ -22951,11 +22407,6 @@
 				"of_executioner": 10,
 				"of_brawler": 14,
 				"of_cryomancer": 40
-			},
-			"default_tint": {
-				"hue": 195,
-				"sat": 1.05,
-				"mode": "normal"
 			}
 		},
 		{
@@ -22963,7 +22414,7 @@
 			"name": "Viper Fang",
 			"slot": "weapon",
 			"rarity": "uncommon",
-			"tile": "dagger_6.png",
+			"tile": "dagger_6_venom.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 9,
@@ -22999,11 +22450,6 @@
 				"of_damage": 8,
 				"of_brawler": 11,
 				"of_pestcaller": 32
-			},
-			"default_tint": {
-				"hue": 110,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -23011,7 +22457,7 @@
 			"name": "Venomtongue",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "dagger_new.png",
+			"tile": "dagger_new_venom.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
 			"damage_min": 27,
@@ -23048,11 +22494,6 @@
 				"of_quickcast": 8,
 				"of_brawler": 14,
 				"of_pestcaller": 35
-			},
-			"default_tint": {
-				"hue": 100,
-				"sat": 1.15,
-				"mode": "normal"
 			}
 		},
 		{
@@ -23060,7 +22501,7 @@
 			"name": "Viper Lance",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "spear_3.png",
+			"tile": "spear_3_venom.png",
 			"base_type": "spear",
 			"weapon_class": "1H",
 			"damage_min": 45,
@@ -23095,11 +22536,6 @@
 				"of_executioner": 10,
 				"of_brawler": 14,
 				"of_pestcaller": 38
-			},
-			"default_tint": {
-				"hue": 95,
-				"sat": 1.1,
-				"mode": "normal"
 			}
 		},
 		{
@@ -23107,7 +22543,7 @@
 			"name": "Scourgevine",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "bullwhip_old.png",
+			"tile": "bullwhip_old_venom.png",
 			"base_type": "whip",
 			"weapon_class": "1H",
 			"damage_min": 50,
@@ -23144,11 +22580,6 @@
 				"of_executioner": 10,
 				"of_brawler": 13,
 				"of_pestcaller": 40
-			},
-			"default_tint": {
-				"hue": 105,
-				"sat": 1.15,
-				"mode": "normal"
 			}
 		},
 		{
@@ -23254,7 +22685,7 @@
 			"name": "Lava Pit Anvil",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "mace_3_new.png",
+			"tile": "mace_3_new_ember.png",
 			"base_type": "great_mace",
 			"weapon_class": "2H",
 			"damage_min": 90,
@@ -23340,7 +22771,7 @@
 			"name": "Ice Shrine Amulet",
 			"slot": "amulet",
 			"rarity": "epic",
-			"tile": "cameo_blue.png",
+			"tile": "cameo_blue_frost.png",
 			"base_type": "amulet",
 			"item_tier": 4,
 			"flavor_tags": [
@@ -23390,7 +22821,7 @@
 			"name": "Tree Grove Cloak",
 			"slot": "cloak",
 			"rarity": "rare",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_forest.png",
 			"base_type": "cloak",
 			"item_tier": 3,
 			"flavor_tags": [],
@@ -23427,7 +22858,7 @@
 			"name": "Tide Pool Ring",
 			"slot": "ring",
 			"rarity": "rare",
-			"tile": "ring_black_onyx.png",
+			"tile": "ring_black_onyx_teal.png",
 			"base_type": "ring",
 			"item_tier": 3,
 			"flavor_tags": [
@@ -23715,7 +23146,7 @@
 			"name": "Azrael's Inferno Pendant",
 			"slot": "amulet",
 			"rarity": "legendary",
-			"tile": "stone_2_red.png",
+			"tile": "stone_2_red_ember.png",
 			"base_type": "amulet",
 			"item_tier": 4,
 			"flavor_tags": [
@@ -23758,11 +23189,6 @@
 				"of_max_res": 2,
 				"of_reaction": 6
 			},
-			"default_tint": {
-				"hue": 12.0,
-				"sat": 0.95,
-				"mode": "colorize"
-			},
 			"boss_drop": "boss_azrael",
 			"biome_pool": [
 				"forge"
@@ -23773,7 +23199,7 @@
 			"name": "Antaeus's Glacial Mantle",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "cloak_4.png",
+			"tile": "cloak_4_frost.png",
 			"base_type": "cloak",
 			"armor": 8,
 			"evasion": 6,
@@ -23806,11 +23232,6 @@
 				"of_abundance": 4,
 				"of_plunder": 4
 			},
-			"default_tint": {
-				"hue": 200.0,
-				"sat": 0.85,
-				"mode": "colorize"
-			},
 			"boss_drop": "boss_antaeus",
 			"biome_pool": [
 				"glacier"
@@ -23821,7 +23242,7 @@
 			"name": "Jorgrun's Stoneweaver Gauntlets",
 			"slot": "gloves",
 			"rarity": "legendary",
-			"tile": "glove_4_gauntlets.png",
+			"tile": "glove_4_gauntlets_stone.png",
 			"base_type": "gauntlets",
 			"armor": 4,
 			"evasion": 3,
@@ -23851,11 +23272,6 @@
 				"of_haste": 10,
 				"of_reaction": 6
 			},
-			"default_tint": {
-				"hue": 30.0,
-				"sat": 0.6,
-				"mode": "colorize"
-			},
 			"boss_drop": "boss_weaver",
 			"biome_pool": [
 				"spider"
@@ -23866,7 +23282,7 @@
 			"name": "Gastronok's Honeycomb Mantle",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_gold.png",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 9,
@@ -23899,11 +23315,6 @@
 				"of_abundance": 4,
 				"of_plunder": 4
 			},
-			"default_tint": {
-				"hue": 50.0,
-				"sat": 0.95,
-				"mode": "colorize"
-			},
 			"boss_drop": "boss_queen_bee",
 			"biome_pool": [
 				"hive"
@@ -23914,7 +23325,8 @@
 			"name": "Copper Wand",
 			"slot": "weapon",
 			"rarity": "common",
-			"tile": "casters/wand_copper.png",
+			"tile": "casters/wand_copper_copper.png",
+			"overlay": "held_rod_ruby_old_copper",
 			"base_type": "wand",
 			"weapon_class": "caster",
 			"damage_min": 4,
@@ -23929,11 +23341,6 @@
 				0,
 				0
 			],
-			"default_tint": {
-				"hue": 18.0,
-				"sat": 0.8,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"fire"
 			],
@@ -23946,8 +23353,7 @@
 				"of_quickcast": 10,
 				"of_pyromancer": 24
 			},
-			"enchant_chance": 0.1,
-			"overlay": "held_rod_ruby_old"
+			"enchant_chance": 0.1
 		},
 		{
 			"id": "brass_wand",
@@ -24031,7 +23437,8 @@
 			"name": "Ash Staff",
 			"slot": "weapon",
 			"rarity": "common",
-			"tile": "casters/staff_1.png",
+			"tile": "casters/staff_1_leather.png",
+			"overlay": "staff_1_leather",
 			"base_type": "staff",
 			"weapon_class": "caster",
 			"damage_min": 8,
@@ -24046,11 +23453,6 @@
 				0,
 				0
 			],
-			"default_tint": {
-				"hue": 30.0,
-				"sat": 0.6,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": true,
 			"lore": "Apprentice issue. The last apprentice carved a rude word near the top.",
@@ -24068,7 +23470,8 @@
 			"name": "Iron Staff",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "casters/staff_3.png",
+			"tile": "casters/staff_3_iron.png",
+			"overlay": "staff_3_iron",
 			"base_type": "staff",
 			"weapon_class": "caster",
 			"damage_min": 14,
@@ -24083,11 +23486,6 @@
 				25,
 				10
 			],
-			"default_tint": {
-				"hue": 220.0,
-				"sat": 0.35,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": true,
 			"lore": "For wizards who have run out of mana and patience.",
@@ -24109,7 +23507,8 @@
 			"name": "Elder Staff",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "casters/staff_7.png",
+			"tile": "casters/staff_7_void.png",
+			"overlay": "staff_7_void",
 			"base_type": "staff",
 			"weapon_class": "caster",
 			"damage_min": 18,
@@ -24124,11 +23523,6 @@
 				35,
 				25
 			],
-			"default_tint": {
-				"hue": 280.0,
-				"sat": 0.55,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": true,
 			"lore": "The school that made it has been a pond for two hundred years.",
@@ -24497,7 +23891,8 @@
 			"name": "Sif Muna's Index",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/tome_dogeared.png",
+			"tile": "casters/tome_dogeared_void.png",
+			"overlay": "held_book_teal_void",
 			"base_type": "tome_focus",
 			"weapon_class": "caster",
 			"damage_min": 8,
@@ -24505,11 +23900,6 @@
 			"speed": 0.55,
 			"damage_type": "arcane",
 			"item_tier": 4,
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"drop_weights": [
@@ -24537,8 +23927,7 @@
 				"of_crit": 10
 			},
 			"enchant_chance": 0.0,
-			"unique": true,
-			"overlay": "held_book_teal"
+			"unique": true
 		},
 		{
 			"id": "olgreb_death_wand",
@@ -24590,7 +23979,8 @@
 			"name": "Stormbrand",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/sceptre_4.png",
+			"tile": "casters/sceptre_4_storm.png",
+			"overlay": "held_rod_blue_new_storm",
 			"base_type": "sceptre",
 			"weapon_class": "caster",
 			"damage_min": 12,
@@ -24598,11 +23988,6 @@
 			"speed": 0.65,
 			"damage_type": "lightning",
 			"item_tier": 4,
-			"default_tint": {
-				"hue": 230.0,
-				"sat": 0.95,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"lightning"
 			],
@@ -24632,15 +24017,15 @@
 				"of_thundercaller": 26
 			},
 			"enchant_chance": 0.0,
-			"unique": true,
-			"overlay": "held_rod_blue_new"
+			"unique": true
 		},
 		{
 			"id": "frostbinder_staff",
 			"name": "Frostbinder's Staff",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/staff_7.png",
+			"tile": "casters/staff_7_frost.png",
+			"overlay": "staff_7_frost",
 			"base_type": "staff",
 			"weapon_class": "caster",
 			"damage_min": 18,
@@ -24648,11 +24033,6 @@
 			"speed": 0.85,
 			"damage_type": "cold",
 			"item_tier": 5,
-			"default_tint": {
-				"hue": 195.0,
-				"sat": 0.85,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"cold"
 			],
@@ -24837,7 +24217,7 @@
 			"name": "Band of Gluttony",
 			"slot": "ring",
 			"rarity": "legendary",
-			"tile": "ring_twisted.png",
+			"tile": "ring_twisted_rose.png",
 			"base_type": "ring_flight",
 			"item_tier": 4,
 			"flavor_tags": [],
@@ -24897,8 +24277,8 @@
 				"of_reaction": 6
 			},
 			"default_tint": {
-				"hue": 342,
-				"sat": 1.4,
+				"hue": 0,
+				"sat": 1.0,
 				"mode": "shimmer"
 			}
 		},
@@ -24953,7 +24333,8 @@
 			"name": "Glasswing Mantle",
 			"slot": "cloak",
 			"rarity": "legendary",
-			"tile": "cloak_3.png",
+			"tile": "cloak_3_jade.png",
+			"overlay": "cloak_silken_jade",
 			"base_type": "cloak",
 			"armor": 4,
 			"evasion": 22,
@@ -24999,12 +24380,6 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_abundance": 4
-			},
-			"overlay": "cloak_silken",
-			"default_tint": {
-				"hue": 170,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -25012,7 +24387,7 @@
 			"name": "Silent Vow",
 			"slot": "amulet",
 			"rarity": "legendary",
-			"tile": "crystal_white.png",
+			"tile": "crystal_white_jade.png",
 			"base_type": "amulet_vitality",
 			"item_tier": 5,
 			"flavor_tags": [],
@@ -25064,11 +24439,6 @@
 				"of_max_health": 5,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 95,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -25076,7 +24446,7 @@
 			"name": "Anvil Fists",
 			"slot": "gloves",
 			"rarity": "legendary",
-			"tile": "glove_4_new.png",
+			"tile": "glove_4_new_copper.png",
 			"base_type": "gloves",
 			"armor": 7,
 			"evasion": 11,
@@ -25121,11 +24491,6 @@
 				"of_item_rarity": 5,
 				"of_avarice": 5,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 20,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -25133,7 +24498,8 @@
 			"name": "Rootbound Greaves",
 			"slot": "boots",
 			"rarity": "legendary",
-			"tile": "boots_iron_2.png",
+			"tile": "boots_iron_2_forest.png",
+			"overlay": "boots_earthshaker_forest",
 			"base_type": "treads",
 			"armor": 11,
 			"evasion": 15,
@@ -25169,20 +24535,14 @@
 				"of_avarice": 5,
 				"of_swiftness": 4,
 				"of_lightning_resist": 26
-			},
-			"default_tint": {
-				"hue": 110,
-				"sat": 1.2,
-				"mode": "normal"
-			},
-			"overlay": "boots_earthshaker"
+			}
 		},
 		{
 			"id": "gamblers_edge",
 			"name": "Gambler's Edge",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "scimitar_2.png",
+			"tile": "scimitar_2_rose.png",
 			"base_type": "scimitar",
 			"weapon_class": "1H",
 			"damage_min": 37,
@@ -25233,11 +24593,6 @@
 				"of_pestcaller": 4,
 				"of_nightcaller": 4,
 				"of_mystic": 4
-			},
-			"default_tint": {
-				"hue": 300,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -25245,7 +24600,7 @@
 			"name": "Berserker's Hide",
 			"slot": "armor",
 			"rarity": "legendary",
-			"tile": "mottled_dragon_armor_new.png",
+			"tile": "mottled_dragon_armor_new_blood.png",
 			"base_type": "dragon_scales",
 			"armor": 30,
 			"evasion": 7,
@@ -25284,11 +24639,6 @@
 				"of_arcane_resist": 8,
 				"of_regen": 15,
 				"of_max_health": 5
-			},
-			"default_tint": {
-				"hue": 0,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -25296,7 +24646,7 @@
 			"name": "Leechroot Band",
 			"slot": "ring",
 			"rarity": "legendary",
-			"tile": "ring_black_onyx.png",
+			"tile": "ring_black_onyx_moss.png",
 			"base_type": "ring_stealth",
 			"item_tier": 5,
 			"flavor_tags": [],
@@ -25354,11 +24704,6 @@
 				"of_int_pct": 4,
 				"of_max_res": 2,
 				"of_reaction": 6
-			},
-			"default_tint": {
-				"hue": 130,
-				"sat": 1.2,
-				"mode": "normal"
 			}
 		},
 		{
@@ -25668,7 +25013,8 @@
 			"name": "Apprentice's Primer",
 			"slot": "weapon",
 			"rarity": "common",
-			"tile": "casters/tome_parchment.png",
+			"tile": "casters/tome_parchment_void.png",
+			"overlay": "held_book_yellow_dim_void",
 			"base_type": "tome_focus",
 			"weapon_class": "caster",
 			"damage_min": 3,
@@ -25683,11 +25029,6 @@
 				0,
 				0
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "The margins are full of corrections, all in the same nervous handwriting.",
@@ -25700,15 +25041,15 @@
 				"of_resonance": 10,
 				"of_arcane_pool": 10
 			},
-			"enchant_chance": 0.1,
-			"overlay": "held_book_yellow_dim"
+			"enchant_chance": 0.1
 		},
 		{
 			"id": "runed_wand",
 			"name": "Runed Wand",
 			"slot": "weapon",
 			"rarity": "uncommon",
-			"tile": "casters/wand_glass.png",
+			"tile": "casters/wand_glass_void.png",
+			"overlay": "held_rod_blue_old_void",
 			"base_type": "wand",
 			"weapon_class": "caster",
 			"damage_min": 6,
@@ -25723,11 +25064,6 @@
 				10,
 				0
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "The runes light up when it's pointed at someone, which spoils the surprise.",
@@ -25744,15 +25080,15 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_velocity"
-			],
-			"overlay": "held_rod_blue_old"
+			]
 		},
 		{
 			"id": "grimoire_of_lances",
 			"name": "Lancer's Grimoire",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "casters/tome_purple.png",
+			"tile": "casters/tome_purple_void.png",
+			"overlay": "tome_purple_void",
 			"base_type": "tome_focus",
 			"weapon_class": "caster",
 			"damage_min": 6,
@@ -25767,11 +25103,6 @@
 				25,
 				10
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "Every page is a single spell, written over and over until it held.",
@@ -25794,7 +25125,7 @@
 			"name": "Runeblade",
 			"slot": "weapon",
 			"rarity": "rare",
-			"tile": "long_sword_6.png",
+			"tile": "long_sword_6_void.png",
 			"base_type": "long_sword",
 			"weapon_class": "1H",
 			"damage_min": 27,
@@ -25809,11 +25140,6 @@
 				22,
 				3
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "There are so many runes in it that there's hardly any sword left.",
@@ -25839,7 +25165,8 @@
 			"name": "Magus Staff",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "casters/staff_5.png",
+			"tile": "casters/staff_5_violet.png",
+			"overlay": "staff_5_violet",
 			"base_type": "staff",
 			"weapon_class": "caster",
 			"damage_min": 17,
@@ -25854,11 +25181,6 @@
 				35,
 				25
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": true,
 			"lore": "Leave it by the door overnight and the milk goes off.",
@@ -25882,7 +25204,8 @@
 			"name": "Codex Arcanum",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "casters/tome_glittering.png",
+			"tile": "casters/tome_glittering_void.png",
+			"overlay": "tome_glittering_void",
 			"base_type": "tome_focus",
 			"weapon_class": "caster",
 			"damage_min": 11,
@@ -25897,11 +25220,6 @@
 				25,
 				40
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "It has notes on you.",
@@ -25925,7 +25243,7 @@
 			"name": "Spellbreaker",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "greatsword_4.png",
+			"tile": "greatsword_4_void.png",
 			"base_type": "greatsword",
 			"weapon_class": "2H",
 			"damage_min": 82,
@@ -25940,11 +25258,6 @@
 				15,
 				40
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": true,
 			"lore": "Made for cutting wizards out of their wards, like oysters.",
@@ -25971,7 +25284,8 @@
 			"name": "The Unwritten Page",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/tome_unwritten.png",
+			"tile": "casters/tome_unwritten_violet.png",
+			"overlay": "held_book_white_violet",
 			"base_type": "tome_focus",
 			"weapon_class": "caster",
 			"damage_min": 5,
@@ -25986,11 +25300,6 @@
 				0,
 				0
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "Blank on both sides. Wizards are terrified of it.",
@@ -26008,15 +25317,14 @@
 				"uq_unwritten",
 				"of_mystic"
 			],
-			"unique": true,
-			"overlay": "held_book_white"
+			"unique": true
 		},
 		{
 			"id": "voidsplitter",
 			"name": "Voidsplitter",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "claymore_3.png",
+			"tile": "claymore_3_void.png",
 			"base_type": "greatsword",
 			"weapon_class": "2H",
 			"damage_min": 60,
@@ -26031,11 +25339,6 @@
 				12,
 				30
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": true,
 			"lore": "Too heavy to lift, so its owners learned to think it across the room.",
@@ -26063,7 +25366,8 @@
 			"name": "Mirrorward Codex",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/tome_mirror.png",
+			"tile": "casters/tome_mirror_violet.png",
+			"overlay": "held_book_slate_violet",
 			"base_type": "tome_focus",
 			"weapon_class": "caster",
 			"damage_min": 12,
@@ -26078,11 +25382,6 @@
 				0,
 				30
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "Every page is polished silver, so spells read themselves back to the caster.",
@@ -26100,15 +25399,14 @@
 				"uq_mirrorward",
 				"of_arcane_resist"
 			],
-			"unique": true,
-			"overlay": "held_book_slate"
+			"unique": true
 		},
 		{
 			"id": "dueling_rapier",
 			"name": "Dueling Rapier",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "rapier_1.png",
+			"tile": "rapier_1_copper.png",
 			"base_type": "rapier",
 			"weapon_class": "1H",
 			"damage_min": 41,
@@ -26164,7 +25462,7 @@
 			"name": "Adamant Rapier",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "rapier_1.png",
+			"tile": "rapier_1_obsidian.png",
 			"base_type": "rapier",
 			"weapon_class": "1H",
 			"damage_min": 60,
@@ -26220,7 +25518,8 @@
 			"name": "Battle Wand",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "casters/wand_silver.png",
+			"tile": "casters/wand_silver_frost.png",
+			"overlay": "held_rod_aries_new_frost",
 			"base_type": "wand",
 			"weapon_class": "caster",
 			"damage_min": 30,
@@ -26235,11 +25534,6 @@
 				35,
 				25
 			],
-			"default_tint": {
-				"hue": 200.0,
-				"sat": 0.4,
-				"mode": "colorize"
-			},
 			"flavor_tags": [
 				"cold"
 			],
@@ -26260,15 +25554,15 @@
 			"implicit_affixes": [
 				"of_multicast"
 			],
-			"unique": false,
-			"overlay": "held_rod_aries_new"
+			"unique": false
 		},
 		{
 			"id": "duelist_wand",
 			"name": "Duelist Wand",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "casters/wand_glass.png",
+			"tile": "casters/wand_glass_violet.png",
+			"overlay": "held_rod_blue_old_violet",
 			"base_type": "wand",
 			"weapon_class": "caster",
 			"damage_min": 45,
@@ -26283,11 +25577,6 @@
 				10,
 				35
 			],
-			"default_tint": {
-				"hue": 275.0,
-				"sat": 0.7,
-				"mode": "colorize"
-			},
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "Ten paces, turn, and don't bother with the ten paces.",
@@ -26309,8 +25598,7 @@
 			"implicit_affixes": [
 				"of_chains"
 			],
-			"unique": false,
-			"overlay": "held_rod_blue_old"
+			"unique": false
 		},
 		{
 			"id": "spell_vortex",
@@ -29213,7 +28501,8 @@
 			"name": "Mason's Cap",
 			"slot": "helm",
 			"rarity": "rare",
-			"tile": "helmet_2.png",
+			"tile": "helmet_2_stone.png",
+			"overlay": "head_wing_silver_stone",
 			"base_type": "helmet",
 			"armor": 7,
 			"evasion": 2,
@@ -29250,13 +28539,7 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 30.0,
-				"sat": 0.35,
-				"mode": "colorize"
-			},
-			"encounter": "jorgrun",
-			"overlay": "head_wing_silver"
+			"encounter": "jorgrun"
 		},
 		{
 			"id": "klown_red_nose",
