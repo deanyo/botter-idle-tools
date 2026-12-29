@@ -76,6 +76,15 @@
       "costs": [2000, 6000, 18000, 50000]
     },
     {
+      "id": "stairs_sweep",
+      "name": "Stairs Sweep",
+      "desc": "Uncommon or better items the bot saw and left have a 25% chance per rank to fly to it at the stairs. So does that share of the gold.",
+      "stat": "stairs_sweep_pct",
+      "per_rank": 25,
+      "max_rank": 3,
+      "costs": [500, 2000, 6000]
+    },
+    {
       "id": "remote_control",
       "name": "Remote Control",
       "desc": "+1 redirect per floor. Click something twice in a run to send the bot to it.",
