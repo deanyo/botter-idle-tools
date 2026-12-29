@@ -1,5 +1,5 @@
 {
-  "_doc": "Enchant combos — when a drop rolls TWO enchants and the pair matches an entry here, both individual enchants are replaced by the combo. Combat reads inst.enchant_combo (the id) and dispatches the matching effect handler in EnchantCombos.gd. Tooltip renders a colored stat line + tints the item sprite by mixing color_a and color_b. Components are sorted alphabetically when matching pairs so order doesn't matter at roll time.",
+  "_doc": "Enchant doubles: a weapon that rolls two enchants gets both of their effects plus the twist described here (WeaponEnchants). `short` is the one line the tooltip shows until Alt is held. `rare` pairs come up 0.3 times as often and leave ground. Worn gear gets two smaller resistances instead.",
   "_format_version": 1,
 
   "combos": [
@@ -8,147 +8,168 @@
       "components": ["cold","fire"],
       "color_a": [1.00, 0.55, 0.18], "color_b": [0.45, 0.85, 1.00],
       "effect_id": "quench",
-      "description": "Your hits burn and slow. A foe that is burning and slowed takes +30% damage from you."
+      "short": "Burning and chilled: takes 20% more damage.",
+      "description": "Chilling a burning enemy cracks it: it takes 20% more damage from everything."
     },
     {
       "id": "plasma",          "name": "Plasma",
       "components": ["fire","lightning"],
       "color_a": [1.00, 0.55, 0.18], "color_b": [0.65, 0.80, 1.00],
       "effect_id": "plasma",
-      "description": "Hitting a burning foe arcs to a nearby foe for 40% of the hit, as fire."
+      "short": "Crits leave twice the burn.",
+      "description": "Critical hits leave twice the burn."
     },
     {
       "id": "pyre",            "name": "Pyre",
       "components": ["fire","holy"],
       "color_a": [1.00, 0.55, 0.18], "color_b": [1.00, 0.92, 0.55],
       "effect_id": "pyre",
-      "description": "When a burning foe dies, its burn jumps to a nearby foe."
+      "short": "Burning deaths leave fire on the ground.",
+      "description": "The burn does double to enemies below half health. An enemy that dies burning leaves burning ground.", "rare": true
     },
     {
       "id": "combustion",      "name": "Combustion",
       "components": ["fire","poison"],
       "color_a": [1.00, 0.55, 0.18], "color_b": [0.50, 0.95, 0.40],
       "effect_id": "combustion",
-      "description": "Setting a poisoned foe alight bursts its poison: nearby foes take 30% of the remaining poison as fire."
+      "short": "5 poison stacks explode while it burns.",
+      "description": "5 stacks of poison in a burning enemy go off at once, dealing all the damage they had left."
     },
     {
       "id": "hellfire",        "name": "Hellfire",
       "components": ["dark","fire"],
       "color_a": [1.00, 0.55, 0.18], "color_b": [0.55, 0.30, 0.85],
       "effect_id": "hellfire",
-      "description": "Your burns last 50% longer, and you heal 3% of the burn damage they deal."
+      "short": "Burning enemies weaken with every hit.",
+      "description": "Each hit on a burning enemy weakens it further, until it does 30% less damage."
     },
     {
       "id": "bloodfire",       "name": "Bloodfire",
       "components": ["fire","vampiric"],
       "color_a": [1.00, 0.55, 0.18], "color_b": [0.85, 0.15, 0.15],
       "effect_id": "bloodfire",
-      "description": "Lifesteal is doubled against burning foes."
+      "short": "The burn heals you too.",
+      "description": "You heal for 10% of the burn as well."
     },
     {
       "id": "brittle_storm",   "name": "Brittle Storm",
       "components": ["cold","lightning"],
       "color_a": [0.45, 0.85, 1.00], "color_b": [0.65, 0.80, 1.00],
       "effect_id": "brittle_storm",
-      "description": "Frozen or slowed foes take +30% lightning damage from you."
+      "short": "Always crits frozen enemies, and stuns them.",
+      "description": "Frozen enemies are always crit, and that stuns them for 0.4 seconds."
     },
     {
       "id": "cleansing_frost", "name": "Cleansing Frost",
       "components": ["cold","holy"],
       "color_a": [0.45, 0.85, 1.00], "color_b": [1.00, 0.92, 0.55],
       "effect_id": "cleansing_frost",
-      "description": "Frozen foes take +25% damage from your hits."
+      "short": "Freezing strips buffs and smites.",
+      "description": "Freezing an enemy strips its buffs and smites it for 50% of the hit."
     },
     {
       "id": "cryo_toxin",      "name": "Cryo-toxin",
       "components": ["cold","poison"],
       "color_a": [0.45, 0.85, 1.00], "color_b": [0.50, 0.95, 0.40],
       "effect_id": "cryo_toxin",
-      "description": "Poisoned foes you hit are slowed."
+      "short": "Poison does double on ice or frozen.",
+      "description": "Poison does double to enemies that are frozen or on ice."
     },
     {
       "id": "hollow_frost",    "name": "Hollow Frost",
       "components": ["cold","dark"],
       "color_a": [0.45, 0.85, 1.00], "color_b": [0.55, 0.30, 0.85],
       "effect_id": "hollow_frost",
-      "description": "Your first hit on a foe below 30% HP freezes it for 1s."
+      "short": "Freezes below 30% health and leaves ice.",
+      "description": "The first hit below 30% health freezes the enemy for 2 seconds and leaves ice under it.", "rare": true
     },
     {
       "id": "heartrime",       "name": "Heartrime",
       "components": ["cold","vampiric"],
       "color_a": [0.45, 0.85, 1.00], "color_b": [0.85, 0.15, 0.15],
       "effect_id": "heartrime",
-      "description": "Freezing a foe heals you for 3% of your max HP."
+      "short": "Freezing an enemy heals you.",
+      "description": "Freezing an enemy heals you for 2% of your max health."
     },
     {
       "id": "judgement",       "name": "Judgement",
       "components": ["holy","lightning"],
       "color_a": [1.00, 0.92, 0.55], "color_b": [0.65, 0.80, 1.00],
       "effect_id": "judgement",
-      "description": "Your crits call down a holy strike on the target for 50% of the crit."
+      "short": "Crits smite for half as much again.",
+      "description": "Critical hits smite the enemy for 50% of the hit."
     },
     {
       "id": "acid_storm",      "name": "Acid Storm",
       "components": ["poison","lightning"],
       "color_a": [0.65, 0.80, 1.00], "color_b": [0.50, 0.95, 0.40],
       "effect_id": "acid_storm",
-      "description": "Hitting a poisoned foe adds a poison stack and spreads it to a nearby foe."
+      "short": "Crits add 2 more stacks of poison.",
+      "description": "Critical hits add 2 more stacks of poison."
     },
     {
       "id": "stormcurse",      "name": "Stormcurse",
       "components": ["dark","lightning"],
       "color_a": [0.65, 0.80, 1.00], "color_b": [0.55, 0.30, 0.85],
       "effect_id": "stormcurse",
-      "description": "Your hits shock. Hitting a foe that is already shocked curses it for 3s (+15% damage taken)."
+      "short": "Curses. It is struck each time it attacks.",
+      "description": "Hits curse for 3 seconds: the enemy takes 15% more damage, and is struck for 30% of your last hit whenever it attacks. If it dies cursed it leaves cursed ground.", "rare": true
     },
     {
       "id": "blood_arc",       "name": "Blood Arc",
       "components": ["lightning","vampiric"],
       "color_a": [0.65, 0.80, 1.00], "color_b": [0.85, 0.15, 0.15],
       "effect_id": "blood_arc",
-      "description": "Your hits arc to a nearby foe for 30%, and each arc heals you for 1% of your max HP."
+      "short": "Crits heal you three times as much.",
+      "description": "Critical hits heal you three times as much."
     },
     {
       "id": "sanctified_venom","name": "Sanctified Venom",
       "components": ["holy","poison"],
       "color_a": [1.00, 0.92, 0.55], "color_b": [0.50, 0.95, 0.40],
       "effect_id": "sanctified_venom",
-      "description": "Your poison deals double damage to undead and demons."
+      "short": "Each stack of poison blinds it further.",
+      "description": "Each stack of poison blinds the enemy further, until it misses 30% of its attacks."
     },
     {
       "id": "twilight",        "name": "Twilight",
       "components": ["dark","holy"],
       "color_a": [1.00, 0.92, 0.55], "color_b": [0.55, 0.30, 0.85],
       "effect_id": "twilight",
-      "description": "Your hits add 15% of their damage as holy and 15% as dark."
+      "short": "Blinded misses hurt the enemy itself.",
+      "description": "An enemy that misses because it is blind hurts itself for half of your last hit."
     },
     {
       "id": "sanctified_drain","name": "Sanctified Drain",
       "components": ["holy","vampiric"],
       "color_a": [1.00, 0.92, 0.55], "color_b": [0.85, 0.15, 0.15],
       "effect_id": "sanctified_drain",
-      "description": "Lifesteal is doubled against undead and demons."
+      "short": "Blinded misses heal you.",
+      "description": "When an enemy misses because it is blind, you heal for 2% of your max health."
     },
     {
       "id": "necrosis",        "name": "Necrosis",
       "components": ["dark","poison"],
       "color_a": [0.55, 0.30, 0.85], "color_b": [0.50, 0.95, 0.40],
       "effect_id": "necrosis",
-      "description": "Poisoned foes take +20% dark damage from you."
+      "short": "3% more damage for each stack of poison.",
+      "description": "Your hits do 3% more for each stack of poison in the enemy."
     },
     {
       "id": "bloodbloom",      "name": "Bloodbloom",
       "components": ["poison","vampiric"],
       "color_a": [0.50, 0.95, 0.40], "color_b": [0.85, 0.15, 0.15],
       "effect_id": "bloodbloom",
-      "description": "You heal for 10% of the poison damage you deal."
+      "short": "Poisoned deaths heal you and leave blood.",
+      "description": "An enemy that dies poisoned heals you for 1% of your max health a stack, and leaves blood.", "rare": true
     },
     {
       "id": "soulfeed",        "name": "Soulfeed",
       "components": ["dark","vampiric"],
       "color_a": [0.55, 0.30, 0.85], "color_b": [0.85, 0.15, 0.15],
       "effect_id": "soulfeed",
-      "description": "Each kill heals 2% of your max HP and adds +2% damage (up to +20%). Stacks last 10s after your last kill, then fade one per second."
+      "short": "15% more damage to weakened enemies.",
+      "description": "Your hits do 15% more to weakened enemies."
     }
   ]
 }

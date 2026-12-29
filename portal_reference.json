@@ -8715,13 +8715,6 @@
     "project/wall/zot_3.png": 2
   },
   "flavor_tags": {
-    "fire": "On hit, burns target for 12% of its max HP over 1.5 seconds.",
-    "cold": "15% chance to freeze; +20% damage vs frozen.",
-    "lightning": "On hit, arc 30% of the damage to a nearby enemy as lightning.",
-    "holy": "+30% damage vs undead and demons.",
-    "poison": "On hit, poisons target for 12% of its max HP over 2 seconds.",
-    "dark": "+25% damage vs paladins, angels and clerics.",
-    "vampiric": "8% of damage dealt heals you.",
     "regen": "+0.5 HP regen per second.",
     "demon": "+30% damage vs paladins, angels, and clerics.",
     "brutal": "Spell colour: blood red.",
