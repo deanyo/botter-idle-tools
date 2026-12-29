@@ -608,11 +608,7 @@
           "fog_edge": "ragged"
         }
       ],
-      "fog_edge": "smooth",
-      "enemy_spells": [
-        "enemy_drain",
-        "enemy_bone_spear"
-      ]
+      "fog_edge": "smooth"
     },
     "mines": {
       "display_name": "the Orcish Mines",
@@ -878,10 +874,6 @@
         }
       ],
       "fog_edge": "ragged",
-      "enemy_spells": [
-        "enemy_bone_spear",
-        "enemy_lightning"
-      ],
       "ground_patches": {
         "style": "cracked",
         "per_100": 0.6,
@@ -1165,9 +1157,6 @@
       ],
       "fog_edge": "ragged",
       "vision": 12,
-      "enemy_spells": [
-        "enemy_venom_cloud"
-      ],
       "ground_patches": {
         "style": "cracked",
         "per_100": 0.6,
@@ -1440,10 +1429,6 @@
       ],
       "fog_edge": "mist",
       "vision": 12,
-      "enemy_spells": [
-        "enemy_venom_cloud",
-        "enemy_lightning"
-      ],
       "ground_patches": {
         "style": "cracked",
         "per_100": 0.6,
@@ -1757,9 +1742,6 @@
           "fog_edge": "ragged"
         }
       ],
-      "enemy_spells": [
-        "enemy_venom_cloud"
-      ],
       "ground_patches": {
         "style": "cracked",
         "per_100": 0.6,
@@ -2034,10 +2016,7 @@
           "fog_edge": "smooth"
         }
       ],
-      "vision": 12,
-      "enemy_spells": [
-        "enemy_venom_cloud"
-      ]
+      "vision": 12
     },
     "shoals": {
       "display_name": "the Shoals",
@@ -2279,11 +2258,7 @@
           "fog_edge": "mist"
         }
       ],
-      "vision": 14,
-      "enemy_spells": [
-        "enemy_frost_nova",
-        "enemy_lightning"
-      ]
+      "vision": 14
     },
     "orc": {
       "display_name": "the Orc Hold",
@@ -2529,11 +2504,7 @@
           "fog_edge": "smooth"
         }
       ],
-      "fog_edge": "ragged",
-      "enemy_spells": [
-        "enemy_fireball",
-        "enemy_bone_spear"
-      ]
+      "fog_edge": "ragged"
     },
     "vaults": {
       "display_name": "the Vaults",
@@ -2795,11 +2766,7 @@
           "fog_edge": "smooth"
         }
       ],
-      "vision": 12,
-      "enemy_spells": [
-        "enemy_lightning",
-        "enemy_bone_spear"
-      ]
+      "vision": 12
     },
     "crypt": {
       "display_name": "the Crypt",
@@ -3053,10 +3020,6 @@
           },
           "fog_edge": "ragged"
         }
-      ],
-      "enemy_spells": [
-        "enemy_bone_spear",
-        "enemy_drain"
       ]
     },
     "tomb": {
@@ -3333,10 +3296,6 @@
           },
           "fog_edge": "smooth"
         }
-      ],
-      "enemy_spells": [
-        "enemy_bone_spear",
-        "enemy_drain"
       ]
     },
     "forge": {
@@ -3595,10 +3554,7 @@
           "floor_lift": 1.0
         }
       ],
-      "floor_lift": 0.25,
-      "enemy_spells": [
-        "enemy_fireball"
-      ]
+      "floor_lift": 0.25
     },
     "glacier": {
       "display_name": "the Glacier",
@@ -3844,10 +3800,7 @@
           "fog_edge": "ragged"
         }
       ],
-      "vision": 13,
-      "enemy_spells": [
-        "enemy_frost_nova"
-      ]
+      "vision": 13
     },
     "slime": {
       "display_name": "the Slime Pits",
@@ -4101,9 +4054,6 @@
           },
           "fog_edge": "mist"
         }
-      ],
-      "enemy_spells": [
-        "enemy_venom_cloud"
       ]
     },
     "hive": {
@@ -4356,9 +4306,6 @@
           },
           "fog_edge": "mist"
         }
-      ],
-      "enemy_spells": [
-        "enemy_venom_cloud"
       ]
     },
     "labyrinth": {
@@ -4623,10 +4570,6 @@
           },
           "fog_edge": "smooth"
         }
-      ],
-      "enemy_spells": [
-        "enemy_bone_spear",
-        "enemy_lightning"
       ]
     },
     "abyss": {
@@ -4884,10 +4827,6 @@
           },
           "fog_edge": "mist"
         }
-      ],
-      "enemy_spells": [
-        "enemy_drain",
-        "enemy_lightning"
       ]
     },
     "pandemonium": {
@@ -5167,10 +5106,6 @@
           },
           "fog_edge": "smooth"
         }
-      ],
-      "enemy_spells": [
-        "enemy_fireball",
-        "enemy_drain"
       ]
     },
     "zot": {
@@ -5427,11 +5362,7 @@
           "fog_edge": "mist"
         }
       ],
-      "vision": 12,
-      "enemy_spells": [
-        "enemy_lightning",
-        "enemy_fireball"
-      ]
+      "vision": 12
     },
     "elf": {
       "display_name": "the Elven Halls",
@@ -5949,9 +5880,6 @@
           },
           "fog_edge": "ragged"
         }
-      ],
-      "enemy_spells": [
-        "enemy_venom_cloud"
       ]
     },
     "temple": {
@@ -6208,11 +6136,7 @@
         }
       ],
       "fog_edge": "smooth",
-      "vision": 13,
-      "enemy_spells": [
-        "enemy_lightning",
-        "enemy_fireball"
-      ]
+      "vision": 13
     },
     "depths": {
       "display_name": "the Depths",
@@ -6508,10 +6432,6 @@
           },
           "fog_edge": "smooth"
         }
-      ],
-      "enemy_spells": [
-        "enemy_drain",
-        "enemy_fireball"
       ]
     },
     "portal_sewer": {
@@ -6636,10 +6556,7 @@
       "ambient_tint": "#5f8a4a",
       "encompass_chance": 0.9,
       "portal_only": true,
-      "fog_edge": "mist",
-      "enemy_spells": [
-        "enemy_venom_cloud"
-      ]
+      "fog_edge": "mist"
     },
     "portal_ossuary": {
       "display_name": "an Ossuary",
@@ -6763,11 +6680,7 @@
       "ambient_tint": "#a88c58",
       "encompass_chance": 0.9,
       "portal_only": true,
-      "fog_edge": "ragged",
-      "enemy_spells": [
-        "enemy_bone_spear",
-        "enemy_drain"
-      ]
+      "fog_edge": "ragged"
     },
     "portal_bailey": {
       "display_name": "the Bailey",
@@ -7387,9 +7300,6 @@
       "encompass_chance": 0.9,
       "portal_only": true,
       "fog_edge": "mist",
-      "enemy_spells": [
-        "enemy_frost_nova"
-      ],
       "ground_patches": {
         "style": "ice",
         "per_100": 0.7,
@@ -7512,10 +7422,7 @@
       "ambient_tint": "#d05028",
       "encompass_chance": 0.9,
       "portal_only": true,
-      "fog_edge": "ragged",
-      "enemy_spells": [
-        "enemy_fireball"
-      ]
+      "fog_edge": "ragged"
     }
   }
 }
