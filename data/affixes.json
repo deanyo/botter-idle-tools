@@ -9824,7 +9824,8 @@
 			],
 			"base_types": [
 				"spell_riddle",
-				"spell_holy_cow"
+				"spell_holy_cow",
+				"spell_aura_choir"
 			],
 			"tiers": [
 				[
@@ -10005,6 +10006,150 @@
 			],
 			"base_types": [
 				"spell_wet_floor"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_sleet",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of Sleet",
+			"enchant_prefix": "Sleeting",
+			"stat": "spell_rain_chill",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_rain"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			]
+		},
+		{
+			"id": "of_the_second_knock",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of the Second Knock",
+			"enchant_prefix": "Knocking",
+			"stat": "spell_titan_again_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_thunder_hammer"
+			],
+			"tiers": [
+				[
+					25,
+					30
+				],
+				[
+					30,
+					38
+				],
+				[
+					38,
+					46
+				],
+				[
+					46,
+					55
+				],
+				[
+					55,
+					70
+				]
+			]
+		},
+		{
+			"id": "of_making_a_point",
+			"family": "archetype",
+			"kind": "pct",
+			"name": "of Making a Point",
+			"enchant_prefix": "Barbed",
+			"stat": "spell_scorpion_ramp_pct",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_scorpion"
+			],
+			"tiers": [
+				[
+					20,
+					30
+				],
+				[
+					30,
+					45
+				],
+				[
+					45,
+					60
+				],
+				[
+					60,
+					80
+				],
+				[
+					80,
+					110
+				]
+			]
+		},
+		{
+			"id": "of_petty_arson",
+			"family": "archetype",
+			"kind": "flag",
+			"name": "of Petty Arson",
+			"enchant_prefix": "Arsonist",
+			"stat": "spell_imp_splash",
+			"applies_to": [
+				"spell"
+			],
+			"base_types": [
+				"spell_fire_imp"
 			],
 			"tiers": [
 				[

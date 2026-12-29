@@ -186,8 +186,8 @@ const RULES = [
   ["Flag affixes stripped at low rarity",
    "On slot=spell at common/uncommon, kind=flag affixes are removed from the pool — except the 4 visual-flair ids, which are allowlisted past the gate.",
    "affix_system.gd:209 (+ _VISUAL_FLAIR_AFFIX_IDS at :26)"],
-  ["Behaviour axis chance", "18% of composed spell drops roll their archetype's behaviour affix",
-   "loot_factory.gd → SPELL_BEHAVIOUR_CHANCE = 0.18"],
+  ["Behaviour axis", "Behaviour affixes no longer drop; every spell above common rolls one support instead. Spells already owned keep theirs.",
+   "loot_factory.gd → compose_if_spell_template"],
   ["Behaviour must bind", "A behaviour is only bound when its base_types allows the resolved archetype; otherwise the spell composes with behaviour=none and is NOT named for it.",
    "items_db_loader.gd → _behaviour_applies / _build_composed_def"],
   ["Name grammar", "\"<Flavour> <Shape> <of Behaviour>\" — flavour via display-word map, behaviour suffix from the affix's own name field, and only when actually bound.",
@@ -217,7 +217,6 @@ const RARITIES = ["common","uncommon","rare","epic","legendary"];
 const DMG_MULT = {common:1.36,uncommon:1.45,rare:1.57,epic:1.74,legendary:1.93};
 const CD_MULT  = {common:1.00,uncommon:0.81,rare:0.65,epic:0.53,legendary:0.42};
 const DMG_SPREAD = 1.32;
-const BEHAVIOUR_CHANCE = 0.18;
 
 let ARCH = {}, AFFIX = [], ITEMS = [], RCOUNT = {}, RIDX = {}, ROSTER = new Set();
 
@@ -381,7 +380,7 @@ function renderRoster() {
         <tbody>${rows}</tbody>
       </table>
       <div class="beh">
-        <h4>Behaviour affixes (${beh.length}) — ${(BEHAVIOUR_CHANCE * 100).toFixed(0)}% chance to roll one</h4>
+        <h4>Behaviour affixes (${beh.length}), on spells already owned</h4>
         ${beh.length
           ? beh.map(id => {
               const x = AFFIX.find(y => y.id === id);
@@ -404,7 +403,7 @@ function renderBehaviours() {
     .filter(x => !q || x.id.toLowerCase().includes(q) || (x.name || "").toLowerCase().includes(q))
     .sort((p, n) => p.id.localeCompare(n.id));
   return `<div class="note">Every behaviour affix, the spell it binds to, and its value at each rarity.
-    A behaviour rolls on <b>${(BEHAVIOUR_CHANCE * 100).toFixed(0)}%</b> of composed spell drops.
+    Behaviours no longer drop.
     <span class="flagk">flag</span> = on/off (tiers are all 1); the rest scale with rarity.
     An affix whose spell is <span class="chip dormant">dormant</span> can never reach a player.</div>
   <div class="table-wrap"><table class="big">

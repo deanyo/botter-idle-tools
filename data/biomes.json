@@ -138,6 +138,9 @@
       "sigil_set": [],
       "liquid_type": "",
       "tier": 1,
+      "spell_schools": [
+        "physical"
+      ],
       "cr_recommended": 20,
       "boss_id": "boss_sigmund",
       "atmosphere": {
@@ -469,6 +472,9 @@
       },
       "sigil_set": [],
       "tier": 1,
+      "spell_schools": [
+        "dark"
+      ],
       "cr_recommended": 20,
       "boss_id": "boss_eustachio",
       "liquid_type": "water",
@@ -733,6 +739,10 @@
       },
       "sigil_set": [],
       "tier": 1,
+      "spell_schools": [
+        "physical",
+        "fire"
+      ],
       "cr_recommended": 20,
       "boss_id": "boss_blork",
       "atmosphere": {
@@ -1001,6 +1011,9 @@
       ],
       "sigil_set": [],
       "tier": 2,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 120,
       "boss_id": "boss_kirke",
       "atmosphere": {
@@ -1285,6 +1298,10 @@
       ],
       "sigil_set": [],
       "tier": 2,
+      "spell_schools": [
+        "arcane",
+        "poison"
+      ],
       "cr_recommended": 120,
       "boss_id": "boss_erolcha",
       "atmosphere": {
@@ -1564,6 +1581,9 @@
       ],
       "sigil_set": [],
       "tier": 3,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 280,
       "boss_id": "boss_lernaean",
       "atmosphere": {
@@ -1857,6 +1877,9 @@
       ],
       "sigil_set": [],
       "tier": 3,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 280,
       "boss_id": "boss_aizul",
       "atmosphere": {
@@ -2115,6 +2138,10 @@
       ],
       "sigil_set": [],
       "tier": 3,
+      "spell_schools": [
+        "cold",
+        "lightning"
+      ],
       "cr_recommended": 280,
       "boss_id": "boss_ilsuiw",
       "atmosphere": {
@@ -2388,6 +2415,9 @@
       },
       "sigil_set": [],
       "tier": 2,
+      "spell_schools": [
+        "physical"
+      ],
       "cr_recommended": 120,
       "boss_id": "boss_grum",
       "liquid_type": "water",
@@ -2627,6 +2657,10 @@
         2
       ],
       "tier": 4,
+      "spell_schools": [
+        "holy",
+        "physical"
+      ],
       "cr_recommended": 600,
       "boss_id": "boss_frederick",
       "atmosphere": {
@@ -2893,6 +2927,9 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "dark"
+      ],
       "cr_recommended": 600,
       "boss_id": "boss_boris",
       "atmosphere": {
@@ -3149,6 +3186,10 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "dark",
+        "holy"
+      ],
       "cr_recommended": 600,
       "boss_id": "boss_menkaure",
       "atmosphere": {
@@ -3428,6 +3469,9 @@
       },
       "sigil_set": [],
       "tier": 5,
+      "spell_schools": [
+        "fire"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_azrael",
       "atmosphere": {
@@ -3676,6 +3720,9 @@
       },
       "sigil_set": [],
       "tier": 5,
+      "spell_schools": [
+        "cold"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_antaeus",
       "atmosphere": {
@@ -3917,6 +3964,9 @@
       "floor_secondary": [],
       "sigil_set": [],
       "tier": 5,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_royal_jelly",
       "atmosphere": {
@@ -4174,6 +4224,9 @@
       ],
       "sigil_set": [],
       "tier": 3,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 280,
       "boss_id": "boss_queen_bee",
       "atmosphere": {
@@ -4437,6 +4490,9 @@
         "patches": []
       },
       "tier": 5,
+      "spell_schools": [
+        "arcane"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_minotaur",
       "atmosphere": {
@@ -4696,6 +4752,10 @@
       },
       "sigil_set": [],
       "tier": 5,
+      "spell_schools": [
+        "dark",
+        "arcane"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_mnoleg",
       "atmosphere": {
@@ -4964,6 +5024,10 @@
         "patches": []
       },
       "tier": 5,
+      "spell_schools": [
+        "fire",
+        "dark"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_cerebov",
       "atmosphere": {
@@ -5228,6 +5292,10 @@
         3
       ],
       "tier": 5,
+      "spell_schools": [
+        "lightning",
+        "arcane"
+      ],
       "cr_recommended": 1100,
       "boss_id": "boss_tiamat",
       "atmosphere": {
@@ -5489,6 +5557,9 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "arcane"
+      ],
       "cr_recommended": 600,
       "boss_id": "boss_enchantress",
       "atmosphere": {
@@ -5736,6 +5807,9 @@
       "floor_secondary": [],
       "sigil_set": [],
       "tier": 3,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 280,
       "boss_id": "boss_weaver",
       "atmosphere": {
@@ -6001,6 +6075,9 @@
       },
       "liquid_type": "water",
       "tier": 2,
+      "spell_schools": [
+        "holy"
+      ],
       "cr_recommended": 120,
       "boss_id": "boss_psyche",
       "atmosphere": {
@@ -6291,6 +6368,10 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "lightning",
+        "cold"
+      ],
       "cr_recommended": 600,
       "boss_id": "boss_polyphemus",
       "atmosphere": {
@@ -6538,6 +6619,9 @@
         "patches": []
       },
       "tier": 3,
+      "spell_schools": [
+        "poison"
+      ],
       "cr_recommended": 350,
       "atmosphere": {
         "kind": "dust",
@@ -6662,6 +6746,9 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "dark"
+      ],
       "cr_recommended": 600,
       "atmosphere": {
         "kind": "dust",
@@ -6789,6 +6876,9 @@
         "patches": []
       },
       "tier": 2,
+      "spell_schools": [
+        "physical"
+      ],
       "cr_recommended": 180,
       "atmosphere": {
         "kind": "dust",
@@ -6920,6 +7010,9 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "arcane"
+      ],
       "cr_recommended": 600,
       "atmosphere": {
         "kind": "sparks",
@@ -7281,6 +7374,9 @@
         "patches": []
       },
       "tier": 3,
+      "spell_schools": [
+        "cold"
+      ],
       "cr_recommended": 350,
       "atmosphere": {
         "kind": "snow",
@@ -7404,6 +7500,9 @@
         "patches": []
       },
       "tier": 4,
+      "spell_schools": [
+        "fire"
+      ],
       "cr_recommended": 600,
       "atmosphere": {
         "kind": "embers",

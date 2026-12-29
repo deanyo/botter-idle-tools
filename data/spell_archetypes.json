@@ -55,7 +55,7 @@
 				"duration"
 			],
 			"school": "physical",
-			"blurb": "Axes circle you for 2.5 seconds, cutting whatever they touch and leaving it bleeding. +1 axe per added Projectile.",
+			"blurb": "Axes circle you for 2.5 seconds, cutting whatever they touch. It bleeds for 10% of each cut every second. +1 axe per added Projectile.",
 			"cooldown": 13.8,
 			"damage": 14,
 			"element": "",
@@ -79,7 +79,8 @@
 				"lightning",
 				"poison",
 				"dark"
-			]
+			],
+			"per": "per cut"
 		},
 		"spell_cleave": {
 			"shape": "sweep",
@@ -161,7 +162,8 @@
 			"mint_elements": [
 				"poison",
 				"dark"
-			]
+			],
+			"per": "first hit"
 		},
 		"spell_chain_lightning": {
 			"shape": "arc",
@@ -185,7 +187,8 @@
 			"shape_params": {
 				"jump_radius": 3.0,
 				"reach_cells": 4
-			}
+			},
+			"per": "first hit"
 		},
 		"spell_curse_brittlebone": {
 			"shape": "curse",
@@ -277,7 +280,7 @@
 				"drift": "flat"
 			},
 			"school": "fire",
-			"blurb": "A lobbed ember bursts into a burning cloud that scorches everything standing in it.",
+			"blurb": "A lobbed ember bursts into a burning cloud that scorches everything standing in it for 5 seconds.",
 			"cooldown": 8.8,
 			"damage": 2,
 			"element": "fire",
@@ -286,9 +289,9 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 4,
-			"tick": true,
 			"trail_flavor": "fire",
-			"icon": "flame_wave.png"
+			"icon": "flame_wave.png",
+			"per": "every 0.5s"
 		},
 		"spell_fireball": {
 			"shape": "bolt",
@@ -411,7 +414,8 @@
 				"fire",
 				"poison",
 				"dark"
-			]
+			],
+			"per": "first hit"
 		},
 		"spell_magic_dart": {
 			"shape": "bolt",
@@ -497,7 +501,7 @@
 				"use_preset_key": false
 			},
 			"school": "lightning",
-			"blurb": "Lobs a charged orb at an enemy within 2 cells that bursts into a crackling static field, zapping everything standing in it.",
+			"blurb": "Lobs a charged orb at an enemy within 2 cells that bursts into a crackling static field, zapping everything standing in it for 6 seconds.",
 			"cooldown": 9.0,
 			"damage": 5,
 			"element": "lightning",
@@ -506,9 +510,9 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 2,
-			"tick": true,
 			"trail_flavor": "lightning",
-			"icon": "conjure_ball_lightning.png"
+			"icon": "conjure_ball_lightning.png",
+			"per": "every 0.5s"
 		},
 		"spell_venom_cloud": {
 			"shape": "cloud",
@@ -535,7 +539,7 @@
 				"burst": "poison"
 			},
 			"school": "poison",
-			"blurb": "Throws a flask that breaks into a poison cloud, poisoning everything standing in it. Spell Duration makes it last longer.",
+			"blurb": "Throws a flask that breaks into a poison cloud, poisoning everything standing in it for 8 seconds.",
 			"cooldown": 9.2,
 			"damage": 2,
 			"element": "poison",
@@ -545,9 +549,9 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 5,
-			"tick": true,
 			"trail_flavor": "poison",
-			"icon": "poisonous_cloud.png"
+			"icon": "poisonous_cloud.png",
+			"per": "every 0.5s"
 		},
 		"spell_wisp_servant": {
 			"shape": "minion",
@@ -558,7 +562,7 @@
 				"duration"
 			],
 			"school": "arcane",
-			"blurb": "A wisp circles you and lunges at enemies nearby, leaving them bleeding. +1 wisp per added Projectile.",
+			"blurb": "A wisp circles you and lunges at enemies nearby. They bleed for 10% of the bite every second for 3 seconds. +1 wisp per added Projectile.",
 			"cooldown": 10.0,
 			"damage": 4,
 			"element": "",
@@ -568,7 +572,7 @@
 			"projectile_speed": 220.0,
 			"range_cells": 4,
 			"trail_flavor": "arcane",
-			"icon": "spellspark_servitor.png",
+			"icon": "wisp.png",
 			"shape_params": {
 				"affix_status": {
 					"affix": "spell_wisp_curse",
@@ -582,7 +586,8 @@
 				"lightning",
 				"poison",
 				"dark"
-			]
+			],
+			"per": "per lunge"
 		},
 		"spell_wrath_charge": {
 			"shape": "buff",
@@ -654,9 +659,9 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 6,
-			"tick": true,
 			"trail_flavor": "cold",
-			"icon": "polar_vortex.png"
+			"icon": "polar_vortex.png",
+			"per": "every 0.5s"
 		},
 		"spell_aura_thorns": {
 			"shape": "aura",
@@ -683,7 +688,8 @@
 			"range_cells": 3,
 			"reservation": 10,
 			"trail_flavor": "footwork",
-			"icon": "fortress_blast.png"
+			"icon": "fortress_blast.png",
+			"per": "each time you are hit"
 		},
 		"spell_corpse_burst": {
 			"shape": "corpses",
@@ -718,15 +724,17 @@
 			"shape": "finisher",
 			"tags": [
 				"cast",
-				"many"
+				"many",
+				"ground"
 			],
 			"shape_params": {
 				"below": 0.35,
 				"below_bonus_pct": 150.0,
-				"kill_ready_sec": 1.0
+				"kill_ready_sec": 1.0,
+				"ground_radius": 1.4
 			},
 			"school": "physical",
-			"blurb": "A reaper steps out behind the most wounded enemy nearby and cuts it down. Below 35% health the cut deals 150% more damage. If the enemy dies, Reaper is ready again in 1 second.",
+			"blurb": "A reaper steps out behind the most wounded enemy nearby and cuts it down. Below 35% health the cut deals 150% more damage. It leaves cursed ground. If the enemy dies, Reaper is ready again in 1 second.",
 			"cooldown": 8.0,
 			"damage": 20,
 			"element": "",
@@ -816,9 +824,9 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 6,
-			"tick": true,
 			"trail_flavor": "dark",
-			"icon": "grasp.png"
+			"icon": "grasp.png",
+			"per": "every 0.5s"
 		},
 		"spell_raise_dead": {
 			"shape": "raise",
@@ -832,7 +840,7 @@
 				"lifetime_base": 12.0
 			},
 			"school": "dark",
-			"blurb": "Up to 3 enemies that died near you in the last 5 seconds get up as skeletons and fight for you for 12 seconds. +1 skeleton per added Projectile.",
+			"blurb": "Up to 3 enemies that died near you in the last 5 seconds get up as skeletons and fight for you for 12 seconds. They leave cursed ground where they strike. +1 skeleton per added Projectile.",
 			"cooldown": 25.0,
 			"damage": 16,
 			"element": "dark",
@@ -842,7 +850,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 7,
 			"trail_flavor": "dark",
-			"icon": "raise_dead.png"
+			"icon": "raise_dead.png",
+			"per": "per swing"
 		},
 		"spell_guardian": {
 			"shape": "rescue",
@@ -914,7 +923,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 6,
 			"trail_flavor": "dark",
-			"icon": "bats.png"
+			"icon": "bats.png",
+			"per": "per bite"
 		},
 		"spell_hydra": {
 			"shape": "turret",
@@ -938,7 +948,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 7,
 			"trail_flavor": "poison",
-			"icon": "hydra.png"
+			"icon": "hydra.png",
+			"per": "per spit"
 		},
 		"spell_raiju": {
 			"shape": "leap",
@@ -961,7 +972,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 6,
 			"trail_flavor": "lightning",
-			"icon": "raiju.png"
+			"icon": "raiju.png",
+			"per": "per leap"
 		},
 		"spell_second_opinion": {
 			"shape": "twin",
@@ -984,7 +996,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 7,
 			"trail_flavor": "arcane",
-			"icon": "second_opinion.png"
+			"icon": "second_opinion.png",
+			"per": "per swing"
 		},
 		"spell_aura_furnace": {
 			"shape": "aura",
@@ -1008,7 +1021,8 @@
 			"trail_flavor": "fire",
 			"icon": "furnace.png",
 			"aura_id": "furnace",
-			"reservation": 10
+			"reservation": 10,
+			"per": "every 1.6s"
 		},
 		"spell_aura_gaze": {
 			"shape": "aura",
@@ -1033,7 +1047,8 @@
 			"trail_flavor": "arcane",
 			"icon": "evil_eye.png",
 			"aura_id": "gaze",
-			"reservation": 10
+			"reservation": 10,
+			"per": "every 1.6s"
 		},
 		"spell_landlord": {
 			"shape": "stamp",
@@ -1063,7 +1078,8 @@
 			"icon": "landlord.png",
 			"flavour_elements": [
 				"physical"
-			]
+			],
+			"per": "per stamp"
 		},
 		"spell_flying_visit": {
 			"shape": "vault",
@@ -1104,7 +1120,7 @@
 				"lifetime_base": 5.0
 			},
 			"school": "physical",
-			"blurb": "A minotaur sounds a horn and every enemy in sight runs straight at you. For 5 seconds you take 30% less damage, and each enemy that dies feeds you 2% of your health.",
+			"blurb": "A minotaur blows a horn once a second for 5 seconds, each time dragging every enemy in sight 2 tiles closer. Until he stops you take 30% less damage, and each enemy that dies goes in his pot and feeds you 2% of your health. Bosses are not dragged.",
 			"cooldown": 18.0,
 			"damage": 1,
 			"element": "",
@@ -1117,7 +1133,8 @@
 			"icon": "dinner_horn.png",
 			"flavour_elements": [
 				"physical"
-			]
+			],
+			"class": "utility"
 		},
 		"spell_old_guard": {
 			"shape": "guard",
@@ -1144,7 +1161,8 @@
 			"icon": "old_guard.png",
 			"flavour_elements": [
 				"physical"
-			]
+			],
+			"per": "per bash"
 		},
 		"spell_house_fire": {
 			"shape": "blaze",
@@ -1168,7 +1186,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 3,
 			"trail_flavor": "brutal",
-			"icon": "house_fire.png"
+			"icon": "house_fire.png",
+			"per": "per wave"
 		},
 		"spell_riddle": {
 			"shape": "visitor",
@@ -1275,7 +1294,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 6,
 			"trail_flavor": "cold",
-			"icon": "snowball.png"
+			"icon": "snowball.png",
+			"per": "first hit"
 		},
 		"spell_slow_poison": {
 			"shape": "march",
@@ -1302,7 +1322,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 7,
 			"trail_flavor": "poison",
-			"icon": "slow_poison.png"
+			"icon": "slow_poison.png",
+			"per": "every 0.7s"
 		},
 		"spell_wet_floor": {
 			"shape": "eel",
@@ -1326,7 +1347,8 @@
 			"projectile_speed": 0.0,
 			"range_cells": 6,
 			"trail_flavor": "lightning",
-			"icon": "wet_floor.png"
+			"icon": "wet_floor.png",
+			"per": "every 0.8s"
 		},
 		"spell_holy_cow": {
 			"shape": "visitor",
@@ -1352,6 +1374,129 @@
 			"range_cells": 6,
 			"trail_flavor": "holy",
 			"icon": "holy_cow.png"
+		},
+		"spell_aura_choir": {
+			"shape": "aura",
+			"tags": [
+				"aura",
+				"area"
+			],
+			"shape_params": {
+				"radius_base": 2.0
+			},
+			"school": "holy",
+			"blurb": "Stays on while its mana is reserved. Two cherubs circle you and keep the ground under you hallowed, hurting enemies on it every 1.2 seconds. Each enemy a reaction hits there heals you for 1% of your health.",
+			"cooldown": 5.2,
+			"damage": 5,
+			"element": "holy",
+			"mana_cost": 3,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 2,
+			"trail_flavor": "holy",
+			"icon": "choir.png",
+			"aura_id": "choir",
+			"reservation": 10,
+			"per": "every 1.2s"
+		},
+		"spell_rain": {
+			"shape": "downpour",
+			"tags": [
+				"cast",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"radius_base": 1.8,
+				"lifetime_base": 8.0
+			},
+			"school": "cold",
+			"blurb": "A cloud follows the biggest crowd for 8 seconds, raining on everyone under it and leaving water behind.",
+			"cooldown": 18.0,
+			"damage": 6,
+			"element": "cold",
+			"mana_cost": 10,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "cold",
+			"icon": "rain.png",
+			"per": "every 0.8s"
+		},
+		"spell_thunder_hammer": {
+			"shape": "titan",
+			"tags": [
+				"cast",
+				"area",
+				"ground"
+			],
+			"shape_params": {
+				"radius_base": 2.3,
+				"stun_sec": 1.2
+			},
+			"school": "lightning",
+			"blurb": "A titan climbs out of the floor and brings a hammer down on the thickest crowd, stunning everyone it hits for 1.2 seconds. The floor stays charged.",
+			"cooldown": 20.0,
+			"damage": 34,
+			"element": "lightning",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 4,
+			"trail_flavor": "lightning",
+			"icon": "thunder_hammer.png"
+		},
+		"spell_scorpion": {
+			"shape": "sting",
+			"tags": [
+				"cast",
+				"duration",
+				"minion"
+			],
+			"shape_params": {
+				"lifetime_base": 7.0,
+				"ramp": 0.25
+			},
+			"school": "poison",
+			"blurb": "A scorpion goes for the toughest enemy near you and stings it for 7 seconds. Each sting on the same enemy hits 25% harder than the first and poisons it.",
+			"cooldown": 20.0,
+			"damage": 13,
+			"element": "poison",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "poison",
+			"icon": "scorpion.png",
+			"per": "per sting"
+		},
+		"spell_fire_imp": {
+			"shape": "imp",
+			"tags": [
+				"cast",
+				"duration",
+				"minion"
+			],
+			"shape_params": {
+				"lifetime_base": 12.0
+			},
+			"school": "fire",
+			"blurb": "A fire imp keeps to your side for 12 seconds, throwing a small fireball every second at whatever is near.",
+			"cooldown": 20.0,
+			"damage": 16,
+			"element": "fire",
+			"mana_cost": 10,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "fire",
+			"icon": "fire_imp.png",
+			"per": "per fireball"
 		}
 	},
 	"_notes_shape_params": "`shape_params` carries the per-archetype knobs its shape's _fire_* body reads. Before S3 these were magic numbers hardcoded in 25 near-duplicate fire bodies; a new archetype is now a JSON entry, not a new function."

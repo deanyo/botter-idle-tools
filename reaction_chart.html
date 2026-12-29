@@ -7,11 +7,9 @@
 <link rel="stylesheet" href="portal.css">
 <style>
   /* Reaction-chart specific layout. Shared palette + nav in portal.css /
-     portal_nav.js. This page is a READ-ONLY reference: it renders the
-     ratified spell-combo matrix (docs/spell-mechanical-diversity-plan.md
-     "THE RATIFIED REACTION MATRIX") from an embedded data table that is
-     the single source of truth — the design doc and this page must stay
-     in sync (see MATRIX const below). DOS2-style grid + detail cards. */
+     portal_nav.js. This page is a READ-ONLY reference. The rules live in
+     project/scripts/ground_reactions.gd and ground_spill.gd, and are written up in
+     docs/guides/spell-reactions.md. */
   body { display: flex; flex-direction: column; min-height: 100vh; }
   header {
     background: var(--panel);
@@ -141,20 +139,23 @@ const R = [
   ["liveice", "Live Ice", [["ice","storm"]], "The charge runs through the whole sheet."],
   ["shat", "Shatter", [["ice","blow"],["ice","broken"]], "The ice breaks up under everyone on it."],
   ["thaw", "Thaw", [["ice","fire"]], "Ice melts to a puddle and the fire goes out in steam."],
-  ["over2", "Freeze Over", [["water","ice"],["blood","ice"]], "It is ice for a few seconds, and holds whoever is standing in it."],
+  ["over2", "Freeze Over", [["water","ice"],["blood","ice"]], "It is ice for a few seconds, and holds whoever is standing in it. Frozen blood melts back to blood, and shattering it also deals the bleed they had left."],
   ["steam", "Steam", [["water","fire"]], "Fire goes out and blinds whoever is in it."],
   ["taint", "Tainted Water", [["water","poison"],["blood","poison"]], "The poison spreads through it."],
+  ["holyw", "Holy Water", [["water","holy"]], "It hurts whoever is in it as it forms. It is hallowed and still water: lightning runs through it, cold freezes it, and each enemy a reaction hits there heals the bot."],
+  ["cblood", "Cursed Blood", [["blood","dark"]], "The curse spreads through all the blood as one piece, so one spark breaks the lot. Whoever is on the blood also takes the bleed they had left."],
   ["black", "Black Ice", [["ice","poison"]], "Whoever is frozen on it is poisoned too."],
   ["magma", "Magma", [["broken","fire"]], "Fire sinks into the cracks and burns longer."],
   ["seep", "Seep", [["broken","poison"]], "Poison sinks into the cracks and lasts longer."],
+  ["deep", "Deep Freeze", [["broken","ice"]], "Ice laid on broken ground keeps whoever is on it frozen longer."],
   ["earth", "Earthed", [["broken","storm"]], "A lightning pool discharges more than twice what it still owed."],
 ];
 const LEAVES = [
-  ["fire", "Ember Bloom, Fireball, fire variants of area spells"], ["poison", "Venom Cloud (a pool), Corpse Burst, The Hydra, Slow Poison"],
-  ["storm", "Static Field (a pool), Chain Lightning, Raiju, Wet Floor (with its own puddle)"], ["ice", "Frost Nova, Cold Shoulder, Snowball, and water or blood that froze"],
+  ["fire", "Fire Cloud, Fireball, House Fire, Dragonflight, Bad Influence"], ["poison", "Venom Cloud (a pool), Corpse Burst, Hydra, Slow Poison, Pointed Remark"],
+  ["storm", "Static Field (a pool), Chain Lightning, Raiju, Noise Complaint"], ["ice", "Frost Nova, Frost Vortex, Cold Shoulder, Snowball, and water or blood that froze"],
   ["blood", "Any bleeding enemy, and more when it dies. Fire dries it up"], ["broken", "The Landlord, Flying Visit"],
-  ["dark", "Curse, Something Below, Drain, and any cursed enemy that dies"], ["water", "The map's own water, and melted ice"],
-  ["holy", "Holy Cow. Heals the bot for each enemy a reaction hits on it. Other holy spells leave nothing, but break curses where they land"], ["arcane", "Riddle, or Copycat with no other ground nearby. Reactions hit 50% harder on it"], ["blow", "Cleave, Axes, Stampede, Flying Visit, The Worm"],
+  ["dark", "Curse, Something Below, Drain, Reaper, Raise Dead's skeletons, and any cursed enemy that dies"], ["water", "Chance of Rain, Wet Floor, melted ice, and the map's own water"],
+  ["holy", "Holy Cow and Choir Practice. Heals the bot for each enemy a reaction hits on it. Other holy spells leave nothing, but break curses where they land"], ["arcane", "Riddle, or Copycat with no other ground nearby. Reactions hit 50% harder on it"], ["blow", "Cleave, Axes, Stampede, Flying Visit, The Worm"],
 ];
 const dot = k => `<span class="el-dot" style="background:${G[k][1]}"></span>`;
 const at = (a, b) => R.filter(r => r[2].some(p => (p[0] === a && p[1] === b) || (p[0] === b && p[1] === a)));
