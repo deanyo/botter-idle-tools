@@ -80,22 +80,6 @@
     "note": "Archived 2026-10-27 at the developer’s request. Preserved as a historical reference; this tool is no longer maintained."
   },
   {
-    "id": "cards",
-    "href": "item_card_mockups.html",
-    "title": "Tooltip layout study",
-    "description": "Completed design study, superseded by the in-game Tooltip Lab and current item cards.",
-    "status": "archived",
-    "note": "Archived 2026-10-27. Historical mockups; not the current tooltip renderer."
-  },
-  {
-    "id": "proposal",
-    "href": "slot_proposal.html",
-    "title": "Equipment slot proposal",
-    "description": "Historical equipment expansion research. The current game has nine gear slots and five spell slots.",
-    "status": "archived",
-    "note": "Archived 2026-10-27. Proposal scores and recommendations describe an earlier game."
-  },
-  {
     "id": "perf",
     "href": "perf_report.html",
     "title": "Performance audit · July 2026",
