@@ -14,6 +14,8 @@
   const STAT_LABELS = {damage_min:'Minimum damage',damage_max:'Maximum damage',speed:'Attack interval (seconds)',armor:'Armour',evasion:'Evasion',block_chance:'Block chance (%)'};
   const $ = id => document.getElementById(id);
   const copy = value => JSON.parse(JSON.stringify(value));
+  let listDoc = {types: {}, lists: {}, themes: {}};
+  const rollList = item => AffixLists.listFor(item, listDoc, affixMap);
   let items = [], affixes = [], affixMap = new Map(), reference = {}, previewQuality = 'Standard', pool = new Set(), files = {}, icons = [], descriptions = {}, rarityIndices = {}, rarityCounts = {}, state, step = 0, furthest = 0;
   let pickerMode = 'icon', pickerPage = 0, selectionToken = 0;
   const loaded = new Set();
@@ -48,7 +50,8 @@
   }
   function initial(id) {
     const base = items.find(i => i.id === id);
-    const edits = {name:'',lore:base.lore || '',id:'',tile:base.tile,implicit_affixes:[...(base.implicit_affixes || [])],affix_pool:{...(base.affix_pool || {})}};
+    const edits = {name:'',lore:base.lore || '',id:'',tile:base.tile,implicit_affixes:[...(base.implicit_affixes || [])]};
+    if (base.affix_pool) edits.affix_pool = {...base.affix_pool};
     if (OVERLAYS[base.slot]) {
       const intended = (base.overlay || base.tile.replace(/\.png$/, '')).split('/').pop();
       edits.overlay = overlayOptions(base.slot).includes(intended) ? intended : overlayOptions(base.slot)[0];
@@ -79,7 +82,7 @@
     for (const key of Object.keys(STAT_LABELS)) if (Object.hasOwn(clean.edits,key) && (!Number.isFinite(clean.edits[key]) || !Object.hasOwn(base,key))) throw new Error('Invalid saved stats.');
     const allowed = new Set([...availableAffixes(base.slot).map(a => a.id),...drawbacksFor(base.slot).map(a => a.id),...(base.implicit_affixes || [])]);
     const weights = clean.edits.affix_pool;
-    if (!weights || typeof weights !== 'object' || Array.isArray(weights) || !Object.entries(weights).every(([id,w]) => affixMap.has(id) && Number.isFinite(w) && w > 0)) throw new Error('The saved affix pool is not valid.');
+    if (weights !== undefined && (!weights || typeof weights !== 'object' || Array.isArray(weights) || !Object.entries(weights).every(([id,w]) => affixMap.has(id) && Number.isFinite(w) && w > 0))) throw new Error('The saved affix pool is not valid.');
     if (!Array.isArray(clean.edits.implicit_affixes) || !clean.edits.implicit_affixes.every(id => allowed.has(id))) throw new Error('A saved bonus is no longer available.');
     if (clean.edits.rarity && !RARITIES.includes(clean.edits.rarity)) throw new Error('Invalid saved rarity.');
     if (Object.hasOwn(clean.edits,'unique') && typeof clean.edits.unique !== 'boolean') throw new Error('Invalid saved unique setting.');
@@ -150,7 +153,7 @@
     }));
   }
   function renderPool() {
-    const item = current(), weights = item.affix_pool || {};
+    const item = current(), weights = rollList(item);
     const total = Object.entries(weights).filter(([id]) => pool.has(id)).reduce((t,[,w]) => t + w, 0);
     const rows = availableAffixes(item.slot).filter(a => !(a.base_types || []).length || a.base_types.includes(item.base_type));
     $('pool-table').tBodies[0].replaceChildren(...rows.map(a => {
@@ -159,7 +162,7 @@
       const cell = document.createElement('td'), input = document.createElement('input');
       input.type = 'number'; input.min = '0'; input.step = '1'; input.value = weights[a.id] ?? ''; input.setAttribute('aria-label','Weight for ' + a.name);
       input.addEventListener('change', () => {
-        const next = {...(current().affix_pool || {})};
+        const next = {...rollList(current())};
         const v = Number(input.value);
         if (input.value === '' || !(v > 0)) delete next[a.id]; else next[a.id] = Math.round(v);
         state.edits.affix_pool = next; changed(); renderPool();
@@ -258,7 +261,7 @@
     $('stat-warning').textContent = outliers.length ? `${outliers.join(', ')} is outside the existing Tier ${item.item_tier} range for this slot. Check the comparison above or explain the exceptional value in your design notes.` : '';
   }
   function bonusDescription(affix) {
-    const tiers = affix.tiers || [], band = tiers[Math.min(rarityIndices[current().rarity] || 0,tiers.length-1)] || 0;
+    const tiers = affix.tiers || [], band = tiers[Math.min(AffixLists.builtInTier(current(), affix, rarityIndices),tiers.length-1)] || 0;
     const lo = Math.trunc(Array.isArray(band) ? band[0] : band), hi = Math.trunc(Array.isArray(band) ? band[1] : band), middle = (lo+hi)/2;
     const value = Math.sign(middle) * Math.floor(Math.abs(middle)+.5);
     return (descriptions[affix.stat] || affix.desc || 'A special item effect; describe the intended use in your design notes.').replaceAll('{N}',value).replaceAll('{LO}',lo).replaceAll('{HI}',hi).replaceAll('+-','-').replace(/\bHP\b/g,'health').replace(/\bXP\b/g,'experience').replace(/\bSTR\b/g,'Strength').replace(/\bDEX\b/g,'Dexterity').replace(/\bINT\b/g,'Intelligence');
@@ -279,7 +282,7 @@
   function renderPreview() {
     const item = current();
     const tiers = (reference.quality_tiers || {}).gear || [];
-    const likely = Object.entries(item.affix_pool || {}).filter(([id]) => pool.has(id)).sort((a,b) => b[1]-a[1]).map(([id]) => affixMap.get(id)?.name).filter(Boolean);
+    const likely = Object.entries(rollList(item)).filter(([id]) => pool.has(id)).sort((a,b) => b[1]-a[1]).map(([id]) => affixMap.get(id)?.name).filter(Boolean);
     BotterTooltip.render($('game-tooltip'), {...item, name: item.name || 'Your item name'}, {reference, affixById: affixMap, rarityIndices, rarityCounts, likely, quality: tiers.find(t => t.name === previewQuality)});
     $('tooltip-quality').replaceChildren(...tiers.map(t => {
       const b = document.createElement('button'); b.type = 'button'; b.textContent = t.name === 'Standard' ? 'No prefix' : t.name;
@@ -482,10 +485,10 @@
   }
   async function init() {
     try {
-      const docs = await Promise.all(['items.json','affixes.json','tile_dir_manifest.json'].map(async name => {
+      const docs = await Promise.all(['items.json','affixes.json','tile_dir_manifest.json','base_type_affixes.json'].map(async name => {
         const response = await fetch(DATA+name); if (!response.ok) throw new Error(name + ': HTTP ' + response.status); return response.json();
       }));
-      items = docs[0].items.filter(i => Object.hasOwn(SLOTS,i.slot)); affixes = docs[1].affixes; affixMap = new Map(affixes.map(a => [a.id,a])); pool = new Set((docs[1].random_pool || {}).ids || []); files = docs[2]; rarityIndices = docs[1].rarity_tier_index; rarityCounts = docs[1].rarity_affix_count;
+      items = docs[0].items.filter(i => Object.hasOwn(SLOTS,i.slot)); affixes = docs[1].affixes; affixMap = new Map(affixes.map(a => [a.id,a])); pool = new Set((docs[1].random_pool || {}).ids || []); files = docs[2]; listDoc = docs[3]; rarityIndices = docs[1].rarity_tier_index; rarityCounts = docs[1].rarity_affix_count;
       const refResponse = await fetch('portal_reference.json'); if (!refResponse.ok) throw new Error('Bonus explanations: HTTP ' + refResponse.status); reference = await refResponse.json(); descriptions = reference.stat_descriptions;
       if (!items.length || !affixes.length) throw new Error('Item or bonus data is empty.');
       icons = Object.entries(files).filter(([dir]) => dir.startsWith('res://assets/tiles/items/') && !dir.includes('/spells/')).flatMap(([dir,names]) => names.map(n => dir.slice('res://assets/tiles/items/'.length) + n));

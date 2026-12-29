@@ -105,22 +105,6 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 7
     },
     {
@@ -146,22 +130,6 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 9
     },
     {
@@ -189,22 +157,6 @@
       "implicit_affixes": [
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 15
     },
     {
@@ -232,22 +184,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -275,22 +211,6 @@
       "implicit_affixes": [
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -318,22 +238,6 @@
       "implicit_affixes": [
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -361,22 +265,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -405,22 +293,6 @@
         "of_warding",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 15
     },
     {
@@ -449,22 +321,6 @@
         "of_warding",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -492,22 +348,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -535,22 +375,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -578,22 +402,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 25
     },
     {
@@ -621,22 +429,6 @@
       "implicit_affixes": [
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -664,22 +456,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -707,22 +483,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 25
     },
     {
@@ -751,22 +511,6 @@
         "of_warding",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 15
     },
     {
@@ -794,22 +538,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 25
     },
     {
@@ -837,22 +565,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -880,22 +592,6 @@
       "implicit_affixes": [
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 15
     },
     {
@@ -923,22 +619,6 @@
       "implicit_affixes": [
         "of_resonance"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -966,22 +646,6 @@
       "implicit_affixes": [
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -1010,22 +674,6 @@
         "of_warding",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -1052,22 +700,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
@@ -1095,22 +727,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 25
     },
     {
@@ -1139,22 +755,6 @@
         "of_warding",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1190,41 +790,9 @@
         "of_warding",
         "of_cold_resist"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 20
     },
     {
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 22,
-        "of_wisdom": 22,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 26,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 10,
       "base_type": "buckler",
       "drop_weights": [
@@ -1252,22 +820,6 @@
       "block_chance": 8
     },
     {
-      "affix_pool": {
-        "of_might": 30,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 60,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 20,
       "base_type": "tower_shield",
       "drop_weights": [
@@ -1296,22 +848,6 @@
       "block_chance": 25
     },
     {
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 52,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 52,
-        "of_arcane_resist": 52,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 31,
       "base_type": "round_shield",
       "drop_weights": [
@@ -1343,22 +879,6 @@
       "block_chance": 15
     },
     {
-      "affix_pool": {
-        "of_might": 30,
-        "of_finesse": 22,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 22,
       "base_type": "kite_shield",
       "drop_weights": [
@@ -1386,22 +906,6 @@
       "block_chance": 20
     },
     {
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 36,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 14,
       "base_type": "buckler",
       "default_tint": {
@@ -1438,22 +942,6 @@
       "block_chance": 8
     },
     {
-      "affix_pool": {
-        "of_might": 30,
-        "of_finesse": 22,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 14,
       "base_type": "round_shield",
       "drop_weights": [
@@ -1482,22 +970,6 @@
       "block_chance": 15
     },
     {
-      "affix_pool": {
-        "of_might": 30,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 60,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "armor": 14,
       "base_type": "buckler",
       "drop_weights": [
@@ -1549,22 +1021,6 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 18,
-        "of_finesse": 14,
-        "of_wisdom": 10,
-        "of_the_bear": 22,
-        "of_fire_resist": 12,
-        "of_cold_resist": 12,
-        "of_lightning_resist": 12,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 14,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "block_chance": 8
     },
     {
@@ -1592,22 +1048,6 @@
         "of_finesse",
         "of_cold_resist"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "inn_find": "egg",
       "block_chance": 3
     },
@@ -1636,22 +1076,6 @@
         "of_dark_resist",
         "of_arcane_resist"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "inn_find": "mirror",
       "block_chance": 7
     },
@@ -1680,22 +1104,6 @@
         "of_max_health",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "inn_find": "breakfast",
       "block_chance": 8
     },
@@ -1725,22 +1133,6 @@
         "of_the_bear",
         "of_warding"
       ],
-      "affix_pool": {
-        "of_might": 16,
-        "of_finesse": 8,
-        "of_wisdom": 10,
-        "of_the_bear": 30,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_warding": 8,
-        "of_max_health": 5,
-        "of_max_res": 2
-      },
       "inn_find": "coffin",
       "block_chance": 25
     },
@@ -1771,7 +1163,6 @@
         "of_embers"
       ],
       "affix_pool": {
-        "of_vitality": 18,
         "of_max_health": 8,
         "of_the_bear": 14,
         "of_warding": 8,
@@ -1813,7 +1204,6 @@
         "of_vitality"
       ],
       "affix_pool": {
-        "of_vitality": 18,
         "of_max_health": 8,
         "of_the_bear": 14,
         "of_warding": 8,
@@ -1855,7 +1245,6 @@
         "of_vitality"
       ],
       "affix_pool": {
-        "of_vitality": 18,
         "of_max_health": 8,
         "of_the_bear": 14,
         "of_warding": 8,
@@ -1897,7 +1286,6 @@
         "of_cold_resist"
       ],
       "affix_pool": {
-        "of_vitality": 18,
         "of_max_health": 8,
         "of_the_bear": 14,
         "of_warding": 8,
@@ -1939,7 +1327,6 @@
         "of_fire_resist"
       ],
       "affix_pool": {
-        "of_vitality": 18,
         "of_max_health": 8,
         "of_the_bear": 14,
         "of_warding": 8,
@@ -1981,7 +1368,6 @@
         "of_max_health"
       ],
       "affix_pool": {
-        "of_vitality": 18,
         "of_max_health": 8,
         "of_the_bear": 14,
         "of_warding": 8,

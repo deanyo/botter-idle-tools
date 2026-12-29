@@ -105,19 +105,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "soft_shoes",
@@ -141,19 +129,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "leather_boots",
@@ -177,19 +153,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "studded_boots",
@@ -215,19 +179,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_haste"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "scouts_treads",
@@ -254,19 +206,7 @@
       "implicit_affixes": [
         "of_haste",
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "soldier_greaves",
@@ -292,19 +232,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_the_bear"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "ranger_boots",
@@ -331,19 +259,7 @@
       "implicit_affixes": [
         "of_haste",
         "of_the_cat"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "ironshod_boots",
@@ -372,20 +288,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_lightning_resist": 26
-      }
+      ]
     },
     {
       "id": "swiftstep_boots",
@@ -412,19 +315,7 @@
         "of_haste",
         "of_the_cat",
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "sentinel_greaves",
@@ -451,19 +342,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "vanguard_sabatons",
@@ -490,19 +369,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "stormrunner_boots",
@@ -530,19 +397,7 @@
         "of_haste",
         "of_the_cat",
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "earthshaker_treads",
@@ -572,20 +427,7 @@
         "of_haste",
         "of_the_cat",
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_lightning_resist": 26
-      }
+      ]
     },
     {
       "id": "windwalker_boots",
@@ -613,19 +455,7 @@
         "of_haste",
         "of_the_cat",
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "march_of_kings",
@@ -652,19 +482,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      }
+      ]
     },
     {
       "id": "assassins_boots",
@@ -733,20 +551,7 @@
         "of_warden_step",
         "of_haste",
         "of_revenant"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_lightning_resist": 26
-      }
+      ]
     },
     {
       "id": "lightning_scales",
@@ -789,19 +594,6 @@
       }
     },
     {
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 30,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 22,
-        "of_holy_resist": 30,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      },
       "armor": 3,
       "base_type": "sandals",
       "default_tint": {
@@ -837,20 +629,6 @@
       "recolor_of": "worn_sandals"
     },
     {
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 24,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_dark_resist": 26,
-        "of_arcane_resist": 26,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      },
       "armor": 3,
       "base_type": "leather_boots",
       "drop_weights": [
@@ -878,19 +656,6 @@
       "unique": false
     },
     {
-      "affix_pool": {
-        "of_finesse": 36,
-        "of_might": 12,
-        "of_wisdom": 22,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_holy_resist": 18,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      },
       "armor": 5,
       "base_type": "greaves",
       "drop_weights": [
@@ -917,18 +682,6 @@
       "unique": false
     },
     {
-      "affix_pool": {
-        "of_finesse": 40,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4
-      },
       "armor": 5,
       "base_type": "leather_boots",
       "drop_weights": [
@@ -956,19 +709,6 @@
       "unique": false
     },
     {
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 26,
-        "of_wisdom": 10,
-        "of_vitality": 36,
-        "of_the_bear": 46,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_lightning_resist": 46
-      },
       "armor": 11,
       "base_type": "treads",
       "drop_weights": [
@@ -1099,20 +839,7 @@
         "of_vitality",
         "of_regen",
         "of_heavy_feet"
-      ],
-      "affix_pool": {
-        "of_finesse": 22,
-        "of_might": 12,
-        "of_wisdom": 10,
-        "of_vitality": 14,
-        "of_the_bear": 16,
-        "of_the_cat": 26,
-        "of_haste": 26,
-        "of_regen": 10,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_lightning_resist": 26
-      }
+      ]
     },
     {
       "id": "inn_boots",

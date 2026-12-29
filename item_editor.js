@@ -18,6 +18,8 @@
   const TINT_MODES = ['normal','colorize','shimmer','inverted','prismatic'];
   const $ = id => document.getElementById(id);
   const copy = value => JSON.parse(JSON.stringify(value));
+  let listDoc = {types: {}, lists: {}, themes: {}};
+  const rollList = it => AffixLists.listFor(it, listDoc, affixById);
   const option = (value, text) => { const node = document.createElement('option'); node.value = value; node.textContent = text; return node; };
 
   let doc = null, sourceSignature = '', numberTokens = new Map();
@@ -164,6 +166,7 @@
       if (!affixById.has(id)) out.push(`Pool affix "${id}" does not exist.`);
       else if (!(Number.isFinite(w) && w > 0)) out.push(`Pool weight for ${affixById.get(id).name} must be above 0.`);
     }
+    if (it.affix_pool && !it.unique) out.push('Only a unique can have its own affix list.');
     for (const key of ['default_tint','default_tint_overlay']) if (it[key] !== undefined && !validTint(it[key])) out.push('Sprite colour settings are not valid.');
     return out;
   }
@@ -315,7 +318,7 @@
     $('enchant-pool-box').open = !!(it.enchant_pool || []).length;
   }
   function bonusValue(affix, rarity) {
-    const tiers = affix.tiers || [], band = tiers[Math.min(rarityIndices[rarity] || 0, tiers.length - 1)] || 0;
+    const tiers = affix.tiers || [], band = tiers[Math.min(AffixLists.builtInTier({...current(), rarity}, affix, rarityIndices), tiers.length - 1)] || 0;
     const lo = Math.trunc(Array.isArray(band) ? band[0] : band), hi = Math.trunc(Array.isArray(band) ? band[1] : band);
     const middle = (lo + hi) / 2;
     return {lo, hi, mid: Math.sign(middle) * Math.floor(Math.abs(middle) + .5)};
@@ -360,11 +363,11 @@
     if (!$('drawback-options').children.length) $('drawback-options').textContent = 'Every drawback is already on this item.';
   }
   function renderPool() {
-    const it = current(), weights = it.affix_pool || {};
+    const it = current(), weights = rollList(it);
     const total = Object.values(weights).filter(w => w > 0).reduce((a, b) => a + b, 0);
     const baseline = affixes.filter(a => pool.has(a.id) && appliesTo(a, it));
     const parked = Object.keys(weights).filter(id => !pool.has(id));
-    $('pool-intro').textContent = `At ${it.rarity} rarity a drop rolls ${rarityCounts[it.rarity] ?? 0} random affix${rarityCounts[it.rarity] === 1 ? '' : 'es'}, picked by weight from this pool (no repeats). Leave a weight blank to exclude that affix. Only baseline affixes roll.`;
+    $('pool-intro').textContent = `At ${it.rarity} rarity a drop rolls ${rarityCounts[it.rarity] ?? 0} random affix${rarityCounts[it.rarity] === 1 ? '' : 'es'}, picked by weight from this pool (no repeats). Leave a weight blank to exclude that affix. Only baseline affixes roll. ${it.affix_pool ? 'This item has its own list, which only uniques should.' : 'These weights are shared by its type; editing one gives this item its own list.'}`;
     const tbody = $('pool-table').tBodies[0];
     tbody.replaceChildren(...[...baseline.map(a => [a, false]), ...parked.map(id => [affixById.get(id) || {id, name: id}, true])].map(([a, isParked]) => {
       const row = document.createElement('tr');
@@ -373,7 +376,7 @@
       const wcell = document.createElement('td'), input = document.createElement('input');
       input.type = 'number'; input.min = '0'; input.step = '1'; input.value = weights[a.id] ?? ''; input.setAttribute('aria-label', 'Weight for ' + a.name);
       input.addEventListener('change', () => {
-        const next = {...(current().affix_pool || {})};
+        const next = {...rollList(current())};
         if (input.value === '' || Number(input.value) === 0) delete next[a.id]; else next[a.id] = Number(input.value);
         current().affix_pool = next; changed(); renderPool();
       });
@@ -388,7 +391,7 @@
   function renderPreview() {
     const it = current(); if (!it) return;
     const tiers = (reference.quality_tiers || {}).gear || [];
-    const likely = Object.entries(it.affix_pool || {}).filter(([id, w]) => pool.has(id) && w > 0).sort((a, b) => b[1] - a[1]).map(([id]) => affixById.get(id).name);
+    const likely = Object.entries(rollList(it)).filter(([id, w]) => pool.has(id) && w > 0).sort((a, b) => b[1] - a[1]).map(([id]) => affixById.get(id).name);
     BotterTooltip.render($('game-tooltip'), it, {reference, affixById, rarityIndices, rarityCounts, likely, quality: tiers.find(t => t.name === previewQuality)});
     $('tooltip-quality').replaceChildren(...tiers.map(t => {
       const b = document.createElement('button'); b.type = 'button'; b.textContent = t.name === 'Standard' ? 'No prefix' : t.name;
@@ -629,9 +632,10 @@
   async function init() {
     try {
       const fetchText = async name => { const r = await fetch(name); if (!r.ok) throw new Error(name.split('/').pop() + ': HTTP ' + r.status); return r.text(); };
-      const [itemsText, affixText, manifestText, speciesText, biomesText, refText] = await Promise.all([
+      const [itemsText, affixText, manifestText, speciesText, biomesText, refText, listText] = await Promise.all([
         fetchText(DATA + 'items.json'), fetchText(DATA + 'affixes.json'), fetchText(DATA + 'tile_dir_manifest.json'),
-        fetchText(DATA + 'species.json'), fetchText(DATA + 'biomes.json'), fetchText('portal_reference.json')]);
+        fetchText(DATA + 'species.json'), fetchText(DATA + 'biomes.json'), fetchText('portal_reference.json'), fetchText(DATA + 'base_type_affixes.json')]);
+      listDoc = JSON.parse(listText);
       doc = JSON.parse(itemsText); rememberNumberTokens(itemsText, doc); sourceSignature = signature(itemsText);
       const affixDoc = JSON.parse(affixText);
       affixes = affixDoc.affixes; affixById = new Map(affixes.map(a => [a.id, a]));

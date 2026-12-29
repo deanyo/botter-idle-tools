@@ -31,34 +31,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "orcish_hand_axe",
@@ -86,34 +59,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_hand_axe",
@@ -142,34 +88,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "war_axe",
@@ -195,34 +114,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "dwarven_war_axe",
@@ -250,34 +142,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_war_axe",
@@ -306,34 +171,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "runed_war_axe",
@@ -362,34 +200,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "battle_axe",
@@ -417,34 +228,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_battle_axe",
@@ -473,34 +257,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "runed_battle_axe",
@@ -529,34 +286,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "warlord_battle_axe",
@@ -566,8 +296,8 @@
       "tile": "battle_axe_7.png",
       "base_type": "battle_axe",
       "weapon_class": "2H",
-      "damage_min": 123,
-      "damage_max": 220,
+      "damage_min": 145,
+      "damage_max": 260,
       "damage_type": "physical",
       "speed": 1.1,
       "item_tier": 5,
@@ -586,34 +316,7 @@
         "of_sharpness",
         "of_might",
         "of_executioner"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "broad_axe",
@@ -641,34 +344,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_broad_axe",
@@ -697,34 +373,7 @@
       "implicit_affixes": [
         "of_sharpness",
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "runed_broad_axe",
@@ -753,34 +402,7 @@
       "implicit_affixes": [
         "of_sharpness",
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "executioner_axe",
@@ -790,8 +412,8 @@
       "tile": "executioner_axe_1.png",
       "base_type": "executioner_axe",
       "weapon_class": "2H",
-      "damage_min": 127,
-      "damage_max": 216,
+      "damage_min": 156,
+      "damage_max": 266,
       "damage_type": "physical",
       "speed": 1.2,
       "item_tier": 5,
@@ -809,34 +431,7 @@
       "implicit_affixes": [
         "of_executioner",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "doomed_executioner",
@@ -846,8 +441,8 @@
       "tile": "executioner_axe_5.png",
       "base_type": "executioner_axe",
       "weapon_class": "2H",
-      "damage_min": 126,
-      "damage_max": 220,
+      "damage_min": 154,
+      "damage_max": 269,
       "damage_type": "physical",
       "speed": 1.2,
       "item_tier": 5,
@@ -865,34 +460,7 @@
       "implicit_affixes": [
         "of_damage",
         "of_executioner"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "club",
@@ -918,34 +486,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "spiked_club",
@@ -971,34 +512,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "mace",
@@ -1024,34 +538,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "steel_mace",
@@ -1079,34 +566,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "dwarven_mace",
@@ -1135,34 +595,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "morningstar",
@@ -1190,34 +623,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_morningstar",
@@ -1246,34 +652,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "runed_morningstar",
@@ -1302,34 +681,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "eveningstar",
@@ -1360,34 +712,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 30,
-        "of_runes": 30,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 30,
-        "of_mystic": 30
-      }
+      ]
     },
     {
       "id": "runed_eveningstar",
@@ -1418,34 +743,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 30,
-        "of_runes": 30,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 30,
-        "of_mystic": 30
-      }
+      ]
     },
     {
       "id": "flail",
@@ -1473,34 +771,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "dire_flail",
@@ -1529,34 +800,7 @@
       "implicit_affixes": [
         "of_sharpness",
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "spiked_flail",
@@ -1585,34 +829,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "warhammer",
@@ -1640,34 +857,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_warhammer",
@@ -1696,34 +886,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "giant_club",
@@ -1752,34 +915,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "spear",
@@ -1805,34 +941,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "orcish_spear",
@@ -1860,34 +969,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_spear",
@@ -1916,34 +998,7 @@
       "implicit_affixes": [
         "of_might",
         "of_crit"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "trident",
@@ -1972,34 +1027,7 @@
       "implicit_affixes": [
         "of_might",
         "of_crit"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "halberd",
@@ -2027,34 +1055,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_halberd",
@@ -2083,34 +1084,7 @@
       "implicit_affixes": [
         "of_might",
         "of_crit"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "bardiche",
@@ -2139,34 +1113,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "runed_bardiche",
@@ -2196,34 +1143,7 @@
         "of_might",
         "of_sharpness",
         "of_executioner"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "scythe",
@@ -2253,34 +1173,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 30,
-        "of_runes": 30,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 30,
-        "of_mystic": 30
-      }
+      ]
     },
     {
       "id": "reapers_scythe",
@@ -2290,8 +1183,8 @@
       "tile": "scythe_3.png",
       "base_type": "scythe",
       "weapon_class": "2H",
-      "damage_min": 97,
-      "damage_max": 179,
+      "damage_min": 122,
+      "damage_max": 226,
       "damage_type": "dark",
       "speed": 1.0,
       "item_tier": 5,
@@ -2311,34 +1204,7 @@
       "implicit_affixes": [
         "of_shadows",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 30,
-        "of_runes": 30,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 30,
-        "of_mystic": 30
-      }
+      ]
     },
     {
       "id": "greatsword",
@@ -2366,34 +1232,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "steel_greatsword",
@@ -2422,34 +1261,7 @@
       "implicit_affixes": [
         "of_might",
         "of_executioner"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "claymore",
@@ -2478,34 +1290,7 @@
       "implicit_affixes": [
         "of_executioner",
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "runed_claymore",
@@ -2534,34 +1319,7 @@
       "implicit_affixes": [
         "of_executioner",
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "blessed_claymore",
@@ -2571,8 +1329,8 @@
       "tile": "claymore_blessed.png",
       "base_type": "claymore",
       "weapon_class": "2H",
-      "damage_min": 90,
-      "damage_max": 157,
+      "damage_min": 132,
+      "damage_max": 230,
       "damage_type": "holy",
       "speed": 1.05,
       "item_tier": 5,
@@ -2592,34 +1350,7 @@
       "implicit_affixes": [
         "of_devotion",
         "of_might"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 30,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 30,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "double_sword",
@@ -2649,34 +1380,7 @@
         "of_executioner",
         "of_might",
         "of_crit"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "triple_sword",
@@ -2686,8 +1390,8 @@
       "tile": "triple_sword_2.png",
       "base_type": "triple_sword",
       "weapon_class": "2H",
-      "damage_min": 119,
-      "damage_max": 209,
+      "damage_min": 145,
+      "damage_max": 255,
       "damage_type": "physical",
       "speed": 1.1,
       "item_tier": 5,
@@ -2705,34 +1409,7 @@
       "implicit_affixes": [
         "of_sharpness",
         "of_executioner"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "quarterstaff",
@@ -2758,34 +1435,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "metal_staff",
@@ -2813,34 +1463,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_haste"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "lajatang",
@@ -2869,34 +1492,7 @@
       "implicit_affixes": [
         "of_haste",
         "of_crit"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "bullwhip",
@@ -2926,34 +1522,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_haste"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 30,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 30,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "braided_whip",
@@ -2984,34 +1553,7 @@
       "implicit_affixes": [
         "of_haste",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 30,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 30,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "demon_whip",
@@ -3044,34 +1586,7 @@
         "of_sharpness",
         "of_haste",
         "of_lifesteal"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 30,
-        "of_frost": 8,
-        "of_storms": 30,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 30,
-        "of_cryomancer": 6,
-        "of_thundercaller": 30,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "ankus",
@@ -3100,34 +1615,7 @@
       "implicit_affixes": [
         "of_might",
         "of_haste"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "cutlass",
@@ -3155,34 +1643,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_haste"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "naval_cutlass",
@@ -3211,63 +1672,9 @@
       "implicit_affixes": [
         "of_haste",
         "of_finesse"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 33,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 40,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 40,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 14,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 40,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "halberd",
       "damage_max": 68,
       "damage_min": 37,
@@ -3305,34 +1712,6 @@
       "recolor_of": "halberd"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 33,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 18,
-        "of_quickcast": 22,
-        "of_resonance": 14,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "quarterstaff",
       "damage_max": 43,
       "damage_min": 25,
@@ -3361,33 +1740,6 @@
       "weapon_class": "2H"
     },
     {
-      "affix_pool": {
-        "of_might": 37,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 38,
-        "of_runes": 38,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 33,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 38,
-        "of_mystic": 38
-      },
       "base_type": "broad_axe",
       "damage_max": 80,
       "damage_min": 46,
@@ -3419,33 +1771,6 @@
       "weapon_class": "2H"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 34,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 34,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "spear",
       "damage_max": 53,
       "damage_min": 29,
@@ -3478,33 +1803,6 @@
       "recolor_of": "steel_spear"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 30,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 38,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 22,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 38,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "claymore",
       "damage_max": 100,
       "damage_min": 57,
@@ -3537,33 +1835,6 @@
       "recolor_of": "claymore"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 38,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 38,
-        "of_lifesteal": 27,
-        "of_damage": 8,
-        "of_quickcast": 23,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 38,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "hammer",
       "damage_max": 22,
       "damage_min": 12,
@@ -3601,33 +1872,6 @@
       "recolor_of": "warhammer"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 33,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 40,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 40,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 14,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 40,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "greatsword",
       "damage_max": 62,
       "damage_min": 34,
@@ -3665,33 +1909,6 @@
       "recolor_of": "greatsword"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 34,
-        "of_devotion": 34,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 23,
-        "of_quickcast": 20,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 34,
-        "of_zealot": 34,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "bullwhip",
       "damage_max": 22,
       "damage_min": 12,
@@ -3729,33 +1946,6 @@
       "weapon_class": "1H"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 30,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 38,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 22,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 38,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "broad_axe",
       "damage_max": 194,
       "damage_min": 112,
@@ -3788,33 +1978,6 @@
       "recolor_of": "runed_broad_axe"
     },
     {
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 34,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 34,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "bardiche",
       "damage_max": 187,
       "damage_min": 104,
@@ -3848,33 +2011,6 @@
       "recolor_of": "runed_bardiche"
     },
     {
-      "affix_pool": {
-        "of_might": 43,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 43,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 32,
-        "of_lifesteal": 27,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 43,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "base_type": "giant_club",
       "damage_max": 112,
       "damage_min": 64,
@@ -4055,34 +2191,7 @@
         "of_pyromancer",
         "of_embers",
         "of_lifesteal"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 30,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 30,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "majin_bo",
@@ -4114,37 +2223,7 @@
       "implicit_affixes": [
         "of_shadows",
         "of_lifesteal"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 30,
-        "of_runes": 30,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 30,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_arcane_pool": 5,
-        "of_arcane_flow": 5,
-        "of_thrift": 5,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 30,
-        "of_mystic": 30
-      }
+      ]
     },
     {
       "id": "serpent_scourge",
@@ -4177,33 +2256,6 @@
         "of_pestcaller",
         "of_lingering_pestilence"
       ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 30,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 30,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "overlay": "bullwhip_new"
     },
     {
@@ -4236,34 +2288,7 @@
         "of_kingslayer",
         "of_might",
         "of_executioner"
-      ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 30,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 30,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      }
+      ]
     },
     {
       "id": "sigmunds_sickle",
@@ -4427,19 +2452,7 @@
       "implicit_affixes": [
         "of_might",
         "of_sharpness"
-      ],
-      "affix_pool": {
-        "of_might": 30,
-        "of_finesse": 12,
-        "of_sharpness": 25,
-        "of_frost": 35,
-        "of_crit": 18,
-        "of_haste": 10,
-        "of_lifesteal": 12,
-        "of_executioner": 10,
-        "of_brawler": 12,
-        "of_cryomancer": 35
-      }
+      ]
     },
     {
       "id": "glacial_bardiche",
@@ -4449,8 +2462,8 @@
       "tile": "bardiche_4_frost.png",
       "base_type": "bardiche",
       "weapon_class": "2H",
-      "damage_min": 95,
-      "damage_max": 170,
+      "damage_min": 129,
+      "damage_max": 232,
       "damage_type": "cold",
       "speed": 1.05,
       "item_tier": 5,
@@ -4470,19 +2483,7 @@
       "implicit_affixes": [
         "of_frost",
         "of_finesse"
-      ],
-      "affix_pool": {
-        "of_might": 28,
-        "of_finesse": 10,
-        "of_sharpness": 28,
-        "of_frost": 38,
-        "of_crit": 18,
-        "of_haste": 8,
-        "of_lifesteal": 10,
-        "of_executioner": 12,
-        "of_brawler": 14,
-        "of_cryomancer": 38
-      }
+      ]
     },
     {
       "id": "rime_spear",
@@ -4512,21 +2513,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_frost"
-      ],
-      "affix_pool": {
-        "of_might": 24,
-        "of_finesse": 18,
-        "of_sharpness": 28,
-        "of_frost": 40,
-        "of_crit": 22,
-        "of_haste": 14,
-        "of_lifesteal": 12,
-        "of_quickcast": 10,
-        "of_damage": 10,
-        "of_executioner": 10,
-        "of_brawler": 14,
-        "of_cryomancer": 40
-      }
+      ]
     },
     {
       "id": "viper_lance",
@@ -4556,19 +2543,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_venom"
-      ],
-      "affix_pool": {
-        "of_might": 24,
-        "of_finesse": 18,
-        "of_sharpness": 28,
-        "of_venom": 38,
-        "of_crit": 20,
-        "of_haste": 12,
-        "of_lifesteal": 12,
-        "of_executioner": 10,
-        "of_brawler": 14,
-        "of_pestcaller": 38
-      }
+      ]
     },
     {
       "id": "scourgevine",
@@ -4598,21 +2573,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_venom"
-      ],
-      "affix_pool": {
-        "of_might": 22,
-        "of_finesse": 24,
-        "of_sharpness": 26,
-        "of_venom": 40,
-        "of_crit": 22,
-        "of_haste": 18,
-        "of_lifesteal": 12,
-        "of_quickcast": 10,
-        "of_damage": 10,
-        "of_executioner": 10,
-        "of_brawler": 13,
-        "of_pestcaller": 40
-      }
+      ]
     },
     {
       "id": "forge_pit_anvil",
@@ -4644,16 +2605,6 @@
         "of_embers",
         "of_pyromancer"
       ],
-      "affix_pool": {
-        "of_might": 18,
-        "of_sharpness": 12,
-        "of_damage": 12,
-        "of_crit": 10,
-        "of_haste": 8,
-        "of_brawler": 6,
-        "of_embers": 18,
-        "of_pyromancer": 18
-      },
       "vault_drop": "forge_lava_pit_5x5"
     },
     {
@@ -4664,8 +2615,8 @@
       "tile": "hammer_3.png",
       "base_type": "great_mace",
       "weapon_class": "2H",
-      "damage_min": 95,
-      "damage_max": 170,
+      "damage_min": 126,
+      "damage_max": 226,
       "damage_type": "physical",
       "speed": 1.1,
       "item_tier": 5,
@@ -4726,13 +2677,6 @@
       ],
       "two_handed": false,
       "lore": "First-year wand, chewed at one end.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 16,
-        "of_embers": 24,
-        "of_quickcast": 10,
-        "of_pyromancer": 24
-      },
       "enchant_chance": 0.1
     },
     {
@@ -4760,13 +2704,6 @@
       ],
       "two_handed": false,
       "lore": "A curtain rod with a certificate.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 16,
-        "of_storms": 24,
-        "of_velocity": 10,
-        "of_thundercaller": 24
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_damage"
@@ -4798,13 +2735,6 @@
       ],
       "two_handed": false,
       "lore": "The case is worth more than the wand.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 18,
-        "of_frost": 24,
-        "of_quickcast": 10,
-        "of_cryomancer": 24
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_damage",
@@ -4836,13 +2766,6 @@
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Apprentice issue. The last apprentice carved a rude word near the top.",
-      "affix_pool": {
-        "of_damage": 22,
-        "of_wisdom": 20,
-        "of_arcane_flow": 16,
-        "of_resonance": 14,
-        "of_might": 12
-      },
       "enchant_chance": 0.1
     },
     {
@@ -4869,13 +2792,6 @@
       "flavor_tags": [],
       "two_handed": true,
       "lore": "For wizards who have run out of mana and patience.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 20,
-        "of_resonance": 18,
-        "of_quickcast": 14,
-        "of_might": 12
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_damage",
@@ -4906,14 +2822,6 @@
       "flavor_tags": [],
       "two_handed": true,
       "lore": "The school that made it has been a pond for two hundred years.",
-      "affix_pool": {
-        "of_damage": 26,
-        "of_wisdom": 22,
-        "of_resonance": 20,
-        "of_quickcast": 16,
-        "of_arcane_pool": 14,
-        "of_thrift": 14
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_damage",
@@ -4946,13 +2854,6 @@
       ],
       "two_handed": false,
       "lore": "For kings who do their own hitting.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_might": 18,
-        "of_devotion": 24,
-        "of_wisdom": 10,
-        "of_zealot": 24
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_zealot"
@@ -4984,13 +2885,6 @@
       ],
       "two_handed": false,
       "lore": "Used to pass sentence, and occasionally to carry it out.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_might": 18,
-        "of_devotion": 24,
-        "of_zealot": 24,
-        "of_crit": 14
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_zealot",
@@ -5023,16 +2917,6 @@
       ],
       "two_handed": false,
       "lore": "Ordered for a coronation that got rained off.",
-      "affix_pool": {
-        "of_damage": 26,
-        "of_might": 20,
-        "of_devotion": 26,
-        "of_wisdom": 10,
-        "of_quickcast": 10,
-        "of_resonance": 10,
-        "of_lingering": 10,
-        "of_zealot": 26
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_zealot",
@@ -5066,15 +2950,6 @@
       ],
       "two_handed": false,
       "lore": "Shows you what's about to hit you, a second before it does.",
-      "affix_pool": {
-        "of_arcane_pool": 24,
-        "of_wisdom": 22,
-        "of_quickcast": 18,
-        "of_arcane_flow": 14,
-        "of_damage": 10,
-        "of_frost": 24,
-        "of_cryomancer": 24
-      },
       "enchant_chance": 0.1,
       "overlay": "held_orb_pink"
     },
@@ -5101,16 +2976,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "You can see the back of your own head in it.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_arcane_pool": 22,
-        "of_wisdom": 18,
-        "of_shadows": 14,
-        "of_runes": 14,
-        "of_arcane_flow": 10,
-        "of_nightcaller": 10,
-        "of_mystic": 10
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_arcane_pool",
@@ -5143,18 +3008,6 @@
       ],
       "two_handed": false,
       "lore": "There's a storm inside about the size of a plum.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_arcane_pool": 22,
-        "of_wisdom": 20,
-        "of_storms": 24,
-        "of_quickcast": 14,
-        "of_resonance": 10,
-        "of_lingering": 10,
-        "of_arcane_flow": 10,
-        "of_crit": 10,
-        "of_thundercaller": 24
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_arcane_pool",
@@ -5186,12 +3039,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Three people have made notes in it, and they don't get on.",
-      "affix_pool": {
-        "of_wisdom": 22,
-        "of_damage": 18,
-        "of_arcane_flow": 14,
-        "of_arcane_pool": 12
-      },
       "enchant_chance": 0.1,
       "overlay": "held_book_teal"
     },
@@ -5218,11 +3065,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The library has written to you about this.",
-      "affix_pool": {
-        "of_damage": 22,
-        "of_wisdom": 18,
-        "of_quickcast": 12
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_wisdom"
@@ -5252,13 +3094,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Bound in leather. The leather has a tattoo.",
-      "affix_pool": {
-        "of_damage": 22,
-        "of_arcane_pool": 16,
-        "of_wisdom": 14,
-        "of_shadows": 18,
-        "of_thrift": 14
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_wisdom",
@@ -5515,15 +3350,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The margins are full of corrections, all in the same nervous handwriting.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 18,
-        "of_mystic": 24,
-        "of_runes": 14,
-        "of_quickcast": 12,
-        "of_resonance": 10,
-        "of_arcane_pool": 10
-      },
       "enchant_chance": 0.1
     },
     {
@@ -5550,16 +3376,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The runes light up when it's pointed at someone, which spoils the surprise.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 18,
-        "of_mystic": 24,
-        "of_runes": 14,
-        "of_quickcast": 12,
-        "of_resonance": 10,
-        "of_arcane_pool": 10,
-        "of_velocity": 10
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_velocity"
@@ -5589,15 +3405,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Every page is a single spell, written over and over until it held.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 18,
-        "of_mystic": 24,
-        "of_runes": 14,
-        "of_quickcast": 12,
-        "of_resonance": 10,
-        "of_arcane_pool": 10
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_mystic"
@@ -5627,15 +3434,6 @@
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Leave it by the door overnight and the milk goes off.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 18,
-        "of_mystic": 24,
-        "of_runes": 14,
-        "of_quickcast": 12,
-        "of_resonance": 10,
-        "of_arcane_pool": 10
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_mystic",
@@ -5666,15 +3464,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "It has notes on you.",
-      "affix_pool": {
-        "of_damage": 24,
-        "of_wisdom": 18,
-        "of_mystic": 24,
-        "of_runes": 14,
-        "of_quickcast": 12,
-        "of_resonance": 10,
-        "of_arcane_pool": 10
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_mystic",
@@ -5689,8 +3478,8 @@
       "tile": "greatsword_4_void.png",
       "base_type": "greatsword",
       "weapon_class": "2H",
-      "damage_min": 82,
-      "damage_max": 145,
+      "damage_min": 120,
+      "damage_max": 212,
       "speed": 1.05,
       "damage_type": "arcane",
       "item_tier": 5,
@@ -5704,18 +3493,6 @@
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Made for cutting wizards out of their wards, like oysters.",
-      "affix_pool": {
-        "of_might": 25,
-        "of_wisdom": 15,
-        "of_sharpness": 15,
-        "of_runes": 30,
-        "of_mystic": 20,
-        "of_crit": 20,
-        "of_haste": 15,
-        "of_lifesteal": 10,
-        "of_damage": 10,
-        "of_executioner": 8
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_runes",
@@ -5853,8 +3630,8 @@
       "overlay": "held_rod_aries_new_frost",
       "base_type": "wand",
       "weapon_class": "caster",
-      "damage_min": 30,
-      "damage_max": 50,
+      "damage_min": 16,
+      "damage_max": 26,
       "speed": 0.6,
       "damage_type": "cold",
       "item_tier": 4,
@@ -5870,17 +3647,6 @@
       ],
       "two_handed": false,
       "lore": "Reinforced for people who cast quickly and hold on too tight.",
-      "affix_pool": {
-        "of_damage": 26,
-        "of_wisdom": 18,
-        "of_frost": 24,
-        "of_quickcast": 10,
-        "of_cryomancer": 24,
-        "of_multicast": 24,
-        "of_chains": 20,
-        "of_crit": 16,
-        "of_haste": 16
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_multicast"
@@ -5896,8 +3662,8 @@
       "overlay": "held_rod_blue_old_violet",
       "base_type": "wand",
       "weapon_class": "caster",
-      "damage_min": 45,
-      "damage_max": 75,
+      "damage_min": 22,
+      "damage_max": 38,
       "speed": 0.6,
       "damage_type": "arcane",
       "item_tier": 5,
@@ -5911,20 +3677,6 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Ten paces, turn, and don't bother with the ten paces.",
-      "affix_pool": {
-        "of_damage": 26,
-        "of_wisdom": 18,
-        "of_mystic": 24,
-        "of_runes": 14,
-        "of_quickcast": 12,
-        "of_resonance": 10,
-        "of_arcane_pool": 10,
-        "of_velocity": 10,
-        "of_multicast": 24,
-        "of_chains": 20,
-        "of_crit": 16,
-        "of_haste": 16
-      },
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_chains"
@@ -5959,33 +3711,6 @@
         "of_might",
         "of_sharpness"
       ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "inn_find": "brick"
     },
     {
@@ -6054,33 +3779,6 @@
         "of_venom",
         "of_finesse"
       ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "inn_find": "boots"
     },
     {
@@ -6111,33 +3809,6 @@
         "of_lifesteal",
         "of_might"
       ],
-      "affix_pool": {
-        "of_might": 25,
-        "of_finesse": 15,
-        "of_wisdom": 10,
-        "of_sharpness": 30,
-        "of_embers": 8,
-        "of_frost": 8,
-        "of_storms": 8,
-        "of_devotion": 6,
-        "of_venom": 6,
-        "of_shadows": 6,
-        "of_runes": 6,
-        "of_crit": 25,
-        "of_haste": 20,
-        "of_lifesteal": 15,
-        "of_damage": 8,
-        "of_quickcast": 8,
-        "of_executioner": 8,
-        "of_brawler": 15,
-        "of_pyromancer": 6,
-        "of_cryomancer": 6,
-        "of_thundercaller": 6,
-        "of_zealot": 4,
-        "of_pestcaller": 4,
-        "of_nightcaller": 4,
-        "of_mystic": 4
-      },
       "inn_find": "leftovers"
     },
     {
@@ -6355,8 +4026,8 @@
       "tile": "borrowed_wand.png",
       "base_type": "wand",
       "weapon_class": "caster",
-      "damage_min": 30,
-      "damage_max": 50,
+      "damage_min": 16,
+      "damage_max": 26,
       "speed": 0.6,
       "damage_type": "arcane",
       "item_tier": 4,

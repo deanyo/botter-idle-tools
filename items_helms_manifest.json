@@ -119,24 +119,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "leather_cap",
@@ -160,23 +143,6 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_brown_gold"
     },
     {
@@ -201,23 +167,6 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_iron_1"
     },
     {
@@ -244,23 +193,6 @@
       "implicit_affixes": [
         "of_finesse"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_coif_darkred"
     },
     {
@@ -288,23 +220,6 @@
         "of_the_bear",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_plume_pink"
     },
     {
@@ -331,23 +246,6 @@
       "implicit_affixes": [
         "of_finesse"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_hood_green"
     },
     {
@@ -374,23 +272,6 @@
       "implicit_affixes": [
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_wing_silver"
     },
     {
@@ -418,23 +299,6 @@
         "of_the_bear",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_iron_2"
     },
     {
@@ -462,23 +326,6 @@
         "of_finesse",
         "of_the_cat"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_elven_brown"
     },
     {
@@ -506,23 +353,6 @@
         "of_the_bear",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_fhelm_gray_3"
     },
     {
@@ -550,23 +380,6 @@
         "of_the_bear",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_iron_3"
     },
     {
@@ -593,24 +406,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality"
-      ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      }
+      ]
     },
     {
       "id": "wizard_hat",
@@ -638,23 +434,6 @@
         "of_quickcast",
         "of_regen"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_wizard_lavender"
     },
     {
@@ -683,23 +462,6 @@
         "of_vitality",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_isildur"
     },
     {
@@ -728,23 +490,6 @@
         "of_vitality",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_full_black"
     },
     {
@@ -772,23 +517,6 @@
         "of_finesse",
         "of_the_cat"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_wizard_bluegold"
     },
     {
@@ -816,23 +544,6 @@
         "of_the_bear",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_fhelm_gray_3"
     },
     {
@@ -861,23 +572,6 @@
         "of_vitality",
         "of_wisdom"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_yellow_wing"
     },
     {
@@ -907,23 +601,6 @@
         "of_finesse",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_crown_ruby"
     },
     {
@@ -952,23 +629,6 @@
         "of_might",
         "of_finesse"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_dyrovepreva_old"
     },
     {
@@ -998,23 +658,6 @@
         "of_finesse",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_eternal_torment"
     },
     {
@@ -1044,23 +687,6 @@
         "of_arcane_flow",
         "of_regen"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 2,
-        "of_thrift": 2,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_wizard_navy"
     },
     {
@@ -1089,23 +715,6 @@
         "of_quickcast",
         "of_arcane_flow"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 2,
-        "of_thrift": 2,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_cone_blue"
     },
     {
@@ -1134,23 +743,6 @@
         "of_fire_resist",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 2,
-        "of_thrift": 2,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_dragon_blue"
     },
     {
@@ -1180,23 +772,6 @@
         "of_executioner",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 5,
-        "of_thrift": 6,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_dyrovepreva_new"
     },
     {
@@ -1226,23 +801,6 @@
         "of_the_bear",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 2,
-        "of_thrift": 2,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_wizard_lightgreen"
     },
     {
@@ -1270,23 +828,6 @@
         "of_finesse",
         "of_wisdom"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_clown_2"
     },
     {
@@ -1314,23 +855,6 @@
         "of_finesse",
         "of_the_cat"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_helm_green"
     },
     {
@@ -1358,23 +882,6 @@
         "of_the_bear",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_plume_gilt"
     },
     {
@@ -1403,23 +910,6 @@
         "of_vitality",
         "of_growth"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_helm_green"
     },
     {
@@ -1447,23 +937,6 @@
         "of_the_bear",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_cheek_red"
     },
     {
@@ -1492,23 +965,6 @@
         "of_quickcast",
         "of_regen"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_wizard_jade"
     },
     {
@@ -1536,47 +992,9 @@
         "uq_caged",
         "of_the_bear"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 2,
-        "of_thrift": 2,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_etheric_cage"
     },
     {
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 28,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 24,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_shadows": 26,
-        "of_runes": 26,
-        "of_dark_resist": 28,
-        "of_arcane_resist": 28,
-        "of_executioner": 8,
-        "of_arcane_flow": 4,
-        "of_thrift": 4,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "armor": 10,
       "base_type": "hood",
       "drop_weights": [
@@ -1607,23 +1025,6 @@
       "recolor_of": "green_mask"
     },
     {
-      "affix_pool": {
-        "of_might": 28,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 40,
-        "of_the_bear": 52,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 4,
-        "of_thrift": 4,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "armor": 7,
       "base_type": "helmet",
       "drop_weights": [
@@ -1652,25 +1053,6 @@
       "overlay": "head_fhelm_gray_3"
     },
     {
-      "affix_pool": {
-        "of_might": 28,
-        "of_finesse": 28,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_shadows": 22,
-        "of_runes": 22,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "armor": 10,
       "base_type": "wizard_hat",
       "drop_weights": [
@@ -2078,23 +1460,6 @@
         "of_resonance",
         "of_mana_leak"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "overlay": "head_crown_violet"
     },
     {
@@ -2215,23 +1580,6 @@
         "of_wisdom",
         "of_arcane_flow"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "inn_find": "mimic",
       "overlay": "head_wizard_navy"
     },
@@ -2260,23 +1608,6 @@
         "of_might",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "inn_find": "move"
     },
     {
@@ -2305,23 +1636,6 @@
         "of_the_bear",
         "of_might"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "encounter": "jorgrun"
     },
     {
@@ -2349,23 +1663,6 @@
         "of_the_bear",
         "of_vitality"
       ],
-      "affix_pool": {
-        "of_might": 14,
-        "of_finesse": 14,
-        "of_wisdom": 18,
-        "of_vitality": 18,
-        "of_the_bear": 22,
-        "of_the_cat": 14,
-        "of_damage": 12,
-        "of_quickcast": 12,
-        "of_resonance": 12,
-        "of_crit": 12,
-        "of_executioner": 8,
-        "of_arcane_flow": 3,
-        "of_thrift": 3,
-        "of_item_rarity": 5,
-        "of_growth": 4
-      },
       "inn_find": "leak"
     },
     {
@@ -2395,9 +1692,7 @@
       ],
       "affix_pool": {
         "of_vitality": 18,
-        "of_max_health": 8,
         "of_the_bear": 14,
-        "of_warding": 8,
         "of_might": 10,
         "of_wisdom": 10,
         "of_fire_resist": 8,
@@ -2436,9 +1731,7 @@
       ],
       "affix_pool": {
         "of_vitality": 18,
-        "of_max_health": 8,
         "of_the_bear": 14,
-        "of_warding": 8,
         "of_might": 10,
         "of_wisdom": 10,
         "of_fire_resist": 8,
@@ -2477,9 +1770,7 @@
       ],
       "affix_pool": {
         "of_vitality": 18,
-        "of_max_health": 8,
         "of_the_bear": 14,
-        "of_warding": 8,
         "of_might": 10,
         "of_wisdom": 10,
         "of_fire_resist": 8,

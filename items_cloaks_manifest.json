@@ -18,8 +18,8 @@
       "rarity": "rare",
       "tile": "urand_ratskin_cloak.png",
       "base_type": "cloak",
-      "armor": 6,
-      "evasion": 36,
+      "armor": 3,
+      "evasion": 15,
       "item_tier": 3,
       "flavor_tags": [],
       "lore": "It took a hundred rats and one very odd weekend.",
@@ -38,30 +38,6 @@
         "of_haste",
         "of_regen"
       ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4,
-        "of_plunder": 4
-      },
       "overlay": "cloak_1_leather"
     },
     {
@@ -88,31 +64,7 @@
       "enchant_chance": 0.0,
       "implicit_affixes": [
         "of_holy_resist"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4,
-        "of_plunder": 4
-      }
+      ]
     },
     {
       "id": "cloak_of_flash",
@@ -143,30 +95,6 @@
         "of_recoup",
         "of_swiftness"
       ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 22,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4,
-        "of_plunder": 4
-      },
       "overlay": "cloak_1_leather",
       "default_tint": {
         "hue": 0,
@@ -201,31 +129,7 @@
         "of_haste",
         "of_warden_step",
         "of_the_cat"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4,
-        "of_plunder": 4
-      }
+      ]
     },
     {
       "id": "leather_cloak",
@@ -249,31 +153,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "travelers_cloak",
@@ -297,31 +177,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "wool_cloak",
@@ -347,31 +203,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_the_cat"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
       "id": "hooded_cloak",
@@ -397,31 +229,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_the_cat"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
       "id": "woven_cloak",
@@ -448,31 +256,7 @@
       "implicit_affixes": [
         "of_the_cat",
         "of_finesse"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
       "id": "rangers_cloak",
@@ -500,31 +284,7 @@
         "of_the_cat",
         "of_finesse",
         "of_swiftness"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
       "id": "silken_cloak",
@@ -552,31 +312,7 @@
         "of_the_cat",
         "of_finesse",
         "of_regen"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
       "id": "warlord_cloak",
@@ -604,57 +340,9 @@
         "of_the_cat",
         "of_finesse",
         "of_the_bear"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 34,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 28,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      },
       "armor": 1,
       "base_type": "cloak",
       "default_tint": {
@@ -689,30 +377,6 @@
       "unique": false
     },
     {
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 33,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 33,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 22,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      },
       "armor": 1,
       "base_type": "cloak",
       "drop_weights": [
@@ -742,30 +406,6 @@
       "recolor_of": "travelers_cloak"
     },
     {
-      "affix_pool": {
-        "of_might": 24,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 40,
-        "of_the_bear": 42,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 42,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 28,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      },
       "armor": 1,
       "base_type": "cloak",
       "drop_weights": [
@@ -795,31 +435,6 @@
       "recolor_of": "travelers_cloak_stormtouched"
     },
     {
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 26,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 26,
-        "of_arcane_resist": 26,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_quickcast": 12,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      },
       "armor": 1,
       "base_type": "cloak",
       "drop_weights": [
@@ -1054,30 +669,7 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": [],
-      "affix_pool": {
-        "of_might": 8,
-        "of_finesse": 10,
-        "of_wisdom": 30,
-        "of_vitality": 14,
-        "of_the_cat": 14,
-        "of_fire_resist": 10,
-        "of_cold_resist": 10,
-        "of_lightning_resist": 10,
-        "of_holy_resist": 8,
-        "of_poison_resist": 8,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 16,
-        "of_lingering": 16,
-        "of_quickcast": 18,
-        "of_regen": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4,
-        "of_plunder": 4
-      }
+      "implicit_affixes": []
     },
     {
       "id": "demonspawn_pyre_mantle",
@@ -1130,6 +722,8 @@
       "rarity": "rare",
       "tile": "cloak_3_forest.png",
       "base_type": "cloak",
+      "armor": 4,
+      "evasion": 12,
       "item_tier": 3,
       "flavor_tags": [],
       "lore": "Rustles. Birds have tried to move in.",
@@ -1147,17 +741,6 @@
         "of_haste",
         "of_swiftness"
       ],
-      "affix_pool": {
-        "of_vitality": 16,
-        "of_the_cat": 14,
-        "of_poison_resist": 12,
-        "of_the_bear": 10,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4,
-        "of_plunder": 4
-      },
       "vault_drop": "lair_tree_grove_5x5"
     },
     {
@@ -1274,31 +857,7 @@
         "of_swiftness",
         "of_brittleness",
         "of_regen"
-      ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      }
+      ]
     },
     {
       "id": "inn_linen",
@@ -1325,30 +884,6 @@
         "of_regen",
         "of_dark_resist"
       ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      },
       "inn_find": "foot"
     },
     {
@@ -1376,30 +911,6 @@
         "of_poison_resist",
         "of_regen"
       ],
-      "affix_pool": {
-        "of_might": 10,
-        "of_finesse": 12,
-        "of_wisdom": 14,
-        "of_vitality": 18,
-        "of_the_bear": 12,
-        "of_the_cat": 22,
-        "of_fire_resist": 14,
-        "of_cold_resist": 14,
-        "of_lightning_resist": 14,
-        "of_holy_resist": 8,
-        "of_poison_resist": 10,
-        "of_dark_resist": 8,
-        "of_arcane_resist": 8,
-        "of_resonance": 12,
-        "of_lingering": 14,
-        "of_haste": 10,
-        "of_regen": 8,
-        "of_plunder": 8,
-        "of_item_rarity": 5,
-        "of_avarice": 5,
-        "of_swiftness": 4,
-        "of_abundance": 4
-      },
       "inn_find": "parcel"
     },
     {
@@ -1432,7 +943,6 @@
         "of_finesse": 16,
         "of_vitality": 12,
         "of_resonance": 10,
-        "of_warding": 8,
         "of_might": 8
       },
       "boss_drop": "boss_eustachio",
@@ -1470,7 +980,6 @@
         "of_finesse": 16,
         "of_vitality": 12,
         "of_resonance": 10,
-        "of_warding": 8,
         "of_might": 8
       },
       "boss_drop": "boss_grum",
@@ -1508,7 +1017,6 @@
         "of_finesse": 16,
         "of_vitality": 12,
         "of_resonance": 10,
-        "of_warding": 8,
         "of_might": 8
       },
       "boss_drop": "boss_aizul",
@@ -1546,7 +1054,6 @@
         "of_finesse": 16,
         "of_vitality": 12,
         "of_resonance": 10,
-        "of_warding": 8,
         "of_might": 8
       },
       "boss_drop": "boss_polyphemus",
@@ -1584,7 +1091,6 @@
         "of_finesse": 16,
         "of_vitality": 12,
         "of_resonance": 10,
-        "of_warding": 8,
         "of_might": 8
       },
       "boss_drop": "boss_mnoleg",

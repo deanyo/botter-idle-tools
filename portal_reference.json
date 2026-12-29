@@ -199,7 +199,7 @@
     "spell_bite_heal_pct": "The bite heals you for {N}% of its damage.",
     "spell_bats_bleed": "Bites leave enemies bleeding.",
     "spell_hydra_poison": "Its spit poisons.",
-    "spell_raiju_shock": "Every leap leaves its target shocked.",
+    "spell_raiju_shock": "Its leaps deal 30% more damage to shocked enemies.",
     "spell_rate_pct": "It attacks {N}% faster.",
     "spell_furnace_burn": "Enemies it hits catch fire.",
     "spell_extra_stamps": "The giant stamps {N} more time(s).",

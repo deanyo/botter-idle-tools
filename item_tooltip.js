@@ -15,10 +15,10 @@ window.BotterTooltip = (() => {
     if (colour) node.style.color = colour;
     return node;
   }
-  function midValue(affix, rarity, rarityIndices) {
+  function midValue(affix, item, rarityIndices) {
     const tiers = affix.tiers || [];
     if (!tiers.length) return {value: 0};
-    const band = tiers[Math.max(0, Math.min(rarityIndices[rarity] || 0, tiers.length - 1))];
+    const band = tiers[Math.max(0, Math.min(AffixLists.builtInTier(item, affix, rarityIndices), tiers.length - 1))];
     if (Array.isArray(band)) {
       const out = {value: Math.round((band[0] + band[1]) / 2)};
       if (affix.kind === 'range') { out.min = band[0]; out.max = band[1]; }
@@ -74,9 +74,9 @@ window.BotterTooltip = (() => {
       for (const affix of implicits) {
         // A drawback renders red, as in item_tooltip.gd, so its cost is never read as a bonus.
         const drawback = affix.family === 'drawback';
-        const line = el('p', 'tt-implicit' + (drawback ? ' drawback' : ''), affixLine(affix, midValue(affix, rarity, ctx.rarityIndices), tip), drawback ? undefined : tip.stat_colors[affix.stat]);
+        const line = el('p', 'tt-implicit' + (drawback ? ' drawback' : ''), affixLine(affix, midValue(affix, item, ctx.rarityIndices), tip), drawback ? undefined : tip.stat_colors[affix.stat]);
         host.append(line);
-        if ((affix.kind === 'flag' || affix.unique_only) && ref.stat_descriptions?.[affix.stat]) host.append(el('p', 'tt-desc', ref.stat_descriptions[affix.stat].replaceAll('{N}', midValue(affix, rarity, ctx.rarityIndices).value)));
+        if ((affix.kind === 'flag' || affix.unique_only) && ref.stat_descriptions?.[affix.stat]) host.append(el('p', 'tt-desc', ref.stat_descriptions[affix.stat].replaceAll('{N}', midValue(affix, item, ctx.rarityIndices).value)));
       }
     }
     const n = (ctx.rarityCounts || {})[rarity] || 0;
