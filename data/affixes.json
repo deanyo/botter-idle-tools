@@ -9815,6 +9815,1194 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_poison_death",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Second Head",
+			"stat": "ue_poison_death",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ground_guard",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Waders",
+			"stat": "ue_ground_guard",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_shed",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Shed",
+			"stat": "ue_shed",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_poison_heal",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Antivenom",
+			"stat": "ue_poison_heal",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_rain",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Rain",
+			"stat": "ue_rain",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ice_puddle",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Meltwater",
+			"stat": "ue_ice_puddle",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ground_slow",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Sticky",
+			"stat": "ue_ground_slow",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_eighth_hit",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Eighth Finger",
+			"stat": "ue_eighth_hit",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_poisoned_weapon",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Sting",
+			"stat": "ue_poisoned_weapon",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				],
+				[
+					35,
+					35
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_crowd_guard",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Veil",
+			"stat": "ue_crowd_guard",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_gold_haste",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Night Deposit",
+			"stat": "ue_gold_haste",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_fourth_blow",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Truncheon",
+			"stat": "ue_fourth_blow",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_death_curse",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Grave Dirt",
+			"stat": "ue_death_curse",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_curse_freeze",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Cold Hands",
+			"stat": "ue_curse_freeze",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_curse_moves",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Restless Curse",
+			"stat": "ue_curse_moves",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_first_reaction",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Broken Seal",
+			"stat": "ue_first_reaction",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					100,
+					100
+				],
+				[
+					100,
+					100
+				],
+				[
+					100,
+					100
+				],
+				[
+					100,
+					100
+				],
+				[
+					100,
+					100
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_wild_ground",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Wild Ground",
+			"stat": "ue_wild_ground",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_free_cast",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Unfinished",
+			"stat": "ue_free_cast",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				],
+				[
+					12,
+					12
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_far_damage",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Long Sight",
+			"stat": "ue_far_damage",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_far_guard",
+			"family": "unique",
+			"kind": "pct",
+			"name": "In the Flock",
+			"stat": "ue_far_guard",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_fire_reactions",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Stoker",
+			"stat": "ue_fire_reactions",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_block_fire",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Oven Door",
+			"stat": "ue_block_fire",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_crit_shatter",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Ice Pick",
+			"stat": "ue_crit_shatter",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ice_steps",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Cold Feet",
+			"stat": "ue_ice_steps",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ground_grows",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Half a Jelly",
+			"stat": "ue_ground_grows",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_hit_poison",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Royal Spoon",
+			"stat": "ue_hit_poison",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_floor_kills",
+			"family": "unique",
+			"kind": "pct",
+			"name": "String Ball",
+			"stat": "ue_floor_kills",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_charge",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Charge",
+			"stat": "ue_charge",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_reaction_twice",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Second Shadow",
+			"stat": "ue_reaction_twice",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_wild_hits",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Anything",
+			"stat": "ue_wild_hits",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_spell_price",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Down Payment",
+			"stat": "ue_spell_price",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_crit_fire",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Toasting Fork",
+			"stat": "ue_crit_fire",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_reaction_kinds",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Teething",
+			"stat": "ue_reaction_kinds",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					8,
+					8
+				],
+				[
+					8,
+					8
+				],
+				[
+					8,
+					8
+				],
+				[
+					8,
+					8
+				],
+				[
+					8,
+					8
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_big_hit",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Eggshell",
+			"stat": "ue_big_hit",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_sticky_hide",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Sticky Side",
+			"stat": "ue_sticky_hide",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_hit_ice",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Frostbite",
+			"stat": "ue_hit_ice",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",

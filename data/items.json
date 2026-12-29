@@ -21271,8 +21271,8 @@
 			"tile": "scythe_3_obsidian.png",
 			"base_type": "scythe",
 			"weapon_class": "2H",
-			"damage_min": 6,
-			"damage_max": 12,
+			"damage_min": 14,
+			"damage_max": 24,
 			"damage_type": "physical",
 			"speed": 0.7,
 			"item_tier": 1,
@@ -21315,8 +21315,8 @@
 			"tile": "ankus_iron.png",
 			"base_type": "mace",
 			"weapon_class": "1H",
-			"damage_min": 7,
-			"damage_max": 11,
+			"damage_min": 14,
+			"damage_max": 24,
 			"damage_type": "physical",
 			"speed": 0.7,
 			"item_tier": 1,
@@ -21357,8 +21357,8 @@
 			"tile": "long_sword_1_new_sky.png",
 			"base_type": "long_sword",
 			"weapon_class": "1H",
-			"damage_min": 6,
-			"damage_max": 10,
+			"damage_min": 9,
+			"damage_max": 16,
 			"damage_type": "physical",
 			"speed": 0.5,
 			"item_tier": 1,
@@ -21569,8 +21569,8 @@
 			"tile": "spear_3_teal.png",
 			"base_type": "spear",
 			"weapon_class": "1H",
-			"damage_min": 12,
-			"damage_max": 18,
+			"damage_min": 29,
+			"damage_max": 53,
 			"damage_type": "physical",
 			"speed": 0.7,
 			"item_tier": 3,
@@ -21616,8 +21616,8 @@
 			"tile": "dagger_3_venom.png",
 			"base_type": "dagger",
 			"weapon_class": "1H",
-			"damage_min": 5,
-			"damage_max": 9,
+			"damage_min": 18,
+			"damage_max": 32,
 			"damage_type": "physical",
 			"speed": 0.4,
 			"item_tier": 3,
@@ -23201,8 +23201,8 @@
 			"rarity": "legendary",
 			"tile": "cloak_4_frost.png",
 			"base_type": "cloak",
-			"armor": 8,
-			"evasion": 6,
+			"armor": 14,
+			"evasion": 18,
 			"item_tier": 5,
 			"flavor_tags": [
 				"cold"
@@ -23218,9 +23218,9 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_hit_ice",
 				"of_vitality",
 				"of_cold_resist",
-				"of_recoup",
 				"of_the_bear"
 			],
 			"affix_pool": {
@@ -23301,7 +23301,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
-				"of_serpent_growth",
+				"uq_sticky_hide",
 				"of_recoup",
 				"of_regen"
 			],
@@ -29390,6 +29390,1330 @@
 			"boss_drop": "boss_psyche",
 			"biome_pool": [
 				"temple"
+			]
+		},
+		{
+			"id": "the_second_head",
+			"name": "The Second Head",
+			"slot": "helm",
+			"rarity": "epic",
+			"tile": "the_second_head.png",
+			"base_type": "helm",
+			"armor": 10,
+			"evasion": 7,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "It looks behind you.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_poison_death",
+				"of_vitality"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_lernaean",
+			"biome_pool": [
+				"swamp"
+			]
+		},
+		{
+			"id": "bog_waders",
+			"name": "Bog Waders",
+			"slot": "boots",
+			"rarity": "legendary",
+			"tile": "bog_waders.png",
+			"base_type": "leather_boots",
+			"armor": 7,
+			"evasion": 10,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "Tip them out before you go to bed.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_ground_guard",
+				"of_vitality"
+			],
+			"affix_pool": {
+				"of_swiftness": 16,
+				"of_vitality": 12,
+				"of_the_cat": 12,
+				"of_might": 12,
+				"of_finesse": 12,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_lernaean",
+			"biome_pool": [
+				"swamp"
+			]
+		},
+		{
+			"id": "shed_skin",
+			"name": "Shed Skin",
+			"slot": "cloak",
+			"rarity": "epic",
+			"tile": "shed_skin.png",
+			"base_type": "cloak",
+			"armor": 2,
+			"evasion": 14,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "Aizul has grown two sizes since.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_shed",
+				"of_the_cat"
+			],
+			"affix_pool": {
+				"of_the_cat": 18,
+				"of_finesse": 16,
+				"of_vitality": 12,
+				"of_resonance": 10,
+				"of_warding": 8,
+				"of_might": 8
+			},
+			"boss_drop": "boss_aizul",
+			"biome_pool": [
+				"snake"
+			]
+		},
+		{
+			"id": "antivenom",
+			"name": "Antivenom",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "antivenom.png",
+			"base_type": "ring",
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "To be taken before the snake.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_poison_heal",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_aizul",
+			"biome_pool": [
+				"snake"
+			]
+		},
+		{
+			"id": "message_in_a_bottle",
+			"name": "Message in a Bottle",
+			"slot": "amulet",
+			"rarity": "legendary",
+			"tile": "message_in_a_bottle.png",
+			"base_type": "amulet",
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "\"Send a boat. Not you, Derek.\"",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_rain",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_ilsuiw",
+			"biome_pool": [
+				"shoals"
+			]
+		},
+		{
+			"id": "driftwood_shield",
+			"name": "Driftwood Shield",
+			"slot": "shield",
+			"rarity": "epic",
+			"tile": "driftwood_shield.png",
+			"base_type": "buckler",
+			"armor": 14,
+			"evasion": 5,
+			"block_chance": 8,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "You can still read half the ship's name.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_ice_puddle",
+				"of_cold_resist"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_ilsuiw",
+			"biome_pool": [
+				"shoals"
+			]
+		},
+		{
+			"id": "sticky_slippers",
+			"name": "Sticky Slippers",
+			"slot": "boots",
+			"rarity": "epic",
+			"tile": "sticky_slippers.png",
+			"base_type": "leather_boots",
+			"armor": 7,
+			"evasion": 10,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "The other pair is still on the ceiling.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_ground_slow",
+				"of_the_cat"
+			],
+			"affix_pool": {
+				"of_swiftness": 16,
+				"of_vitality": 12,
+				"of_the_cat": 12,
+				"of_might": 12,
+				"of_finesse": 12,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_weaver",
+			"biome_pool": [
+				"spider"
+			]
+		},
+		{
+			"id": "eight_fingered_gloves",
+			"name": "Eight-Fingered Gloves",
+			"slot": "gloves",
+			"rarity": "legendary",
+			"tile": "eight_fingered_gloves.png",
+			"base_type": "gloves",
+			"armor": 5,
+			"evasion": 7,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "Per hand.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_eighth_hit",
+				"of_finesse"
+			],
+			"affix_pool": {
+				"of_might": 14,
+				"of_finesse": 14,
+				"of_wisdom": 12,
+				"of_crit": 10,
+				"of_haste": 10,
+				"of_reaction": 8,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_weaver",
+			"biome_pool": [
+				"spider"
+			]
+		},
+		{
+			"id": "the_queens_sting",
+			"name": "The Queen's Sting",
+			"slot": "weapon",
+			"rarity": "legendary",
+			"tile": "the_queens_sting.png",
+			"base_type": "rapier",
+			"weapon_class": "1H",
+			"damage_min": 19,
+			"damage_max": 43,
+			"speed": 0.55,
+			"damage_type": "physical",
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "Bees only get one. She keeps hers on a hook by the door.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_poisoned_weapon",
+				"of_finesse"
+			],
+			"affix_pool": {
+				"of_might": 22,
+				"of_sharpness": 16,
+				"of_crit": 14,
+				"of_haste": 10,
+				"of_executioner": 10,
+				"of_damage": 10,
+				"of_brawler": 8
+			},
+			"boss_drop": "boss_queen_bee",
+			"biome_pool": [
+				"hive"
+			]
+		},
+		{
+			"id": "beekeepers_veil",
+			"name": "Beekeeper's Veil",
+			"slot": "helm",
+			"rarity": "epic",
+			"tile": "beekeepers_veil.png",
+			"base_type": "helm",
+			"armor": 10,
+			"evasion": 7,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "There's one on the inside.",
+			"drop_weights": [
+				0,
+				0,
+				30,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_crowd_guard",
+				"of_vitality"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_queen_bee",
+			"biome_pool": [
+				"hive"
+			]
+		},
+		{
+			"id": "night_deposit",
+			"name": "Night Deposit",
+			"slot": "amulet",
+			"rarity": "epic",
+			"tile": "night_deposit.png",
+			"base_type": "amulet",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "Withdrawals between nine and half past nine.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_gold_haste",
+				"of_avarice"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_frederick",
+			"biome_pool": [
+				"vaults"
+			]
+		},
+		{
+			"id": "guards_truncheon",
+			"name": "Guard's Truncheon",
+			"slot": "weapon",
+			"rarity": "legendary",
+			"tile": "guards_truncheon.png",
+			"base_type": "mace",
+			"weapon_class": "1H",
+			"damage_min": 52,
+			"damage_max": 90,
+			"speed": 0.8,
+			"damage_type": "physical",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "Frederick's whole interview was seeing who could lift it.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_fourth_blow",
+				"of_might"
+			],
+			"affix_pool": {
+				"of_might": 22,
+				"of_sharpness": 16,
+				"of_crit": 14,
+				"of_haste": 10,
+				"of_executioner": 10,
+				"of_damage": 10,
+				"of_brawler": 8
+			},
+			"boss_drop": "boss_frederick",
+			"biome_pool": [
+				"vaults"
+			]
+		},
+		{
+			"id": "gravediggers_boots",
+			"name": "Gravedigger's Boots",
+			"slot": "boots",
+			"rarity": "epic",
+			"tile": "gravediggers_boots.png",
+			"base_type": "leather_boots",
+			"armor": 11,
+			"evasion": 15,
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "Size six feet.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_death_curse",
+				"of_dark_resist"
+			],
+			"affix_pool": {
+				"of_swiftness": 16,
+				"of_vitality": 12,
+				"of_the_cat": 12,
+				"of_might": 12,
+				"of_finesse": 12,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_boris",
+			"biome_pool": [
+				"crypt"
+			]
+		},
+		{
+			"id": "cold_hands",
+			"name": "Cold Hands",
+			"slot": "gloves",
+			"rarity": "legendary",
+			"tile": "cold_hands.png",
+			"base_type": "gloves",
+			"armor": 7,
+			"evasion": 11,
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "Found on the mantelpiece, holding each other.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_curse_freeze",
+				"of_wisdom"
+			],
+			"affix_pool": {
+				"of_might": 14,
+				"of_finesse": 14,
+				"of_wisdom": 12,
+				"of_crit": 10,
+				"of_haste": 10,
+				"of_reaction": 8,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_boris",
+			"biome_pool": [
+				"crypt"
+			]
+		},
+		{
+			"id": "canopic_jar",
+			"name": "Canopic Jar",
+			"slot": "amulet",
+			"rarity": "legendary",
+			"tile": "canopic_jar.png",
+			"base_type": "amulet",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "Labelled LUNGS, and it has a slight cough.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_curse_moves",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_menkaure",
+			"biome_pool": [
+				"tomb"
+			]
+		},
+		{
+			"id": "broken_seal",
+			"name": "Broken Seal",
+			"slot": "ring",
+			"rarity": "epic",
+			"tile": "broken_seal.png",
+			"base_type": "ring",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "It was like that when you got here.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_first_reaction",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_menkaure",
+			"biome_pool": [
+				"tomb"
+			]
+		},
+		{
+			"id": "borrowed_wand",
+			"name": "Borrowed Wand",
+			"slot": "weapon",
+			"rarity": "legendary",
+			"tile": "borrowed_wand.png",
+			"base_type": "wand",
+			"weapon_class": "caster",
+			"damage_min": 30,
+			"damage_max": 50,
+			"speed": 0.6,
+			"damage_type": "arcane",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "There's a library stamp on the handle. It was due in March.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_wild_ground",
+				"of_wisdom"
+			],
+			"affix_pool": {
+				"of_wisdom": 22,
+				"of_damage": 18,
+				"of_resonance": 14,
+				"of_quickcast": 12,
+				"of_lingering": 10,
+				"of_arcane_pool": 1,
+				"of_arcane_flow": 1
+			},
+			"boss_drop": "boss_enchantress",
+			"biome_pool": [
+				"elf"
+			]
+		},
+		{
+			"id": "unfinished_enchantment",
+			"name": "Unfinished Enchantment",
+			"slot": "ring",
+			"rarity": "epic",
+			"tile": "unfinished_enchantment.png",
+			"base_type": "ring",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "The inscription stops halfway through a word.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_free_cast",
+				"of_wisdom"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_enchantress",
+			"biome_pool": [
+				"elf"
+			]
+		},
+		{
+			"id": "the_big_monocle",
+			"name": "The Big Monocle",
+			"slot": "amulet",
+			"rarity": "legendary",
+			"tile": "the_big_monocle.png",
+			"base_type": "amulet",
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "He only ever needed the one.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_far_damage",
+				"of_crit"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_polyphemus",
+			"biome_pool": [
+				"depths"
+			]
+		},
+		{
+			"id": "sheepskin",
+			"name": "Sheepskin",
+			"slot": "cloak",
+			"rarity": "epic",
+			"tile": "sheepskin.png",
+			"base_type": "cloak",
+			"armor": 4,
+			"evasion": 22,
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "He counts them by feel on the way out.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				30,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_far_guard",
+				"of_vitality"
+			],
+			"affix_pool": {
+				"of_the_cat": 18,
+				"of_finesse": 16,
+				"of_vitality": 12,
+				"of_resonance": 10,
+				"of_warding": 8,
+				"of_might": 8
+			},
+			"boss_drop": "boss_polyphemus",
+			"biome_pool": [
+				"depths"
+			]
+		},
+		{
+			"id": "stokers_gloves",
+			"name": "Stoker's Gloves",
+			"slot": "gloves",
+			"rarity": "epic",
+			"tile": "stokers_gloves.png",
+			"base_type": "gloves",
+			"armor": 12,
+			"evasion": 18,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "The left one is newer. So is his left hand.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_fire_reactions",
+				"of_embers"
+			],
+			"affix_pool": {
+				"of_might": 14,
+				"of_finesse": 14,
+				"of_wisdom": 12,
+				"of_crit": 10,
+				"of_haste": 10,
+				"of_reaction": 8,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_azrael",
+			"biome_pool": [
+				"forge"
+			]
+		},
+		{
+			"id": "oven_door",
+			"name": "Oven Door",
+			"slot": "shield",
+			"rarity": "legendary",
+			"tile": "oven_door.png",
+			"base_type": "buckler",
+			"armor": 36,
+			"evasion": 12,
+			"block_chance": 8,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "Azrael says the pie needs ten more minutes.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_block_fire",
+				"of_fire_resist"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_azrael",
+			"biome_pool": [
+				"forge"
+			]
+		},
+		{
+			"id": "ice_pick",
+			"name": "Ice Pick",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "ice_pick.png",
+			"base_type": "mace",
+			"weapon_class": "1H",
+			"damage_min": 71,
+			"damage_max": 118,
+			"speed": 0.65,
+			"damage_type": "physical",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "For getting in. There's a different one for getting out.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_crit_shatter",
+				"of_crit"
+			],
+			"affix_pool": {
+				"of_might": 22,
+				"of_sharpness": 16,
+				"of_crit": 14,
+				"of_haste": 10,
+				"of_executioner": 10,
+				"of_damage": 10,
+				"of_brawler": 8
+			},
+			"boss_drop": "boss_antaeus",
+			"biome_pool": [
+				"glacier"
+			]
+		},
+		{
+			"id": "cold_feet",
+			"name": "Cold Feet",
+			"slot": "boots",
+			"rarity": "legendary",
+			"tile": "cold_feet.png",
+			"base_type": "leather_boots",
+			"armor": 18,
+			"evasion": 24,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "Antaeus was very nearly married.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_ice_steps",
+				"of_cold_resist"
+			],
+			"affix_pool": {
+				"of_swiftness": 16,
+				"of_vitality": 12,
+				"of_the_cat": 12,
+				"of_might": 12,
+				"of_finesse": 12,
+				"of_the_bear": 8
+			},
+			"boss_drop": "boss_antaeus",
+			"biome_pool": [
+				"glacier"
+			]
+		},
+		{
+			"id": "half_a_jelly",
+			"name": "Half a Jelly",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "half_a_jelly.png",
+			"base_type": "ring",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "The other half ate the plate.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_ground_grows",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_royal_jelly",
+			"biome_pool": [
+				"slime"
+			]
+		},
+		{
+			"id": "royal_spoon",
+			"name": "Royal Spoon",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "royal_spoon.png",
+			"base_type": "mace",
+			"weapon_class": "1H",
+			"damage_min": 71,
+			"damage_max": 118,
+			"speed": 0.65,
+			"damage_type": "physical",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "The knife from the same set dissolved.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_hit_poison",
+				"of_might"
+			],
+			"affix_pool": {
+				"of_might": 22,
+				"of_sharpness": 16,
+				"of_crit": 14,
+				"of_haste": 10,
+				"of_executioner": 10,
+				"of_damage": 10,
+				"of_brawler": 8
+			},
+			"boss_drop": "boss_royal_jelly",
+			"biome_pool": [
+				"slime"
+			]
+		},
+		{
+			"id": "ball_of_string",
+			"name": "String Ball",
+			"slot": "amulet",
+			"rarity": "epic",
+			"tile": "ball_of_string.png",
+			"base_type": "amulet",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "One end is tied to the front gate.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_floor_kills",
+				"of_damage"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_minotaur",
+			"biome_pool": [
+				"labyrinth"
+			]
+		},
+		{
+			"id": "nose_ring",
+			"name": "Nose Ring",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "nose_ring.png",
+			"base_type": "ring",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "Rinse before wearing.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_charge",
+				"of_might"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_minotaur",
+			"biome_pool": [
+				"labyrinth"
+			]
+		},
+		{
+			"id": "second_shadow",
+			"name": "Second Shadow",
+			"slot": "cloak",
+			"rarity": "epic",
+			"tile": "second_shadow.png",
+			"base_type": "cloak",
+			"armor": 6,
+			"evasion": 36,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "This one is a bit slow on corners.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_reaction_twice",
+				"of_the_cat"
+			],
+			"affix_pool": {
+				"of_the_cat": 18,
+				"of_finesse": 16,
+				"of_vitality": 12,
+				"of_resonance": 10,
+				"of_warding": 8,
+				"of_might": 8
+			},
+			"boss_drop": "boss_mnoleg",
+			"biome_pool": [
+				"abyss"
+			]
+		},
+		{
+			"id": "nothing_in_particular",
+			"name": "Nothing in Particular",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "nothing_in_particular.png",
+			"base_type": "ring",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "The box was empty, and you're fairly sure you put it on.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_wild_hits",
+				"of_damage"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_mnoleg",
+			"biome_pool": [
+				"abyss"
+			]
+		},
+		{
+			"id": "the_down_payment",
+			"name": "The Down Payment",
+			"slot": "ring",
+			"rarity": "legendary",
+			"tile": "the_down_payment.png",
+			"base_type": "ring",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "The rest is due on a date they won't discuss.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_spell_price",
+				"of_damage"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_cerebov",
+			"biome_pool": [
+				"pandemonium"
+			]
+		},
+		{
+			"id": "toasting_fork",
+			"name": "Toasting Fork",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "toasting_fork.png",
+			"base_type": "spear",
+			"weapon_class": "1H",
+			"damage_min": 60,
+			"damage_max": 110,
+			"speed": 0.65,
+			"damage_type": "physical",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "Pandemonium does a very good crumpet.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_crit_fire",
+				"of_embers"
+			],
+			"affix_pool": {
+				"of_might": 22,
+				"of_sharpness": 16,
+				"of_crit": 14,
+				"of_haste": 10,
+				"of_executioner": 10,
+				"of_damage": 10,
+				"of_brawler": 8
+			},
+			"boss_drop": "boss_cerebov",
+			"biome_pool": [
+				"pandemonium"
+			]
+		},
+		{
+			"id": "milk_tooth",
+			"name": "Milk Tooth",
+			"slot": "amulet",
+			"rarity": "legendary",
+			"tile": "milk_tooth.png",
+			"base_type": "amulet",
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "She was two hundred and very brave about it.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_reaction_kinds",
+				"of_reaction"
+			],
+			"affix_pool": {
+				"of_reaction": 22,
+				"of_damage": 14,
+				"of_wisdom": 14,
+				"of_crit": 10,
+				"of_vitality": 10,
+				"of_quickcast": 8,
+				"of_item_rarity": 5
+			},
+			"boss_drop": "boss_tiamat",
+			"biome_pool": [
+				"zot"
+			]
+		},
+		{
+			"id": "half_an_eggshell",
+			"name": "Half an Eggshell",
+			"slot": "shield",
+			"rarity": "epic",
+			"tile": "half_an_eggshell.png",
+			"base_type": "buckler",
+			"armor": 36,
+			"evasion": 12,
+			"block_chance": 8,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "There's a height chart on the inside.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				30
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"uq_big_hit",
+				"of_max_health"
+			],
+			"affix_pool": {
+				"of_vitality": 18,
+				"of_max_health": 8,
+				"of_the_bear": 14,
+				"of_warding": 8,
+				"of_might": 10,
+				"of_wisdom": 10,
+				"of_fire_resist": 8,
+				"of_cold_resist": 8,
+				"of_lightning_resist": 8
+			},
+			"boss_drop": "boss_tiamat",
+			"biome_pool": [
+				"zot"
 			]
 		}
 	]

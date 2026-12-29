@@ -87,6 +87,7 @@
       "slot": "boots",
       "rarity": "common",
       "tile": "low_boots.png",
+      "overlay": "low_boots_copper",
       "base_type": "sandals",
       "armor": 3,
       "evasion": 4,
@@ -124,6 +125,7 @@
       "slot": "boots",
       "rarity": "common",
       "tile": "boots_3_stripe_old.png",
+      "overlay": "boots_3_stripe_old_leather",
       "base_type": "shoes",
       "armor": 2,
       "evasion": 5,
@@ -159,6 +161,7 @@
       "slot": "boots",
       "rarity": "common",
       "tile": "boots_1_brown_new.png",
+      "overlay": "boots_1_brown_new_leather",
       "base_type": "leather_boots",
       "armor": 4,
       "evasion": 3,
@@ -194,6 +197,7 @@
       "slot": "boots",
       "rarity": "uncommon",
       "tile": "boots_2_jackboots.png",
+      "overlay": "boots_2_jackboots_copper",
       "base_type": "leather_boots",
       "armor": 3,
       "evasion": 4,
@@ -230,7 +234,8 @@
       "name": "Scout's Treads",
       "slot": "boots",
       "rarity": "uncommon",
-      "tile": "boots_4_green.png",
+      "tile": "boots_4_green_moss.png",
+      "overlay": "boots_scouts_moss",
       "base_type": "leather_boots",
       "armor": 5,
       "evasion": 6,
@@ -261,15 +266,15 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "overlay": "boots_scouts"
+      }
     },
     {
       "id": "soldier_greaves",
       "name": "Soldier's Greaves",
       "slot": "boots",
       "rarity": "uncommon",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_iron.png",
+      "overlay": "boots_soldier_greaves_iron",
       "base_type": "greaves",
       "armor": 5,
       "evasion": 6,
@@ -299,14 +304,7 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "default_tint": {
-        "hue": 200,
-        "sat": 0.8,
-        "mode": "colorize",
-        "colorize_strength": 0.45
-      },
-      "overlay": "boots_soldier_greaves"
+      }
     },
     {
       "id": "ranger_boots",
@@ -314,6 +312,7 @@
       "slot": "boots",
       "rarity": "rare",
       "tile": "boots_3_stripe_new.png",
+      "overlay": "boots_ranger_leather",
       "base_type": "leather_boots",
       "armor": 5,
       "evasion": 7,
@@ -344,15 +343,15 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "overlay": "boots_ranger"
+      }
     },
     {
       "id": "ironshod_boots",
       "name": "Ironshod Boots",
       "slot": "boots",
       "rarity": "rare",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_storm.png",
+      "overlay": "boots_ironshod_storm",
       "base_type": "iron_boots",
       "armor": 7,
       "evasion": 10,
@@ -386,13 +385,7 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_lightning_resist": 26
-      },
-      "default_tint": {
-        "hue": 220,
-        "sat": 1.1,
-        "mode": "normal"
-      },
-      "overlay": "boots_ironshod"
+      }
     },
     {
       "id": "swiftstep_boots",
@@ -438,7 +431,8 @@
       "name": "Sentinel Greaves",
       "slot": "boots",
       "rarity": "rare",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_blood.png",
+      "overlay": "boots_sentinel_blood",
       "base_type": "greaves",
       "armor": 7,
       "evasion": 10,
@@ -469,20 +463,15 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "default_tint": {
-        "hue": 10,
-        "sat": 1.1,
-        "mode": "normal"
-      },
-      "overlay": "boots_sentinel"
+      }
     },
     {
       "id": "vanguard_sabatons",
       "name": "Vanguard Sabatons",
       "slot": "boots",
       "rarity": "epic",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_navy.png",
+      "overlay": "boots_vanguard_navy",
       "base_type": "greaves",
       "armor": 11,
       "evasion": 15,
@@ -513,20 +502,15 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "default_tint": {
-        "hue": 220,
-        "sat": 1.2,
-        "mode": "normal"
-      },
-      "overlay": "boots_vanguard"
+      }
     },
     {
       "id": "stormrunner_boots",
       "name": "Stormrunner Boots",
       "slot": "boots",
       "rarity": "epic",
-      "tile": "boots_4_green.png",
+      "tile": "boots_4_green_storm.png",
+      "overlay": "boots_stormrunner_storm",
       "base_type": "leather_boots",
       "armor": 11,
       "evasion": 15,
@@ -558,15 +542,15 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "overlay": "boots_stormrunner"
+      }
     },
     {
       "id": "earthshaker_treads",
       "name": "Earthshaker Treads",
       "slot": "boots",
       "rarity": "epic",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_copper.png",
+      "overlay": "boots_earthshaker_copper",
       "base_type": "treads",
       "armor": 11,
       "evasion": 15,
@@ -601,20 +585,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_lightning_resist": 26
-      },
-      "default_tint": {
-        "hue": 30,
-        "sat": 1.0,
-        "mode": "colorize"
-      },
-      "overlay": "boots_earthshaker"
+      }
     },
     {
       "id": "windwalker_boots",
       "name": "Windwalkers",
       "slot": "boots",
       "rarity": "epic",
-      "tile": "boots_3_stripe_new.png",
+      "tile": "boots_3_stripe_new_sky.png",
+      "overlay": "boots_windwalker_sky",
       "base_type": "treads",
       "armor": 16,
       "evasion": 21,
@@ -646,15 +625,15 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "overlay": "boots_windwalker"
+      }
     },
     {
       "id": "march_of_kings",
       "name": "Kingsmarch Greaves",
       "slot": "boots",
       "rarity": "epic",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_gold.png",
+      "overlay": "boots_march_of_kings_gold",
       "base_type": "greaves",
       "armor": 16,
       "evasion": 21,
@@ -685,13 +664,7 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "default_tint": {
-        "hue": 50,
-        "sat": 1.1,
-        "mode": "normal"
-      },
-      "overlay": "boots_march_of_kings"
+      }
     },
     {
       "id": "assassins_boots",
@@ -699,6 +672,7 @@
       "slot": "boots",
       "rarity": "legendary",
       "tile": "urand_assassin.png",
+      "overlay": "urand_assassin_obsidian",
       "base_type": "shoes",
       "armor": 18,
       "evasion": 24,
@@ -736,7 +710,8 @@
       "name": "Apocalypse Treads",
       "slot": "boots",
       "rarity": "legendary",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_ember.png",
+      "overlay": "boots_apocalypse_ember",
       "base_type": "treads",
       "armor": 18,
       "evasion": 24,
@@ -771,20 +746,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_lightning_resist": 26
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.0,
-        "mode": "colorize"
-      },
-      "overlay": "boots_apocalypse"
+      }
     },
     {
       "id": "lightning_scales",
       "name": "Lightning Scales",
       "slot": "boots",
       "rarity": "legendary",
-      "tile": "urand_lightning_scales.png",
+      "tile": "urand_lightning_scales_storm.png",
+      "overlay": "boots_iron_2_storm",
       "base_type": "iron_boots",
       "armor": 18,
       "evasion": 24,
@@ -816,12 +786,6 @@
         "of_regen": 10,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "overlay": "boots_iron_2",
-      "default_tint": {
-        "hue": 210,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -841,9 +805,9 @@
       "armor": 3,
       "base_type": "sandals",
       "default_tint": {
-        "hue": 45.5,
-        "mode": "shimmer",
-        "sat": 0.991
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -868,7 +832,7 @@
       "name": "Sunsteel Worn Sandals",
       "rarity": "rare",
       "slot": "boots",
-      "tile": "low_boots.png",
+      "tile": "low_boots_gold.png",
       "unique": false,
       "recolor_of": "worn_sandals"
     },
@@ -889,11 +853,6 @@
       },
       "armor": 3,
       "base_type": "leather_boots",
-      "default_tint": {
-        "hue": 280.7,
-        "mode": "normal",
-        "sat": 0.976
-      },
       "drop_weights": [
         60,
         12,
@@ -915,7 +874,7 @@
       "name": "Voidwrought Leather Boots",
       "rarity": "uncommon",
       "slot": "boots",
-      "tile": "boots_1_brown_new.png",
+      "tile": "boots_1_brown_new_void.png",
       "unique": false
     },
     {
@@ -934,16 +893,6 @@
       },
       "armor": 5,
       "base_type": "greaves",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.92,
-          0.92,
-          0.96
-        ]
-      },
       "drop_weights": [
         25,
         60,
@@ -961,10 +910,10 @@
       "item_tier": 2,
       "lore": "Bleached by something at the bottom of a well.",
       "name": "Pale Soldier's Greaves",
-      "overlay": "boots_soldier_greaves",
       "rarity": "uncommon",
       "slot": "boots",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_bone.png",
+      "overlay": "boots_soldier_greaves_bone",
       "unique": false
     },
     {
@@ -982,11 +931,6 @@
       },
       "armor": 5,
       "base_type": "leather_boots",
-      "default_tint": {
-        "hue": 221.8,
-        "mode": "normal",
-        "sat": 1.083
-      },
       "drop_weights": [
         25,
         60,
@@ -1005,10 +949,10 @@
       "item_tier": 2,
       "lore": "Looks black until you hold it up to a torch.",
       "name": "Nightblue Ranger Boots",
-      "overlay": "boots_ranger",
       "rarity": "rare",
       "slot": "boots",
-      "tile": "boots_3_stripe_new.png",
+      "tile": "boots_3_stripe_new_navy.png",
+      "overlay": "boots_ranger_navy",
       "unique": false
     },
     {
@@ -1027,16 +971,6 @@
       },
       "armor": 11,
       "base_type": "treads",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -1058,10 +992,10 @@
       "item_tier": 4,
       "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Earthshaker Treads",
-      "overlay": "boots_earthshaker",
       "rarity": "epic",
       "slot": "boots",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_iron.png",
+      "overlay": "boots_earthshaker_iron",
       "unique": false,
       "recolor_of": "earthshaker_treads"
     },
@@ -1070,7 +1004,7 @@
       "name": "Leaf-Light Slippers",
       "slot": "boots",
       "rarity": "rare",
-      "tile": "boots_4_green.png",
+      "tile": "boots_4_green_venom.png",
       "base_type": "sandals",
       "armor": 2,
       "evasion": 12,
@@ -1106,7 +1040,7 @@
       "name": "Lucky Treads",
       "slot": "boots",
       "rarity": "rare",
-      "tile": "boots_3_stripe_new.png",
+      "tile": "boots_3_stripe_new_forest.png",
       "base_type": "sandals",
       "armor": 5,
       "evasion": 12,
@@ -1134,11 +1068,6 @@
         "of_regen": 8,
         "of_avarice": 5,
         "of_swiftness": 4
-      },
-      "default_tint": {
-        "hue": 50,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -1146,7 +1075,8 @@
       "name": "Rootbound Greaves",
       "slot": "boots",
       "rarity": "legendary",
-      "tile": "boots_iron_2.png",
+      "tile": "boots_iron_2_forest.png",
+      "overlay": "boots_earthshaker_forest",
       "base_type": "treads",
       "armor": 11,
       "evasion": 15,
@@ -1182,13 +1112,7 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_lightning_resist": 26
-      },
-      "default_tint": {
-        "hue": 110,
-        "sat": 1.2,
-        "mode": "normal"
-      },
-      "overlay": "boots_earthshaker"
+      }
     },
     {
       "id": "inn_boots",
@@ -1304,6 +1228,158 @@
       "boss_drop": "boss_sigmund",
       "biome_pool": [
         "dungeon"
+      ]
+    },
+    {
+      "id": "bog_waders",
+      "name": "Bog Waders",
+      "slot": "boots",
+      "rarity": "legendary",
+      "tile": "bog_waders.png",
+      "base_type": "leather_boots",
+      "armor": 7,
+      "evasion": 10,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Tip them out before you go to bed.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_ground_guard",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_swiftness": 16,
+        "of_vitality": 12,
+        "of_the_cat": 12,
+        "of_might": 12,
+        "of_finesse": 12,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_lernaean",
+      "biome_pool": [
+        "swamp"
+      ]
+    },
+    {
+      "id": "sticky_slippers",
+      "name": "Sticky Slippers",
+      "slot": "boots",
+      "rarity": "epic",
+      "tile": "sticky_slippers.png",
+      "base_type": "leather_boots",
+      "armor": 7,
+      "evasion": 10,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "The other pair is still on the ceiling.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_ground_slow",
+        "of_the_cat"
+      ],
+      "affix_pool": {
+        "of_swiftness": 16,
+        "of_vitality": 12,
+        "of_the_cat": 12,
+        "of_might": 12,
+        "of_finesse": 12,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_weaver",
+      "biome_pool": [
+        "spider"
+      ]
+    },
+    {
+      "id": "gravediggers_boots",
+      "name": "Gravedigger's Boots",
+      "slot": "boots",
+      "rarity": "epic",
+      "tile": "gravediggers_boots.png",
+      "base_type": "leather_boots",
+      "armor": 11,
+      "evasion": 15,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "Size six feet.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_death_curse",
+        "of_dark_resist"
+      ],
+      "affix_pool": {
+        "of_swiftness": 16,
+        "of_vitality": 12,
+        "of_the_cat": 12,
+        "of_might": 12,
+        "of_finesse": 12,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_boris",
+      "biome_pool": [
+        "crypt"
+      ]
+    },
+    {
+      "id": "cold_feet",
+      "name": "Cold Feet",
+      "slot": "boots",
+      "rarity": "legendary",
+      "tile": "cold_feet.png",
+      "base_type": "leather_boots",
+      "armor": 18,
+      "evasion": 24,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Antaeus was very nearly married.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_ice_steps",
+        "of_cold_resist"
+      ],
+      "affix_pool": {
+        "of_swiftness": 16,
+        "of_vitality": 12,
+        "of_the_cat": 12,
+        "of_might": 12,
+        "of_finesse": 12,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_antaeus",
+      "biome_pool": [
+        "glacier"
       ]
     }
   ]

@@ -183,7 +183,7 @@
       "name": "Patchwork Robe",
       "slot": "armor",
       "rarity": "common",
-      "tile": "robe_1_old.png",
+      "tile": "robe_1_old_leather.png",
       "base_type": "robe",
       "armor": 5,
       "evasion": 5,
@@ -217,11 +217,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 280,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -269,6 +264,7 @@
       "slot": "armor",
       "rarity": "uncommon",
       "tile": "studded_leather_armor.png",
+      "overlay": "studded_leather_armor_leather",
       "base_type": "studded",
       "armor": 9,
       "evasion": 2,
@@ -310,6 +306,7 @@
       "slot": "armor",
       "rarity": "uncommon",
       "tile": "ring_mail_1_new.png",
+      "overlay": "ring_mail_1_new_leather",
       "base_type": "ring_mail",
       "armor": 9,
       "evasion": 2,
@@ -350,7 +347,7 @@
       "name": "Scout's Robe",
       "slot": "armor",
       "rarity": "uncommon",
-      "tile": "robe_1_new.png",
+      "tile": "robe_1_new_forest.png",
       "base_type": "robe",
       "armor": 12,
       "evasion": 3,
@@ -384,11 +381,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 110,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -520,6 +512,7 @@
       "slot": "armor",
       "rarity": "rare",
       "tile": "scale_mail_1_new.png",
+      "overlay": "scale_mail_1_new_silver",
       "base_type": "scale_mail",
       "armor": 14,
       "evasion": 3,
@@ -646,6 +639,7 @@
       "slot": "armor",
       "rarity": "rare",
       "tile": "elven_scalemail.png",
+      "overlay": "elven_scalemail_silver",
       "base_type": "scale_mail",
       "armor": 19,
       "evasion": 5,
@@ -688,6 +682,7 @@
       "slot": "armor",
       "rarity": "epic",
       "tile": "troll_leather_armor.png",
+      "overlay": "troll_leather_armor_forest",
       "base_type": "troll_leather",
       "armor": 21,
       "evasion": 5,
@@ -771,7 +766,7 @@
       "name": "Swamp Dragon Armor",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "swamp_dragon_armor_new.png",
+      "tile": "swamp_dragon_armor_new_moss.png",
       "base_type": "dragon_scales",
       "armor": 30,
       "evasion": 7,
@@ -808,11 +803,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 85,
-        "sat": 0.95,
-        "mode": "normal"
       }
     },
     {
@@ -869,7 +859,7 @@
       "name": "Fire Dragon Armor",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "blue_dragon_scale_mail_new.png",
+      "tile": "blue_dragon_scale_mail_new_blood.png",
       "base_type": "dragon_scales",
       "armor": 30,
       "evasion": 7,
@@ -905,12 +895,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 5,
-        "sat": 1.2,
-        "mode": "colorize",
-        "colorize_strength": 1.0
       }
     },
     {
@@ -967,6 +951,7 @@
       "slot": "armor",
       "rarity": "epic",
       "tile": "scale_mail_3.png",
+      "overlay": "scale_mail_3_copper",
       "base_type": "scale_mail",
       "armor": 30,
       "evasion": 7,
@@ -1099,7 +1084,7 @@
       "name": "Pearl Dragon Armor",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "pearl_dragon_armor.png",
+      "tile": "pearl_dragon_armor_bone.png",
       "base_type": "dragon_scales",
       "armor": 42,
       "evasion": 10,
@@ -1136,12 +1121,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 200,
-        "sat": 0.5,
-        "mode": "colorize",
-        "colorize_strength": 0.35
       }
     },
     {
@@ -1192,6 +1171,7 @@
       "slot": "armor",
       "rarity": "legendary",
       "tile": "urand_lear.png",
+      "overlay": "urand_lear_leather",
       "base_type": "chain_mail",
       "armor": 48,
       "evasion": 12,
@@ -1441,6 +1421,7 @@
       "slot": "armor",
       "rarity": "rare",
       "tile": "troll_hide.png",
+      "overlay": "troll_hide_forest",
       "base_type": "troll_leather",
       "armor": 14,
       "evasion": 3,
@@ -1532,6 +1513,7 @@
       "slot": "armor",
       "rarity": "epic",
       "tile": "mottled_dragon_armor_new.png",
+      "overlay": "mottled_dragon_armor_new_void",
       "base_type": "dragon_scales",
       "armor": 30,
       "evasion": 7,
@@ -1574,7 +1556,7 @@
       "name": "Silver Dragon Armor",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "silver_dragon_scale_mail_new.png",
+      "tile": "silver_dragon_scale_mail_new_silver.png",
       "base_type": "dragon_scales",
       "armor": 42,
       "evasion": 10,
@@ -1610,12 +1592,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 200,
-        "sat": 1.0,
-        "mode": "colorize",
-        "colorize_strength": 0.45
       }
     },
     {
@@ -1624,6 +1600,7 @@
       "slot": "armor",
       "rarity": "epic",
       "tile": "quicksilver_dragon_scale_mail.png",
+      "overlay": "quicksilver_dragon_scale_mail_sky",
       "base_type": "dragon_scales",
       "armor": 42,
       "evasion": 10,
@@ -1666,7 +1643,7 @@
       "name": "Shadow Dragon Scales",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "shadow_dragon_scales.png",
+      "tile": "shadow_dragon_scales_dusk.png",
       "base_type": "dragon_scales",
       "armor": 42,
       "evasion": 10,
@@ -1702,11 +1679,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 270,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -1757,7 +1729,7 @@
       "name": "Faerie Dragon Hide",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "urand_faerie.png",
+      "tile": "urand_faerie_rose.png",
       "base_type": "dragon_scales",
       "armor": 48,
       "evasion": 12,
@@ -1792,11 +1764,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 320,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -1847,6 +1814,7 @@
       "slot": "armor",
       "rarity": "legendary",
       "tile": "urand_dragon_king.png",
+      "overlay": "urand_dragon_king_gold",
       "base_type": "robe",
       "armor": 48,
       "evasion": 12,
@@ -1889,6 +1857,7 @@
       "slot": "armor",
       "rarity": "epic",
       "tile": "urand_zhor.png",
+      "overlay": "urand_zhor_blood",
       "base_type": "leather",
       "armor": 48,
       "evasion": 12,
@@ -1931,6 +1900,7 @@
       "slot": "armor",
       "rarity": "legendary",
       "tile": "urand_night_new.png",
+      "overlay": "urand_night_new_dusk",
       "base_type": "robe",
       "armor": 48,
       "evasion": 12,
@@ -1988,11 +1958,6 @@
       },
       "armor": 8,
       "base_type": "leather",
-      "default_tint": {
-        "hue": 299.7,
-        "mode": "normal",
-        "sat": 1.139
-      },
       "drop_weights": [
         60,
         12,
@@ -2014,7 +1979,7 @@
       "name": "Voidwrought Leather Jerkin",
       "rarity": "uncommon",
       "slot": "armor",
-      "tile": "leather_armor_1.png",
+      "tile": "leather_armor_1_void.png",
       "unique": false
     },
     {
@@ -2037,9 +2002,9 @@
       "armor": 19,
       "base_type": "banded_mail",
       "default_tint": {
-        "hue": 332.9,
-        "mode": "shimmer",
-        "sat": 0.843
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2063,7 +2028,7 @@
       "name": "Rose-gold Banded Mail",
       "rarity": "epic",
       "slot": "armor",
-      "tile": "banded_mail_1.png",
+      "tile": "banded_mail_1_rosegold.png",
       "unique": false,
       "recolor_of": "banded_mail"
     },
@@ -2087,9 +2052,9 @@
       "armor": 19,
       "base_type": "plate",
       "default_tint": {
-        "hue": 44.7,
-        "mode": "shimmer",
-        "sat": 0.931
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         3,
@@ -2113,7 +2078,7 @@
       "name": "Gilded Orcish Platemail",
       "rarity": "epic",
       "slot": "armor",
-      "tile": "orcish_platemail.png",
+      "tile": "orcish_platemail_gold.png",
       "unique": false
     },
     {
@@ -2135,16 +2100,6 @@
       },
       "armor": 12,
       "base_type": "robe",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -2164,7 +2119,7 @@
       "name": "Ironclad Scout's Robe",
       "rarity": "uncommon",
       "slot": "armor",
-      "tile": "robe_1_new.png",
+      "tile": "robe_1_new_iron.png",
       "unique": false,
       "recolor_of": "scout_robe"
     },
@@ -2188,9 +2143,9 @@
       "armor": 8,
       "base_type": "leather",
       "default_tint": {
-        "hue": 148.1,
-        "mode": "shimmer",
-        "sat": 0.979
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2213,7 +2168,7 @@
       "name": "Jade-forged Tattered Hide",
       "rarity": "rare",
       "slot": "armor",
-      "tile": "animal_skin_1_new.png",
+      "tile": "animal_skin_1_new_jade.png",
       "unique": false,
       "recolor_of": "tattered_hide"
     },
@@ -2237,9 +2192,9 @@
       "armor": 8,
       "base_type": "leather",
       "default_tint": {
-        "hue": 27.9,
-        "mode": "shimmer",
-        "sat": 1.166
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2262,7 +2217,7 @@
       "name": "Embered Orcish Leather",
       "rarity": "rare",
       "slot": "armor",
-      "tile": "orcish_leather_armor.png",
+      "tile": "orcish_leather_armor_ember.png",
       "unique": false,
       "recolor_of": "orcish_leather"
     },
@@ -2271,7 +2226,7 @@
       "name": "Troll-Hide Armor",
       "slot": "armor",
       "rarity": "rare",
-      "tile": "troll_hide.png",
+      "tile": "troll_hide_moss.png",
       "base_type": "troll_leather",
       "armor": 18,
       "evasion": 4,
@@ -2306,7 +2261,7 @@
       "name": "Tomb Wrappings",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "urand_misfortune.png",
+      "tile": "urand_misfortune_bone.png",
       "base_type": "robe",
       "armor": 6,
       "evasion": 18,
@@ -2339,11 +2294,6 @@
         "of_max_health": 5,
         "of_dark_resist": 16,
         "of_arcane_resist": 16
-      },
-      "default_tint": {
-        "hue": 40,
-        "sat": 0.6,
-        "mode": "normal"
       }
     },
     {
@@ -2351,7 +2301,7 @@
       "name": "Stoneflesh Plate",
       "slot": "armor",
       "rarity": "epic",
-      "tile": "urand_lear.png",
+      "tile": "urand_lear_stone.png",
       "base_type": "plate",
       "armor": 30,
       "evasion": 0,
@@ -2381,11 +2331,6 @@
         "of_lightning_resist": 10,
         "of_finesse": 10,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 0.0,
-        "mode": "normal"
       }
     },
     {
@@ -2459,7 +2404,7 @@
       "name": "Berserker's Hide",
       "slot": "armor",
       "rarity": "legendary",
-      "tile": "mottled_dragon_armor_new.png",
+      "tile": "mottled_dragon_armor_new_blood.png",
       "base_type": "dragon_scales",
       "armor": 30,
       "evasion": 7,
@@ -2498,11 +2443,6 @@
         "of_arcane_resist": 8,
         "of_regen": 15,
         "of_max_health": 5
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {

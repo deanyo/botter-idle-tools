@@ -149,7 +149,7 @@
       "name": "Rusty Dagger",
       "slot": "weapon",
       "rarity": "common",
-      "tile": "dagger_3.png",
+      "tile": "dagger_3_copper.png",
       "base_type": "dagger",
       "weapon_class": "1H",
       "damage_min": 4,
@@ -158,6 +158,7 @@
       "speed": 0.5,
       "item_tier": 1,
       "flavor_tags": [],
+      "rust_pct": 5,
       "lore": "A battered blade, more rust than iron.",
       "drop_weights": [
         80,
@@ -2546,11 +2547,6 @@
       "damage_max": 82,
       "damage_min": 45,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 355.0,
-        "mode": "colorize",
-        "sat": 1.177
-      },
       "drop_weights": [
         0,
         0,
@@ -2574,7 +2570,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 0.65,
-      "tile": "falchion_5.png",
+      "tile": "falchion_5_blood.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "runed_falchion"
@@ -2611,11 +2607,6 @@
       "damage_max": 43,
       "damage_min": 19,
       "damage_type": "holy",
-      "default_tint": {
-        "hue": 118.2,
-        "mode": "normal",
-        "sat": 0.696
-      },
       "drop_weights": [
         0,
         0,
@@ -2639,7 +2630,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.55,
-      "tile": "rapier_2.png",
+      "tile": "rapier_2_moss.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "silver_rapier"
@@ -2676,11 +2667,6 @@
       "damage_max": 8,
       "damage_min": 4,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 114.3,
-        "mode": "normal",
-        "sat": 0.863
-      },
       "drop_weights": [
         0,
         0,
@@ -2702,7 +2688,7 @@
       "rarity": "uncommon",
       "slot": "weapon",
       "speed": 0.5,
-      "tile": "knife.png",
+      "tile": "knife_moss.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "bone_knife"
@@ -2740,9 +2726,9 @@
       "damage_min": 29,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 130.7,
-        "mode": "shimmer",
-        "sat": 0.858
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2767,7 +2753,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 0.7,
-      "tile": "long_sword_1_new.png",
+      "tile": "long_sword_1_new_jade.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "iron_longsword"
@@ -2804,11 +2790,6 @@
       "damage_max": 53,
       "damage_min": 29,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 351.7,
-        "mode": "normal",
-        "sat": 1.171
-      },
       "drop_weights": [
         0,
         0,
@@ -2831,7 +2812,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.65,
-      "tile": "falchion_3.png",
+      "tile": "falchion_3_blood.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "steel_falchion"
@@ -2868,11 +2849,6 @@
       "damage_max": 65,
       "damage_min": 38,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 27.6,
-        "mode": "normal",
-        "sat": 0.794
-      },
       "drop_weights": [
         0,
         3,
@@ -2894,7 +2870,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 0.6,
-      "tile": "katana.png",
+      "tile": "katana_copper.png",
       "unique": false,
       "weapon_class": "1H"
     },
@@ -2931,9 +2907,9 @@
       "damage_min": 6,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 209.9,
-        "mode": "shimmer",
-        "sat": 0.791
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2957,7 +2933,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.5,
-      "tile": "elven_dagger.png",
+      "tile": "elven_dagger_frost.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "elven_dagger"
@@ -2995,9 +2971,9 @@
       "damage_min": 29,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 17.3,
-        "mode": "shimmer",
-        "sat": 0.957
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3021,7 +2997,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.65,
-      "tile": "falchion_3.png",
+      "tile": "falchion_3_ember.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "steel_falchion"
@@ -3059,9 +3035,9 @@
       "damage_min": 122,
       "damage_type": "fire",
       "default_tint": {
-        "hue": 16.8,
-        "mode": "shimmer",
-        "sat": 1.128
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3085,7 +3061,7 @@
       "rarity": "legendary",
       "slot": "weapon",
       "speed": 0.9,
-      "tile": "demon_blade.png",
+      "tile": "demon_blade_ember.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "demon_blade"
@@ -3122,11 +3098,6 @@
       "damage_max": 74,
       "damage_min": 40,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 113.8,
-        "mode": "normal",
-        "sat": 0.774
-      },
       "drop_weights": [
         0,
         0,
@@ -3149,7 +3120,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.7,
-      "tile": "long_sword_2.png",
+      "tile": "long_sword_2_moss.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "steel_longsword"
@@ -3186,11 +3157,6 @@
       "damage_max": 115,
       "damage_min": 63,
       "damage_type": "dark",
-      "default_tint": {
-        "hue": 330.0,
-        "mode": "normal",
-        "sat": 1.228
-      },
       "drop_weights": [
         0,
         0,
@@ -3215,7 +3181,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 0.7,
-      "tile": "ancient_sword.png",
+      "tile": "ancient_sword_blood.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "ancient_sword"
@@ -3253,9 +3219,9 @@
       "damage_min": 37,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 211.4,
-        "mode": "shimmer",
-        "sat": 0.979
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3279,7 +3245,7 @@
       "rarity": "legendary",
       "slot": "weapon",
       "speed": 0.6,
-      "tile": "scimitar_2.png",
+      "tile": "scimitar_2_frost.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "runed_scimitar"
@@ -3317,9 +3283,9 @@
       "damage_min": 24,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 338.4,
-        "mode": "shimmer",
-        "sat": 0.731
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3344,7 +3310,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 0.6,
-      "tile": "scimitar_1_new.png",
+      "tile": "scimitar_1_new_rosegold.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "scimitar"
@@ -3381,11 +3347,6 @@
       "damage_max": 8,
       "damage_min": 4,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 350.2,
-        "mode": "normal",
-        "sat": 0.909
-      },
       "drop_weights": [
         0,
         0,
@@ -3407,7 +3368,7 @@
       "rarity": "uncommon",
       "slot": "weapon",
       "speed": 0.5,
-      "tile": "knife.png",
+      "tile": "knife_blood.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "bone_knife"
@@ -3445,9 +3406,9 @@
       "damage_min": 45,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 194.9,
-        "mode": "shimmer",
-        "sat": 0.81
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3471,7 +3432,7 @@
       "rarity": "legendary",
       "slot": "weapon",
       "speed": 0.7,
-      "tile": "elven_broadsword.png",
+      "tile": "elven_broadsword_frost.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "elven_broadsword"
@@ -3481,7 +3442,7 @@
       "name": "Hellsigil Brand",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "demon_blade.png",
+      "tile": "demon_blade_blood.png",
       "base_type": "long_sword",
       "weapon_class": "1H",
       "damage_min": 32,
@@ -3513,11 +3474,6 @@
         "of_executioner": 8,
         "of_embers": 16,
         "of_pyromancer": 16
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -3525,7 +3481,7 @@
       "name": "Quiet Road Knife",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "urand_knife_of_accuracy.png",
+      "tile": "urand_knife_of_accuracy_moss.png",
       "base_type": "knife",
       "weapon_class": "1H",
       "damage_min": 24,
@@ -3564,7 +3520,7 @@
       "name": "Toxic Splintered Tooth",
       "slot": "weapon",
       "rarity": "uncommon",
-      "tile": "spwpn_vampires_tooth.png",
+      "tile": "spwpn_vampires_tooth_venom.png",
       "base_type": "dagger",
       "weapon_class": "1H",
       "damage_min": 6,
@@ -3604,11 +3560,6 @@
         "hue": 115,
         "sat": 1,
         "mode": "normal"
-      },
-      "default_tint": {
-        "hue": 125,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -3616,7 +3567,7 @@
       "name": "Wisp-Lance",
       "slot": "weapon",
       "rarity": "uncommon",
-      "tile": "urand_spriggans_knife_new.png",
+      "tile": "urand_spriggans_knife_new_teal.png",
       "base_type": "dagger",
       "weapon_class": "1H",
       "damage_min": 8,
@@ -3651,11 +3602,11 @@
       "name": "Eustachio's Dancing Sword",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "long_sword_1_new.png",
+      "tile": "long_sword_1_new_sky.png",
       "base_type": "long_sword",
       "weapon_class": "1H",
-      "damage_min": 6,
-      "damage_max": 10,
+      "damage_min": 9,
+      "damage_max": 16,
       "damage_type": "physical",
       "speed": 0.5,
       "item_tier": 1,
@@ -3694,11 +3645,11 @@
       "name": "Aizul's Snake-Fang Knife",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "dagger_3.png",
+      "tile": "dagger_3_venom.png",
       "base_type": "dagger",
       "weapon_class": "1H",
-      "damage_min": 5,
-      "damage_max": 9,
+      "damage_min": 18,
+      "damage_max": 32,
       "damage_type": "physical",
       "speed": 0.4,
       "item_tier": 3,
@@ -3739,7 +3690,7 @@
       "name": "Frost Dagger",
       "slot": "weapon",
       "rarity": "uncommon",
-      "tile": "dagger_3.png",
+      "tile": "dagger_3_frost.png",
       "base_type": "dagger",
       "weapon_class": "1H",
       "damage_min": 10,
@@ -3775,11 +3726,6 @@
         "of_damage": 8,
         "of_brawler": 11,
         "of_cryomancer": 30
-      },
-      "default_tint": {
-        "hue": 195,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -3787,7 +3733,7 @@
       "name": "Viper Fang",
       "slot": "weapon",
       "rarity": "uncommon",
-      "tile": "dagger_6.png",
+      "tile": "dagger_6_venom.png",
       "base_type": "dagger",
       "weapon_class": "1H",
       "damage_min": 9,
@@ -3823,11 +3769,6 @@
         "of_damage": 8,
         "of_brawler": 11,
         "of_pestcaller": 32
-      },
-      "default_tint": {
-        "hue": 110,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -3835,7 +3776,7 @@
       "name": "Venomtongue",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "dagger_new.png",
+      "tile": "dagger_new_venom.png",
       "base_type": "dagger",
       "weapon_class": "1H",
       "damage_min": 27,
@@ -3872,11 +3813,6 @@
         "of_quickcast": 8,
         "of_brawler": 14,
         "of_pestcaller": 35
-      },
-      "default_tint": {
-        "hue": 100,
-        "sat": 1.15,
-        "mode": "normal"
       }
     },
     {
@@ -3884,7 +3820,7 @@
       "name": "Gambler's Edge",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "scimitar_2.png",
+      "tile": "scimitar_2_rose.png",
       "base_type": "scimitar",
       "weapon_class": "1H",
       "damage_min": 37,
@@ -3935,11 +3871,6 @@
         "of_pestcaller": 4,
         "of_nightcaller": 4,
         "of_mystic": 4
-      },
-      "default_tint": {
-        "hue": 300,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -4013,7 +3944,7 @@
       "name": "Runeblade",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "long_sword_6.png",
+      "tile": "long_sword_6_void.png",
       "base_type": "long_sword",
       "weapon_class": "1H",
       "damage_min": 27,
@@ -4028,11 +3959,6 @@
         22,
         3
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "There are so many runes in it that there's hardly any sword left.",
@@ -4058,7 +3984,7 @@
       "name": "Dueling Rapier",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "rapier_1.png",
+      "tile": "rapier_1_copper.png",
       "base_type": "rapier",
       "weapon_class": "1H",
       "damage_min": 41,
@@ -4114,7 +4040,7 @@
       "name": "Adamant Rapier",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "rapier_1.png",
+      "tile": "rapier_1_obsidian.png",
       "base_type": "rapier",
       "weapon_class": "1H",
       "damage_min": 60,
@@ -4278,6 +4204,48 @@
         "of_mystic": 4
       },
       "inn_find": "hole"
+    },
+    {
+      "id": "the_queens_sting",
+      "name": "The Queen's Sting",
+      "slot": "weapon",
+      "rarity": "legendary",
+      "tile": "the_queens_sting.png",
+      "base_type": "rapier",
+      "weapon_class": "1H",
+      "damage_min": 19,
+      "damage_max": 43,
+      "speed": 0.55,
+      "damage_type": "physical",
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Bees only get one. She keeps hers on a hook by the door.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_poisoned_weapon",
+        "of_finesse"
+      ],
+      "affix_pool": {
+        "of_might": 22,
+        "of_sharpness": 16,
+        "of_crit": 14,
+        "of_haste": 10,
+        "of_executioner": 10,
+        "of_damage": 10,
+        "of_brawler": 8
+      },
+      "boss_drop": "boss_queen_bee",
+      "biome_pool": [
+        "hive"
+      ]
     }
   ]
 }

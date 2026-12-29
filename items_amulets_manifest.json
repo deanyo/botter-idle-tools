@@ -1641,9 +1641,9 @@
       },
       "base_type": "amulet_harm",
       "default_tint": {
-        "hue": 146.7,
-        "mode": "shimmer",
-        "sat": 0.939
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -1666,7 +1666,7 @@
       "name": "Jade-forged Bleeding Stone",
       "rarity": "epic",
       "slot": "amulet",
-      "tile": "stone_2_red.png",
+      "tile": "stone_2_red_jade.png",
       "unique": false,
       "recolor_of": "stone_2_red"
     },
@@ -1709,11 +1709,6 @@
         "of_reaction": 6
       },
       "base_type": "amulet_vitality",
-      "default_tint": {
-        "hue": 284.9,
-        "mode": "normal",
-        "sat": 0.916
-      },
       "drop_weights": [
         0,
         0,
@@ -1734,7 +1729,7 @@
       "name": "Voidwrought Heartpearl",
       "rarity": "legendary",
       "slot": "amulet",
-      "tile": "crystal_white.png",
+      "tile": "crystal_white_void.png",
       "unique": false
     },
     {
@@ -1774,11 +1769,6 @@
         "of_reaction": 6
       },
       "base_type": "amulet_reflection",
-      "default_tint": {
-        "hue": 119.0,
-        "mode": "normal",
-        "sat": 0.647
-      },
       "drop_weights": [
         0,
         0,
@@ -1799,7 +1789,7 @@
       "name": "Mossy Last Line Sigil",
       "rarity": "epic",
       "slot": "amulet",
-      "tile": "penta_green.png",
+      "tile": "penta_green_moss.png",
       "unique": false,
       "recolor_of": "penta_green"
     },
@@ -1842,11 +1832,6 @@
         "of_reaction": 6
       },
       "base_type": "amulet_harm",
-      "default_tint": {
-        "hue": 302.3,
-        "mode": "normal",
-        "sat": 1.084
-      },
       "drop_weights": [
         3,
         25,
@@ -1868,7 +1853,7 @@
       "name": "Voidwrought Bleeding Stone",
       "rarity": "epic",
       "slot": "amulet",
-      "tile": "stone_2_red.png",
+      "tile": "stone_2_red_void.png",
       "unique": false
     },
     {
@@ -1913,9 +1898,9 @@
       },
       "base_type": "amulet_harm",
       "default_tint": {
-        "hue": 195.5,
-        "mode": "shimmer",
-        "sat": 0.993
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         3,
@@ -1939,7 +1924,7 @@
       "name": "Frostbound Voidwrought Bleeding Stone",
       "rarity": "legendary",
       "slot": "amulet",
-      "tile": "stone_2_red.png",
+      "tile": "stone_2_red_frost.png",
       "unique": false,
       "recolor_of": "stone_2_red_voidwrought"
     },
@@ -1981,9 +1966,9 @@
       },
       "base_type": "amulet_harm",
       "default_tint": {
-        "hue": 43.9,
-        "mode": "shimmer",
-        "sat": 0.845
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2006,7 +1991,7 @@
       "name": "Sunsteel Bloodstone Pendant",
       "rarity": "legendary",
       "slot": "amulet",
-      "tile": "crystal_red.png",
+      "tile": "crystal_red_gold.png",
       "unique": false,
       "recolor_of": "crystal_red"
     },
@@ -2051,9 +2036,9 @@
       },
       "base_type": "amulet_harm",
       "default_tint": {
-        "hue": 198.2,
-        "mode": "shimmer",
-        "sat": 0.689
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         3,
@@ -2076,7 +2061,7 @@
       "name": "Spectral Voidwrought Bleeding Stone",
       "rarity": "legendary",
       "slot": "amulet",
-      "tile": "stone_2_red.png",
+      "tile": "stone_2_red_silver.png",
       "unique": false,
       "recolor_of": "stone_2_red_voidwrought"
     },
@@ -2118,9 +2103,9 @@
       },
       "base_type": "amulet_acrobat",
       "default_tint": {
-        "hue": 240.0,
-        "mode": "shimmer",
-        "sat": 1.162
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2143,7 +2128,7 @@
       "name": "Embered Verdant Cabochon",
       "rarity": "epic",
       "slot": "amulet",
-      "tile": "stone_2_green.png",
+      "tile": "stone_2_green_ember.png",
       "unique": false,
       "recolor_of": "stone_2_green"
     },
@@ -2182,16 +2167,6 @@
         "of_reaction": 6
       },
       "base_type": "amulet_rage",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -2211,7 +2186,7 @@
       "name": "Ironclad Wrath Pentacle",
       "rarity": "rare",
       "slot": "amulet",
-      "tile": "penta_orange.png",
+      "tile": "penta_orange_iron.png",
       "unique": false,
       "recolor_of": "penta_orange"
     },
@@ -2253,9 +2228,9 @@
       },
       "base_type": "amulet_faith",
       "default_tint": {
-        "hue": 105.0,
-        "mode": "shimmer",
-        "sat": 1.083
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2280,7 +2255,7 @@
       "name": "Jade-forged Saintly Visage",
       "rarity": "legendary",
       "slot": "amulet",
-      "tile": "face_1_gold.png",
+      "tile": "face_1_gold_jade.png",
       "unique": false,
       "recolor_of": "face_amulet_gold"
     },
@@ -2334,7 +2309,7 @@
       "name": "Sangromancer's Locket",
       "slot": "amulet",
       "rarity": "epic",
-      "tile": "urand_brooch_of_shielding_new.png",
+      "tile": "urand_brooch_of_shielding_new_blood.png",
       "base_type": "amulet_rage",
       "item_tier": 3,
       "flavor_tags": [
@@ -2374,11 +2349,6 @@
         "of_max_health": 5,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.3,
-        "mode": "normal"
       }
     },
     {
@@ -2386,7 +2356,7 @@
       "name": "Pharaoh's Relic Amulet",
       "slot": "amulet",
       "rarity": "rare",
-      "tile": "urand_finger.png",
+      "tile": "urand_finger_bone.png",
       "base_type": "amulet_faith",
       "item_tier": 3,
       "flavor_tags": [],
@@ -2424,11 +2394,6 @@
         "of_max_health": 5,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 40,
-        "sat": 0.7,
-        "mode": "normal"
       }
     },
     {
@@ -2480,7 +2445,7 @@
       "name": "Luck-Bound Sling Bag",
       "slot": "amulet",
       "rarity": "rare",
-      "tile": "urand_finger.png",
+      "tile": "urand_finger_forest.png",
       "base_type": "amulet_acrobat",
       "item_tier": 2,
       "flavor_tags": [],
@@ -2517,11 +2482,6 @@
         "of_max_health": 5,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 55,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -2529,7 +2489,7 @@
       "name": "Kirke's Pendant",
       "slot": "amulet",
       "rarity": "legendary",
-      "tile": "stone_1_cyan.png",
+      "tile": "stone_1_cyan_rose.png",
       "base_type": "amulet_polymorph",
       "item_tier": 2,
       "flavor_tags": [],
@@ -2576,7 +2536,7 @@
       "name": "Boris's Necromantic Phylactery",
       "slot": "amulet",
       "rarity": "legendary",
-      "tile": "bone_gray.png",
+      "tile": "bone_gray_void.png",
       "base_type": "amulet_phylactery",
       "item_tier": 4,
       "flavor_tags": [
@@ -2676,7 +2636,7 @@
       "name": "Archmagi's Focus",
       "slot": "amulet",
       "rarity": "legendary",
-      "tile": "crystal_white.png",
+      "tile": "crystal_white_sky.png",
       "base_type": "amulet_magic_regeneration",
       "item_tier": 5,
       "flavor_tags": [],
@@ -2717,11 +2677,6 @@
         "of_max_res": 2,
         "of_reaction": 6
       },
-      "default_tint": {
-        "hue": 200,
-        "sat": 0.8,
-        "mode": "normal"
-      },
       "biome_pool": [
         "elf"
       ]
@@ -2731,7 +2686,7 @@
       "name": "Galewing Pendant",
       "slot": "amulet",
       "rarity": "epic",
-      "tile": "urand_air_new.png",
+      "tile": "urand_air_new_teal.png",
       "base_type": "amulet_acrobat",
       "item_tier": 4,
       "flavor_tags": [],
@@ -2771,11 +2726,6 @@
         "of_max_health": 5,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 195,
-        "sat": 0.9,
-        "mode": "normal"
       }
     },
     {
@@ -2783,7 +2733,7 @@
       "name": "Ice Shrine Amulet",
       "slot": "amulet",
       "rarity": "epic",
-      "tile": "cameo_blue.png",
+      "tile": "cameo_blue_frost.png",
       "base_type": "amulet",
       "item_tier": 4,
       "flavor_tags": [
@@ -2833,7 +2783,7 @@
       "name": "Azrael's Inferno Pendant",
       "slot": "amulet",
       "rarity": "legendary",
-      "tile": "stone_2_red.png",
+      "tile": "stone_2_red_ember.png",
       "base_type": "amulet",
       "item_tier": 4,
       "flavor_tags": [
@@ -2875,11 +2825,6 @@
         "of_max_health": 5,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 12.0,
-        "sat": 0.95,
-        "mode": "colorize"
       },
       "boss_drop": "boss_azrael",
       "biome_pool": [
@@ -2931,7 +2876,7 @@
       "name": "Silent Vow",
       "slot": "amulet",
       "rarity": "legendary",
-      "tile": "crystal_white.png",
+      "tile": "crystal_white_jade.png",
       "base_type": "amulet_vitality",
       "item_tier": 5,
       "flavor_tags": [],
@@ -2983,11 +2928,6 @@
         "of_max_health": 5,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 95,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -3635,6 +3575,228 @@
       "boss_drop": "boss_kirke",
       "biome_pool": [
         "lair"
+      ]
+    },
+    {
+      "id": "message_in_a_bottle",
+      "name": "Message in a Bottle",
+      "slot": "amulet",
+      "rarity": "legendary",
+      "tile": "message_in_a_bottle.png",
+      "base_type": "amulet",
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "\"Send a boat. Not you, Derek.\"",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_rain",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_ilsuiw",
+      "biome_pool": [
+        "shoals"
+      ]
+    },
+    {
+      "id": "night_deposit",
+      "name": "Night Deposit",
+      "slot": "amulet",
+      "rarity": "epic",
+      "tile": "night_deposit.png",
+      "base_type": "amulet",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "Withdrawals between nine and half past nine.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_gold_haste",
+        "of_avarice"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_frederick",
+      "biome_pool": [
+        "vaults"
+      ]
+    },
+    {
+      "id": "canopic_jar",
+      "name": "Canopic Jar",
+      "slot": "amulet",
+      "rarity": "legendary",
+      "tile": "canopic_jar.png",
+      "base_type": "amulet",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "Labelled LUNGS, and it has a slight cough.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_curse_moves",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_menkaure",
+      "biome_pool": [
+        "tomb"
+      ]
+    },
+    {
+      "id": "the_big_monocle",
+      "name": "The Big Monocle",
+      "slot": "amulet",
+      "rarity": "legendary",
+      "tile": "the_big_monocle.png",
+      "base_type": "amulet",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "He only ever needed the one.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_far_damage",
+        "of_crit"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_polyphemus",
+      "biome_pool": [
+        "depths"
+      ]
+    },
+    {
+      "id": "ball_of_string",
+      "name": "String Ball",
+      "slot": "amulet",
+      "rarity": "epic",
+      "tile": "ball_of_string.png",
+      "base_type": "amulet",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "One end is tied to the front gate.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_floor_kills",
+        "of_damage"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_minotaur",
+      "biome_pool": [
+        "labyrinth"
+      ]
+    },
+    {
+      "id": "milk_tooth",
+      "name": "Milk Tooth",
+      "slot": "amulet",
+      "rarity": "legendary",
+      "tile": "milk_tooth.png",
+      "base_type": "amulet",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "She was two hundred and very brave about it.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_reaction_kinds",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_tiamat",
+      "biome_pool": [
+        "zot"
       ]
     }
   ]

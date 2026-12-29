@@ -16,7 +16,8 @@
       "name": "War Gauntlets",
       "slot": "gloves",
       "rarity": "rare",
-      "tile": "urand_war.png",
+      "tile": "urand_war_silver.png",
+      "overlay": "glove_4_gauntlets_silver",
       "base_type": "gloves",
       "armor": 12,
       "evasion": 18,
@@ -59,12 +60,6 @@
         "of_item_rarity": 5,
         "of_avarice": 5,
         "of_reaction": 6
-      },
-      "overlay": "glove_4_gauntlets",
-      "default_tint": {
-        "hue": 0,
-        "sat": 0.0,
-        "mode": "normal"
       }
     },
     {
@@ -73,6 +68,7 @@
       "slot": "gloves",
       "rarity": "legendary",
       "tile": "urand_fencer_new.png",
+      "overlay": "urand_fencer_new_silver",
       "base_type": "gloves",
       "armor": 12,
       "evasion": 18,
@@ -170,6 +166,7 @@
       "slot": "gloves",
       "rarity": "common",
       "tile": "glove_2_old.png",
+      "overlay": "glove_2_old_blood",
       "base_type": "gloves",
       "armor": 3,
       "evasion": 2,
@@ -217,6 +214,7 @@
       "slot": "gloves",
       "rarity": "uncommon",
       "tile": "glove_2_new.png",
+      "overlay": "glove_2_new_teal",
       "base_type": "gloves",
       "armor": 3,
       "evasion": 5,
@@ -316,6 +314,7 @@
       "slot": "gloves",
       "rarity": "rare",
       "tile": "glove_1_new.png",
+      "overlay": "glove_1_new_leather",
       "base_type": "gloves",
       "armor": 5,
       "evasion": 7,
@@ -367,6 +366,7 @@
       "slot": "gloves",
       "rarity": "rare",
       "tile": "glove_3_old.png",
+      "overlay": "glove_3_old_silver",
       "base_type": "gloves",
       "armor": 5,
       "evasion": 7,
@@ -469,6 +469,7 @@
       "slot": "gloves",
       "rarity": "epic",
       "tile": "glove_4_new.png",
+      "overlay": "glove_4_new_obsidian",
       "base_type": "gloves",
       "armor": 7,
       "evasion": 11,
@@ -598,9 +599,9 @@
       "armor": 5,
       "base_type": "gloves",
       "default_tint": {
-        "hue": 190.4,
-        "mode": "shimmer",
-        "sat": 0.805
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -626,7 +627,7 @@
       "name": "Frostbound Dwarven Gloves",
       "rarity": "epic",
       "slot": "gloves",
-      "tile": "glove_1_new.png",
+      "tile": "glove_1_new_frost.png",
       "unique": false,
       "recolor_of": "dwarven_gloves"
     },
@@ -658,11 +659,6 @@
       },
       "armor": 5,
       "base_type": "gloves",
-      "default_tint": {
-        "hue": 222.4,
-        "mode": "normal",
-        "sat": 1.003
-      },
       "drop_weights": [
         3,
         25,
@@ -684,7 +680,7 @@
       "name": "Nightblue Dwarven Gloves",
       "rarity": "rare",
       "slot": "gloves",
-      "tile": "glove_1_new.png",
+      "tile": "glove_1_new_navy.png",
       "unique": false
     },
     {
@@ -692,7 +688,7 @@
       "name": "Grimoire-Bound Gloves",
       "slot": "gloves",
       "rarity": "epic",
-      "tile": "glove_4_gauntlets.png",
+      "tile": "glove_4_gauntlets_void.png",
       "base_type": "gloves",
       "armor": 3,
       "evasion": 8,
@@ -720,11 +716,6 @@
         "of_item_rarity": 5,
         "of_avarice": 5,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 270,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -732,7 +723,7 @@
       "name": "Throwing Hand",
       "slot": "gloves",
       "rarity": "rare",
-      "tile": "glove_3_new.png",
+      "tile": "glove_3_new_leather.png",
       "base_type": "gloves",
       "armor": 2,
       "evasion": 8,
@@ -761,11 +752,6 @@
         "of_item_rarity": 5,
         "of_avarice": 5,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 25,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -773,7 +759,7 @@
       "name": "Grum's Wolfclaw Gauntlets",
       "slot": "gloves",
       "rarity": "rare",
-      "tile": "glove_4_gauntlets.png",
+      "tile": "glove_4_gauntlets_leather.png",
       "base_type": "gauntlets",
       "armor": 4,
       "evasion": 2,
@@ -812,7 +798,7 @@
       "name": "Silk Handwraps",
       "slot": "gloves",
       "rarity": "common",
-      "tile": "glove_3_old.png",
+      "tile": "glove_3_old_bone.png",
       "base_type": "gloves",
       "armor": 1,
       "evasion": 6,
@@ -858,7 +844,7 @@
       "name": "Acolyte's Handwraps",
       "slot": "gloves",
       "rarity": "uncommon",
-      "tile": "glove_3_new.png",
+      "tile": "glove_3_new_blood.png",
       "base_type": "gloves",
       "armor": 2,
       "evasion": 7,
@@ -900,7 +886,7 @@
       "name": "Jorgrun's Stoneweaver Gauntlets",
       "slot": "gloves",
       "rarity": "legendary",
-      "tile": "glove_4_gauntlets.png",
+      "tile": "glove_4_gauntlets_stone.png",
       "base_type": "gauntlets",
       "armor": 4,
       "evasion": 3,
@@ -930,11 +916,6 @@
         "of_haste": 10,
         "of_reaction": 6
       },
-      "default_tint": {
-        "hue": 30.0,
-        "sat": 0.6,
-        "mode": "colorize"
-      },
       "boss_drop": "boss_weaver",
       "biome_pool": [
         "spider"
@@ -945,7 +926,7 @@
       "name": "Anvil Fists",
       "slot": "gloves",
       "rarity": "legendary",
-      "tile": "glove_4_new.png",
+      "tile": "glove_4_new_copper.png",
       "base_type": "gloves",
       "armor": 7,
       "evasion": 11,
@@ -990,11 +971,6 @@
         "of_item_rarity": 5,
         "of_avarice": 5,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 20,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -1103,6 +1079,123 @@
         "of_reaction": 6
       },
       "encounter": "maurice"
+    },
+    {
+      "id": "eight_fingered_gloves",
+      "name": "Eight-Fingered Gloves",
+      "slot": "gloves",
+      "rarity": "legendary",
+      "tile": "eight_fingered_gloves.png",
+      "base_type": "gloves",
+      "armor": 5,
+      "evasion": 7,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Per hand.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_eighth_hit",
+        "of_finesse"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 12,
+        "of_crit": 10,
+        "of_haste": 10,
+        "of_reaction": 8,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_weaver",
+      "biome_pool": [
+        "spider"
+      ]
+    },
+    {
+      "id": "cold_hands",
+      "name": "Cold Hands",
+      "slot": "gloves",
+      "rarity": "legendary",
+      "tile": "cold_hands.png",
+      "base_type": "gloves",
+      "armor": 7,
+      "evasion": 11,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "Found on the mantelpiece, holding each other.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_curse_freeze",
+        "of_wisdom"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 12,
+        "of_crit": 10,
+        "of_haste": 10,
+        "of_reaction": 8,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_boris",
+      "biome_pool": [
+        "crypt"
+      ]
+    },
+    {
+      "id": "stokers_gloves",
+      "name": "Stoker's Gloves",
+      "slot": "gloves",
+      "rarity": "epic",
+      "tile": "stokers_gloves.png",
+      "base_type": "gloves",
+      "armor": 12,
+      "evasion": 18,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The left one is newer. So is his left hand.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_fire_reactions",
+        "of_embers"
+      ],
+      "affix_pool": {
+        "of_might": 14,
+        "of_finesse": 14,
+        "of_wisdom": 12,
+        "of_crit": 10,
+        "of_haste": 10,
+        "of_reaction": 8,
+        "of_the_bear": 8
+      },
+      "boss_drop": "boss_azrael",
+      "biome_pool": [
+        "forge"
+      ]
     }
   ]
 }

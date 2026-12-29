@@ -2316,11 +2316,6 @@
         "of_reaction": 6
       },
       "base_type": "ring_flight",
-      "default_tint": {
-        "hue": 26.0,
-        "mode": "normal",
-        "sat": 0.752
-      },
       "drop_weights": [
         0,
         3,
@@ -2339,7 +2334,7 @@
       "name": "Coppersworn Wingband",
       "rarity": "epic",
       "slot": "ring",
-      "tile": "ring_gold_white.png",
+      "tile": "ring_gold_white_copper.png",
       "unique": false
     },
     {
@@ -2384,11 +2379,6 @@
         "of_reaction": 6
       },
       "base_type": "ring_evasion",
-      "default_tint": {
-        "hue": 95.0,
-        "mode": "normal",
-        "sat": 0.667
-      },
       "drop_weights": [
         0,
         0,
@@ -2409,7 +2399,7 @@
       "name": "Mossy Copper Ring",
       "rarity": "uncommon",
       "slot": "ring",
-      "tile": "copper.png",
+      "tile": "copper_moss.png",
       "unique": false,
       "recolor_of": "copper_ring"
     },
@@ -2455,9 +2445,9 @@
       },
       "base_type": "ring_strength",
       "default_tint": {
-        "hue": 216.7,
-        "mode": "shimmer",
-        "sat": 0.881
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2481,7 +2471,7 @@
       "name": "Frostbound Ruby Ring",
       "rarity": "legendary",
       "slot": "ring",
-      "tile": "ruby.png",
+      "tile": "ruby_frost.png",
       "unique": false,
       "recolor_of": "ruby_ring"
     },
@@ -2528,11 +2518,6 @@
         "of_reaction": 6
       },
       "base_type": "ring_regen",
-      "default_tint": {
-        "hue": 271.7,
-        "mode": "normal",
-        "sat": 0.645
-      },
       "drop_weights": [
         0,
         0,
@@ -2554,7 +2539,7 @@
       "name": "Shadowed Moonstone Ring",
       "rarity": "rare",
       "slot": "ring",
-      "tile": "moonstone.png",
+      "tile": "moonstone_dusk.png",
       "unique": false,
       "recolor_of": "moonstone_ring"
     },
@@ -2599,11 +2584,6 @@
         "of_reaction": 6
       },
       "base_type": "ring_stealth",
-      "default_tint": {
-        "hue": 355.0,
-        "mode": "colorize",
-        "sat": 1.042
-      },
       "drop_weights": [
         0,
         0,
@@ -2625,7 +2605,7 @@
       "name": "Crimson Ivory Ring",
       "rarity": "epic",
       "slot": "ring",
-      "tile": "ring_ivory.png",
+      "tile": "ring_ivory_blood.png",
       "unique": false,
       "recolor_of": "ivory_ring"
     },
@@ -2672,16 +2652,6 @@
         "of_reaction": 6
       },
       "base_type": "ring_dexterity",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.15,
-          0.13,
-          0.18
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -2704,7 +2674,7 @@
       "name": "Obsidian Agate Ring",
       "rarity": "epic",
       "slot": "ring",
-      "tile": "agate.png",
+      "tile": "agate_obsidian.png",
       "unique": false,
       "recolor_of": "agate_ring"
     },
@@ -2751,9 +2721,9 @@
       },
       "base_type": "ring_dexterity",
       "default_tint": {
-        "hue": 25.0,
-        "mode": "shimmer",
-        "sat": 0.884
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -2777,7 +2747,7 @@
       "name": "Jade-forged Emerald Ring",
       "rarity": "legendary",
       "slot": "ring",
-      "tile": "emerald.png",
+      "tile": "emerald_jade.png",
       "unique": false,
       "recolor_of": "emerald_ring"
     },
@@ -2786,7 +2756,7 @@
       "name": "Coiled Ring",
       "slot": "ring",
       "rarity": "rare",
-      "tile": "ring_twisted.png",
+      "tile": "ring_twisted_venom.png",
       "base_type": "ring_regen",
       "item_tier": 3,
       "flavor_tags": [],
@@ -2820,11 +2790,6 @@
         "of_int_pct": 4,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 90,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -2832,7 +2797,7 @@
       "name": "Frostfang Ring",
       "slot": "ring",
       "rarity": "epic",
-      "tile": "ring_sapphire.png",
+      "tile": "ring_sapphire_frost.png",
       "base_type": "ring_cold",
       "item_tier": 4,
       "flavor_tags": [
@@ -2876,7 +2841,7 @@
       "name": "Octopode's Coral",
       "slot": "ring",
       "rarity": "rare",
-      "tile": "coral.png",
+      "tile": "coral_void.png",
       "base_type": "ring_magic",
       "item_tier": 3,
       "flavor_tags": [],
@@ -2918,7 +2883,7 @@
       "name": "Frederick's Vault-Key Ring",
       "slot": "ring",
       "rarity": "legendary",
-      "tile": "ring_gold_white.png",
+      "tile": "ring_gold_white_silver.png",
       "base_type": "ring_keys",
       "item_tier": 4,
       "flavor_tags": [],
@@ -2963,7 +2928,7 @@
       "name": "Tide Pool Ring",
       "slot": "ring",
       "rarity": "rare",
-      "tile": "ring_black_onyx.png",
+      "tile": "ring_black_onyx_teal.png",
       "base_type": "ring",
       "item_tier": 3,
       "flavor_tags": [
@@ -3009,7 +2974,7 @@
       "name": "Band of Gluttony",
       "slot": "ring",
       "rarity": "legendary",
-      "tile": "ring_twisted.png",
+      "tile": "ring_twisted_rose.png",
       "base_type": "ring_flight",
       "item_tier": 4,
       "flavor_tags": [],
@@ -3069,8 +3034,8 @@
         "of_reaction": 6
       },
       "default_tint": {
-        "hue": 342,
-        "sat": 1.4,
+        "hue": 0,
+        "sat": 1.0,
         "mode": "shimmer"
       }
     },
@@ -3079,7 +3044,7 @@
       "name": "Leechroot Band",
       "slot": "ring",
       "rarity": "legendary",
-      "tile": "ring_black_onyx.png",
+      "tile": "ring_black_onyx_moss.png",
       "base_type": "ring_stealth",
       "item_tier": 5,
       "flavor_tags": [],
@@ -3137,11 +3102,6 @@
         "of_int_pct": 4,
         "of_max_res": 2,
         "of_reaction": 6
-      },
-      "default_tint": {
-        "hue": 130,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -3471,6 +3431,265 @@
       "boss_drop": "boss_psyche",
       "biome_pool": [
         "temple"
+      ]
+    },
+    {
+      "id": "antivenom",
+      "name": "Antivenom",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "antivenom.png",
+      "base_type": "ring",
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "To be taken before the snake.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_poison_heal",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_aizul",
+      "biome_pool": [
+        "snake"
+      ]
+    },
+    {
+      "id": "broken_seal",
+      "name": "Broken Seal",
+      "slot": "ring",
+      "rarity": "epic",
+      "tile": "broken_seal.png",
+      "base_type": "ring",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "It was like that when you got here.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_first_reaction",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_menkaure",
+      "biome_pool": [
+        "tomb"
+      ]
+    },
+    {
+      "id": "unfinished_enchantment",
+      "name": "Unfinished Enchantment",
+      "slot": "ring",
+      "rarity": "epic",
+      "tile": "unfinished_enchantment.png",
+      "base_type": "ring",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "The inscription stops halfway through a word.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_free_cast",
+        "of_wisdom"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_enchantress",
+      "biome_pool": [
+        "elf"
+      ]
+    },
+    {
+      "id": "half_a_jelly",
+      "name": "Half a Jelly",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "half_a_jelly.png",
+      "base_type": "ring",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The other half ate the plate.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_ground_grows",
+        "of_reaction"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_royal_jelly",
+      "biome_pool": [
+        "slime"
+      ]
+    },
+    {
+      "id": "nose_ring",
+      "name": "Nose Ring",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "nose_ring.png",
+      "base_type": "ring",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Rinse before wearing.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_charge",
+        "of_might"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_minotaur",
+      "biome_pool": [
+        "labyrinth"
+      ]
+    },
+    {
+      "id": "nothing_in_particular",
+      "name": "Nothing in Particular",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "nothing_in_particular.png",
+      "base_type": "ring",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The box was empty, and you're fairly sure you put it on.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_wild_hits",
+        "of_damage"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_mnoleg",
+      "biome_pool": [
+        "abyss"
+      ]
+    },
+    {
+      "id": "the_down_payment",
+      "name": "The Down Payment",
+      "slot": "ring",
+      "rarity": "legendary",
+      "tile": "the_down_payment.png",
+      "base_type": "ring",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The rest is due on a date they won't discuss.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_spell_price",
+        "of_damage"
+      ],
+      "affix_pool": {
+        "of_reaction": 22,
+        "of_damage": 14,
+        "of_wisdom": 14,
+        "of_crit": 10,
+        "of_vitality": 10,
+        "of_quickcast": 8,
+        "of_item_rarity": 5
+      },
+      "boss_drop": "boss_cerebov",
+      "biome_pool": [
+        "pandemonium"
       ]
     }
   ]

@@ -69,7 +69,8 @@
       "name": "Starlight Cloak",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "urand_starlight.png",
+      "tile": "urand_starlight_silver.png",
+      "overlay": "cloak_3_silver",
       "base_type": "cloak",
       "armor": 6,
       "evasion": 36,
@@ -111,12 +112,6 @@
         "of_swiftness": 4,
         "of_abundance": 4,
         "of_plunder": 4
-      },
-      "overlay": "cloak_3",
-      "default_tint": {
-        "hue": 200,
-        "sat": 0.5,
-        "mode": "normal"
       }
     },
     {
@@ -184,7 +179,8 @@
       "name": "Thief's Cloak",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "urand_thief.png",
+      "tile": "urand_thief_obsidian.png",
+      "overlay": "cloak_2_obsidian",
       "base_type": "cloak",
       "armor": 6,
       "evasion": 36,
@@ -229,12 +225,6 @@
         "of_swiftness": 4,
         "of_abundance": 4,
         "of_plunder": 4
-      },
-      "overlay": "cloak_2",
-      "default_tint": {
-        "hue": 0,
-        "sat": 0.0,
-        "mode": "normal"
       }
     },
     {
@@ -242,7 +232,8 @@
       "name": "Leather Cloak",
       "slot": "cloak",
       "rarity": "common",
-      "tile": "cloak_1_leather.png",
+      "tile": "cloak_1_leather_leather.png",
+      "overlay": "cloak_leather_leather",
       "base_type": "cloak",
       "armor": 1,
       "evasion": 6,
@@ -282,8 +273,7 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_leather"
+      }
     },
     {
       "id": "travelers_cloak",
@@ -291,6 +281,7 @@
       "slot": "cloak",
       "rarity": "common",
       "tile": "cloak_2.png",
+      "overlay": "cloak_travelers_silver",
       "base_type": "cloak",
       "armor": 2,
       "evasion": 5,
@@ -330,15 +321,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_travelers"
+      }
     },
     {
       "id": "wool_cloak",
       "name": "Wool Cloak",
       "slot": "cloak",
       "rarity": "uncommon",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_bone.png",
+      "overlay": "cloak_wool_bone",
       "base_type": "cloak",
       "armor": 2,
       "evasion": 9,
@@ -380,8 +371,7 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_wool"
+      }
     },
     {
       "id": "hooded_cloak",
@@ -389,6 +379,7 @@
       "slot": "cloak",
       "rarity": "uncommon",
       "tile": "cloak_4.png",
+      "overlay": "cloak_hooded_wine",
       "base_type": "cloak",
       "armor": 2,
       "evasion": 9,
@@ -430,15 +421,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_hooded"
+      }
     },
     {
       "id": "woven_cloak",
       "name": "Woven Cloak",
       "slot": "cloak",
       "rarity": "rare",
-      "tile": "cloak_2.png",
+      "tile": "cloak_2_leather.png",
+      "overlay": "cloak_woven_leather",
       "base_type": "cloak",
       "armor": 2,
       "evasion": 14,
@@ -481,15 +472,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_woven"
+      }
     },
     {
       "id": "rangers_cloak",
       "name": "Ranger's Cloak",
       "slot": "cloak",
       "rarity": "rare",
-      "tile": "cloak_4.png",
+      "tile": "cloak_4_forest.png",
+      "overlay": "cloak_rangers_forest",
       "base_type": "cloak",
       "armor": 2,
       "evasion": 14,
@@ -533,15 +524,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_rangers"
+      }
     },
     {
       "id": "silken_cloak",
       "name": "Silken Cloak",
       "slot": "cloak",
       "rarity": "epic",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_rose.png",
+      "overlay": "cloak_silken_rose",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 22,
@@ -585,15 +576,15 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_silken"
+      }
     },
     {
       "id": "warlord_cloak",
       "name": "Warlord's Cloak",
       "slot": "cloak",
       "rarity": "epic",
-      "tile": "cloak_1_leather.png",
+      "tile": "cloak_1_leather_blood.png",
+      "overlay": "cloak_warlord_blood",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 22,
@@ -637,8 +628,7 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_warlord"
+      }
     },
     {
       "affix_pool": {
@@ -668,9 +658,9 @@
       "armor": 1,
       "base_type": "cloak",
       "default_tint": {
-        "hue": 248.7,
-        "mode": "shimmer",
-        "sat": 1.079
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         60,
@@ -692,10 +682,10 @@
       "item_tier": 1,
       "lore": "Struck by lightning once, and it has never settled down.",
       "name": "Stormtouched Traveler's Cloak",
-      "overlay": "cloak_travelers",
       "rarity": "rare",
       "slot": "cloak",
-      "tile": "cloak_2.png",
+      "tile": "cloak_2_storm.png",
+      "overlay": "cloak_travelers_storm",
       "unique": false
     },
     {
@@ -725,11 +715,6 @@
       },
       "armor": 1,
       "base_type": "cloak",
-      "default_tint": {
-        "hue": 107.1,
-        "mode": "normal",
-        "sat": 0.793
-      },
       "drop_weights": [
         0,
         0,
@@ -749,10 +734,10 @@
       "item_tier": 1,
       "lore": "Left in a swamp for a century. The moss is load-bearing.",
       "name": "Mossy Traveler's Cloak",
-      "overlay": "cloak_travelers",
       "rarity": "uncommon",
       "slot": "cloak",
-      "tile": "cloak_2.png",
+      "tile": "cloak_2_moss.png",
+      "overlay": "cloak_travelers_moss",
       "unique": false,
       "recolor_of": "travelers_cloak"
     },
@@ -783,16 +768,6 @@
       },
       "armor": 1,
       "base_type": "cloak",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -812,10 +787,10 @@
       "item_tier": 1,
       "lore": "Plated in iron by a smith who charged by weight.",
       "name": "Ironclad Stormtouched Traveler's Cloak",
-      "overlay": "cloak_travelers",
       "rarity": "uncommon",
       "slot": "cloak",
-      "tile": "cloak_2.png",
+      "tile": "cloak_2_iron.png",
+      "overlay": "cloak_travelers_iron",
       "unique": false,
       "recolor_of": "travelers_cloak_stormtouched"
     },
@@ -847,11 +822,6 @@
       },
       "armor": 1,
       "base_type": "cloak",
-      "default_tint": {
-        "hue": 272.6,
-        "mode": "normal",
-        "sat": 0.66
-      },
       "drop_weights": [
         0,
         0,
@@ -871,10 +841,10 @@
       "item_tier": 1,
       "lore": "Dyed so dark you'll put it down once and lose it.",
       "name": "Shadowed Leather Cloak",
-      "overlay": "cloak_leather",
       "rarity": "uncommon",
       "slot": "cloak",
-      "tile": "cloak_1_leather.png",
+      "tile": "cloak_1_leather_dusk.png",
+      "overlay": "cloak_leather_dusk",
       "unique": false,
       "recolor_of": "leather_cloak"
     },
@@ -883,7 +853,7 @@
       "name": "Fey-Sap Cloak",
       "slot": "cloak",
       "rarity": "epic",
-      "tile": "cloak_4.png",
+      "tile": "cloak_4_venom.png",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 24,
@@ -912,11 +882,6 @@
         "of_swiftness": 4,
         "of_abundance": 4,
         "of_plunder": 4
-      },
-      "default_tint": {
-        "hue": 100,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -924,7 +889,7 @@
       "name": "Windborn Cloak",
       "slot": "cloak",
       "rarity": "rare",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_teal.png",
       "base_type": "cloak",
       "armor": 1,
       "evasion": 16,
@@ -952,11 +917,6 @@
         "of_swiftness": 4,
         "of_abundance": 4,
         "of_plunder": 4
-      },
-      "default_tint": {
-        "hue": 200,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -964,7 +924,7 @@
       "name": "Nightshade Cloak",
       "slot": "cloak",
       "rarity": "rare",
-      "tile": "cloak_2.png",
+      "tile": "cloak_2_dusk.png",
       "base_type": "cloak",
       "armor": 2,
       "evasion": 14,
@@ -994,11 +954,6 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_plunder": 4
-      },
-      "default_tint": {
-        "hue": 270,
-        "sat": 0.7,
-        "mode": "normal"
       }
     },
     {
@@ -1006,7 +961,7 @@
       "name": "Beogh's Banner",
       "slot": "cloak",
       "rarity": "epic",
-      "tile": "cloak_1_leather.png",
+      "tile": "cloak_1_leather_copper.png",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 18,
@@ -1034,11 +989,6 @@
         "of_swiftness": 4,
         "of_abundance": 4,
         "of_plunder": 4
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.3,
-        "mode": "normal"
       }
     },
     {
@@ -1046,7 +996,7 @@
       "name": "Lernaean Hydra-Scale Cloak",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_venom.png",
       "base_type": "cloak",
       "armor": 6,
       "evasion": 12,
@@ -1088,7 +1038,7 @@
       "name": "Student's Mantle",
       "slot": "cloak",
       "rarity": "common",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_iron.png",
       "base_type": "cloak",
       "armor": 0,
       "evasion": 7,
@@ -1134,7 +1084,7 @@
       "name": "Pyre-Stitched Mantle",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "cloak_4.png",
+      "tile": "cloak_4_ember.png",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 14,
@@ -1168,12 +1118,6 @@
         "of_abundance": 4,
         "of_plunder": 4
       },
-      "default_tint": {
-        "hue": 5,
-        "sat": 1.5,
-        "mode": "colorize",
-        "colorize_strength": 0.65
-      },
       "biome_pool": [
         "forge",
         "pandemonium"
@@ -1184,7 +1128,7 @@
       "name": "Tree Grove Cloak",
       "slot": "cloak",
       "rarity": "rare",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_forest.png",
       "base_type": "cloak",
       "item_tier": 3,
       "flavor_tags": [],
@@ -1221,10 +1165,10 @@
       "name": "Antaeus's Glacial Mantle",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "cloak_4.png",
+      "tile": "cloak_4_frost.png",
       "base_type": "cloak",
-      "armor": 8,
-      "evasion": 6,
+      "armor": 14,
+      "evasion": 18,
       "item_tier": 5,
       "flavor_tags": [
         "cold"
@@ -1240,9 +1184,9 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_hit_ice",
         "of_vitality",
         "of_cold_resist",
-        "of_recoup",
         "of_the_bear"
       ],
       "affix_pool": {
@@ -1254,11 +1198,6 @@
         "of_abundance": 4,
         "of_plunder": 4
       },
-      "default_tint": {
-        "hue": 200.0,
-        "sat": 0.85,
-        "mode": "colorize"
-      },
       "boss_drop": "boss_antaeus",
       "biome_pool": [
         "glacier"
@@ -1269,7 +1208,7 @@
       "name": "Gastronok's Honeycomb Mantle",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_gold.png",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 9,
@@ -1288,7 +1227,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
-        "of_serpent_growth",
+        "uq_sticky_hide",
         "of_recoup",
         "of_regen"
       ],
@@ -1302,11 +1241,6 @@
         "of_abundance": 4,
         "of_plunder": 4
       },
-      "default_tint": {
-        "hue": 50.0,
-        "sat": 0.95,
-        "mode": "colorize"
-      },
       "boss_drop": "boss_queen_bee",
       "biome_pool": [
         "hive"
@@ -1317,7 +1251,8 @@
       "name": "Glasswing Mantle",
       "slot": "cloak",
       "rarity": "legendary",
-      "tile": "cloak_3.png",
+      "tile": "cloak_3_jade.png",
+      "overlay": "cloak_silken_jade",
       "base_type": "cloak",
       "armor": 4,
       "evasion": 22,
@@ -1363,12 +1298,6 @@
         "of_avarice": 5,
         "of_swiftness": 4,
         "of_abundance": 4
-      },
-      "overlay": "cloak_silken",
-      "default_tint": {
-        "hue": 170,
-        "sat": 1.2,
-        "mode": "normal"
       }
     },
     {
@@ -1547,6 +1476,120 @@
       "boss_drop": "boss_grum",
       "biome_pool": [
         "orc"
+      ]
+    },
+    {
+      "id": "shed_skin",
+      "name": "Shed Skin",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "shed_skin.png",
+      "base_type": "cloak",
+      "armor": 2,
+      "evasion": 14,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Aizul has grown two sizes since.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_shed",
+        "of_the_cat"
+      ],
+      "affix_pool": {
+        "of_the_cat": 18,
+        "of_finesse": 16,
+        "of_vitality": 12,
+        "of_resonance": 10,
+        "of_warding": 8,
+        "of_might": 8
+      },
+      "boss_drop": "boss_aizul",
+      "biome_pool": [
+        "snake"
+      ]
+    },
+    {
+      "id": "sheepskin",
+      "name": "Sheepskin",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "sheepskin.png",
+      "base_type": "cloak",
+      "armor": 4,
+      "evasion": 22,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "He counts them by feel on the way out.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_far_guard",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_the_cat": 18,
+        "of_finesse": 16,
+        "of_vitality": 12,
+        "of_resonance": 10,
+        "of_warding": 8,
+        "of_might": 8
+      },
+      "boss_drop": "boss_polyphemus",
+      "biome_pool": [
+        "depths"
+      ]
+    },
+    {
+      "id": "second_shadow",
+      "name": "Second Shadow",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "second_shadow.png",
+      "base_type": "cloak",
+      "armor": 6,
+      "evasion": 36,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "This one is a bit slow on corners.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_reaction_twice",
+        "of_the_cat"
+      ],
+      "affix_pool": {
+        "of_the_cat": 18,
+        "of_finesse": 16,
+        "of_vitality": 12,
+        "of_resonance": 10,
+        "of_warding": 8,
+        "of_might": 8
+      },
+      "boss_drop": "boss_mnoleg",
+      "biome_pool": [
+        "abyss"
       ]
     }
   ]

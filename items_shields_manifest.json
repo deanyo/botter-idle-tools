@@ -88,6 +88,7 @@
       "slot": "shield",
       "rarity": "common",
       "tile": "buckler_1_old.png",
+      "overlay": "held_buckler_round_3",
       "base_type": "buckler",
       "armor": 5,
       "evasion": 3,
@@ -120,11 +121,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 30,
-        "sat": 1.0,
-        "mode": "colorize"
-      },
       "block_chance": 7
     },
     {
@@ -132,7 +128,8 @@
       "name": "Iron Buckler",
       "slot": "shield",
       "rarity": "common",
-      "tile": "buckler_1_new.png",
+      "tile": "buckler_1_new_iron.png",
+      "overlay": "held_buckler_round_3_iron",
       "base_type": "buckler",
       "armor": 7,
       "evasion": 1,
@@ -165,12 +162,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 220,
-        "sat": 0.5,
-        "mode": "colorize",
-        "colorize_strength": 0.4
-      },
       "block_chance": 9
     },
     {
@@ -179,6 +170,7 @@
       "slot": "shield",
       "rarity": "uncommon",
       "tile": "shield_3_round.png",
+      "overlay": "held_boromir",
       "base_type": "round_shield",
       "armor": 7,
       "evasion": 2,
@@ -213,11 +205,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 180,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 15
     },
     {
@@ -226,6 +213,7 @@
       "slot": "shield",
       "rarity": "uncommon",
       "tile": "shield_2_kite.png",
+      "overlay": "held_shield_knight_blue",
       "base_type": "kite_shield",
       "armor": 7,
       "evasion": 2,
@@ -260,11 +248,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 90,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 20
     },
     {
@@ -273,6 +256,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "elven_buckler_1.png",
+      "overlay": "held_buckler_round_2_copper",
       "base_type": "buckler",
       "armor": 10,
       "evasion": 3,
@@ -307,11 +291,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 290,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 8
     },
     {
@@ -320,6 +299,7 @@
       "slot": "shield",
       "rarity": "uncommon",
       "tile": "buckler_2_new.png",
+      "overlay": "held_buckler_spiral",
       "base_type": "buckler",
       "armor": 9,
       "evasion": 3,
@@ -354,11 +334,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 30,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 8
     },
     {
@@ -367,6 +342,7 @@
       "slot": "shield",
       "rarity": "uncommon",
       "tile": "shield_1.png",
+      "overlay": "held_shield_kite_2",
       "base_type": "kite_shield",
       "armor": 9,
       "evasion": 3,
@@ -401,11 +377,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 20
     },
     {
@@ -414,6 +385,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "shield_1_elven.png",
+      "overlay": "held_shield_middle_unicorn",
       "base_type": "round_shield",
       "armor": 14,
       "evasion": 5,
@@ -449,11 +421,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 130,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 15
     },
     {
@@ -462,6 +429,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "dwarven_buckler_1.png",
+      "overlay": "held_shield_round_1_iron",
       "base_type": "buckler",
       "armor": 14,
       "evasion": 5,
@@ -504,7 +472,8 @@
       "name": "Spellward Kite",
       "slot": "shield",
       "rarity": "rare",
-      "tile": "shield_2_new.png",
+      "tile": "shield_2_new_void.png",
+      "overlay": "held_lshield_spiral_void",
       "base_type": "kite_shield",
       "armor": 14,
       "evasion": 5,
@@ -539,11 +508,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 260,
-        "sat": 1.2,
-        "mode": "normal"
-      },
       "block_chance": 20
     },
     {
@@ -552,6 +516,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "large_shield_1_new.png",
+      "overlay": "held_shield_long_red",
       "base_type": "kite_shield",
       "armor": 14,
       "evasion": 5,
@@ -586,11 +551,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 200,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 20
     },
     {
@@ -599,6 +559,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "large_shield_2_new.png",
+      "overlay": "held_shield_long_cross_iron",
       "base_type": "tower_shield",
       "armor": 20,
       "evasion": 7,
@@ -633,11 +594,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 200.0,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 25
     },
     {
@@ -645,7 +601,8 @@
       "name": "Spriggan Shield",
       "slot": "shield",
       "rarity": "epic",
-      "tile": "shield_4_spriggan.png",
+      "tile": "shield_4_spriggan_moss.png",
+      "overlay": "held_shield_spriggan_moss",
       "base_type": "buckler",
       "armor": 22,
       "evasion": 7,
@@ -680,11 +637,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 60,
-        "sat": 1.2,
-        "mode": "normal"
-      },
       "block_chance": 8
     },
     {
@@ -693,6 +645,7 @@
       "slot": "shield",
       "rarity": "epic",
       "tile": "shield_3.png",
+      "overlay": "held_shield_kite_2_void",
       "base_type": "kite_shield",
       "armor": 22,
       "evasion": 7,
@@ -727,12 +680,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.2,
-        "mode": "normal"
-      },
-      "overlay": "shield_dragoncrest",
       "block_chance": 20
     },
     {
@@ -741,6 +688,7 @@
       "slot": "shield",
       "rarity": "epic",
       "tile": "large_shield_3_new.png",
+      "overlay": "held_lshield_gold",
       "base_type": "tower_shield",
       "armor": 22,
       "evasion": 7,
@@ -775,11 +723,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 30.0,
-        "sat": 1.15,
-        "mode": "normal"
-      },
       "block_chance": 25
     },
     {
@@ -787,7 +730,8 @@
       "name": "Phantom Aegis",
       "slot": "shield",
       "rarity": "epic",
-      "tile": "shield_3.png",
+      "tile": "shield_3_rose.png",
+      "overlay": "held_lshield_spiral_rose",
       "base_type": "round_shield",
       "armor": 31,
       "evasion": 10,
@@ -823,12 +767,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 270,
-        "sat": 1.1,
-        "mode": "normal"
-      },
-      "overlay": "shield_phantom_aegis",
       "block_chance": 15
     },
     {
@@ -837,6 +775,7 @@
       "slot": "shield",
       "rarity": "epic",
       "tile": "shield_dd.png",
+      "overlay": "held_shield_skull",
       "base_type": "tower_shield",
       "armor": 31,
       "evasion": 10,
@@ -871,11 +810,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 0.0,
-        "sat": 1.2,
-        "mode": "normal"
-      },
       "block_chance": 25
     },
     {
@@ -884,6 +818,7 @@
       "slot": "shield",
       "rarity": "epic",
       "tile": "shield_of_reflection.png",
+      "overlay": "held_shield_middle_gray",
       "base_type": "kite_shield",
       "armor": 31,
       "evasion": 10,
@@ -918,12 +853,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 200,
-        "sat": 1.0,
-        "mode": "colorize",
-        "colorize_strength": 0.45
-      },
       "block_chance": 20
     },
     {
@@ -932,6 +861,7 @@
       "slot": "shield",
       "rarity": "legendary",
       "tile": "urand_bullseye.png",
+      "overlay": "held_bullseye",
       "base_type": "round_shield",
       "armor": 36,
       "evasion": 12,
@@ -974,6 +904,7 @@
       "slot": "shield",
       "rarity": "legendary",
       "tile": "urand_gong.png",
+      "overlay": "held_gong",
       "base_type": "buckler",
       "armor": 36,
       "evasion": 12,
@@ -1016,6 +947,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "elven_buckler_2.png",
+      "overlay": "held_gil-galad",
       "base_type": "buckler",
       "armor": 10,
       "evasion": 3,
@@ -1050,11 +982,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 110,
-        "sat": 1.2,
-        "mode": "normal"
-      },
       "block_chance": 8
     },
     {
@@ -1062,7 +989,8 @@
       "name": "Dwarven Roundel",
       "slot": "shield",
       "rarity": "rare",
-      "tile": "dwarven_buckler_2.png",
+      "tile": "dwarven_buckler_2_copper.png",
+      "overlay": "held_shield_round_6_copper",
       "base_type": "buckler",
       "armor": 14,
       "evasion": 5,
@@ -1097,11 +1025,6 @@
         "of_warding": 8,
         "of_max_health": 5,
         "of_max_res": 2
-      },
-      "default_tint": {
-        "hue": 30,
-        "sat": 1.1,
-        "mode": "normal"
       },
       "block_chance": 8
     },
@@ -1153,6 +1076,7 @@
       "slot": "shield",
       "rarity": "epic",
       "tile": "shield_dd_scion.png",
+      "overlay": "held_shield_dd_scion",
       "base_type": "tower_shield",
       "armor": 22,
       "evasion": 7,
@@ -1187,11 +1111,6 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "default_tint": {
-        "hue": 280.0,
-        "sat": 1.1,
-        "mode": "normal"
-      },
       "block_chance": 25
     },
     {
@@ -1200,6 +1119,7 @@
       "slot": "shield",
       "rarity": "legendary",
       "tile": "lshield_dd_dk.png",
+      "overlay": "held_shield_large_dd_dk",
       "base_type": "tower_shield",
       "armor": 36,
       "evasion": 12,
@@ -1236,8 +1156,8 @@
         "of_max_res": 2
       },
       "default_tint": {
-        "hue": 320.0,
-        "sat": 1.2,
+        "hue": 0,
+        "sat": 1.0,
         "mode": "shimmer"
       },
       "block_chance": 25
@@ -1248,6 +1168,7 @@
       "slot": "shield",
       "rarity": "legendary",
       "tile": "urand_resistance.png",
+      "overlay": "held_shield_of_resistance",
       "base_type": "kite_shield",
       "armor": 36,
       "evasion": 12,
@@ -1285,13 +1206,7 @@
         "of_max_health": 5,
         "of_max_res": 2
       },
-      "block_chance": 20,
-      "overlay": "urand_gong",
-      "default_tint": {
-        "hue": 110,
-        "sat": 1.2,
-        "mode": "normal"
-      }
+      "block_chance": 20
     },
     {
       "affix_pool": {
@@ -1312,16 +1227,6 @@
       },
       "armor": 10,
       "base_type": "buckler",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.92,
-          0.92,
-          0.96
-        ]
-      },
       "drop_weights": [
         25,
         60,
@@ -1341,7 +1246,8 @@
       "name": "Pale Elven Targe",
       "rarity": "rare",
       "slot": "shield",
-      "tile": "elven_buckler_2.png",
+      "tile": "elven_buckler_2_bone.png",
+      "overlay": "held_shield_round_white_bone",
       "unique": false,
       "block_chance": 8
     },
@@ -1364,16 +1270,6 @@
       },
       "armor": 20,
       "base_type": "tower_shield",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -1393,7 +1289,8 @@
       "name": "Ironclad Tower Shield",
       "rarity": "rare",
       "slot": "shield",
-      "tile": "large_shield_2_new.png",
+      "tile": "large_shield_2_new_obsidian.png",
+      "overlay": "held_shield_long_cross_obsidian",
       "unique": false,
       "recolor_of": "tower_shield",
       "block_chance": 25
@@ -1417,16 +1314,6 @@
       },
       "armor": 31,
       "base_type": "round_shield",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.15,
-          0.13,
-          0.18
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -1447,10 +1334,10 @@
       "item_tier": 5,
       "lore": "Volcanic glass, so don't run a thumb along it to check.",
       "name": "Obsidian Phantom Aegis",
-      "overlay": "shield_phantom_aegis",
       "rarity": "legendary",
       "slot": "shield",
-      "tile": "shield_3.png",
+      "tile": "shield_3_obsidian.png",
+      "overlay": "held_lshield_spiral_obsidian",
       "unique": false,
       "recolor_of": "phantom_aegis",
       "block_chance": 15
@@ -1474,16 +1361,6 @@
       },
       "armor": 22,
       "base_type": "kite_shield",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.95,
-          0.92,
-          0.78
-        ]
-      },
       "drop_weights": [
         0,
         3,
@@ -1503,7 +1380,8 @@
       "name": "Bone Donald's Shield",
       "rarity": "epic",
       "slot": "shield",
-      "tile": "shield_donald.png",
+      "tile": "shield_donald_bone.png",
+      "overlay": "held_shield_donald_bone",
       "unique": false,
       "block_chance": 20
     },
@@ -1527,9 +1405,9 @@
       "armor": 14,
       "base_type": "buckler",
       "default_tint": {
-        "hue": 205.5,
-        "mode": "shimmer",
-        "sat": 0.921
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -1553,7 +1431,8 @@
       "name": "Frostbound Dwarven Roundel",
       "rarity": "epic",
       "slot": "shield",
-      "tile": "dwarven_buckler_2.png",
+      "tile": "dwarven_buckler_2_frost.png",
+      "overlay": "held_shield_round_6_frost",
       "unique": false,
       "recolor_of": "dwarven_buckler_2",
       "block_chance": 8
@@ -1577,16 +1456,6 @@
       },
       "armor": 14,
       "base_type": "round_shield",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.95,
-          0.92,
-          0.78
-        ]
-      },
       "drop_weights": [
         3,
         25,
@@ -1607,7 +1476,8 @@
       "name": "Bone Elven Shield",
       "rarity": "rare",
       "slot": "shield",
-      "tile": "shield_1_elven.png",
+      "tile": "shield_1_elven_bone.png",
+      "overlay": "held_shield_middle_unicorn_bone",
       "unique": false,
       "block_chance": 15
     },
@@ -1630,16 +1500,6 @@
       },
       "armor": 14,
       "base_type": "buckler",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -1660,7 +1520,8 @@
       "name": "Ironclad Dwarven Roundel",
       "rarity": "rare",
       "slot": "shield",
-      "tile": "dwarven_buckler_2.png",
+      "tile": "dwarven_buckler_2_iron.png",
+      "overlay": "held_shield_round_6_iron",
       "unique": false,
       "recolor_of": "dwarven_buckler_2",
       "block_chance": 8
@@ -1670,7 +1531,8 @@
       "name": "Padded Targe",
       "slot": "shield",
       "rarity": "common",
-      "tile": "buckler_2_new.png",
+      "tile": "buckler_2_new_leather.png",
+      "overlay": "held_buckler_spiral_leather",
       "base_type": "buckler",
       "armor": 4,
       "evasion": 4,
@@ -1702,12 +1564,6 @@
         "of_warding": 14,
         "of_max_health": 5,
         "of_max_res": 2
-      },
-      "default_tint": {
-        "hue": 28,
-        "sat": 0.7,
-        "mode": "colorize",
-        "colorize_strength": 0.4
       },
       "block_chance": 8
     },
@@ -2012,6 +1868,132 @@
       "boss_drop": "boss_psyche",
       "biome_pool": [
         "temple"
+      ]
+    },
+    {
+      "id": "driftwood_shield",
+      "name": "Driftwood Shield",
+      "slot": "shield",
+      "rarity": "epic",
+      "tile": "driftwood_shield.png",
+      "base_type": "buckler",
+      "armor": 14,
+      "evasion": 5,
+      "block_chance": 8,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "You can still read half the ship's name.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_ice_puddle",
+        "of_cold_resist"
+      ],
+      "affix_pool": {
+        "of_vitality": 18,
+        "of_max_health": 8,
+        "of_the_bear": 14,
+        "of_warding": 8,
+        "of_might": 10,
+        "of_wisdom": 10,
+        "of_fire_resist": 8,
+        "of_cold_resist": 8,
+        "of_lightning_resist": 8
+      },
+      "boss_drop": "boss_ilsuiw",
+      "biome_pool": [
+        "shoals"
+      ]
+    },
+    {
+      "id": "oven_door",
+      "name": "Oven Door",
+      "slot": "shield",
+      "rarity": "legendary",
+      "tile": "oven_door.png",
+      "base_type": "buckler",
+      "armor": 36,
+      "evasion": 12,
+      "block_chance": 8,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Azrael says the pie needs ten more minutes.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_block_fire",
+        "of_fire_resist"
+      ],
+      "affix_pool": {
+        "of_vitality": 18,
+        "of_max_health": 8,
+        "of_the_bear": 14,
+        "of_warding": 8,
+        "of_might": 10,
+        "of_wisdom": 10,
+        "of_fire_resist": 8,
+        "of_cold_resist": 8,
+        "of_lightning_resist": 8
+      },
+      "boss_drop": "boss_azrael",
+      "biome_pool": [
+        "forge"
+      ]
+    },
+    {
+      "id": "half_an_eggshell",
+      "name": "Half an Eggshell",
+      "slot": "shield",
+      "rarity": "epic",
+      "tile": "half_an_eggshell.png",
+      "base_type": "buckler",
+      "armor": 36,
+      "evasion": 12,
+      "block_chance": 8,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "There's a height chart on the inside.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_big_hit",
+        "of_max_health"
+      ],
+      "affix_pool": {
+        "of_vitality": 18,
+        "of_max_health": 8,
+        "of_the_bear": 14,
+        "of_warding": 8,
+        "of_might": 10,
+        "of_wisdom": 10,
+        "of_fire_resist": 8,
+        "of_cold_resist": 8,
+        "of_lightning_resist": 8
+      },
+      "boss_drop": "boss_tiamat",
+      "biome_pool": [
+        "zot"
       ]
     }
   ]

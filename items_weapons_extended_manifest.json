@@ -3273,9 +3273,9 @@
       "damage_min": 37,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 132.4,
-        "mode": "shimmer",
-        "sat": 0.8
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3299,7 +3299,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.95,
-      "tile": "halberd_1.png",
+      "tile": "halberd_1_jade.png",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "halberd"
@@ -3337,11 +3337,6 @@
       "damage_max": 43,
       "damage_min": 25,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 223.4,
-        "mode": "normal",
-        "sat": 1.048
-      },
       "drop_weights": [
         25,
         60,
@@ -3361,7 +3356,7 @@
       "rarity": "uncommon",
       "slot": "weapon",
       "speed": 0.8,
-      "tile": "quarterstaff_3.png",
+      "tile": "quarterstaff_3_navy.png",
       "unique": false,
       "weapon_class": "2H"
     },
@@ -3397,11 +3392,6 @@
       "damage_max": 80,
       "damage_min": 46,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 290.0,
-        "mode": "normal",
-        "sat": 0.966
-      },
       "drop_weights": [
         25,
         60,
@@ -3424,7 +3414,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 1.15,
-      "tile": "broad_axe_1.png",
+      "tile": "broad_axe_1_void.png",
       "unique": false,
       "weapon_class": "2H"
     },
@@ -3460,11 +3450,6 @@
       "damage_max": 53,
       "damage_min": 29,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 119.0,
-        "mode": "normal",
-        "sat": 0.636
-      },
       "drop_weights": [
         0,
         0,
@@ -3487,7 +3472,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.7,
-      "tile": "spear_3.png",
+      "tile": "spear_3_moss.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "steel_spear"
@@ -3524,11 +3509,6 @@
       "damage_max": 100,
       "damage_min": 57,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 206.0,
-        "mode": "normal",
-        "sat": 1.07
-      },
       "drop_weights": [
         0,
         0,
@@ -3551,7 +3531,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 1.05,
-      "tile": "claymore.png",
+      "tile": "claymore_sky.png",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "claymore"
@@ -3589,9 +3569,9 @@
       "damage_min": 12,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 335.8,
-        "mode": "shimmer",
-        "sat": 0.762
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3615,7 +3595,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.6,
-      "tile": "hammer_2_new.png",
+      "tile": "hammer_2_new_rosegold.png",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "warhammer"
@@ -3653,9 +3633,9 @@
       "damage_min": 34,
       "damage_type": "physical",
       "default_tint": {
-        "hue": 141.1,
-        "mode": "shimmer",
-        "sat": 1.011
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         0,
@@ -3679,7 +3659,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 1.0,
-      "tile": "greatsword_1_new.png",
+      "tile": "greatsword_1_new_jade.png",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "greatsword"
@@ -3717,9 +3697,9 @@
       "damage_min": 12,
       "damage_type": "lightning",
       "default_tint": {
-        "hue": 51.9,
-        "mode": "shimmer",
-        "sat": 0.913
+        "hue": 0,
+        "sat": 1.0,
+        "mode": "shimmer"
       },
       "drop_weights": [
         25,
@@ -3744,7 +3724,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 0.6,
-      "tile": "bullwhip_old.png",
+      "tile": "bullwhip_old_gold.png",
       "unique": false,
       "weapon_class": "1H"
     },
@@ -3780,11 +3760,6 @@
       "damage_max": 194,
       "damage_min": 112,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 211.9,
-        "mode": "normal",
-        "sat": 1.093
-      },
       "drop_weights": [
         0,
         0,
@@ -3807,7 +3782,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 1.15,
-      "tile": "broad_axe_5.png",
+      "tile": "broad_axe_5_sky.png",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "runed_broad_axe"
@@ -3844,11 +3819,6 @@
       "damage_max": 187,
       "damage_min": 104,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 97.4,
-        "mode": "normal",
-        "sat": 0.739
-      },
       "drop_weights": [
         0,
         0,
@@ -3872,7 +3842,7 @@
       "rarity": "epic",
       "slot": "weapon",
       "speed": 1.05,
-      "tile": "bardiche_4.png",
+      "tile": "bardiche_4_moss.png",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "runed_bardiche"
@@ -3909,11 +3879,6 @@
       "damage_max": 112,
       "damage_min": 64,
       "damage_type": "physical",
-      "default_tint": {
-        "hue": 351.3,
-        "mode": "normal",
-        "sat": 1.066
-      },
       "drop_weights": [
         0,
         0,
@@ -3936,7 +3901,7 @@
       "rarity": "rare",
       "slot": "weapon",
       "speed": 1.2,
-      "tile": "giant_club_new.png",
+      "tile": "giant_club_new_blood.png",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "giant_club"
@@ -3946,7 +3911,7 @@
       "name": "Champion's Blade",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "executioner_axe_5.png",
+      "tile": "executioner_axe_5_blood.png",
       "base_type": "executioner_axe",
       "weapon_class": "2H",
       "damage_min": 58,
@@ -3986,7 +3951,7 @@
       "name": "Crusher",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "giant_club_new.png",
+      "tile": "giant_club_new_moss.png",
       "base_type": "giant_club",
       "weapon_class": "2H",
       "damage_min": 65,
@@ -4019,11 +3984,6 @@
         "of_finesse": 10,
         "of_damage": 10,
         "of_brawler": 9
-      },
-      "default_tint": {
-        "hue": 25,
-        "sat": 0.9,
-        "mode": "normal"
       }
     },
     {
@@ -4031,7 +3991,7 @@
       "name": "Raider's Hand-Axe",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "hand_axe_3.png",
+      "tile": "hand_axe_3_iron.png",
       "base_type": "hand_axe",
       "weapon_class": "1H",
       "damage_min": 26,
@@ -4063,11 +4023,6 @@
         "of_sharpness": 10,
         "of_finesse": 10,
         "of_brawler": 5
-      },
-      "default_tint": {
-        "hue": 100,
-        "sat": 0.7,
-        "mode": "normal"
       }
     },
     {
@@ -4315,11 +4270,11 @@
       "name": "Sigmund's Sickle",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "scythe_3.png",
+      "tile": "scythe_3_obsidian.png",
       "base_type": "scythe",
       "weapon_class": "2H",
-      "damage_min": 6,
-      "damage_max": 12,
+      "damage_min": 14,
+      "damage_max": 24,
       "damage_type": "physical",
       "speed": 0.7,
       "item_tier": 1,
@@ -4359,11 +4314,11 @@
       "name": "Blork's Pickaxe",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "ankus.png",
+      "tile": "ankus_iron.png",
       "base_type": "mace",
       "weapon_class": "1H",
-      "damage_min": 7,
-      "damage_max": 11,
+      "damage_min": 14,
+      "damage_max": 24,
       "damage_type": "physical",
       "speed": 0.7,
       "item_tier": 1,
@@ -4401,11 +4356,11 @@
       "name": "Ilsuiw's Mermaid Trident",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "spear_3.png",
+      "tile": "spear_3_teal.png",
       "base_type": "spear",
       "weapon_class": "1H",
-      "damage_min": 12,
-      "damage_max": 18,
+      "damage_min": 29,
+      "damage_max": 53,
       "damage_type": "physical",
       "speed": 0.7,
       "item_tier": 3,
@@ -4448,7 +4403,7 @@
       "name": "Frostgrim",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "battle_axe_3.png",
+      "tile": "battle_axe_3_frost.png",
       "base_type": "battle_axe",
       "weapon_class": "2H",
       "damage_min": 60,
@@ -4484,11 +4439,6 @@
         "of_executioner": 10,
         "of_brawler": 12,
         "of_cryomancer": 35
-      },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -4496,7 +4446,7 @@
       "name": "Glacial Bardiche",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "bardiche_4.png",
+      "tile": "bardiche_4_frost.png",
       "base_type": "bardiche",
       "weapon_class": "2H",
       "damage_min": 95,
@@ -4532,11 +4482,6 @@
         "of_executioner": 12,
         "of_brawler": 14,
         "of_cryomancer": 38
-      },
-      "default_tint": {
-        "hue": 205,
-        "sat": 1.0,
-        "mode": "normal"
       }
     },
     {
@@ -4544,7 +4489,7 @@
       "name": "Rime Spear",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "spear_5.png",
+      "tile": "spear_5_frost.png",
       "base_type": "spear",
       "weapon_class": "1H",
       "damage_min": 50,
@@ -4581,11 +4526,6 @@
         "of_executioner": 10,
         "of_brawler": 14,
         "of_cryomancer": 40
-      },
-      "default_tint": {
-        "hue": 195,
-        "sat": 1.05,
-        "mode": "normal"
       }
     },
     {
@@ -4593,7 +4533,7 @@
       "name": "Viper Lance",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "spear_3.png",
+      "tile": "spear_3_venom.png",
       "base_type": "spear",
       "weapon_class": "1H",
       "damage_min": 45,
@@ -4628,11 +4568,6 @@
         "of_executioner": 10,
         "of_brawler": 14,
         "of_pestcaller": 38
-      },
-      "default_tint": {
-        "hue": 95,
-        "sat": 1.1,
-        "mode": "normal"
       }
     },
     {
@@ -4640,7 +4575,7 @@
       "name": "Scourgevine",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "bullwhip_old.png",
+      "tile": "bullwhip_old_venom.png",
       "base_type": "whip",
       "weapon_class": "1H",
       "damage_min": 50,
@@ -4677,11 +4612,6 @@
         "of_executioner": 10,
         "of_brawler": 13,
         "of_pestcaller": 40
-      },
-      "default_tint": {
-        "hue": 105,
-        "sat": 1.15,
-        "mode": "normal"
       }
     },
     {
@@ -4689,7 +4619,7 @@
       "name": "Lava Pit Anvil",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "mace_3_new.png",
+      "tile": "mace_3_new_ember.png",
       "base_type": "great_mace",
       "weapon_class": "2H",
       "damage_min": 90,
@@ -4775,7 +4705,8 @@
       "name": "Copper Wand",
       "slot": "weapon",
       "rarity": "common",
-      "tile": "casters/wand_copper.png",
+      "tile": "casters/wand_copper_copper.png",
+      "overlay": "held_rod_ruby_old_copper",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 4,
@@ -4790,11 +4721,6 @@
         0,
         0
       ],
-      "default_tint": {
-        "hue": 18.0,
-        "sat": 0.8,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "fire"
       ],
@@ -4829,11 +4755,6 @@
         10,
         0
       ],
-      "default_tint": {
-        "hue": 50.0,
-        "sat": 0.85,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "lightning"
       ],
@@ -4849,7 +4770,8 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_damage"
-      ]
+      ],
+      "overlay": "held_rod_moon_old"
     },
     {
       "id": "silver_wand",
@@ -4871,11 +4793,6 @@
         25,
         10
       ],
-      "default_tint": {
-        "hue": 200.0,
-        "sat": 0.4,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "cold"
       ],
@@ -4892,14 +4809,16 @@
       "implicit_affixes": [
         "of_damage",
         "of_quickcast"
-      ]
+      ],
+      "overlay": "held_rod_aries_new"
     },
     {
       "id": "ash_staff",
       "name": "Ash Staff",
       "slot": "weapon",
       "rarity": "common",
-      "tile": "casters/staff_1.png",
+      "tile": "casters/staff_1_leather.png",
+      "overlay": "staff_1_leather",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 8,
@@ -4914,11 +4833,6 @@
         0,
         0
       ],
-      "default_tint": {
-        "hue": 30.0,
-        "sat": 0.6,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Apprentice issue. The last apprentice carved a rude word near the top.",
@@ -4936,7 +4850,8 @@
       "name": "Iron Staff",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "casters/staff_3.png",
+      "tile": "casters/staff_3_iron.png",
+      "overlay": "staff_3_iron",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 14,
@@ -4951,11 +4866,6 @@
         25,
         10
       ],
-      "default_tint": {
-        "hue": 220.0,
-        "sat": 0.35,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": true,
       "lore": "For wizards who have run out of mana and patience.",
@@ -4977,7 +4887,8 @@
       "name": "Elder Staff",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "casters/staff_7.png",
+      "tile": "casters/staff_7_void.png",
+      "overlay": "staff_7_void",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 18,
@@ -4992,11 +4903,6 @@
         35,
         25
       ],
-      "default_tint": {
-        "hue": 280.0,
-        "sat": 0.55,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": true,
       "lore": "The school that made it has been a pond for two hundred years.",
@@ -5035,11 +4941,6 @@
         10,
         0
       ],
-      "default_tint": {
-        "hue": 50.0,
-        "sat": 0.5,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "holy"
       ],
@@ -5055,14 +4956,15 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_zealot"
-      ]
+      ],
+      "overlay": "held_rod_ruby_new"
     },
     {
       "id": "gold_sceptre",
       "name": "Gilded Sceptre",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "casters/sceptre_2.png",
+      "tile": "casters/sceptre_2_gold.png",
       "base_type": "sceptre",
       "weapon_class": "caster",
       "damage_min": 10,
@@ -5077,11 +4979,6 @@
         25,
         10
       ],
-      "default_tint": {
-        "hue": 45.0,
-        "sat": 1.0,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "holy"
       ],
@@ -5098,7 +4995,8 @@
       "implicit_affixes": [
         "of_zealot",
         "of_damage"
-      ]
+      ],
+      "overlay": "held_sceptre_gold"
     },
     {
       "id": "ornate_sceptre",
@@ -5120,11 +5018,6 @@
         35,
         25
       ],
-      "default_tint": {
-        "hue": 40.0,
-        "sat": 0.85,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "holy"
       ],
@@ -5145,7 +5038,8 @@
         "of_zealot",
         "of_damage",
         "of_might"
-      ]
+      ],
+      "overlay": "held_rod_blue_new"
     },
     {
       "id": "scrying_orb",
@@ -5167,11 +5061,6 @@
         0,
         0
       ],
-      "default_tint": {
-        "hue": 200.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "cold"
       ],
@@ -5186,14 +5075,15 @@
         "of_frost": 24,
         "of_cryomancer": 24
       },
-      "enchant_chance": 0.1
+      "enchant_chance": 0.1,
+      "overlay": "held_orb_pink"
     },
     {
       "id": "shadow_orb",
       "name": "Shadow Orb",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "casters/orb_2.png",
+      "tile": "casters/orb_2_violet.png",
       "base_type": "orb",
       "weapon_class": "caster",
       "damage_min": 5,
@@ -5208,11 +5098,6 @@
         25,
         10
       ],
-      "default_tint": {
-        "hue": 290.0,
-        "sat": 0.75,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "You can see the back of your own head in it.",
@@ -5230,7 +5115,8 @@
       "implicit_affixes": [
         "of_arcane_pool",
         "of_wisdom"
-      ]
+      ],
+      "overlay": "held_orb_violet"
     },
     {
       "id": "crystal_orb_caster",
@@ -5252,11 +5138,6 @@
         35,
         25
       ],
-      "default_tint": {
-        "hue": 200.0,
-        "sat": 0.5,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "lightning"
       ],
@@ -5279,7 +5160,8 @@
         "of_arcane_pool",
         "of_wisdom",
         "of_quickcast"
-      ]
+      ],
+      "overlay": "held_orb_indigo"
     },
     {
       "id": "dogeared_tome",
@@ -5301,11 +5183,6 @@
         0,
         0
       ],
-      "default_tint": {
-        "hue": 30.0,
-        "sat": 0.6,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Three people have made notes in it, and they don't get on.",
@@ -5315,7 +5192,8 @@
         "of_arcane_flow": 14,
         "of_arcane_pool": 12
       },
-      "enchant_chance": 0.1
+      "enchant_chance": 0.1,
+      "overlay": "held_book_teal"
     },
     {
       "id": "indigo_tome",
@@ -5337,11 +5215,6 @@
         10,
         0
       ],
-      "default_tint": {
-        "hue": 270.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The library has written to you about this.",
@@ -5353,7 +5226,8 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_wisdom"
-      ]
+      ],
+      "overlay": "held_book_navy"
     },
     {
       "id": "necronomicon",
@@ -5375,11 +5249,6 @@
         25,
         10
       ],
-      "default_tint": {
-        "hue": 0.0,
-        "sat": 0.0,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Bound in leather. The leather has a tattoo.",
@@ -5394,14 +5263,16 @@
       "implicit_affixes": [
         "of_wisdom",
         "of_damage"
-      ]
+      ],
+      "overlay": "held_book_black"
     },
     {
       "id": "sif_muna_index",
       "name": "Sif Muna's Index",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/tome_dogeared.png",
+      "tile": "casters/tome_dogeared_void.png",
+      "overlay": "held_book_teal_void",
       "base_type": "tome_focus",
       "weapon_class": "caster",
       "damage_min": 8,
@@ -5409,11 +5280,6 @@
       "speed": 0.55,
       "damage_type": "arcane",
       "item_tier": 4,
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "drop_weights": [
@@ -5448,7 +5314,7 @@
       "name": "Olgreb's Death Wand",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/wand_copper.png",
+      "tile": "casters/wand_copper_venom.png",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 6,
@@ -5456,11 +5322,6 @@
       "speed": 0.5,
       "damage_type": "poison",
       "item_tier": 4,
-      "default_tint": {
-        "hue": 110.0,
-        "sat": 0.85,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "poison"
       ],
@@ -5490,14 +5351,16 @@
         "of_pestcaller": 26
       },
       "enchant_chance": 0.0,
-      "unique": true
+      "unique": true,
+      "overlay": "held_rod_emerald_old"
     },
     {
       "id": "brand_of_the_storm",
       "name": "Stormbrand",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/sceptre_4.png",
+      "tile": "casters/sceptre_4_storm.png",
+      "overlay": "held_rod_blue_new_storm",
       "base_type": "sceptre",
       "weapon_class": "caster",
       "damage_min": 12,
@@ -5505,11 +5368,6 @@
       "speed": 0.65,
       "damage_type": "lightning",
       "item_tier": 4,
-      "default_tint": {
-        "hue": 230.0,
-        "sat": 0.95,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "lightning"
       ],
@@ -5546,7 +5404,8 @@
       "name": "Frostbinder's Staff",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/staff_7.png",
+      "tile": "casters/staff_7_frost.png",
+      "overlay": "staff_7_frost",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 18,
@@ -5554,11 +5413,6 @@
       "speed": 0.85,
       "damage_type": "cold",
       "item_tier": 5,
-      "default_tint": {
-        "hue": 195.0,
-        "sat": 0.85,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "cold"
       ],
@@ -5596,7 +5450,7 @@
       "name": "Gehenna's Reach",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/orb_crystal.png",
+      "tile": "casters/orb_crystal_ember.png",
       "base_type": "orb",
       "weapon_class": "caster",
       "damage_min": 8,
@@ -5604,11 +5458,6 @@
       "speed": 0.5,
       "damage_type": "fire",
       "item_tier": 4,
-      "default_tint": {
-        "hue": 10.0,
-        "sat": 1.0,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "fire"
       ],
@@ -5639,14 +5488,16 @@
         "of_pyromancer": 26
       },
       "enchant_chance": 0.0,
-      "unique": true
+      "unique": true,
+      "overlay": "held_orb_ember"
     },
     {
       "id": "apprentice_primer",
       "name": "Apprentice's Primer",
       "slot": "weapon",
       "rarity": "common",
-      "tile": "casters/tome_parchment.png",
+      "tile": "casters/tome_parchment_void.png",
+      "overlay": "held_book_yellow_dim_void",
       "base_type": "tome_focus",
       "weapon_class": "caster",
       "damage_min": 3,
@@ -5661,11 +5512,6 @@
         0,
         0
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The margins are full of corrections, all in the same nervous handwriting.",
@@ -5685,7 +5531,8 @@
       "name": "Runed Wand",
       "slot": "weapon",
       "rarity": "uncommon",
-      "tile": "casters/wand_glass.png",
+      "tile": "casters/wand_glass_void.png",
+      "overlay": "held_rod_blue_old_void",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 6,
@@ -5700,11 +5547,6 @@
         10,
         0
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The runes light up when it's pointed at someone, which spoils the surprise.",
@@ -5728,7 +5570,8 @@
       "name": "Lancer's Grimoire",
       "slot": "weapon",
       "rarity": "rare",
-      "tile": "casters/tome_purple.png",
+      "tile": "casters/tome_purple_void.png",
+      "overlay": "tome_purple_void",
       "base_type": "tome_focus",
       "weapon_class": "caster",
       "damage_min": 6,
@@ -5743,11 +5586,6 @@
         25,
         10
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Every page is a single spell, written over and over until it held.",
@@ -5770,7 +5608,8 @@
       "name": "Magus Staff",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "casters/staff_5.png",
+      "tile": "casters/staff_5_violet.png",
+      "overlay": "staff_5_violet",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 17,
@@ -5785,11 +5624,6 @@
         35,
         25
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Leave it by the door overnight and the milk goes off.",
@@ -5813,7 +5647,8 @@
       "name": "Codex Arcanum",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "casters/tome_glittering.png",
+      "tile": "casters/tome_glittering_void.png",
+      "overlay": "tome_glittering_void",
       "base_type": "tome_focus",
       "weapon_class": "caster",
       "damage_min": 11,
@@ -5828,11 +5663,6 @@
         25,
         40
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "It has notes on you.",
@@ -5856,7 +5686,7 @@
       "name": "Spellbreaker",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "greatsword_4.png",
+      "tile": "greatsword_4_void.png",
       "base_type": "greatsword",
       "weapon_class": "2H",
       "damage_min": 82,
@@ -5871,11 +5701,6 @@
         15,
         40
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Made for cutting wizards out of their wards, like oysters.",
@@ -5902,7 +5727,8 @@
       "name": "The Unwritten Page",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/tome_unwritten.png",
+      "tile": "casters/tome_unwritten_violet.png",
+      "overlay": "held_book_white_violet",
       "base_type": "tome_focus",
       "weapon_class": "caster",
       "damage_min": 5,
@@ -5917,11 +5743,6 @@
         0,
         0
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Blank on both sides. Wizards are terrified of it.",
@@ -5946,7 +5767,7 @@
       "name": "Voidsplitter",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "claymore_3.png",
+      "tile": "claymore_3_void.png",
       "base_type": "greatsword",
       "weapon_class": "2H",
       "damage_min": 60,
@@ -5961,11 +5782,6 @@
         12,
         30
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": true,
       "lore": "Too heavy to lift, so its owners learned to think it across the room.",
@@ -5993,7 +5809,8 @@
       "name": "Mirrorward Codex",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/tome_mirror.png",
+      "tile": "casters/tome_mirror_violet.png",
+      "overlay": "held_book_slate_violet",
       "base_type": "tome_focus",
       "weapon_class": "caster",
       "damage_min": 12,
@@ -6008,11 +5825,6 @@
         0,
         30
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Every page is polished silver, so spells read themselves back to the caster.",
@@ -6037,7 +5849,8 @@
       "name": "Battle Wand",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "casters/wand_silver.png",
+      "tile": "casters/wand_silver_frost.png",
+      "overlay": "held_rod_aries_new_frost",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 30,
@@ -6052,11 +5865,6 @@
         35,
         25
       ],
-      "default_tint": {
-        "hue": 200.0,
-        "sat": 0.4,
-        "mode": "colorize"
-      },
       "flavor_tags": [
         "cold"
       ],
@@ -6084,7 +5892,8 @@
       "name": "Duelist Wand",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "casters/wand_glass.png",
+      "tile": "casters/wand_glass_violet.png",
+      "overlay": "held_rod_blue_old_violet",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 45,
@@ -6099,11 +5908,6 @@
         10,
         35
       ],
-      "default_tint": {
-        "hue": 275.0,
-        "sat": 0.7,
-        "mode": "colorize"
-      },
       "flavor_tags": [],
       "two_handed": false,
       "lore": "Ten paces, turn, and don't bother with the ten paces.",
@@ -6499,6 +6303,216 @@
       "boss_drop": "boss_grum",
       "biome_pool": [
         "orc"
+      ]
+    },
+    {
+      "id": "guards_truncheon",
+      "name": "Guard's Truncheon",
+      "slot": "weapon",
+      "rarity": "legendary",
+      "tile": "guards_truncheon.png",
+      "base_type": "mace",
+      "weapon_class": "1H",
+      "damage_min": 52,
+      "damage_max": 90,
+      "speed": 0.8,
+      "damage_type": "physical",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "Frederick's whole interview was seeing who could lift it.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_fourth_blow",
+        "of_might"
+      ],
+      "affix_pool": {
+        "of_might": 22,
+        "of_sharpness": 16,
+        "of_crit": 14,
+        "of_haste": 10,
+        "of_executioner": 10,
+        "of_damage": 10,
+        "of_brawler": 8
+      },
+      "boss_drop": "boss_frederick",
+      "biome_pool": [
+        "vaults"
+      ]
+    },
+    {
+      "id": "borrowed_wand",
+      "name": "Borrowed Wand",
+      "slot": "weapon",
+      "rarity": "legendary",
+      "tile": "borrowed_wand.png",
+      "base_type": "wand",
+      "weapon_class": "caster",
+      "damage_min": 30,
+      "damage_max": 50,
+      "speed": 0.6,
+      "damage_type": "arcane",
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "There's a library stamp on the handle. It was due in March.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_wild_ground",
+        "of_wisdom"
+      ],
+      "affix_pool": {
+        "of_wisdom": 22,
+        "of_damage": 18,
+        "of_resonance": 14,
+        "of_quickcast": 12,
+        "of_lingering": 10,
+        "of_arcane_pool": 1,
+        "of_arcane_flow": 1
+      },
+      "boss_drop": "boss_enchantress",
+      "biome_pool": [
+        "elf"
+      ]
+    },
+    {
+      "id": "ice_pick",
+      "name": "Ice Pick",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "ice_pick.png",
+      "base_type": "mace",
+      "weapon_class": "1H",
+      "damage_min": 71,
+      "damage_max": 118,
+      "speed": 0.65,
+      "damage_type": "physical",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "For getting in. There's a different one for getting out.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_crit_shatter",
+        "of_crit"
+      ],
+      "affix_pool": {
+        "of_might": 22,
+        "of_sharpness": 16,
+        "of_crit": 14,
+        "of_haste": 10,
+        "of_executioner": 10,
+        "of_damage": 10,
+        "of_brawler": 8
+      },
+      "boss_drop": "boss_antaeus",
+      "biome_pool": [
+        "glacier"
+      ]
+    },
+    {
+      "id": "royal_spoon",
+      "name": "Royal Spoon",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "royal_spoon.png",
+      "base_type": "mace",
+      "weapon_class": "1H",
+      "damage_min": 71,
+      "damage_max": 118,
+      "speed": 0.65,
+      "damage_type": "physical",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The knife from the same set dissolved.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_hit_poison",
+        "of_might"
+      ],
+      "affix_pool": {
+        "of_might": 22,
+        "of_sharpness": 16,
+        "of_crit": 14,
+        "of_haste": 10,
+        "of_executioner": 10,
+        "of_damage": 10,
+        "of_brawler": 8
+      },
+      "boss_drop": "boss_royal_jelly",
+      "biome_pool": [
+        "slime"
+      ]
+    },
+    {
+      "id": "toasting_fork",
+      "name": "Toasting Fork",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "toasting_fork.png",
+      "base_type": "spear",
+      "weapon_class": "1H",
+      "damage_min": 60,
+      "damage_max": 110,
+      "speed": 0.65,
+      "damage_type": "physical",
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Pandemonium does a very good crumpet.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_crit_fire",
+        "of_embers"
+      ],
+      "affix_pool": {
+        "of_might": 22,
+        "of_sharpness": 16,
+        "of_crit": 14,
+        "of_haste": 10,
+        "of_executioner": 10,
+        "of_damage": 10,
+        "of_brawler": 8
+      },
+      "boss_drop": "boss_cerebov",
+      "biome_pool": [
+        "pandemonium"
       ]
     }
   ]

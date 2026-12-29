@@ -102,7 +102,8 @@
       "name": "Battered Skullcap",
       "slot": "helm",
       "rarity": "common",
-      "tile": "cap_1.png",
+      "tile": "cap_1_battered.png",
+      "overlay": "head_brown_gold_leather",
       "base_type": "skullcap",
       "armor": 4,
       "evasion": 3,
@@ -142,7 +143,7 @@
       "name": "Leather Cap",
       "slot": "helm",
       "rarity": "common",
-      "tile": "cap_2.png",
+      "tile": "cap_1.png",
       "base_type": "cap",
       "armor": 3,
       "evasion": 4,
@@ -175,7 +176,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_brown_gold"
     },
     {
       "id": "iron_skullcap",
@@ -215,14 +217,15 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_iron_1"
     },
     {
       "id": "padded_coif",
       "name": "Padded Coif",
       "slot": "helm",
       "rarity": "uncommon",
-      "tile": "cap_jester.png",
+      "tile": "cap_2.png",
       "base_type": "cap",
       "armor": 4,
       "evasion": 3,
@@ -258,7 +261,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "overlay": "helm_padded_coif"
+      "overlay": "head_coif_darkred"
     },
     {
       "id": "plumed_helm",
@@ -301,14 +304,15 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_plume_pink"
     },
     {
       "id": "ranger_hood",
       "name": "Ranger's Hood",
       "slot": "helm",
       "rarity": "uncommon",
-      "tile": "hat_1.png",
+      "tile": "cap_2_green.png",
       "base_type": "hood",
       "armor": 4,
       "evasion": 3,
@@ -343,7 +347,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_hood_green"
     },
     {
       "id": "kettle_helm",
@@ -385,7 +390,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_wing_silver"
     },
     {
       "id": "crested_helm",
@@ -428,7 +434,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_iron_2"
     },
     {
       "id": "elven_helm",
@@ -471,7 +478,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_elven_brown"
     },
     {
       "id": "etched_helm",
@@ -514,7 +522,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_fhelm_gray_3"
     },
     {
       "id": "knights_helm",
@@ -558,12 +567,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 220,
-        "sat": 0.6,
-        "mode": "colorize",
-        "colorize_strength": 0.35
-      }
+      "overlay": "head_iron_3"
     },
     {
       "id": "visored_basinet",
@@ -606,12 +610,6 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      },
-      "default_tint": {
-        "hue": 200,
-        "sat": 0.7,
-        "mode": "colorize",
-        "colorize_strength": 0.4
       }
     },
     {
@@ -656,7 +654,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_wizard_lavender"
     },
     {
       "id": "champion_helm",
@@ -700,7 +699,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_isildur"
     },
     {
       "id": "warlords_visor",
@@ -744,7 +744,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_full_black"
     },
     {
       "id": "spectres_cowl",
@@ -787,7 +788,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_wizard_bluegold"
     },
     {
       "id": "dragonbone_helm",
@@ -830,7 +832,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_fhelm_gray_3"
     },
     {
       "id": "ego_etched_great_helm",
@@ -875,11 +878,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 50,
-        "sat": 1.1,
-        "mode": "normal"
-      }
+      "overlay": "head_yellow_wing"
     },
     {
       "id": "kings_diadem",
@@ -924,14 +923,15 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_crown_ruby"
     },
     {
       "id": "crystal_crown",
       "name": "Crystal Crown",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "helmet_art_2.png",
+      "tile": "urand_dyrovepreva_old.png",
       "base_type": "crown",
       "armor": 21,
       "evasion": 16,
@@ -968,14 +968,15 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_dyrovepreva_old"
     },
     {
       "id": "halo_of_ascension",
       "name": "Ascendant Halo",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "helmet_art_3.png",
+      "tile": "urand_eternal_torment.png",
       "base_type": "crown",
       "armor": 21,
       "evasion": 16,
@@ -1013,7 +1014,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_eternal_torment"
     },
     {
       "id": "hat_of_pondering",
@@ -1058,7 +1060,8 @@
         "of_thrift": 2,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_wizard_navy"
     },
     {
       "id": "cornuthaum",
@@ -1102,7 +1105,8 @@
         "of_thrift": 2,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_cone_blue"
     },
     {
       "id": "helm_of_the_dragon",
@@ -1147,11 +1151,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 30,
-        "sat": 1.2,
-        "mode": "normal"
-      }
+      "overlay": "head_dragon_blue"
     },
     {
       "id": "crown_of_dyrovepreva",
@@ -1196,7 +1196,8 @@
         "of_thrift": 6,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_dyrovepreva_new"
     },
     {
       "id": "helm_of_high_council",
@@ -1242,11 +1243,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 45,
-        "sat": 1.2,
-        "mode": "normal"
-      }
+      "overlay": "head_wizard_lightgreen"
     },
     {
       "id": "jesters_cap",
@@ -1290,7 +1287,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "overlay": "helm_jesters_cap"
+      "overlay": "head_clown_2"
     },
     {
       "id": "green_mask",
@@ -1333,7 +1330,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_helm_green"
     },
     {
       "id": "ego_visor",
@@ -1377,11 +1375,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 180,
-        "sat": 1.1,
-        "mode": "normal"
-      }
+      "overlay": "head_plume_gilt"
     },
     {
       "id": "ego_thane",
@@ -1426,12 +1420,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 280,
-        "sat": 1.1,
-        "mode": "colorize",
-        "colorize_strength": 0.35
-      }
+      "overlay": "head_helm_green"
     },
     {
       "id": "ego_warden",
@@ -1475,11 +1464,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 0,
-        "sat": 1.1,
-        "mode": "normal"
-      }
+      "overlay": "head_cheek_red"
     },
     {
       "id": "wizard_hat_2",
@@ -1523,7 +1508,8 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      }
+      },
+      "overlay": "head_wizard_jade"
     },
     {
       "id": "etheric_cage",
@@ -1567,12 +1553,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "overlay": "urand_pondering_new",
-      "default_tint": {
-        "hue": 270,
-        "sat": 1.0,
-        "mode": "normal"
-      }
+      "overlay": "head_etheric_cage"
     },
     {
       "affix_pool": {
@@ -1598,11 +1579,6 @@
       },
       "armor": 10,
       "base_type": "hood",
-      "default_tint": {
-        "hue": 282.6,
-        "mode": "normal",
-        "sat": 0.66
-      },
       "drop_weights": [
         0,
         0,
@@ -1625,7 +1601,8 @@
       "name": "Shadowed Green Mask",
       "rarity": "rare",
       "slot": "helm",
-      "tile": "green_mask.png",
+      "tile": "green_mask_dusk.png",
+      "overlay": "head_helm_green_dusk",
       "unique": false,
       "recolor_of": "green_mask"
     },
@@ -1649,16 +1626,6 @@
       },
       "armor": 7,
       "base_type": "helmet",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.55,
-          0.58,
-          0.62
-        ]
-      },
       "drop_weights": [
         0,
         0,
@@ -1681,7 +1648,8 @@
       "slot": "helm",
       "tile": "helmet_2_etched.png",
       "unique": false,
-      "recolor_of": "etched_helm"
+      "recolor_of": "etched_helm",
+      "overlay": "head_fhelm_gray_3"
     },
     {
       "affix_pool": {
@@ -1705,16 +1673,6 @@
       },
       "armor": 10,
       "base_type": "wizard_hat",
-      "default_tint": {
-        "hue": 0.0,
-        "mode": "colorize",
-        "sat": 1.0,
-        "target_rgb": [
-          0.95,
-          0.92,
-          0.78
-        ]
-      },
       "drop_weights": [
         3,
         25,
@@ -1736,15 +1694,16 @@
       "name": "Bone Wizard's Hat",
       "rarity": "rare",
       "slot": "helm",
-      "tile": "wizard_hat_1.png",
-      "unique": false
+      "tile": "wizard_hat_1_bone.png",
+      "unique": false,
+      "overlay": "head_wizard_bone"
     },
     {
       "id": "minotaur_horn_helm",
       "name": "Horn-Bound Helm",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "crested_helmet.png",
+      "tile": "helmet_4.png",
       "base_type": "great_helm",
       "armor": 14,
       "evasion": 4,
@@ -1775,18 +1734,15 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 25,
-        "sat": 1.0,
-        "mode": "normal"
-      }
+      "overlay": "head_horn_gray"
     },
     {
       "id": "tengu_skystriker_helm",
       "name": "Sky-Striker Beak Helm",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "plumed_helmet.png",
+      "tile": "plumed_helmet_sky.png",
+      "overlay": "head_plume_pink_sky",
       "base_type": "helmet",
       "armor": 9,
       "evasion": 11,
@@ -1814,11 +1770,6 @@
         "of_thrift": 1,
         "of_item_rarity": 5,
         "of_growth": 4
-      },
-      "default_tint": {
-        "hue": 200,
-        "sat": 0.9,
-        "mode": "normal"
       }
     },
     {
@@ -1826,7 +1777,7 @@
       "name": "Ashen Crown",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "helmet_art_3.png",
+      "tile": "helmet_4_ashen.png",
       "base_type": "crown",
       "armor": 8,
       "evasion": 8,
@@ -1858,11 +1809,7 @@
         "of_growth": 4,
         "of_fire_resist": 18
       },
-      "default_tint": {
-        "hue": 0,
-        "sat": 0.0,
-        "mode": "normal"
-      }
+      "overlay": "head_black_horn_2"
     },
     {
       "id": "psyche_holy_censer",
@@ -1902,14 +1849,15 @@
       "boss_drop": "boss_psyche",
       "biome_pool": [
         "temple"
-      ]
+      ],
+      "overlay": "head_brown_gold"
     },
     {
       "id": "tiamat_five_heads",
       "name": "Tiamat's Five Heads",
       "slot": "helm",
       "rarity": "legendary",
-      "tile": "crested_helmet.png",
+      "tile": "urand_dragonmask_tiamat.png",
       "base_type": "helm",
       "armor": 12,
       "evasion": 4,
@@ -1944,14 +1892,15 @@
       "boss_drop": "boss_tiamat",
       "biome_pool": [
         "zot"
-      ]
+      ],
+      "overlay": "head_dragon_violet"
     },
     {
       "id": "gargoyle_basalt_visor",
       "name": "Basalt Visor",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "helmet_4_visor.png",
+      "tile": "helmet_4_visor_basalt.png",
       "base_type": "helmet",
       "armor": 18,
       "evasion": 6,
@@ -1988,18 +1937,14 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 0,
-        "sat": 0.0,
-        "mode": "normal"
-      }
+      "overlay": "head_full_black"
     },
     {
       "id": "crypt_bone_helm",
       "name": "Bone Chamber Helm",
       "slot": "helm",
       "rarity": "legendary",
-      "tile": "helm_crested.png",
+      "tile": "helmet_4.png",
       "base_type": "helm",
       "item_tier": 5,
       "flavor_tags": [
@@ -2031,14 +1976,15 @@
         "of_dark_resist": 16,
         "of_arcane_resist": 16
       },
-      "vault_drop": "crypt_bone_chamber_5x5"
+      "vault_drop": "crypt_bone_chamber_5x5",
+      "overlay": "head_horn_evil"
     },
     {
       "id": "erolcha_wildwood_helm",
       "name": "Erolcha's Wildwood Helm",
       "slot": "helm",
       "rarity": "legendary",
-      "tile": "elven_leather_helm.png",
+      "tile": "elven_leather_helm_green.png",
       "base_type": "helm",
       "armor": 5,
       "evasion": 8,
@@ -2069,15 +2015,11 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 105.0,
-        "sat": 0.85,
-        "mode": "colorize"
-      },
       "boss_drop": "boss_erolcha",
       "biome_pool": [
         "forest"
-      ]
+      ],
+      "overlay": "head_feather_green"
     },
     {
       "id": "shattered_prism_crown",
@@ -2114,7 +2056,7 @@
       "name": "Siphoning Diadem",
       "slot": "helm",
       "rarity": "legendary",
-      "tile": "helmet_art_2.png",
+      "tile": "helmet_art_1_violet.png",
       "base_type": "crown",
       "armor": 21,
       "evasion": 16,
@@ -2153,11 +2095,7 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 200,
-        "sat": 1.2,
-        "mode": "normal"
-      }
+      "overlay": "head_crown_violet"
     },
     {
       "id": "community_tentacled_topper",
@@ -2208,7 +2146,7 @@
         "sat": 1,
         "mode": "normal"
       },
-      "overlay": "helmet_4_visor"
+      "overlay": "head_clown_2"
     },
     {
       "id": "community_punk_pop_cap_of_redemption",
@@ -2294,7 +2232,8 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "inn_find": "mimic"
+      "inn_find": "mimic",
+      "overlay": "head_wizard_navy"
     },
     {
       "id": "inn_crown",
@@ -2345,7 +2284,8 @@
       "name": "Mason's Cap",
       "slot": "helm",
       "rarity": "rare",
-      "tile": "helmet_2.png",
+      "tile": "helmet_2_stone.png",
+      "overlay": "head_wing_silver_stone",
       "base_type": "helmet",
       "armor": 7,
       "evasion": 2,
@@ -2381,11 +2321,6 @@
         "of_thrift": 3,
         "of_item_rarity": 5,
         "of_growth": 4
-      },
-      "default_tint": {
-        "hue": 30.0,
-        "sat": 0.35,
-        "mode": "colorize"
       },
       "encounter": "jorgrun"
     },
@@ -2472,6 +2407,88 @@
       "boss_drop": "boss_blork",
       "biome_pool": [
         "mines"
+      ]
+    },
+    {
+      "id": "the_second_head",
+      "name": "The Second Head",
+      "slot": "helm",
+      "rarity": "epic",
+      "tile": "the_second_head.png",
+      "base_type": "helm",
+      "armor": 10,
+      "evasion": 7,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "It looks behind you.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_poison_death",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_vitality": 18,
+        "of_max_health": 8,
+        "of_the_bear": 14,
+        "of_warding": 8,
+        "of_might": 10,
+        "of_wisdom": 10,
+        "of_fire_resist": 8,
+        "of_cold_resist": 8,
+        "of_lightning_resist": 8
+      },
+      "boss_drop": "boss_lernaean",
+      "biome_pool": [
+        "swamp"
+      ]
+    },
+    {
+      "id": "beekeepers_veil",
+      "name": "Beekeeper's Veil",
+      "slot": "helm",
+      "rarity": "epic",
+      "tile": "beekeepers_veil.png",
+      "base_type": "helm",
+      "armor": 10,
+      "evasion": 7,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "There's one on the inside.",
+      "drop_weights": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "uq_crowd_guard",
+        "of_vitality"
+      ],
+      "affix_pool": {
+        "of_vitality": 18,
+        "of_max_health": 8,
+        "of_the_bear": 14,
+        "of_warding": 8,
+        "of_might": 10,
+        "of_wisdom": 10,
+        "of_fire_resist": 8,
+        "of_cold_resist": 8,
+        "of_lightning_resist": 8
+      },
+      "boss_drop": "boss_queen_bee",
+      "biome_pool": [
+        "hive"
       ]
     }
   ]
