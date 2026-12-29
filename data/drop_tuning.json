@@ -15,7 +15,13 @@
   "enchant": {
     "global_chance_mult": 1.0,
     "combo_chance": 0.30,
-    "_doc": "global_chance_mult scales every item's authored enchant_chance \u2014 set to 0 to disable enchant rolls globally; set to 2 to double everything. combo_chance is the secondary roll AFTER the first enchant lands; if it fires + the resulting pair has a registered combo, both flavors are replaced by the compound."
+    "tier_floor": [0.0, 0.0, 0.0, 0.25, 0.25],
+    "unique_floor": [0.0, 0.0, 0.0, 0.10, 0.10],
+    "_doc": "global_chance_mult scales every item's authored enchant_chance \u2014 set to 0 to disable enchant rolls globally; set to 2 to double everything. combo_chance is the secondary roll AFTER the first enchant lands; if it fires + the resulting pair has a registered combo, both flavors are replaced by the compound. tier_floor and unique_floor are the least chance an ordinary item and a unique have at T1-T5."
+  },
+  "uniques": {
+    "weight_mult": 0.4,
+    "_doc": "Scales every unique's drop weight against ordinary items of the same slot and rarity. 1.0 = as authored. Boss sets are not affected."
   },
   "holographic": {
     "chance": 0.005,
@@ -26,85 +32,86 @@
     "_doc": "Per-tier \u00d7 floor-band rarity weights consumed by loot_factory.gd::roll_rarity (Beat-2 \u00a72.A wires consumption \u2014 Beat-1 \u00a71.I authors the data). Each entry is [common, uncommon, rare, epic, legendary] weight at that source tier \u00d7 floor band. Beat-2 wiring also applies boss_step (boss kills bump rarity by N tiers) / elite_step / trash_ceiling (trash mobs cap at this rarity). Source: balance_pass_2026-06-11 A7-pool-001/002/004 + synthesis \u00a72.4.",
     "T1": {
       "1-3": [
-        30,
-        50,
-        15,
-        4,
-        1
+        32,
+        65,
+        3,
+        0,
+        0
       ],
       "4-6": [
-        25,
-        45,
-        22,
-        6,
-        2
+        30,
+        67,
+        3,
+        0,
+        0
       ]
     },
     "T2": {
       "1-3": [
-        22,
-        38,
-        28,
-        9,
-        3
+        24,
+        43,
+        31,
+        2,
+        0
       ],
       "4-6": [
         18,
-        32,
-        30,
-        14,
-        6
+        40,
+        39,
+        3,
+        0
       ]
     },
     "T3": {
       "1-3": [
-        15,
-        28,
-        30,
-        18,
-        9
+        14,
+        32,
+        41,
+        12,
+        1
       ],
       "4-6": [
-        10,
-        22,
-        30,
-        22,
-        16
+        8,
+        27,
+        47,
+        17,
+        1
       ]
     },
     "T4": {
       "1-3": [
-        8,
+        0,
         18,
-        28,
+        54,
         24,
-        22
+        4
       ],
       "4-6": [
-        4,
+        0,
         12,
-        24,
-        28,
-        32
+        53,
+        29,
+        6
       ]
     },
     "T5": {
       "1-3": [
-        3,
-        10,
-        32,
-        35,
-        20
+        0,
+        0,
+        40,
+        49,
+        11
       ],
       "4-6": [
         0,
-        6,
-        34,
-        38,
-        22
+        0,
+        32,
+        54,
+        14
       ]
     },
     "boss_step": 1,
+    "boss_chest_step_chance": 0.4,
     "elite_step": 0,
     "trash_ceiling": "uncommon"
   }

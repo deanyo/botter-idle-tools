@@ -119,6 +119,14 @@ const SLIDERS = [
       { key: "combo_chance",       label: "Combo chance",     min: 0, max: 0.50, step: 0.005, fmt: "pct1" },
     ],
   },
+  // Uniques
+  { section: "uniques",
+    title: "Uniques",
+    doc: "Scales every unique's drop weight against ordinary items of the same slot and rarity. 1.0 keeps the authored weights. Boss sets are not affected.",
+    rows: [
+      { key: "weight_mult", label: "Unique weight ×", min: 0, max: 2.0, step: 0.05, fmt: "x" },
+    ],
+  },
   // Holographic item finish
   { section: "holographic",
     title: "Holographic item finish",
@@ -135,6 +143,7 @@ const DEFAULTS = {
   meta_rarity: { primal_chance: 0.001, ancient_chance: 0.011 },
   quality:     { tail_weight_mult: 1.0, low_quality_tail_mult: 1.0, high_quality_tail_mult: 1.0 },
   enchant:     { global_chance_mult: 1.0, combo_chance: 0.03 },
+  uniques:     { weight_mult: 1.0 },
   holographic: { chance: 0.005, stat_bonus_pct: 5.0 },
 };
 
