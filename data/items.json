@@ -27502,6 +27502,278 @@
 			}
 		},
 		{
+			"id": "spell_paladin",
+			"name": "High Horse",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/high_horse.png",
+			"base_type": "spell_paladin",
+			"primary_stat": "dex",
+			"damage_min": 56,
+			"damage_max": 70,
+			"damage_type": "holy",
+			"spell_cooldown": 18.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"holy"
+			],
+			"lore": "He won't come down.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_aura_crew",
+			"name": "Skeleton Crew",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/skeleton_crew.png",
+			"base_type": "spell_aura_crew",
+			"primary_stat": "str",
+			"damage_min": 8,
+			"damage_max": 13,
+			"damage_type": "dark",
+			"spell_cooldown": 5.2,
+			"item_tier": 1,
+			"flavor_tags": [
+				"dark"
+			],
+			"lore": "Understaffed, and it shows.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_cold_reception",
+			"name": "Cold Reception",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/cold_reception.png",
+			"base_type": "spell_cold_reception",
+			"primary_stat": "str",
+			"damage_min": 27,
+			"damage_max": 34,
+			"damage_type": "cold",
+			"spell_cooldown": 20.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"cold"
+			],
+			"lore": "He was like this at the wedding, too.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_aura_sparks",
+			"name": "Loose Connection",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/loose_connection.png",
+			"base_type": "spell_aura_sparks",
+			"primary_stat": "int",
+			"damage_min": 4,
+			"damage_max": 6,
+			"damage_type": "lightning",
+			"spell_cooldown": 5.2,
+			"item_tier": 1,
+			"flavor_tags": [
+				"lightning"
+			],
+			"lore": "It works if you hold it a certain way.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_beeline",
+			"name": "Beeline",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/beeline.png",
+			"base_type": "spell_beeline",
+			"primary_stat": "dex",
+			"damage_min": 10,
+			"damage_max": 14,
+			"damage_type": "poison",
+			"spell_cooldown": 11.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"poison"
+			],
+			"lore": "Nobody has ever told them to go round.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_elephant",
+			"name": "The Elephant in the Room",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/elephant.png",
+			"base_type": "spell_elephant",
+			"primary_stat": "str",
+			"damage_min": 27,
+			"damage_max": 34,
+			"damage_type": "arcane",
+			"spell_cooldown": 24.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"arcane"
+			],
+			"lore": "Nobody wants to be the first to mention it.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_meteor",
+			"name": "Space Heater",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/space_heater.png",
+			"base_type": "spell_meteor",
+			"primary_stat": "int",
+			"damage_min": 33,
+			"damage_max": 41,
+			"damage_type": "fire",
+			"spell_cooldown": 34.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"fire"
+			],
+			"lore": "Not for indoor use.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
+			"id": "spell_iceberg",
+			"name": "Tip of the Iceberg",
+			"slot": "spell",
+			"rarity": "common",
+			"tile": "spells/icons/iceberg.png",
+			"base_type": "spell_iceberg",
+			"primary_stat": "int",
+			"damage_min": 108,
+			"damage_max": 132,
+			"damage_type": "cold",
+			"spell_cooldown": 34.0,
+			"item_tier": 1,
+			"flavor_tags": [
+				"cold"
+			],
+			"lore": "There is more where that came from.",
+			"drop_weights": [
+				30,
+				30,
+				30,
+				30,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [],
+			"affix_pool": {
+				"of_damage": 10,
+				"of_crit": 10,
+				"of_quickcast": 10,
+				"of_resonance": 10
+			}
+		},
+		{
 			"id": "inn_cheese",
 			"name": "The Rat's Cheese",
 			"slot": "amulet",

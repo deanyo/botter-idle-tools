@@ -1497,6 +1497,211 @@
 			"trail_flavor": "fire",
 			"icon": "fire_imp.png",
 			"per": "per fireball"
+		},
+		"spell_paladin": {
+			"shape": "rider",
+			"tags": [
+				"cast",
+				"area",
+				"ground"
+			],
+			"shape_params": {
+				"radius_base": 2.6
+			},
+			"school": "holy",
+			"blurb": "A centaur paladin gallops a ring round the thickest crowd, trampling whoever is in his way for half damage. When the ring closes, light strikes everyone inside it and the floor is left hallowed.",
+			"cooldown": 18.0,
+			"damage": 46,
+			"element": "holy",
+			"mana_cost": 10,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "holy",
+			"icon": "high_horse.png",
+			"per": "per lap"
+		},
+		"spell_aura_crew": {
+			"shape": "aura",
+			"tags": [
+				"aura",
+				"area",
+				"ground"
+			],
+			"shape_params": {
+				"radius_base": 2.6
+			},
+			"school": "dark",
+			"blurb": "Stays on while its mana is reserved. Three skulls circle you. Every 1.5 seconds they bite the three nearest enemies and leave cursed ground under them.",
+			"cooldown": 5.2,
+			"damage": 7,
+			"element": "dark",
+			"mana_cost": 3,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 3,
+			"trail_flavor": "dark",
+			"icon": "skeleton_crew.png",
+			"aura_id": "crew",
+			"reservation": 10,
+			"per": "every 1.5s"
+		},
+		"spell_cold_reception": {
+			"shape": "giant",
+			"tags": [
+				"cast",
+				"area",
+				"duration",
+				"many"
+			],
+			"shape_params": {
+				"radius_base": 2.0,
+				"lifetime_base": 6.0
+			},
+			"school": "cold",
+			"blurb": "A frost giant lands on the thickest crowd. For 6 seconds he picks up enemies, freezes them solid and throws them at each other, for half damage to everyone they land on. Anyone too big to lift gets a boulder of ice instead. Then he pounds the floor, hitting everything around him and leaving ice.",
+			"cooldown": 20.0,
+			"damage": 22,
+			"element": "cold",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "cold",
+			"icon": "cold_reception.png"
+		},
+		"spell_aura_sparks": {
+			"shape": "aura",
+			"tags": [
+				"aura",
+				"area"
+			],
+			"shape_params": {
+				"radius_base": 3.2
+			},
+			"school": "lightning",
+			"blurb": "Stays on while its mana is reserved. Every 3 seconds two balls of lightning fly out with a live wire between them and swing it once round you. It hits and shocks everyone it crosses, twice.",
+			"cooldown": 5.2,
+			"damage": 3,
+			"element": "lightning",
+			"mana_cost": 3,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 4,
+			"trail_flavor": "lightning",
+			"icon": "loose_connection.png",
+			"aura_id": "sparks",
+			"reservation": 10,
+			"per": "per hit"
+		},
+		"spell_beeline": {
+			"shape": "bees",
+			"tags": [
+				"cast",
+				"projectile",
+				"ground"
+			],
+			"shape_params": {
+				"bees": 5
+			},
+			"school": "poison",
+			"blurb": "Five bees fly through the longest line of enemies, turn round and fly back. Each stings everyone it passes, both ways. They leave poisoned ground where they turn.",
+			"cooldown": 11.0,
+			"damage": 9,
+			"element": "poison",
+			"mana_cost": 8,
+			"primary_stat": "dex",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 7,
+			"trail_flavor": "poison",
+			"icon": "beeline.png",
+			"per": "per sting"
+		},
+		"spell_elephant": {
+			"shape": "stamper",
+			"tags": [
+				"cast",
+				"area",
+				"ground"
+			],
+			"shape_params": {
+				"radius_base": 2.4
+			},
+			"school": "arcane",
+			"blurb": "An elephant drops onto the thickest crowd and stamps three times, shoving aside whoever is next to it. The floor is left covered in runes, where reactions hit 50% harder.",
+			"cooldown": 24.0,
+			"damage": 22,
+			"element": "",
+			"mana_cost": 10,
+			"primary_stat": "str",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 6,
+			"trail_flavor": "wisdom",
+			"icon": "elephant.png",
+			"per": "per stamp"
+		},
+		"spell_meteor": {
+			"shape": "skyfall",
+			"tags": [
+				"cast",
+				"projectile",
+				"area",
+				"duration"
+			],
+			"shape_params": {
+				"figure": "meteor",
+				"count": 3,
+				"radius_base": 1.9,
+				"size": 1.4,
+				"burns": 6.0
+			},
+			"school": "fire",
+			"blurb": "Three burning rocks fall out of the sky, one after another, each on the thickest crowd the last one missed. They leave the floor on fire for 6 seconds.",
+			"cooldown": 34.0,
+			"damage": 28,
+			"element": "fire",
+			"mana_cost": 14,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "fire",
+			"icon": "space_heater.png",
+			"per": "per rock"
+		},
+		"spell_iceberg": {
+			"shape": "skyfall",
+			"tags": [
+				"cast",
+				"projectile",
+				"area",
+				"ground"
+			],
+			"shape_params": {
+				"figure": "iceberg",
+				"count": 1,
+				"radius_base": 3.0,
+				"size": 1.7,
+				"freeze": 2.0
+			},
+			"school": "cold",
+			"blurb": "An iceberg falls out of the sky onto the thickest crowd, freezing everyone it hits for 2 seconds and leaving a wide sheet of ice.",
+			"cooldown": 34.0,
+			"damage": 90,
+			"element": "cold",
+			"mana_cost": 14,
+			"primary_stat": "int",
+			"projectile": "",
+			"projectile_speed": 0.0,
+			"range_cells": 8,
+			"trail_flavor": "cold",
+			"icon": "iceberg.png"
 		}
 	},
 	"_notes_shape_params": "`shape_params` carries the per-archetype knobs its shape's _fire_* body reads. Before S3 these were magic numbers hardcoded in 25 near-duplicate fire bodies; a new archetype is now a JSON entry, not a new function."
