@@ -1103,6 +1103,114 @@
       "biome_pool": [
         "abyss"
       ]
+    },
+    {
+      "id": "couriers_cloak",
+      "name": "Courier's Cloak",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "couriers_cloak.png",
+      "base_type": "cloak",
+      "armor": 4,
+      "evasion": 22,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "The pockets are full of other people's letters.",
+      "drop_weights": [
+        0,
+        0,
+        10,
+        35,
+        35
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_swiftness",
+        "of_haste",
+        "of_finesse"
+      ]
+    },
+    {
+      "id": "admirals_cloak",
+      "name": "Admiral's Cloak",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "admirals_cloak.png",
+      "base_type": "cloak",
+      "armor": 5,
+      "evasion": 32,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The lining is a chart of a sea with no coast.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        14,
+        70
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_the_cat",
+        "of_finesse",
+        "of_regen"
+      ]
+    },
+    {
+      "id": "dragonskin_cloak",
+      "name": "Dragonskin Cloak",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "dragonskin_cloak.png",
+      "base_type": "cloak",
+      "armor": 8,
+      "evasion": 28,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Itches wherever a scale was sewn on backwards.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        14,
+        70
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_the_bear",
+        "of_vitality",
+        "of_regen"
+      ]
+    },
+    {
+      "id": "coronation_cloak",
+      "name": "Coronation Cloak",
+      "slot": "cloak",
+      "rarity": "epic",
+      "tile": "cloak_4_blood.png",
+      "base_type": "cloak",
+      "armor": 5,
+      "evasion": 32,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Hired for the day, eleven kings ago.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        14,
+        70
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_the_cat",
+        "of_the_bear",
+        "of_wisdom"
+      ]
     }
   ]
 }

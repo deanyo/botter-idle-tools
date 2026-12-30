@@ -1115,6 +1115,33 @@
       "biome_pool": [
         "glacier"
       ]
+    },
+    {
+      "id": "league_boots",
+      "name": "Seven-League Boots",
+      "slot": "boots",
+      "rarity": "epic",
+      "tile": "boots_2_jackboots_obsidian.png",
+      "base_type": "leather_boots",
+      "armor": 16,
+      "evasion": 21,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Six and a half, since they were resoled.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        14,
+        70
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_haste",
+        "of_the_cat",
+        "of_swiftness"
+      ]
     }
   ]
 }
