@@ -807,6 +807,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_wet_arc",
 				"of_storms"
 			]
 		},
@@ -838,6 +839,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_bleeders",
 				"of_lifesteal",
 				"of_bloodletting"
 			]
@@ -869,6 +871,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_ice_burst",
 				"of_frost",
 				"of_finesse"
 			]
@@ -960,6 +963,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_finish",
 				"of_shadows",
 				"of_might"
 			]
@@ -992,6 +996,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_dazzle",
 				"of_embers",
 				"of_haste"
 			]
@@ -1023,6 +1028,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_burn_stacks",
 				"of_pyromancer",
 				"of_embers",
 				"of_lifesteal"
@@ -1055,6 +1061,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_hates_dead",
 				"of_devotion",
 				"of_might"
 			]
@@ -1087,6 +1094,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_health_cast",
 				"of_shadows",
 				"of_lifesteal"
 			]
@@ -1148,6 +1156,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_poison_spreads",
 				"of_venom",
 				"of_pestcaller",
 				"of_lingering_pestilence"
@@ -1179,6 +1188,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_four_songs",
 				"of_echoes",
 				"of_finesse"
 			]
@@ -1208,6 +1218,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_giant_killer",
 				"of_haste",
 				"of_first_strike",
 				"of_finesse"
@@ -1240,6 +1251,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_through_fire",
 				"of_embers",
 				"of_executioner"
 			]
@@ -1301,6 +1313,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_raises",
 				"of_shadows",
 				"of_lifesteal"
 			]
@@ -1333,6 +1346,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_blood_shield",
 				"of_lifesteal"
 			]
 		},
@@ -1363,6 +1377,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_dragon_slayer",
 				"of_kingslayer",
 				"of_might",
 				"of_executioner"
@@ -10875,8 +10890,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "champion",
 			"implicit_affixes": [
+				"uq_elites",
 				"of_sharpness",
 				"of_berserker"
 			],
@@ -11089,8 +11104,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "primal",
 			"implicit_affixes": [
+				"uq_sleep",
 				"of_might",
 				"of_hunter"
 			],
@@ -11198,8 +11213,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "demon",
 			"implicit_affixes": [
+				"uq_brand",
 				"of_embers",
 				"of_pyromancer"
 			],
@@ -11438,8 +11453,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "raider",
 			"implicit_affixes": [
+				"uq_notches",
 				"of_might",
 				"of_plunder"
 			],
@@ -11600,8 +11615,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "small",
 			"implicit_affixes": [
+				"uq_quiet",
 				"of_finesse",
 				"of_crit"
 			],
@@ -11712,8 +11727,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.03,
-			"requires_innate_tag": "vampiric",
 			"implicit_affixes": [
+				"uq_poison_stacks",
 				"of_lifesteal"
 			],
 			"affix_pool": {
@@ -11757,8 +11772,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "fae",
 			"implicit_affixes": [
+				"uq_third_twice",
 				"of_haste"
 			],
 			"affix_pool": {
@@ -12007,6 +12022,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_breaks_ground",
 				"of_might",
 				"of_sharpness"
 			],
@@ -13101,7 +13117,7 @@
 			"name": "Bridgekeeper's Warhammer",
 			"slot": "weapon",
 			"rarity": "legendary",
-			"tile": "hammer_3.png",
+			"tile": "hammer_3_ember.png",
 			"base_type": "great_mace",
 			"weapon_class": "2H",
 			"damage_min": 126,
@@ -13117,12 +13133,13 @@
 				0,
 				0,
 				0,
-				0,
-				0
+				4,
+				22
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_fourth_smash",
 				"of_might",
 				"of_kingslayer"
 			],
@@ -13137,8 +13154,7 @@
 				"of_brawler": 7,
 				"of_embers": 14,
 				"of_pyromancer": 14
-			},
-			"vault_drop": "forge_lava_bridge_7x3"
+			}
 		},
 		{
 			"id": "glacier_shrine_amulet",
@@ -14099,6 +14115,7 @@
 			],
 			"lore": "The gods read the whole library. You get the index.",
 			"implicit_affixes": [
+				"uq_longest_cooldown",
 				"of_damage",
 				"of_quickcast",
 				"of_thrift"
@@ -14143,6 +14160,7 @@
 			],
 			"lore": "Olgreb couldn't read, so somebody has drawn a little skull on the dangerous end.",
 			"implicit_affixes": [
+				"uq_poison_jumps",
 				"of_pestcaller",
 				"of_venom",
 				"of_lingering_pestilence"
@@ -14189,6 +14207,7 @@
 			],
 			"lore": "Struck by lightning on the anvil, and the smith took the rest of the week off.",
 			"implicit_affixes": [
+				"uq_fifth_lightning",
 				"of_thundercaller",
 				"of_storms",
 				"of_chainspark"
@@ -14234,6 +14253,7 @@
 			],
 			"lore": "She wintered on the glacier in a summer dress and asked for the window open.",
 			"implicit_affixes": [
+				"uq_ice_stays",
 				"of_cryomancer",
 				"of_frost",
 				"of_resonance"
@@ -14279,6 +14299,7 @@
 			],
 			"lore": "Point it away from curtains.",
 			"implicit_affixes": [
+				"uq_burning_spells",
 				"of_pyromancer",
 				"of_embers",
 				"of_lifesteal"
@@ -14583,6 +14604,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_gambler",
 				"of_crit",
 				"of_executioner",
 				"of_damage",
@@ -14702,6 +14724,7 @@
 			"speed": 0.7,
 			"weapon_class": "1H",
 			"implicit_affixes": [
+				"uq_self_fire",
 				"of_haste",
 				"of_embers",
 				"of_crit",
@@ -18001,6 +18024,7 @@
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
 				"uq_odd_flock",
+				"uq_pig",
 				"of_wisdom"
 			],
 			"affix_pool": {

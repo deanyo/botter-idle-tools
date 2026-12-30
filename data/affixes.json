@@ -11003,6 +11003,1062 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_third_twice",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Wisp-Lance",
+			"stat": "ue_third_twice",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_breaks_ground",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Blork's Pickaxe",
+			"stat": "ue_breaks_ground",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_notches",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Notches",
+			"stat": "ue_notches",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_poison_stacks",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Splintered Tooth",
+			"stat": "ue_poison_stacks",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_brand",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Hellsigil",
+			"stat": "ue_brand",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_quiet",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Quiet Road",
+			"stat": "ue_quiet",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_elites",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Champion",
+			"stat": "ue_elites",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_sleep",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Pillow",
+			"stat": "ue_sleep",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_longest_cooldown",
+			"family": "unique",
+			"kind": "pct",
+			"name": "The Index",
+			"stat": "ue_longest_cooldown",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_poison_jumps",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Death Wand",
+			"stat": "ue_poison_jumps",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_fifth_lightning",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Stormbrand",
+			"stat": "ue_fifth_lightning",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_burning_spells",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Gehenna's Reach",
+			"stat": "ue_burning_spells",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_self_fire",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Gary's Mistake",
+			"stat": "ue_self_fire",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_wet_arc",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Arc Blade",
+			"stat": "ue_wet_arc",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_bleeders",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Bloodbane",
+			"stat": "ue_bleeders",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ice_burst",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Chilly Death",
+			"stat": "ue_ice_burst",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_finish",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Doom Knight",
+			"stat": "ue_finish",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_dazzle",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Dawn",
+			"stat": "ue_dazzle",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_burn_stacks",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Firestarter",
+			"stat": "ue_burn_stacks",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_hates_dead",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Crusade",
+			"stat": "ue_hates_dead",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_health_cast",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Majin-Bo",
+			"stat": "ue_health_cast",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_poison_spreads",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Scourge",
+			"stat": "ue_poison_spreads",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_four_songs",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Four Songs",
+			"stat": "ue_four_songs",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_giant_killer",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Spriggan's Knife",
+			"stat": "ue_giant_killer",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_through_fire",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Cerebov's Blade",
+			"stat": "ue_through_fire",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_raises",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Zonguldrok's Dead",
+			"stat": "ue_raises",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_blood_shield",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Vampire's Tooth",
+			"stat": "ue_blood_shield",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_dragon_slayer",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Wyrmbane",
+			"stat": "ue_dragon_slayer",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_fourth_smash",
+			"family": "unique",
+			"kind": "flag",
+			"name": "The Fourth Question",
+			"stat": "ue_fourth_smash",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ice_stays",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Frostbinder",
+			"stat": "ue_ice_stays",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_gambler",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Gambler's Edge",
+			"stat": "ue_gambler",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_pig",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Swineherd",
+			"stat": "ue_pig",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",
