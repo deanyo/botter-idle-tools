@@ -13950,7 +13950,7 @@
 			"name": "Scrying Orb",
 			"slot": "weapon",
 			"rarity": "common",
-			"tile": "casters/orb_1.png",
+			"tile": "casters/orb_crystal_ice.png",
 			"base_type": "orb",
 			"weapon_class": "caster",
 			"damage_min": 3,
@@ -13971,7 +13971,7 @@
 			"two_handed": false,
 			"lore": "Shows you what's about to hit you, a second before it does.",
 			"enchant_chance": 0.1,
-			"overlay": "held_orb_pink"
+			"overlay": "held_orb_ice"
 		},
 		{
 			"id": "shadow_orb",
@@ -19024,7 +19024,8 @@
 			"boss_drop": "boss_enchantress",
 			"biome_pool": [
 				"elf"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "unfinished_enchantment",
