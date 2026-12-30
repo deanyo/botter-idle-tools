@@ -18179,7 +18179,9 @@
 			"speed": 0.55,
 			"damage_type": "lightning",
 			"item_tier": 3,
-			"flavor_tags": [],
+			"flavor_tags": [
+				"lightning"
+			],
 			"lore": "From the only burnt tree in the wood.",
 			"drop_weights": [
 				0,

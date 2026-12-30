@@ -9422,7 +9422,7 @@
 			"id": "uq_way_out",
 			"family": "unique",
 			"kind": "flag",
-			"name": "Way Out",
+			"name": "Out the Window",
 			"stat": "ue_dodge_charge",
 			"applies_to": [
 				"any"
