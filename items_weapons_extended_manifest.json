@@ -4390,6 +4390,171 @@
         "of_might",
         "of_sharpness"
       ]
+    },
+    {
+      "id": "winged_sceptre",
+      "name": "Winged Sceptre",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "casters/winged_sceptre.png",
+      "base_type": "sceptre",
+      "weapon_class": "caster",
+      "damage_min": 19,
+      "damage_max": 30,
+      "speed": 0.7,
+      "damage_type": "holy",
+      "item_tier": 5,
+      "drop_weights": [
+        0,
+        0,
+        5,
+        25,
+        40
+      ],
+      "flavor_tags": [
+        "holy"
+      ],
+      "two_handed": false,
+      "lore": "It has tried to leave twice.",
+      "enchant_chance": 0.1,
+      "implicit_affixes": [
+        "of_zealot",
+        "of_damage",
+        "of_might"
+      ],
+      "overlay": "held_winged_sceptre"
+    },
+    {
+      "id": "ruby_sceptre",
+      "name": "Ruby Sceptre",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "casters/ruby_sceptre.png",
+      "base_type": "sceptre",
+      "weapon_class": "caster",
+      "damage_min": 19,
+      "damage_max": 30,
+      "speed": 0.7,
+      "damage_type": "fire",
+      "item_tier": 5,
+      "drop_weights": [
+        0,
+        0,
+        5,
+        25,
+        40
+      ],
+      "flavor_tags": [
+        "fire"
+      ],
+      "two_handed": false,
+      "lore": "The rubies are warm enough to do toast.",
+      "enchant_chance": 0.1,
+      "implicit_affixes": [
+        "of_pyromancer",
+        "of_damage",
+        "of_might"
+      ],
+      "overlay": "held_ruby_sceptre"
+    },
+    {
+      "id": "old_kings_sceptre",
+      "name": "Old King's Sceptre",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "casters/old_kings_sceptre.png",
+      "base_type": "sceptre",
+      "weapon_class": "caster",
+      "damage_min": 19,
+      "damage_max": 30,
+      "speed": 0.7,
+      "damage_type": "dark",
+      "item_tier": 5,
+      "drop_weights": [
+        0,
+        0,
+        5,
+        25,
+        40
+      ],
+      "flavor_tags": [
+        "dark"
+      ],
+      "two_handed": false,
+      "lore": "That's him on the end.",
+      "enchant_chance": 0.1,
+      "implicit_affixes": [
+        "of_nightcaller",
+        "of_damage",
+        "of_might"
+      ],
+      "overlay": "held_old_kings_sceptre"
+    },
+    {
+      "id": "sun_orb",
+      "name": "Sun Orb",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "casters/orb_crystal_ice_gold.png",
+      "overlay": "held_light_yellow",
+      "base_type": "orb",
+      "weapon_class": "caster",
+      "damage_min": 10,
+      "damage_max": 16,
+      "speed": 0.5,
+      "damage_type": "holy",
+      "item_tier": 5,
+      "drop_weights": [
+        0,
+        0,
+        5,
+        25,
+        40
+      ],
+      "flavor_tags": [
+        "holy"
+      ],
+      "two_handed": false,
+      "lore": "Keep it in a sock at night.",
+      "enchant_chance": 0.1,
+      "implicit_affixes": [
+        "of_arcane_pool",
+        "of_wisdom",
+        "of_quickcast"
+      ]
+    },
+    {
+      "id": "glacier_rune",
+      "name": "Glacier Rune",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "casters/glacier_rune.png",
+      "base_type": "orb",
+      "weapon_class": "caster",
+      "damage_min": 10,
+      "damage_max": 16,
+      "speed": 0.5,
+      "damage_type": "cold",
+      "item_tier": 5,
+      "drop_weights": [
+        0,
+        0,
+        5,
+        25,
+        40
+      ],
+      "flavor_tags": [
+        "cold"
+      ],
+      "two_handed": false,
+      "lore": "It came out of the ice with a hand still attached.",
+      "enchant_chance": 0.1,
+      "implicit_affixes": [
+        "of_arcane_pool",
+        "of_wisdom",
+        "of_quickcast"
+      ],
+      "overlay": "held_glacier_rune"
     }
   ]
 }

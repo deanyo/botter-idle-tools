@@ -1583,6 +1583,9 @@
     "held_book_white_violet.png",
     "held_book_yellow_dim.png",
     "held_book_yellow_dim_void.png",
+    "held_glacier_rune.png",
+    "held_light_yellow.png",
+    "held_old_kings_sceptre.png",
     "held_orb_ember.png",
     "held_orb_ice.png",
     "held_orb_indigo.png",
@@ -1599,7 +1602,9 @@
     "held_rod_ruby_new.png",
     "held_rod_ruby_old.png",
     "held_rod_ruby_old_copper.png",
+    "held_ruby_sceptre.png",
     "held_sceptre_gold.png",
+    "held_winged_sceptre.png",
     "ice_pick.png",
     "inn_bottle.png",
     "inn_brick.png",
@@ -2125,12 +2130,16 @@
     "winter_pelt.png"
   ],
   "res://assets/tiles/items/casters/": [
+    "glacier_rune.png",
+    "old_kings_sceptre.png",
     "orb_1.png",
     "orb_2.png",
     "orb_2_violet.png",
     "orb_crystal.png",
     "orb_crystal_ember.png",
     "orb_crystal_ice.png",
+    "orb_crystal_ice_gold.png",
+    "ruby_sceptre.png",
     "sceptre_0.png",
     "sceptre_2.png",
     "sceptre_2_gold.png",
@@ -2167,7 +2176,8 @@
     "wand_glass_violet.png",
     "wand_glass_void.png",
     "wand_silver.png",
-    "wand_silver_frost.png"
+    "wand_silver_frost.png",
+    "winged_sceptre.png"
   ],
   "res://assets/tiles/items/currency/": [
     "affix_shard.png",
