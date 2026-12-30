@@ -14534,6 +14534,303 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_bottle",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Ten Knocks",
+			"stat": "ue_bottle",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_brick",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Loose Brick",
+			"stat": "ue_brick",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_nimble",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Nimble",
+			"stat": "ue_nimble",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_swap",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Fair Swap",
+			"stat": "ue_swap",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_lunch",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Packed Lunch",
+			"stat": "ue_lunch",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_song",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Two Verses",
+			"stat": "ue_song",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_humming",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Same Tune",
+			"stat": "ue_humming",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_soup",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Gone Cold",
+			"stat": "ue_soup",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_change",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Loose Change",
+			"stat": "ue_change",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",

@@ -16870,6 +16870,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_bottle",
 				"of_crit",
 				"of_sharpness"
 			],
@@ -16912,7 +16913,8 @@
 				"of_avarice": 5,
 				"of_swiftness": 4
 			},
-			"inn_find": "dog"
+			"inn_find": "dog",
+			"overlay": "inn_boots"
 		},
 		{
 			"id": "inn_brick",
@@ -16939,6 +16941,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_brick",
 				"of_might",
 				"of_sharpness"
 			],
@@ -17019,6 +17022,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_soup",
 				"of_cold_resist",
 				"of_lingering"
 			],
@@ -17050,6 +17054,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_song",
 				"of_multicast",
 				"of_wisdom"
 			],
@@ -17082,6 +17087,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_change",
 				"of_plunder",
 				"of_avarice"
 			],
@@ -17112,6 +17118,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_nimble",
 				"of_haste",
 				"of_finesse"
 			],
@@ -17167,6 +17174,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_swap",
 				"of_venom",
 				"of_finesse"
 			],
@@ -17225,6 +17233,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_lunch",
 				"of_lifesteal",
 				"of_might"
 			],
@@ -17361,6 +17370,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_humming",
 				"of_arcane_flow",
 				"of_wisdom"
 			],
