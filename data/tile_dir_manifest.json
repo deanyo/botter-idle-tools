@@ -1031,6 +1031,7 @@
     "helmet_3_old.png",
     "helmet_4.png",
     "helmet_4_ashen.png",
+    "helmet_4_bone.png",
     "helmet_4_visor.png",
     "helmet_4_visor_basalt.png",
     "helmet_5.png",
@@ -1828,6 +1829,7 @@
     "head_helm_green_dusk.png",
     "head_hood_green.png",
     "head_horn_evil.png",
+    "head_horn_evil_bone.png",
     "head_horn_gray.png",
     "head_iron_1.png",
     "head_iron_2.png",
@@ -2131,6 +2133,16 @@
   "res://assets/tiles/items/currency/": [
     "affix_shard.png",
     "essence.png"
+  ],
+  "res://assets/tiles/items/spellbooks/": [
+    "arcane.png",
+    "cold.png",
+    "dark.png",
+    "fire.png",
+    "holy.png",
+    "lightning.png",
+    "physical.png",
+    "poison.png"
   ],
   "res://assets/tiles/items/spells/books/": [
     "book_of_the_dead.png",

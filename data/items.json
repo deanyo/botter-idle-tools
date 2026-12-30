@@ -2150,6 +2150,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_long_weekend",
 				"of_might",
 				"of_fire_resist"
 			]
@@ -2290,6 +2291,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_static",
 				"of_lightning_resist",
 				"of_haste",
 				"of_swiftness"
@@ -2414,6 +2416,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_clouds",
 				"of_finesse",
 				"of_lightning_resist",
 				"of_regen"
@@ -2441,6 +2444,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_folly",
 				"of_wisdom",
 				"of_regen"
 			]
@@ -2467,6 +2471,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_star",
 				"of_wisdom",
 				"of_dark_resist"
 			]
@@ -2496,6 +2501,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_night",
 				"of_dark_resist",
 				"of_finesse"
 			]
@@ -2523,6 +2529,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_attuned",
 				"of_fire_resist",
 				"of_the_bear",
 				"of_warding",
@@ -2552,6 +2559,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_salamander",
 				"of_fire_resist",
 				"of_regen"
 			]
@@ -3327,6 +3335,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_four_gems",
 				"of_might",
 				"of_wisdom",
 				"of_executioner",
@@ -3440,6 +3449,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_ponder",
 				"of_wisdom",
 				"of_quickcast",
 				"of_arcane_flow",
@@ -3469,6 +3479,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_council",
 				"of_wisdom",
 				"of_might",
 				"of_the_bear",
@@ -4067,6 +4078,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_bullseye",
 				"of_warding"
 			],
 			"block_chance": 15
@@ -4094,9 +4106,10 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_gong",
 				"of_resonance"
 			],
-			"block_chance": 8
+			"block_chance": 20
 		},
 		{
 			"id": "lshield_doomknight",
@@ -4121,6 +4134,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_unblocked",
 				"of_warding",
 				"of_the_bear"
 			],
@@ -4611,6 +4625,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_assassin",
 				"of_crit",
 				"of_swiftness"
 			],
@@ -4650,6 +4665,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_fencer",
 				"of_finesse",
 				"of_the_cat"
 			]
@@ -4771,6 +4787,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_cracks",
 				"of_warden_step",
 				"of_haste",
 				"of_revenant"
@@ -12172,6 +12189,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_censer",
 				"of_regen",
 				"of_holy_resist"
 			],
@@ -13245,8 +13263,11 @@
 			"name": "Bone Chamber Helm",
 			"slot": "helm",
 			"rarity": "legendary",
-			"tile": "helmet_4.png",
+			"tile": "helmet_4_bone.png",
+			"overlay": "head_horn_evil_bone",
 			"base_type": "helm",
+			"armor": 24,
+			"evasion": 8,
 			"item_tier": 5,
 			"flavor_tags": [
 				"dark"
@@ -13256,12 +13277,13 @@
 				0,
 				0,
 				0,
-				0,
-				0
+				4,
+				22
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_bones",
 				"of_dark_resist",
 				"of_damage",
 				"of_tactician"
@@ -13277,8 +13299,7 @@
 				"of_dark_resist": 16,
 				"of_arcane_resist": 16
 			},
-			"vault_drop": "crypt_bone_chamber_5x5",
-			"overlay": "head_horn_evil"
+			"vault_drop": "crypt_bone_chamber_5x5"
 		},
 		{
 			"id": "spell_aura_warding",
@@ -13462,6 +13483,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_wildwood",
 				"of_glass_cannon",
 				"of_executioner",
 				"of_finesse"
@@ -13579,6 +13601,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_stoneweaver",
 				"of_butcher",
 				"of_the_bear"
 			],
@@ -14457,6 +14480,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_siphon",
 				"of_wisdom",
 				"of_damage",
 				"of_resonance",
@@ -14542,6 +14566,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_anvil",
 				"of_might",
 				"of_executioner",
 				"of_sharpness",
@@ -14573,6 +14598,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_roots",
 				"of_the_bear",
 				"of_vitality",
 				"of_regen",
@@ -17596,6 +17622,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_slime",
 				"of_regen",
 				"of_vitality"
 			],
@@ -17636,6 +17663,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_masonry",
 				"of_the_bear",
 				"of_might"
 			],
@@ -17713,6 +17741,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_sticky",
 				"of_avarice",
 				"of_item_rarity"
 			],

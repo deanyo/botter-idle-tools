@@ -12983,6 +12983,897 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_attuned",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Attuned",
+			"stat": "ue_attuned",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_bullseye",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Painted Target",
+			"stat": "ue_bullseye",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_gong",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Dinner Gong",
+			"stat": "ue_gong",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_unblocked",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Never Needed",
+			"stat": "ue_unblocked",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_censer",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Holy Smoke",
+			"stat": "ue_censer",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_masonry",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Masonry",
+			"stat": "ue_masonry",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_wildwood",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Wildwood",
+			"stat": "ue_wildwood",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_four_gems",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Four Gems",
+			"stat": "ue_four_gems",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ponder",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Pondering",
+			"stat": "ue_ponder",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_council",
+			"family": "unique",
+			"kind": "flag",
+			"name": "High Council",
+			"stat": "ue_council",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_bones",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Bone Chamber",
+			"stat": "ue_bones",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_siphon",
+			"family": "unique",
+			"kind": "flat",
+			"name": "Siphoning",
+			"stat": "mana_on_spell_hit_flat",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_long_weekend",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Long Weekend",
+			"stat": "ue_long_weekend",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_clouds",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Cloudweave",
+			"stat": "ue_clouds",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_folly",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Folly",
+			"stat": "ue_folly",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_star",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Ill-Starred",
+			"stat": "ue_star",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_night",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Nightweave",
+			"stat": "ue_night",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_salamander",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Salamander",
+			"stat": "ue_salamander",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_sticky",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Sticky Fingers",
+			"stat": "ue_sticky",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				],
+				[
+					5,
+					5
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_stoneweaver",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Stoneweaver",
+			"stat": "ue_stoneweaver",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_fencer",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Fencer",
+			"stat": "ue_fencer",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_anvil",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Anvil",
+			"stat": "ue_anvil",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_slime",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Slow Road",
+			"stat": "ue_slime",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_static",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Static",
+			"stat": "ue_static",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_assassin",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Assassin",
+			"stat": "ue_assassin",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_cracks",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Apocalypse",
+			"stat": "ue_cracks",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_roots",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Rootbound",
+			"stat": "ue_roots",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",
