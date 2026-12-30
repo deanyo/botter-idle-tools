@@ -13874,6 +13874,666 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_starlight",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Starlight",
+			"stat": "ue_starlight",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_flash",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Late Shadow",
+			"stat": "ue_flash",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_thief",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Light Fingers",
+			"stat": "ue_thief",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_glasswing",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Glasswing",
+			"stat": "ue_glasswing",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_refill",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Half Full",
+			"stat": "ue_refill",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				],
+				[
+					25,
+					25
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_nose",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Red Nose",
+			"stat": "ue_nose",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_inferno",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Inferno",
+			"stat": "ue_inferno",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_fervour",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Bloodlust",
+			"stat": "ue_fervour",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ward",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Debt Collector",
+			"stat": "ue_ward",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_four_winds",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Four Winds",
+			"stat": "ue_four_winds",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_vow",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Silent Vow",
+			"stat": "ue_vow",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_frog",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Royal Pardon",
+			"stat": "ue_frog",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_whetted",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Whetted",
+			"stat": "ue_whetted",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_gluttony",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Gluttony",
+			"stat": "ue_gluttony",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_punch",
+			"family": "unique",
+			"kind": "flag",
+			"name": "One Punch",
+			"stat": "ue_punch",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_leechroot",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Leechroot",
+			"stat": "ue_leechroot",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_awkward",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Questionable",
+			"stat": "ue_awkward",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_warm_hands",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Warm Hands",
+			"stat": "ue_warm_hands",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_temptation",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Temptation",
+			"stat": "ue_temptation",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_redemption",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Redemption",
+			"stat": "phylactery_revive_pct",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",

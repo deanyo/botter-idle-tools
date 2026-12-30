@@ -2352,6 +2352,12 @@
         "bones",
         "card_deck"
       ],
+      "open_groups": [
+        "rock",
+        "rock",
+        "bones",
+        "horn"
+      ],
       "ambient_density": 0.02,
       "wall_torches": 0.08,
       "layout": "basic",

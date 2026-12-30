@@ -2668,6 +2668,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_starlight",
 				"of_holy_resist"
 			]
 		},
@@ -4694,6 +4695,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_flash",
 				"of_haste",
 				"of_smoldering_step",
 				"of_recoup",
@@ -4756,6 +4758,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_thief",
 				"of_plunder",
 				"of_haste",
 				"of_warden_step",
@@ -5624,6 +5627,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_punch",
 				"of_haste",
 				"of_finesse",
 				"of_crit"
@@ -6027,6 +6031,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_fervour",
 				"of_might",
 				"of_lifesteal",
 				"of_kingslayer"
@@ -6147,6 +6152,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_ward",
 				"of_max_res",
 				"of_warding",
 				"of_recoup",
@@ -6223,6 +6229,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_four_winds",
 				"of_thundercaller",
 				"of_haste",
 				"of_velocity"
@@ -13527,6 +13534,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_inferno",
 				"of_pyromancer",
 				"of_embers",
 				"of_lifesteal"
@@ -14447,6 +14455,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_gluttony",
 				"of_item_rarity",
 				"of_growth",
 				"of_abundance",
@@ -14511,6 +14520,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_glasswing",
 				"of_the_cat",
 				"of_haste",
 				"of_swiftness",
@@ -14538,6 +14548,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_vow",
 				"of_regen",
 				"of_vitality",
 				"of_arcane_flow",
@@ -14687,6 +14698,7 @@
 			"unique": true,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
+				"uq_leechroot",
 				"of_lifesteal",
 				"of_damage",
 				"of_crit",
@@ -14698,7 +14710,7 @@
 			"name": "Dainty Handwarmers",
 			"slot": "gloves",
 			"rarity": "rare",
-			"tile": "urand_fencer_new.png",
+			"tile": "community_dainty_handwarmers.png",
 			"item_tier": 1,
 			"base_type": "gloves",
 			"flavor_tags": [],
@@ -14714,24 +14726,19 @@
 			"armor": 1,
 			"evasion": 6,
 			"implicit_affixes": [
+				"uq_warm_hands",
 				"of_fire_resist",
 				"of_embers"
 			],
 			"enchant_chance": 0.05,
-			"overlay": "glove_3_old",
-			"default_tint": {
-				"hue": 300,
-				"sat": 2,
-				"mode": "colorize",
-				"colorize_strength": 1
-			}
+			"overlay": "community_dainty_handwarmers"
 		},
 		{
 			"id": "community_gary_s_blazing_longsword",
 			"name": "Gary's Blazing Longsword",
 			"slot": "weapon",
 			"rarity": "epic",
-			"tile": "long_sword_2.png",
+			"tile": "community_gary_s_blazing_longsword.png",
 			"item_tier": 4,
 			"base_type": "long_sword",
 			"flavor_tags": [],
@@ -14757,21 +14764,14 @@
 				"of_frailty"
 			],
 			"enchant_chance": 0.1,
-			"overlay": "long_sword_2",
-			"default_tint": {
-				"hue": 0,
-				"sat": 2,
-				"mode": "colorize",
-				"colorize_strength": 1,
-				"hue_sweep": 30
-			}
+			"overlay": "community_gary_s_blazing_longsword"
 		},
 		{
 			"id": "community_anime_hoodie_of_questionable_imagery",
 			"name": "Anime Hoodie of Questionable Imagery",
 			"slot": "armor",
 			"rarity": "legendary",
-			"tile": "urand_misfortune.png",
+			"tile": "community_anime_hoodie_of_questionable_imagery.png",
 			"item_tier": 5,
 			"base_type": "robe",
 			"flavor_tags": [],
@@ -14787,25 +14787,20 @@
 			"armor": 48,
 			"evasion": 12,
 			"implicit_affixes": [
+				"uq_awkward",
 				"of_finesse",
 				"of_cold_resist",
 				"of_wisdom"
 			],
 			"enchant_chance": 0.0,
-			"overlay": "urand_clouds",
-			"default_tint": {
-				"hue": 316,
-				"sat": 0,
-				"mode": "colorize",
-				"colorize_strength": 0.4
-			}
+			"overlay": "community_anime_hoodie_of_questionable_imagery"
 		},
 		{
 			"id": "community_tentacled_topper",
 			"name": "Tentacled Topper",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "cap_jester.png",
+			"tile": "community_tentacled_topper.png",
 			"item_tier": 4,
 			"base_type": "helmet",
 			"flavor_tags": [],
@@ -14844,19 +14839,14 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"default_tint": {
-				"hue": 266,
-				"sat": 1,
-				"mode": "normal"
-			},
-			"overlay": "head_clown_2"
+			"overlay": "community_tentacled_topper"
 		},
 		{
 			"id": "community_punk_pop_cap_of_redemption",
 			"name": "Punk Pop Cap of Redemption",
 			"slot": "helm",
 			"rarity": "epic",
-			"tile": "cap_baseball.png",
+			"tile": "community_punk_pop_cap_of_redemption.png",
 			"item_tier": 5,
 			"base_type": "great_helm",
 			"flavor_tags": [],
@@ -14872,6 +14862,7 @@
 			"armor": 5,
 			"evasion": 18,
 			"implicit_affixes": [
+				"uq_redemption",
 				"of_fire_resist",
 				"of_cold_resist",
 				"of_lightning_resist",
@@ -14885,13 +14876,7 @@
 				"of_regen": 40,
 				"of_growth": 20
 			},
-			"overlay": "community_punk_pop_cap_of_redemption",
-			"default_tint": {
-				"hue": 215,
-				"sat": 2,
-				"mode": "colorize",
-				"colorize_strength": 0.4
-			}
+			"overlay": "community_punk_pop_cap_of_redemption"
 		},
 		{
 			"id": "community_booty_shorts_of_temptation",
@@ -14914,6 +14899,7 @@
 			"armor": 3,
 			"evasion": 5,
 			"implicit_affixes": [
+				"uq_temptation",
 				"of_finesse",
 				"of_vulnerability"
 			],
@@ -17689,6 +17675,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_nose",
 				"of_crit",
 				"of_damage"
 			],
@@ -17714,6 +17701,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_refill",
 				"of_multicast",
 				"of_venom"
 			],
@@ -17767,6 +17755,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_frog",
 				"of_vitality",
 				"of_growth"
 			],
@@ -17792,6 +17781,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_whetted",
 				"of_crit",
 				"of_executioner"
 			],
