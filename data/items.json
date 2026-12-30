@@ -14163,7 +14163,8 @@
 				"of_crit": 10
 			},
 			"enchant_chance": 0.0,
-			"unique": true
+			"unique": true,
+			"glow": "arcane"
 		},
 		{
 			"id": "olgreb_death_wand",
@@ -14940,7 +14941,8 @@
 			"flavor_tags": [],
 			"two_handed": false,
 			"lore": "The margins are full of corrections, all in the same nervous handwriting.",
-			"enchant_chance": 0.1
+			"enchant_chance": 0.1,
+			"glow": "arcane"
 		},
 		{
 			"id": "runed_wand",
@@ -14969,7 +14971,8 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_velocity"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "grimoire_of_lances",
@@ -14998,7 +15001,8 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_mystic"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "runeblade",
@@ -15026,7 +15030,8 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_runes"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "magus_staff",
@@ -15056,7 +15061,8 @@
 			"implicit_affixes": [
 				"of_mystic",
 				"of_resonance"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "codex_arcanum",
@@ -15086,7 +15092,8 @@
 			"implicit_affixes": [
 				"of_mystic",
 				"of_quickcast"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "spellbreaker",
@@ -15115,7 +15122,8 @@
 			"implicit_affixes": [
 				"of_runes",
 				"of_wisdom"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "the_unwritten_page",
@@ -15155,7 +15163,8 @@
 				"uq_unwritten",
 				"of_mystic"
 			],
-			"unique": true
+			"unique": true,
+			"glow": "arcane"
 		},
 		{
 			"id": "voidsplitter",
@@ -15197,7 +15206,8 @@
 				"uq_mind_over_steel",
 				"of_runes"
 			],
-			"unique": true
+			"unique": true,
+			"glow": "arcane"
 		},
 		{
 			"id": "mirrorward_codex",
@@ -15237,7 +15247,8 @@
 				"uq_mirrorward",
 				"of_arcane_resist"
 			],
-			"unique": true
+			"unique": true,
+			"glow": "arcane"
 		},
 		{
 			"id": "dueling_rapier",
@@ -15357,7 +15368,8 @@
 			"implicit_affixes": [
 				"of_chains"
 			],
-			"unique": false
+			"unique": false,
+			"glow": "arcane"
 		},
 		{
 			"id": "spell_vortex",
@@ -18086,7 +18098,8 @@
 			"boss_drop": "boss_kirke",
 			"biome_pool": [
 				"lair"
-			]
+			],
+			"glow": "arcane"
 		},
 		{
 			"id": "mixed_drink",
@@ -19885,6 +19898,180 @@
 				"of_quickcast": 10,
 				"of_resonance": 10
 			}
+		},
+		{
+			"id": "forked_club",
+			"name": "Forked Club",
+			"slot": "weapon",
+			"rarity": "uncommon",
+			"tile": "forked_club.png",
+			"base_type": "club",
+			"weapon_class": "1H",
+			"damage_min": 19,
+			"damage_max": 34,
+			"damage_type": "physical",
+			"speed": 0.7,
+			"item_tier": 2,
+			"flavor_tags": [],
+			"lore": "Good for hitting people and finding water.",
+			"drop_weights": [
+				10,
+				40,
+				30,
+				5,
+				0
+			],
+			"unique": false,
+			"enchant_chance": 0.05,
+			"implicit_affixes": [
+				"of_might"
+			]
+		},
+		{
+			"id": "banded_club",
+			"name": "Banded Club",
+			"slot": "weapon",
+			"rarity": "rare",
+			"tile": "banded_club.png",
+			"base_type": "club",
+			"weapon_class": "1H",
+			"damage_min": 31,
+			"damage_max": 53,
+			"damage_type": "physical",
+			"speed": 0.7,
+			"item_tier": 3,
+			"flavor_tags": [],
+			"lore": "Filled with lead, as the referee found out.",
+			"drop_weights": [
+				0,
+				15,
+				40,
+				30,
+				5
+			],
+			"unique": false,
+			"enchant_chance": 0.1,
+			"implicit_affixes": [
+				"of_might",
+				"of_sharpness"
+			]
+		},
+		{
+			"id": "jugglers_club",
+			"name": "Juggler's Club",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "jugglers_club.png",
+			"base_type": "club",
+			"weapon_class": "1H",
+			"damage_min": 48,
+			"damage_max": 86,
+			"damage_type": "physical",
+			"speed": 0.7,
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "There were three. The other two are still coming down.",
+			"drop_weights": [
+				0,
+				0,
+				15,
+				35,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.15,
+			"implicit_affixes": [
+				"of_might",
+				"of_sharpness"
+			]
+		},
+		{
+			"id": "gilded_club",
+			"name": "Gilded Club",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "gilded_club.png",
+			"base_type": "club",
+			"weapon_class": "1H",
+			"damage_min": 62,
+			"damage_max": 116,
+			"damage_type": "physical",
+			"speed": 0.7,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "Most of the gold is teeth.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				14,
+				70
+			],
+			"unique": false,
+			"enchant_chance": 0.15,
+			"implicit_affixes": [
+				"of_might",
+				"of_crit",
+				"of_executioner"
+			]
+		},
+		{
+			"id": "spiked_giant_club",
+			"name": "Spiked Giant Club",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "spiked_giant_club.png",
+			"base_type": "giant_club",
+			"weapon_class": "2H",
+			"damage_min": 88,
+			"damage_max": 152,
+			"damage_type": "physical",
+			"speed": 1.2,
+			"item_tier": 4,
+			"flavor_tags": [],
+			"lore": "The rest of the gate.",
+			"drop_weights": [
+				0,
+				0,
+				15,
+				35,
+				30
+			],
+			"unique": false,
+			"enchant_chance": 0.15,
+			"implicit_affixes": [
+				"of_might",
+				"of_sharpness"
+			]
+		},
+		{
+			"id": "amethyst_giant_club",
+			"name": "Amethyst Giant Club",
+			"slot": "weapon",
+			"rarity": "epic",
+			"tile": "amethyst_giant_club.png",
+			"base_type": "giant_club",
+			"weapon_class": "2H",
+			"damage_min": 136,
+			"damage_max": 238,
+			"damage_type": "physical",
+			"speed": 1.2,
+			"item_tier": 5,
+			"flavor_tags": [],
+			"lore": "It was growing quite happily until a giant picked it.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				14,
+				70
+			],
+			"unique": false,
+			"enchant_chance": 0.15,
+			"implicit_affixes": [
+				"of_might",
+				"of_sharpness"
+			]
 		}
 	]
 }

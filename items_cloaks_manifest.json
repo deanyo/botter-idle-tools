@@ -63,6 +63,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_starlight",
         "of_holy_resist"
       ]
     },
@@ -90,6 +91,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_flash",
         "of_haste",
         "of_smoldering_step",
         "of_recoup",
@@ -125,6 +127,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_thief",
         "of_plunder",
         "of_haste",
         "of_warden_step",
@@ -485,6 +488,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_bee",
         "of_haste",
         "of_resonance"
       ],
@@ -520,6 +524,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_gust",
         "of_haste",
         "of_swiftness"
       ],
@@ -556,6 +561,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_nightshade",
         "of_lifesteal",
         "of_haste"
       ],
@@ -590,6 +596,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_summons",
         "of_might",
         "of_berserker"
       ],
@@ -691,6 +698,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_pyre",
         "of_pyromancer",
         "of_embers"
       ],
@@ -847,6 +855,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_glasswing",
         "of_the_cat",
         "of_haste",
         "of_swiftness",
@@ -876,6 +885,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_linen",
         "of_regen",
         "of_dark_resist"
       ],
@@ -903,6 +913,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_cocoon",
         "of_poison_resist",
         "of_regen"
       ],

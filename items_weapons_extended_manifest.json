@@ -2067,6 +2067,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_elites",
         "of_sharpness",
         "of_berserker"
       ],
@@ -2106,6 +2107,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_sleep",
         "of_might",
         "of_hunter"
       ],
@@ -2145,6 +2147,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_notches",
         "of_might",
         "of_plunder"
       ],
@@ -2185,6 +2188,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_burn_stacks",
         "of_pyromancer",
         "of_embers",
         "of_lifesteal"
@@ -2218,6 +2222,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_health_cast",
         "of_shadows",
         "of_lifesteal"
       ]
@@ -2249,6 +2254,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_poison_spreads",
         "of_venom",
         "of_pestcaller",
         "of_lingering_pestilence"
@@ -2282,6 +2288,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_dragon_slayer",
         "of_kingslayer",
         "of_might",
         "of_executioner"
@@ -2356,6 +2363,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_breaks_ground",
         "of_might",
         "of_sharpness"
       ],
@@ -2609,7 +2617,7 @@
       "name": "Bridgekeeper's Warhammer",
       "slot": "weapon",
       "rarity": "legendary",
-      "tile": "hammer_3.png",
+      "tile": "hammer_3_ember.png",
       "base_type": "great_mace",
       "weapon_class": "2H",
       "damage_min": 126,
@@ -2625,12 +2633,13 @@
         0,
         0,
         0,
-        0,
-        0
+        4,
+        22
       ],
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_fourth_smash",
         "of_might",
         "of_kingslayer"
       ],
@@ -2645,8 +2654,7 @@
         "of_brawler": 7,
         "of_embers": 14,
         "of_pyromancer": 14
-      },
-      "vault_drop": "forge_lava_bridge_7x3"
+      }
     },
     {
       "id": "copper_wand",
@@ -3123,6 +3131,7 @@
       ],
       "lore": "The gods read the whole library. You get the index.",
       "implicit_affixes": [
+        "uq_longest_cooldown",
         "of_damage",
         "of_quickcast",
         "of_thrift"
@@ -3139,7 +3148,8 @@
         "of_crit": 10
       },
       "enchant_chance": 0.0,
-      "unique": true
+      "unique": true,
+      "glow": "arcane"
     },
     {
       "id": "olgreb_death_wand",
@@ -3167,6 +3177,7 @@
       ],
       "lore": "Olgreb couldn't read, so somebody has drawn a little skull on the dangerous end.",
       "implicit_affixes": [
+        "uq_poison_jumps",
         "of_pestcaller",
         "of_venom",
         "of_lingering_pestilence"
@@ -3213,6 +3224,7 @@
       ],
       "lore": "Struck by lightning on the anvil, and the smith took the rest of the week off.",
       "implicit_affixes": [
+        "uq_fifth_lightning",
         "of_thundercaller",
         "of_storms",
         "of_chainspark"
@@ -3258,6 +3270,7 @@
       ],
       "lore": "She wintered on the glacier in a summer dress and asked for the window open.",
       "implicit_affixes": [
+        "uq_ice_stays",
         "of_cryomancer",
         "of_frost",
         "of_resonance"
@@ -3303,6 +3316,7 @@
       ],
       "lore": "Point it away from curtains.",
       "implicit_affixes": [
+        "uq_burning_spells",
         "of_pyromancer",
         "of_embers",
         "of_lifesteal"
@@ -3347,7 +3361,8 @@
       "flavor_tags": [],
       "two_handed": false,
       "lore": "The margins are full of corrections, all in the same nervous handwriting.",
-      "enchant_chance": 0.1
+      "enchant_chance": 0.1,
+      "glow": "arcane"
     },
     {
       "id": "runed_wand",
@@ -3376,7 +3391,8 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_velocity"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "grimoire_of_lances",
@@ -3405,7 +3421,8 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_mystic"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "magus_staff",
@@ -3435,7 +3452,8 @@
       "implicit_affixes": [
         "of_mystic",
         "of_resonance"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "codex_arcanum",
@@ -3465,7 +3483,8 @@
       "implicit_affixes": [
         "of_mystic",
         "of_quickcast"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "spellbreaker",
@@ -3494,7 +3513,8 @@
       "implicit_affixes": [
         "of_runes",
         "of_wisdom"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "the_unwritten_page",
@@ -3534,7 +3554,8 @@
         "uq_unwritten",
         "of_mystic"
       ],
-      "unique": true
+      "unique": true,
+      "glow": "arcane"
     },
     {
       "id": "voidsplitter",
@@ -3576,7 +3597,8 @@
         "uq_mind_over_steel",
         "of_runes"
       ],
-      "unique": true
+      "unique": true,
+      "glow": "arcane"
     },
     {
       "id": "mirrorward_codex",
@@ -3616,7 +3638,8 @@
         "uq_mirrorward",
         "of_arcane_resist"
       ],
-      "unique": true
+      "unique": true,
+      "glow": "arcane"
     },
     {
       "id": "battle_wand",
@@ -3678,7 +3701,8 @@
       "implicit_affixes": [
         "of_chains"
       ],
-      "unique": false
+      "unique": false,
+      "glow": "arcane"
     },
     {
       "id": "inn_brick",
@@ -3705,6 +3729,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_brick",
         "of_might",
         "of_sharpness"
       ],
@@ -3736,6 +3761,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_song",
         "of_multicast",
         "of_wisdom"
       ],
@@ -3773,6 +3799,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_swap",
         "of_venom",
         "of_finesse"
       ],
@@ -3803,6 +3830,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_lunch",
         "of_lifesteal",
         "of_might"
       ],
@@ -3834,6 +3862,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_humming",
         "of_arcane_flow",
         "of_wisdom"
       ],
@@ -3873,6 +3902,7 @@
       "enchant_chance": 0.0,
       "implicit_affixes": [
         "uq_odd_flock",
+        "uq_pig",
         "of_wisdom"
       ],
       "affix_pool": {
@@ -3887,7 +3917,8 @@
       "boss_drop": "boss_kirke",
       "biome_pool": [
         "lair"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "storm_struck_branch",
@@ -3902,7 +3933,9 @@
       "speed": 0.55,
       "damage_type": "lightning",
       "item_tier": 3,
-      "flavor_tags": [],
+      "flavor_tags": [
+        "lightning"
+      ],
       "lore": "From the only burnt tree in the wood.",
       "drop_weights": [
         0,
@@ -4055,7 +4088,8 @@
       "boss_drop": "boss_enchantress",
       "biome_pool": [
         "elf"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "ice_pick",
@@ -4181,6 +4215,180 @@
       "boss_drop": "boss_cerebov",
       "biome_pool": [
         "pandemonium"
+      ]
+    },
+    {
+      "id": "forked_club",
+      "name": "Forked Club",
+      "slot": "weapon",
+      "rarity": "uncommon",
+      "tile": "forked_club.png",
+      "base_type": "club",
+      "weapon_class": "1H",
+      "damage_min": 19,
+      "damage_max": 34,
+      "damage_type": "physical",
+      "speed": 0.7,
+      "item_tier": 2,
+      "flavor_tags": [],
+      "lore": "Good for hitting people and finding water.",
+      "drop_weights": [
+        10,
+        40,
+        30,
+        5,
+        0
+      ],
+      "unique": false,
+      "enchant_chance": 0.05,
+      "implicit_affixes": [
+        "of_might"
+      ]
+    },
+    {
+      "id": "banded_club",
+      "name": "Banded Club",
+      "slot": "weapon",
+      "rarity": "rare",
+      "tile": "banded_club.png",
+      "base_type": "club",
+      "weapon_class": "1H",
+      "damage_min": 31,
+      "damage_max": 53,
+      "damage_type": "physical",
+      "speed": 0.7,
+      "item_tier": 3,
+      "flavor_tags": [],
+      "lore": "Filled with lead, as the referee found out.",
+      "drop_weights": [
+        0,
+        15,
+        40,
+        30,
+        5
+      ],
+      "unique": false,
+      "enchant_chance": 0.1,
+      "implicit_affixes": [
+        "of_might",
+        "of_sharpness"
+      ]
+    },
+    {
+      "id": "jugglers_club",
+      "name": "Juggler's Club",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "jugglers_club.png",
+      "base_type": "club",
+      "weapon_class": "1H",
+      "damage_min": 48,
+      "damage_max": 86,
+      "damage_type": "physical",
+      "speed": 0.7,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "There were three. The other two are still coming down.",
+      "drop_weights": [
+        0,
+        0,
+        15,
+        35,
+        30
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_might",
+        "of_sharpness"
+      ]
+    },
+    {
+      "id": "gilded_club",
+      "name": "Gilded Club",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "gilded_club.png",
+      "base_type": "club",
+      "weapon_class": "1H",
+      "damage_min": 62,
+      "damage_max": 116,
+      "damage_type": "physical",
+      "speed": 0.7,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Most of the gold is teeth.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        14,
+        70
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_might",
+        "of_crit",
+        "of_executioner"
+      ]
+    },
+    {
+      "id": "spiked_giant_club",
+      "name": "Spiked Giant Club",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "spiked_giant_club.png",
+      "base_type": "giant_club",
+      "weapon_class": "2H",
+      "damage_min": 88,
+      "damage_max": 152,
+      "damage_type": "physical",
+      "speed": 1.2,
+      "item_tier": 4,
+      "flavor_tags": [],
+      "lore": "The rest of the gate.",
+      "drop_weights": [
+        0,
+        0,
+        15,
+        35,
+        30
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_might",
+        "of_sharpness"
+      ]
+    },
+    {
+      "id": "amethyst_giant_club",
+      "name": "Amethyst Giant Club",
+      "slot": "weapon",
+      "rarity": "epic",
+      "tile": "amethyst_giant_club.png",
+      "base_type": "giant_club",
+      "weapon_class": "2H",
+      "damage_min": 136,
+      "damage_max": 238,
+      "damage_type": "physical",
+      "speed": 1.2,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "It was growing quite happily until a giant picked it.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        14,
+        70
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_might",
+        "of_sharpness"
       ]
     }
   ]

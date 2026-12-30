@@ -590,6 +590,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_bullseye",
         "of_warding"
       ],
       "block_chance": 15
@@ -617,9 +618,10 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_gong",
         "of_resonance"
       ],
-      "block_chance": 8
+      "block_chance": 20
     },
     {
       "id": "elven_buckler_2",
@@ -752,6 +754,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_unblocked",
         "of_warding",
         "of_the_bear"
       ],
@@ -785,6 +788,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_attuned",
         "of_fire_resist",
         "of_the_bear",
         "of_warding",
@@ -1045,6 +1049,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_feathers",
         "of_finesse",
         "of_cold_resist"
       ],
@@ -1073,6 +1078,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_mirror",
         "of_dark_resist",
         "of_arcane_resist"
       ],
@@ -1101,6 +1107,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_plate",
         "of_max_health",
         "of_the_bear"
       ],
@@ -1129,6 +1136,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_sender",
         "of_dark_resist",
         "of_the_bear",
         "of_warding"

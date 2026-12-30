@@ -642,6 +642,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_fervour",
         "of_might",
         "of_lifesteal",
         "of_kingslayer"
@@ -690,6 +691,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_ward",
         "of_max_res",
         "of_warding",
         "of_recoup",
@@ -716,6 +718,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_four_winds",
         "of_thundercaller",
         "of_haste",
         "of_velocity"
@@ -1062,6 +1065,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_eighth_cast",
         "of_damage",
         "of_resonance"
       ]
@@ -1088,6 +1092,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_blood_bath",
         "of_lifesteal",
         "of_might"
       ]
@@ -1112,6 +1117,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_long_curse",
         "of_lingering",
         "of_wisdom"
       ]
@@ -1136,6 +1142,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_first_hit",
         "of_the_bear",
         "of_holy_resist"
       ]
@@ -1160,6 +1167,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_jackpot",
         "of_plunder",
         "of_scribe",
         "of_abundance"
@@ -1266,6 +1274,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_archmagi",
         "of_damage",
         "of_wisdom"
       ],
@@ -1293,6 +1302,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_gale",
         "of_haste",
         "of_velocity",
         "of_swiftness"
@@ -1349,6 +1359,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_inferno",
         "of_pyromancer",
         "of_embers",
         "of_lifesteal"
@@ -1401,6 +1412,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_vow",
         "of_regen",
         "of_vitality",
         "of_arcane_flow",
@@ -1427,6 +1439,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_rat",
         "of_regen",
         "of_vitality"
       ],
@@ -1452,6 +1465,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_soup",
         "of_cold_resist",
         "of_lingering"
       ],
@@ -1477,6 +1491,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_change",
         "of_plunder",
         "of_avarice"
       ],
@@ -1502,6 +1517,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_slip_away",
         "of_swiftness",
         "of_vitality"
       ],
@@ -1527,6 +1543,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_family_fire",
         "of_embers",
         "of_fire_resist"
       ],
@@ -1552,6 +1569,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_one_eye",
         "of_crit",
         "of_finesse"
       ],
@@ -1577,6 +1595,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_finders",
         "of_item_rarity",
         "of_plunder"
       ],
@@ -1602,6 +1621,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_nose",
         "of_crit",
         "of_damage"
       ],
@@ -1627,6 +1647,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_refill",
         "of_multicast",
         "of_venom"
       ],
@@ -1652,6 +1673,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_honey",
         "of_max_health",
         "of_regen",
         "of_growth"

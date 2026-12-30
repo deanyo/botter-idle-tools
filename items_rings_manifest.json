@@ -778,6 +778,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_punch",
         "of_haste",
         "of_finesse",
         "of_crit"
@@ -1166,6 +1167,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_coil",
         "of_regen",
         "of_hunter"
       ],
@@ -1208,6 +1210,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_on_ice",
         "of_cold_resist",
         "of_frost"
       ]
@@ -1232,6 +1235,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_wet_casting",
         "of_wisdom",
         "of_regen",
         "of_abundance"
@@ -1346,6 +1350,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_gluttony",
         "of_item_rarity",
         "of_growth",
         "of_abundance",
@@ -1377,6 +1382,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_leechroot",
         "of_lifesteal",
         "of_damage",
         "of_crit",
@@ -1403,6 +1409,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_last_orders",
         "of_multicast",
         "of_arcane_flow"
       ],
@@ -1428,6 +1435,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_frog",
         "of_vitality",
         "of_growth"
       ],
@@ -1453,6 +1461,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_whetted",
         "of_crit",
         "of_executioner"
       ],
@@ -1478,6 +1487,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_doorknob",
         "of_arcane_flow",
         "of_quickcast",
         "of_resonance"

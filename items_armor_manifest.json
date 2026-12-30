@@ -831,6 +831,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_folly",
         "of_wisdom",
         "of_regen"
       ]
@@ -857,6 +858,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_star",
         "of_wisdom",
         "of_dark_resist"
       ]
@@ -1127,6 +1129,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_clouds",
         "of_finesse",
         "of_lightning_resist",
         "of_regen"
@@ -1180,6 +1183,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_salamander",
         "of_fire_resist",
         "of_regen"
       ]
@@ -1207,6 +1211,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_long_weekend",
         "of_might",
         "of_fire_resist"
       ]
@@ -1263,6 +1268,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_night",
         "of_dark_resist",
         "of_finesse"
       ]
@@ -1475,6 +1481,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_troll_hide",
         "of_vitality",
         "of_regen"
       ],
@@ -1511,6 +1518,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_tomb_curse",
         "of_dark_resist",
         "of_wisdom"
       ],
@@ -1548,6 +1556,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_stoneflesh",
         "of_the_bear",
         "of_vitality"
       ],
@@ -1584,6 +1593,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_chests",
         "of_plunder",
         "of_regen"
       ],
@@ -1662,7 +1672,7 @@
       "name": "Anime Hoodie of Questionable Imagery",
       "slot": "armor",
       "rarity": "legendary",
-      "tile": "urand_misfortune.png",
+      "tile": "community_anime_hoodie_of_questionable_imagery.png",
       "item_tier": 5,
       "base_type": "robe",
       "flavor_tags": [],
@@ -1678,18 +1688,13 @@
       "armor": 48,
       "evasion": 12,
       "implicit_affixes": [
+        "uq_awkward",
         "of_finesse",
         "of_cold_resist",
         "of_wisdom"
       ],
       "enchant_chance": 0.0,
-      "overlay": "urand_clouds",
-      "default_tint": {
-        "hue": 316,
-        "sat": 0,
-        "mode": "colorize",
-        "colorize_strength": 0.4
-      }
+      "overlay": "community_anime_hoodie_of_questionable_imagery"
     },
     {
       "id": "community_booty_shorts_of_temptation",
@@ -1712,6 +1717,7 @@
       "armor": 3,
       "evasion": 5,
       "implicit_affixes": [
+        "uq_temptation",
         "of_finesse",
         "of_vulnerability"
       ],

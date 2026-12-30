@@ -507,6 +507,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_assassin",
         "of_crit",
         "of_swiftness"
       ],
@@ -548,6 +549,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_cracks",
         "of_warden_step",
         "of_haste",
         "of_revenant"
@@ -576,6 +578,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_static",
         "of_lightning_resist",
         "of_haste",
         "of_swiftness"
@@ -761,6 +764,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_light_feet",
         "of_haste",
         "of_swiftness",
         "of_the_cat"
@@ -796,6 +800,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_lucky_steps",
         "of_plunder",
         "of_the_cat"
       ],
@@ -833,6 +838,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_roots",
         "of_the_bear",
         "of_vitality",
         "of_regen",
@@ -861,6 +867,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_walkies",
         "of_swiftness",
         "of_the_cat"
       ],
@@ -876,7 +883,8 @@
         "of_avarice": 5,
         "of_swiftness": 4
       },
-      "inn_find": "dog"
+      "inn_find": "dog",
+      "overlay": "inn_boots"
     },
     {
       "id": "gastronok_slow_road",
@@ -900,6 +908,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_slime",
         "of_regen",
         "of_vitality"
       ],

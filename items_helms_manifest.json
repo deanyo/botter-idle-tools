@@ -682,6 +682,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_ponder",
         "of_wisdom",
         "of_quickcast",
         "of_arcane_flow",
@@ -767,6 +768,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_four_gems",
         "of_might",
         "of_wisdom",
         "of_executioner",
@@ -796,6 +798,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_council",
         "of_wisdom",
         "of_might",
         "of_the_bear",
@@ -1102,6 +1105,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_overkill",
         "of_might",
         "of_hunter",
         "of_growth"
@@ -1140,6 +1144,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_crit_row",
         "of_crit"
       ],
       "affix_pool": {
@@ -1176,6 +1181,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_ashes",
         "of_pyromancer",
         "of_resonance"
       ],
@@ -1212,6 +1218,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_censer",
         "of_regen",
         "of_holy_resist"
       ],
@@ -1296,6 +1303,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_small_hits",
         "of_the_bear",
         "of_warding"
       ],
@@ -1322,8 +1330,11 @@
       "name": "Bone Chamber Helm",
       "slot": "helm",
       "rarity": "legendary",
-      "tile": "helmet_4.png",
+      "tile": "helmet_4_bone.png",
+      "overlay": "head_horn_evil_bone",
       "base_type": "helm",
+      "armor": 24,
+      "evasion": 8,
       "item_tier": 5,
       "flavor_tags": [
         "dark"
@@ -1333,12 +1344,13 @@
         0,
         0,
         0,
-        0,
-        0
+        4,
+        22
       ],
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_bones",
         "of_dark_resist",
         "of_damage",
         "of_tactician"
@@ -1354,8 +1366,7 @@
         "of_dark_resist": 16,
         "of_arcane_resist": 16
       },
-      "vault_drop": "crypt_bone_chamber_5x5",
-      "overlay": "head_horn_evil"
+      "vault_drop": "crypt_bone_chamber_5x5"
     },
     {
       "id": "erolcha_wildwood_helm",
@@ -1379,6 +1390,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_wildwood",
         "of_glass_cannon",
         "of_executioner",
         "of_finesse"
@@ -1451,6 +1463,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_siphon",
         "of_wisdom",
         "of_damage",
         "of_resonance",
@@ -1463,7 +1476,7 @@
       "name": "Tentacled Topper",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "cap_jester.png",
+      "tile": "community_tentacled_topper.png",
       "item_tier": 4,
       "base_type": "helmet",
       "flavor_tags": [],
@@ -1479,6 +1492,7 @@
       "armor": 18,
       "evasion": 6,
       "implicit_affixes": [
+        "uq_stingers",
         "of_wisdom",
         "of_resonance",
         "of_arcane_flow",
@@ -1501,19 +1515,14 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "default_tint": {
-        "hue": 266,
-        "sat": 1,
-        "mode": "normal"
-      },
-      "overlay": "head_clown_2"
+      "overlay": "community_tentacled_topper"
     },
     {
       "id": "community_punk_pop_cap_of_redemption",
       "name": "Punk Pop Cap of Redemption",
       "slot": "helm",
       "rarity": "epic",
-      "tile": "cap_baseball.png",
+      "tile": "community_punk_pop_cap_of_redemption.png",
       "item_tier": 5,
       "base_type": "great_helm",
       "flavor_tags": [],
@@ -1529,6 +1538,7 @@
       "armor": 5,
       "evasion": 18,
       "implicit_affixes": [
+        "uq_redemption",
         "of_fire_resist",
         "of_cold_resist",
         "of_lightning_resist",
@@ -1542,13 +1552,7 @@
         "of_regen": 40,
         "of_growth": 20
       },
-      "overlay": "community_punk_pop_cap_of_redemption",
-      "default_tint": {
-        "hue": 215,
-        "sat": 2,
-        "mode": "colorize",
-        "colorize_strength": 0.4
-      }
+      "overlay": "community_punk_pop_cap_of_redemption"
     },
     {
       "id": "inn_hat",
@@ -1572,6 +1576,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_chewed",
         "of_wisdom",
         "of_arcane_flow"
       ],
@@ -1600,6 +1605,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_crown",
         "of_might",
         "of_vitality"
       ],
@@ -1628,6 +1634,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_masonry",
         "of_the_bear",
         "of_might"
       ],
@@ -1655,6 +1662,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_bucket",
         "of_the_bear",
         "of_vitality"
       ],

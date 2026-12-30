@@ -61,6 +61,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_fencer",
         "of_finesse",
         "of_the_cat"
       ]
@@ -389,6 +390,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_verses",
         "of_wisdom",
         "of_quickcast"
       ],
@@ -423,6 +425,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_rock",
         "of_velocity",
         "of_multicast",
         "of_the_cat"
@@ -545,6 +548,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_stoneweaver",
         "of_butcher",
         "of_the_bear"
       ],
@@ -585,6 +589,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_anvil",
         "of_might",
         "of_executioner",
         "of_sharpness",
@@ -596,7 +601,7 @@
       "name": "Dainty Handwarmers",
       "slot": "gloves",
       "rarity": "rare",
-      "tile": "urand_fencer_new.png",
+      "tile": "community_dainty_handwarmers.png",
       "item_tier": 1,
       "base_type": "gloves",
       "flavor_tags": [],
@@ -612,17 +617,12 @@
       "armor": 1,
       "evasion": 6,
       "implicit_affixes": [
+        "uq_warm_hands",
         "of_fire_resist",
         "of_embers"
       ],
       "enchant_chance": 0.05,
-      "overlay": "glove_3_old",
-      "default_tint": {
-        "hue": 300,
-        "sat": 2,
-        "mode": "colorize",
-        "colorize_strength": 1
-      }
+      "overlay": "community_dainty_handwarmers"
     },
     {
       "id": "maurice_sticky_fingers",
@@ -646,6 +646,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_sticky",
         "of_avarice",
         "of_item_rarity"
       ],

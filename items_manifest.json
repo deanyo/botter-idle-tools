@@ -1009,6 +1009,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_four_songs",
         "of_echoes",
         "of_finesse"
       ]
@@ -1040,6 +1041,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_ice_burst",
         "of_frost",
         "of_finesse"
       ]
@@ -1072,6 +1074,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_bleeders",
         "of_lifesteal",
         "of_bloodletting"
       ]
@@ -1103,6 +1106,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_finish",
         "of_shadows",
         "of_might"
       ]
@@ -1162,6 +1166,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_giant_killer",
         "of_haste",
         "of_first_strike",
         "of_finesse"
@@ -1195,6 +1200,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_blood_shield",
         "of_lifesteal"
       ]
     },
@@ -1223,6 +1229,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_wet_arc",
         "of_storms"
       ]
     },
@@ -1254,6 +1261,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_dazzle",
         "of_embers",
         "of_haste"
       ]
@@ -1285,6 +1293,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_hates_dead",
         "of_devotion",
         "of_might"
       ]
@@ -1316,6 +1325,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_through_fire",
         "of_embers",
         "of_executioner"
       ]
@@ -1377,6 +1387,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_raises",
         "of_shadows",
         "of_lifesteal"
       ]
@@ -1925,6 +1936,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_brand",
         "of_embers",
         "of_pyromancer"
       ],
@@ -1961,6 +1973,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_quiet",
         "of_finesse",
         "of_crit"
       ],
@@ -2001,6 +2014,7 @@
       "unique": true,
       "enchant_chance": 0.03,
       "implicit_affixes": [
+        "uq_poison_stacks",
         "of_lifesteal"
       ],
       "affix_pool": {
@@ -2045,6 +2059,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_third_twice",
         "of_haste"
       ],
       "affix_pool": {
@@ -2258,6 +2273,7 @@
       "unique": true,
       "enchant_chance": 0.15,
       "implicit_affixes": [
+        "uq_gambler",
         "of_crit",
         "of_executioner",
         "of_damage",
@@ -2269,7 +2285,7 @@
       "name": "Gary's Blazing Longsword",
       "slot": "weapon",
       "rarity": "epic",
-      "tile": "long_sword_2.png",
+      "tile": "community_gary_s_blazing_longsword.png",
       "item_tier": 4,
       "base_type": "long_sword",
       "flavor_tags": [],
@@ -2288,20 +2304,14 @@
       "speed": 0.7,
       "weapon_class": "1H",
       "implicit_affixes": [
+        "uq_self_fire",
         "of_haste",
         "of_embers",
         "of_crit",
         "of_frailty"
       ],
       "enchant_chance": 0.1,
-      "overlay": "long_sword_2",
-      "default_tint": {
-        "hue": 0,
-        "sat": 2,
-        "mode": "colorize",
-        "colorize_strength": 1,
-        "hue_sweep": 30
-      }
+      "overlay": "community_gary_s_blazing_longsword"
     },
     {
       "id": "runeblade",
@@ -2329,7 +2339,8 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_runes"
-      ]
+      ],
+      "glow": "arcane"
     },
     {
       "id": "dueling_rapier",
@@ -2414,6 +2425,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_bottle",
         "of_crit",
         "of_sharpness"
       ],
@@ -2444,6 +2456,7 @@
       "unique": true,
       "enchant_chance": 0.0,
       "implicit_affixes": [
+        "uq_nimble",
         "of_haste",
         "of_finesse"
       ],
