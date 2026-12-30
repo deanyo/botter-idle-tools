@@ -16840,6 +16840,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_rat",
 				"of_regen",
 				"of_vitality"
 			],
@@ -16898,6 +16899,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_walkies",
 				"of_swiftness",
 				"of_the_cat"
 			],
@@ -16969,6 +16971,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_linen",
 				"of_regen",
 				"of_dark_resist"
 			],
@@ -16996,6 +16999,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_chewed",
 				"of_wisdom",
 				"of_arcane_flow"
 			],
@@ -17144,6 +17148,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_slip_away",
 				"of_swiftness",
 				"of_vitality"
 			],
@@ -17202,6 +17207,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_feathers",
 				"of_finesse",
 				"of_cold_resist"
 			],
@@ -17259,6 +17265,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_last_orders",
 				"of_multicast",
 				"of_arcane_flow"
 			],
@@ -17284,6 +17291,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_family_fire",
 				"of_embers",
 				"of_fire_resist"
 			],
@@ -17311,6 +17319,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_mirror",
 				"of_dark_resist",
 				"of_arcane_resist"
 			],
@@ -17339,6 +17348,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_crown",
 				"of_might",
 				"of_vitality"
 			],
@@ -17403,6 +17413,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_one_eye",
 				"of_crit",
 				"of_finesse"
 			],
@@ -17430,6 +17441,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_plate",
 				"of_max_health",
 				"of_the_bear"
 			],
@@ -17456,6 +17468,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_finders",
 				"of_item_rarity",
 				"of_plunder"
 			],
@@ -17483,6 +17496,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_bucket",
 				"of_the_bear",
 				"of_vitality"
 			],
@@ -17510,6 +17524,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_cocoon",
 				"of_poison_resist",
 				"of_regen"
 			],
@@ -17535,6 +17550,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_honey",
 				"of_max_health",
 				"of_regen",
 				"of_growth"
@@ -17563,6 +17579,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_sender",
 				"of_dark_resist",
 				"of_the_bear",
 				"of_warding"
@@ -17590,6 +17607,7 @@
 			"unique": true,
 			"enchant_chance": 0.0,
 			"implicit_affixes": [
+				"uq_doorknob",
 				"of_arcane_flow",
 				"of_quickcast",
 				"of_resonance"

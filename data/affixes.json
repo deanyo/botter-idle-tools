@@ -14831,6 +14831,600 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_rat",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Previous Owner",
+			"stat": "ue_rat",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_walkies",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Walkies",
+			"stat": "ue_walkies",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_linen",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Clean Linen",
+			"stat": "ue_linen",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_chewed",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Chewed",
+			"stat": "ue_chewed",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_slip_away",
+			"family": "unique",
+			"kind": "flag",
+			"name": "The Way Out",
+			"stat": "ue_slip_away",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_feathers",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Light as One",
+			"stat": "ue_feathers",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_last_orders",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Last Orders",
+			"stat": "ue_last_orders",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_family_fire",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Family Fire",
+			"stat": "ue_family_fire",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_mirror",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Nobody There",
+			"stat": "ue_mirror",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_crown",
+			"family": "unique",
+			"kind": "pct",
+			"name": "At Your Command",
+			"stat": "ue_crown",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_one_eye",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Other Eye",
+			"stat": "ue_one_eye",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_plate",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Clean Plate",
+			"stat": "ue_plate",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				],
+				[
+					4,
+					4
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_finders",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Finders Keepers",
+			"stat": "ue_finders",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_bucket",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Previously a Frog",
+			"stat": "ue_bucket",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_cocoon",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Sleeps One",
+			"stat": "ue_cocoon",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_honey",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Sticky",
+			"stat": "ue_honey",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				],
+				[
+					10,
+					10
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_sender",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Return to Sender",
+			"stat": "ue_sender",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_doorknob",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Turns by Itself",
+			"stat": "ue_doorknob",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",
