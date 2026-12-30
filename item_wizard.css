@@ -90,7 +90,6 @@ dialog::backdrop { background:#010409c9; }
 .tt-damage { font-size:14px; font-weight:700; }
 .tt-body { color:#d6d3c8; }
 .tt-style { color:#c7d9eb; font-size:11px; }
-.tt-heritage { color:#f2c74d; font-size:11px; margin-top:8px !important; }
 .tt-implicit { font-weight:700; font-size:13px; color:#ffb84d; }
 .tt-implicit.drawback { color:#ff6b61; }
 .tt-desc { color:#a9a69a; font-size:11px; }

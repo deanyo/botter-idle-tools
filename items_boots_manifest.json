@@ -760,7 +760,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "fae",
       "implicit_affixes": [
         "of_haste",
         "of_swiftness",
@@ -796,7 +795,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "lucky",
       "implicit_affixes": [
         "of_plunder",
         "of_the_cat"

@@ -2,7 +2,7 @@
 // Approximate in-game item tooltip for the authoring portal (item wizard and
 // item editor). Mirrors item_tooltip.gd's order and wording: title (quality
 // prefix), rarity · slot · class, quality line, Weapon / Defense blocks,
-// heritage requirement, Unique (built-in bonuses at the rarity's mid value),
+// Unique (built-in bonuses at the rarity's mid value),
 // random affix count, and lore. Labels, colours and weapon styles come from
 // portal_reference.json, which build_portal_reference.py reads from the game.
 window.BotterTooltip = (() => {
@@ -67,7 +67,6 @@ window.BotterTooltip = (() => {
       if (evasion > 0) host.append(el('p', 'tt-body', `Evasion: +${evasion}%`));
       if (item.block_chance > 0) host.append(el('p', 'tt-body', `Block Chance: ${Math.round(item.block_chance * q)}%`));
     }
-    if (item.requires_innate_tag) host.append(el('p', 'tt-heritage', `${cap(item.requires_innate_tag)} heritage required`));
     const implicits = (item.implicit_affixes || []).map(id => ctx.affixById.get(id)).filter(Boolean);
     if (implicits.length) {
       section(item.unique ? 'Unique' : 'Built-in bonuses', !!item.unique);

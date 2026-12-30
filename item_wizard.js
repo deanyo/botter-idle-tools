@@ -269,7 +269,6 @@
   function renderBonusGuide() {
     const item = current(), counts = peers().map(i => (i.implicit_affixes || []).length).sort((a,b) => a-b), max = Math.max(...counts), typical = counts[Math.floor(counts.length/2)], selected = item.implicit_affixes.length;
     $('bonus-guide').textContent = `${selected} guaranteed bonus${selected === 1 ? '' : 'es'} selected. Comparable Tier ${item.item_tier} items in this slot carry ${counts[0]}–${max}, with ${typical} as the middle value. Your starting item has ${(template().implicit_affixes || []).length}; keeping that count is a good starting point. ${selected > max ? 'You have selected more than any comparable item; consider trimming the list or explain the idea in your notes. ' : ''}At ${item.rarity} rarity the normal drop system can also add up to ${rarityCounts[item.rarity] ?? 0} random bonuses from the inherited pool. Those specific bonuses are not guaranteed. Effects shown below are the base built-in values before quality and character-wide modifiers.`;
-    $('species-guide').textContent = item.requires_innate_tag ? `This starting item restricts its built-in bonuses to characters with the “${item.requires_innate_tag}” species trait.` : '';
   }
   function renderSprites() {
     const item = current();

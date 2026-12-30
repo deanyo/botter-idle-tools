@@ -1061,7 +1061,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "many-armed",
       "implicit_affixes": [
         "of_damage",
         "of_resonance"
@@ -1088,7 +1087,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "vampiric",
       "implicit_affixes": [
         "of_lifesteal",
         "of_might"
@@ -1113,7 +1111,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "ancient",
       "implicit_affixes": [
         "of_lingering",
         "of_wisdom"
@@ -1138,7 +1135,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "construct",
       "implicit_affixes": [
         "of_the_bear",
         "of_holy_resist"
@@ -1163,7 +1159,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "lucky",
       "implicit_affixes": [
         "of_plunder",
         "of_scribe",
@@ -1270,7 +1265,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "scholar",
       "implicit_affixes": [
         "of_damage",
         "of_wisdom"
@@ -1298,7 +1292,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "windborn",
       "implicit_affixes": [
         "of_haste",
         "of_velocity",

@@ -1924,7 +1924,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "demon",
       "implicit_affixes": [
         "of_embers",
         "of_pyromancer"
@@ -1961,7 +1960,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "small",
       "implicit_affixes": [
         "of_finesse",
         "of_crit"
@@ -2002,7 +2000,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.03,
-      "requires_innate_tag": "vampiric",
       "implicit_affixes": [
         "of_lifesteal"
       ],
@@ -2047,7 +2044,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "fae",
       "implicit_affixes": [
         "of_haste"
       ],

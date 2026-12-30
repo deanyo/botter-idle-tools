@@ -224,12 +224,9 @@
     $('f-item_tier').value = String(it.item_tier); $('f-rarity').value = it.rarity; $('f-unique').checked = !!it.unique; $('f-lore').value = it.lore || '';
     $('recolor-note').hidden = !it.recolor_of;
     if (it.recolor_of) $('recolor-note').textContent = `Recolour of ${working.find(i => i.id === it.recolor_of)?.name || it.recolor_of}: shares its sprite and differs by tint and stats.`;
-    const tags = [...new Set(species.flatMap(s => s.innate_tags || []).concat(gear().map(i => i.requires_innate_tag).filter(Boolean)))].sort();
-    $('f-requires_innate_tag').replaceChildren(option('', 'None'), ...tags.map(t => option(t, t)));
-    $('f-requires_innate_tag').value = it.requires_innate_tag || '';
     $('f-boss_drop').value = it.boss_drop || ''; $('f-vault_drop').value = it.vault_drop || '';
     $('bosses').replaceChildren(...[...new Set(gear().map(i => i.boss_drop).filter(Boolean))].sort().map(b => option(b, b)));
-    $('special-sources').open = !!(it.requires_innate_tag || it.boss_drop || it.vault_drop || (it.biome_pool || []).length);
+    $('special-sources').open = !!(it.boss_drop || it.vault_drop || (it.biome_pool || []).length);
     renderChips('biome-chips', biomeIds, it.biome_pool || [], v => setField('biome_pool', v), id => id.replaceAll('_', ' '));
     renderSprites(); renderColourControls(); renderStats(); renderDrops(); renderImplicits(); renderPool();
     changed();
@@ -603,7 +600,6 @@
     $('f-rarity').addEventListener('change', () => { setField('rarity', $('f-rarity').value); renderImplicits(); renderPool(); });
     $('f-unique').addEventListener('change', () => { setField('unique', $('f-unique').checked); renderImplicits(); });
     $('f-lore').addEventListener('input', () => setField('lore', $('f-lore').value));
-    $('f-requires_innate_tag').addEventListener('change', () => setField('requires_innate_tag', $('f-requires_innate_tag').value));
     $('f-boss_drop').addEventListener('change', () => setField('boss_drop', $('f-boss_drop').value.trim()));
     $('f-vault_drop').addEventListener('change', () => setField('vault_drop', $('f-vault_drop').value.trim()));
     $('f-enchant_chance').addEventListener('input', () => setField('enchant_chance', $('f-enchant_chance').value === '' ? NaN : Number($('f-enchant_chance').value)));

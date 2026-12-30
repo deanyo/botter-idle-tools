@@ -12059,6 +12059,930 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_light_feet",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Leaf-Light",
+			"stat": "ue_light_feet",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_bee",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Followed by Bees",
+			"stat": "ue_bee",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_overkill",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Horn-Bound",
+			"stat": "ue_overkill",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_coil",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Coiled Ring",
+			"stat": "ue_coil",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_on_ice",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Frostfang",
+			"stat": "ue_on_ice",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				],
+				[
+					30,
+					30
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_gust",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Windborn",
+			"stat": "ue_gust",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_crit_row",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Sky-Striker",
+			"stat": "ue_crit_row",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				],
+				[
+					15,
+					15
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_troll_hide",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Troll-Hide",
+			"stat": "ue_troll_hide",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_wet_casting",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Octopode's Coral",
+			"stat": "ue_wet_casting",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_eighth_cast",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Eightfold",
+			"stat": "ue_eighth_cast",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_ashes",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Ashen Crown",
+			"stat": "ue_ashes",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_blood_bath",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Sangromancer",
+			"stat": "ue_blood_bath",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_nightshade",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Nightshade",
+			"stat": "ue_nightshade",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_tomb_curse",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Tomb Wrappings",
+			"stat": "ue_tomb_curse",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_long_curse",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Pharaoh's Relic",
+			"stat": "ue_long_curse",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_summons",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Beogh's Banner",
+			"stat": "ue_summons",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				],
+				[
+					40,
+					40
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_verses",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Grimoire-Bound",
+			"stat": "ue_verses",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					6,
+					6
+				],
+				[
+					6,
+					6
+				],
+				[
+					6,
+					6
+				],
+				[
+					6,
+					6
+				],
+				[
+					6,
+					6
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_first_hit",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Granite Mantle",
+			"stat": "ue_first_hit",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_jackpot",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Luck-Bound",
+			"stat": "ue_jackpot",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_chests",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Scavenger",
+			"stat": "ue_chests",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_rock",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Throwing Hand",
+			"stat": "ue_rock",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				],
+				[
+					20,
+					20
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_pyre",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Pyre-Stitched",
+			"stat": "ue_pyre",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_small_hits",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Basalt Visor",
+			"stat": "ue_small_hits",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_gale",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Galewing",
+			"stat": "ue_gale",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				],
+				[
+					3,
+					3
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_lucky_steps",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Lucky Treads",
+			"stat": "ue_lucky_steps",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_stingers",
+			"family": "unique",
+			"kind": "flag",
+			"name": "Tentacled Topper",
+			"stat": "ue_stingers",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				],
+				[
+					1,
+					1
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_archmagi",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Archmagi",
+			"stat": "archmage_per_mana_pct",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				],
+				[
+					2,
+					2
+				]
+			],
+			"unique_only": true
+		},
+		{
+			"id": "uq_stoneflesh",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Stoneflesh",
+			"stat": "full_hp_armor_pct",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				],
+				[
+					50,
+					50
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "of_harder_questions",
 			"family": "archetype",
 			"kind": "pct",

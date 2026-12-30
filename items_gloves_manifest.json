@@ -388,7 +388,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "scholar",
       "implicit_affixes": [
         "of_wisdom",
         "of_quickcast"
@@ -423,7 +422,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "scavenger",
       "implicit_affixes": [
         "of_velocity",
         "of_multicast",

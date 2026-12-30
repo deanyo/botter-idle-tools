@@ -1101,7 +1101,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "bovine",
       "implicit_affixes": [
         "of_might",
         "of_hunter",
@@ -1140,7 +1139,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "avian",
       "implicit_affixes": [
         "of_crit"
       ],
@@ -1177,7 +1175,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "demon",
       "implicit_affixes": [
         "of_pyromancer",
         "of_resonance"
@@ -1298,7 +1295,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "stone",
       "implicit_affixes": [
         "of_the_bear",
         "of_warding"
@@ -1505,7 +1501,6 @@
         "of_item_rarity": 5,
         "of_growth": 4
       },
-      "requires_innate_tag": "aquatic",
       "default_tint": {
         "hue": 266,
         "sat": 1,

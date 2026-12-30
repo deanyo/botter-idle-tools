@@ -484,7 +484,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "forest",
       "implicit_affixes": [
         "of_haste",
         "of_resonance"
@@ -520,7 +519,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "windborn",
       "implicit_affixes": [
         "of_haste",
         "of_swiftness"
@@ -557,7 +555,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "vampiric",
       "implicit_affixes": [
         "of_lifesteal",
         "of_haste"
@@ -592,7 +589,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "orcish",
       "implicit_affixes": [
         "of_might",
         "of_berserker"
@@ -694,7 +690,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "demon",
       "implicit_affixes": [
         "of_pyromancer",
         "of_embers"

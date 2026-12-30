@@ -200,10 +200,6 @@
         <option value="rare">rare+</option>
       </select>
     </div>
-    <div class="filter-group">
-      <label>Race anchors only</label>
-      <input type="checkbox" id="filter-anchors">
-    </div>
     <div class="legend">
       <span><span class="swatch" style="background: rgba(95,200,120,0.4)"></span>VIABLE</span>
       <span><span class="swatch" style="background: rgba(255,170,85,0.4)"></span>WEAK</span>
@@ -437,11 +433,10 @@ function applyFilters() {
   const alloc = document.getElementById('filter-alloc').value;
   const weapon = document.getElementById('filter-weapon').value;
   const rarity = document.getElementById('filter-rarity').value;
-  const anchorsOnly = document.getElementById('filter-anchors').checked;
 
   const cells = document.querySelectorAll('table.matrix tbody td');
   cells.forEach(td => td.classList.remove('dim'));
-  if (alloc === 'all' && weapon === 'all' && rarity === 'all' && !anchorsOnly) return;
+  if (alloc === 'all' && weapon === 'all' && rarity === 'all') return;
 
   for (const td of cells) {
     const spId = td.dataset.species;
@@ -455,16 +450,6 @@ function applyFilters() {
       const have = td.dataset.bestRarity;
       if (!have || rarityRank(have) < rarityRank(rarity)) dim = true;
     }
-    if (anchorsOnly) {
-      // Race-anchor = item carrying requires_innate_tag matching this species.
-      const tags = sp.innate_tags || [];
-      const anchor = DATA.items.find(it =>
-        it.base_type === archId &&
-        Array.isArray(it.requires_innate_tag) &&
-        it.requires_innate_tag.some(t => tags.includes(t))
-      );
-      if (!anchor) dim = true;
-    }
     if (weapon !== 'all') {
       // Spell archetypes have no weapon class; this filter only dims.
       // Reserved for the future melee-build matrix view.
@@ -476,7 +461,6 @@ function applyFilters() {
 document.getElementById('filter-alloc').addEventListener('change', applyFilters);
 document.getElementById('filter-weapon').addEventListener('change', applyFilters);
 document.getElementById('filter-rarity').addEventListener('change', applyFilters);
-document.getElementById('filter-anchors').addEventListener('change', applyFilters);
 
 load().catch(err => {
   document.getElementById('matrix-meta').textContent =

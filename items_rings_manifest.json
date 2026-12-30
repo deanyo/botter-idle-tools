@@ -1165,7 +1165,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "serpentine",
       "implicit_affixes": [
         "of_regen",
         "of_hunter"
@@ -1208,7 +1207,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "coldblooded",
       "implicit_affixes": [
         "of_cold_resist",
         "of_frost"
@@ -1233,7 +1231,6 @@
       ],
       "unique": true,
       "enchant_chance": 0.0,
-      "requires_innate_tag": "aquatic",
       "implicit_affixes": [
         "of_wisdom",
         "of_regen",

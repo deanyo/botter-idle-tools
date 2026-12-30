@@ -10777,8 +10777,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "fae",
 			"implicit_affixes": [
+				"uq_light_feet",
 				"of_haste",
 				"of_swiftness",
 				"of_the_cat"
@@ -10813,8 +10813,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "forest",
 			"implicit_affixes": [
+				"uq_bee",
 				"of_haste",
 				"of_resonance"
 			],
@@ -10849,8 +10849,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "bovine",
 			"implicit_affixes": [
+				"uq_overkill",
 				"of_might",
 				"of_hunter",
 				"of_growth"
@@ -10925,8 +10925,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "serpentine",
 			"implicit_affixes": [
+				"uq_coil",
 				"of_regen",
 				"of_hunter"
 			],
@@ -10968,8 +10968,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "coldblooded",
 			"implicit_affixes": [
+				"uq_on_ice",
 				"of_cold_resist",
 				"of_frost"
 			]
@@ -10995,8 +10995,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "windborn",
 			"implicit_affixes": [
+				"uq_gust",
 				"of_haste",
 				"of_swiftness"
 			],
@@ -11031,8 +11031,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "avian",
 			"implicit_affixes": [
+				"uq_crit_row",
 				"of_crit"
 			],
 			"affix_pool": {
@@ -11066,8 +11066,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "regen",
 			"implicit_affixes": [
+				"uq_troll_hide",
 				"of_vitality",
 				"of_regen"
 			],
@@ -11139,8 +11139,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "aquatic",
 			"implicit_affixes": [
+				"uq_wet_casting",
 				"of_wisdom",
 				"of_regen",
 				"of_abundance"
@@ -11181,8 +11181,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "many-armed",
 			"implicit_affixes": [
+				"uq_eighth_cast",
 				"of_damage",
 				"of_resonance"
 			]
@@ -11249,8 +11249,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "demon",
 			"implicit_affixes": [
+				"uq_ashes",
 				"of_pyromancer",
 				"of_resonance"
 			],
@@ -11286,8 +11286,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "vampiric",
 			"implicit_affixes": [
+				"uq_blood_bath",
 				"of_lifesteal",
 				"of_might"
 			]
@@ -11315,8 +11315,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "vampiric",
 			"implicit_affixes": [
+				"uq_nightshade",
 				"of_lifesteal",
 				"of_haste"
 			],
@@ -11352,8 +11352,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "ancient",
 			"implicit_affixes": [
+				"uq_tomb_curse",
 				"of_dark_resist",
 				"of_wisdom"
 			],
@@ -11388,8 +11388,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "ancient",
 			"implicit_affixes": [
+				"uq_long_curse",
 				"of_lingering",
 				"of_wisdom"
 			]
@@ -11415,8 +11415,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "orcish",
 			"implicit_affixes": [
+				"uq_summons",
 				"of_might",
 				"of_berserker"
 			],
@@ -11489,8 +11489,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "scholar",
 			"implicit_affixes": [
+				"uq_verses",
 				"of_wisdom",
 				"of_quickcast"
 			],
@@ -11524,8 +11524,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "stone",
 			"implicit_affixes": [
+				"uq_stoneflesh",
 				"of_the_bear",
 				"of_vitality"
 			],
@@ -11559,8 +11559,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "construct",
 			"implicit_affixes": [
+				"uq_first_hit",
 				"of_the_bear",
 				"of_holy_resist"
 			]
@@ -11584,8 +11584,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "lucky",
 			"implicit_affixes": [
+				"uq_jackpot",
 				"of_plunder",
 				"of_scribe",
 				"of_abundance"
@@ -11651,8 +11651,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "scavenger",
 			"implicit_affixes": [
+				"uq_chests",
 				"of_plunder",
 				"of_regen"
 			],
@@ -11686,8 +11686,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "scavenger",
 			"implicit_affixes": [
+				"uq_rock",
 				"of_velocity",
 				"of_multicast",
 				"of_the_cat"
@@ -12585,8 +12585,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "demon",
 			"implicit_affixes": [
+				"uq_pyre",
 				"of_pyromancer",
 				"of_embers"
 			],
@@ -12627,8 +12627,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "stone",
 			"implicit_affixes": [
+				"uq_small_hits",
 				"of_the_bear",
 				"of_warding"
 			],
@@ -12669,8 +12669,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "scholar",
 			"implicit_affixes": [
+				"uq_archmagi",
 				"of_damage",
 				"of_wisdom"
 			],
@@ -12697,8 +12697,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "windborn",
 			"implicit_affixes": [
+				"uq_gale",
 				"of_haste",
 				"of_velocity",
 				"of_swiftness"
@@ -12725,8 +12725,8 @@
 			],
 			"unique": true,
 			"enchant_chance": 0.0,
-			"requires_innate_tag": "lucky",
 			"implicit_affixes": [
+				"uq_lucky_steps",
 				"of_plunder",
 				"of_the_cat"
 			],
@@ -14795,6 +14795,7 @@
 			"armor": 18,
 			"evasion": 6,
 			"implicit_affixes": [
+				"uq_stingers",
 				"of_wisdom",
 				"of_resonance",
 				"of_arcane_flow",
@@ -14817,7 +14818,6 @@
 				"of_item_rarity": 5,
 				"of_growth": 4
 			},
-			"requires_innate_tag": "aquatic",
 			"default_tint": {
 				"hue": 266,
 				"sat": 1,
