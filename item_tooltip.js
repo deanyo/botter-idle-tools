@@ -58,7 +58,8 @@ window.BotterTooltip = (() => {
       host.append(el('p', 'tt-damage', `${lo === hi ? lo : lo + '-' + hi} ${cap(type)}`, tip.damage_colors[type]));
       host.append(el('p', 'tt-body', `${Number(item.speed).toFixed(2)}s Attack Speed`));
       const style = tip.weapon_styles[item.base_type];
-      if (style) host.append(el('p', 'tt-style', 'Style: ' + style));
+      if (style) host.append(el('p', 'tt-style', style));
+      if (item.weapon_class === '2H') host.append(el('p', 'tt-style', tip.weapon_carry));
     }
     const armor = Math.round((item.armor || 0) * q), evasion = Math.round((item.evasion || 0) * q);
     if (armor > 0 || evasion > 0 || item.block_chance > 0) {
