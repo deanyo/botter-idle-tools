@@ -4082,9 +4082,11 @@
         "memory_tint": "#d0a040"
       },
       "floor_primary": [
-        "mines"
+        "comb"
       ],
-      "floor_accent": [],
+      "floor_accent": [
+        "comb_honey"
+      ],
       "wall_primary": [
         "hive"
       ],
@@ -4093,12 +4095,12 @@
         "sandstone_wall"
       ],
       "modulate": [
-        1.05,
-        1,
-        0.7,
+        1.0,
+        0.96,
+        0.78,
         1
       ],
-      "darkness": 0.25,
+      "darkness": 0.2,
       "enemy_pool": [
         "butterfly",
         "wolf_spider",
@@ -4156,28 +4158,9 @@
         "patches": []
       },
       "floor_secondary": [
-        "@hive_3",
-        "@hive_2",
-        "@hive_1",
-        "@hive_0"
+        "comb_honey"
       ],
-      "wall_alternates": [
-        {
-          "weight": 12,
-          "prefixes": [
-            "@forest_alt_3",
-            "@forest_alt_0",
-            "@forest_alt_1",
-            "@forest_alt_2"
-          ]
-        },
-        {
-          "prefixes": [
-            "@honeycomb"
-          ],
-          "weight": 1
-        }
-      ],
+      "wall_alternates": [],
       "sigil_set": [],
       "tier": 3,
       "spell_schools": [
@@ -4263,12 +4246,14 @@
         {
           "id": "dark_brood",
           "floor_primary": [
-            "dungeon_dark"
+            "comb"
           ],
           "floor_secondary": [
-            "hive"
+            "comb_honey"
           ],
-          "floor_accent": [],
+          "floor_accent": [
+            "comb_honey"
+          ],
           "wall_primary": [
             "hive"
           ],
