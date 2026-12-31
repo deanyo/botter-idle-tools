@@ -17745,6 +17745,36 @@
 			"block_chance": 5
 		},
 		{
+			"id": "inn_stein",
+			"name": "A Borrowed Stein",
+			"slot": "weapon",
+			"rarity": "uncommon",
+			"tile": "inn_stein.png",
+			"base_type": "club",
+			"weapon_class": "1H",
+			"damage_min": 10,
+			"damage_max": 16,
+			"damage_type": "physical",
+			"speed": 0.8,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "There's a five gold deposit on it.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"of_might",
+				"of_vitality"
+			],
+			"inn_find": "barrel"
+		},
+		{
 			"id": "gastronok_slow_road",
 			"name": "Slow Road",
 			"slot": "boots",
