@@ -1811,6 +1811,33 @@
         "of_regen"
       ],
       "inn_find": "stocking"
+    },
+    {
+      "id": "inn_pumpkin",
+      "name": "The Hollow Pumpkin",
+      "slot": "helm",
+      "rarity": "uncommon",
+      "tile": "inn_pumpkin.png",
+      "base_type": "cap",
+      "armor": 4,
+      "evasion": 0,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Take the candle out first.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_fire_resist",
+        "of_vitality"
+      ],
+      "inn_find": "pumpkin"
     }
   ]
 }
