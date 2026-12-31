@@ -1975,6 +1975,31 @@
       "biome_pool": [
         "zot"
       ]
+    },
+    {
+      "id": "inn_jar",
+      "name": "The Firefly Jar",
+      "slot": "amulet",
+      "rarity": "uncommon",
+      "tile": "inn_jar.png",
+      "base_type": "amulet",
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "They go out if you read past midnight.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_arcane_flow",
+        "of_item_rarity"
+      ],
+      "inn_find": "fireflies"
     }
   ]
 }

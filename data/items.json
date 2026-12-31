@@ -7216,6 +7216,34 @@
 			"implicit_affixes": []
 		},
 		{
+			"id": "shortbow",
+			"name": "Shortbow",
+			"slot": "weapon",
+			"rarity": "common",
+			"tile": "shortbow.png",
+			"overlay": "held_shortbow",
+			"base_type": "shortbow",
+			"weapon_class": "ranged",
+			"damage_min": 5,
+			"damage_max": 9,
+			"damage_type": "physical",
+			"speed": 0.7,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "Strung with a cat's whiskers, or so the cat claims.",
+			"drop_weights": [
+				50,
+				30,
+				5,
+				0,
+				0
+			],
+			"two_handed": true,
+			"unique": false,
+			"enchant_chance": 0.05,
+			"implicit_affixes": []
+		},
+		{
 			"id": "spiked_club",
 			"name": "Spiked Club",
 			"slot": "weapon",
@@ -17862,6 +17890,31 @@
 			],
 			"inn_find": "rainbow",
 			"overlay": "inn_shoe"
+		},
+		{
+			"id": "inn_jar",
+			"name": "The Firefly Jar",
+			"slot": "amulet",
+			"rarity": "uncommon",
+			"tile": "inn_jar.png",
+			"base_type": "amulet",
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "They go out if you read past midnight.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"of_arcane_flow",
+				"of_item_rarity"
+			],
+			"inn_find": "fireflies"
 		},
 		{
 			"id": "gastronok_slow_road",
