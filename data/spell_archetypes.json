@@ -9,7 +9,7 @@
 			],
 			"aura_id": "grace",
 			"school": "physical",
-			"blurb": "Stays on while its mana is reserved. +10% evasion, and your Dexterity spells deal 20% more damage. Aura Effect raises the evasion.",
+			"blurb": "Always on, for 20% of your mana and mana regen. +10% evasion, and your Dexterity spells deal 20% more damage. Aura Effect raises the evasion.",
 			"class": "utility",
 			"cooldown": 5.2,
 			"damage": 0,
@@ -20,7 +20,7 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 3,
-			"reservation": 10,
+			"reservation_pct": 20,
 			"trail_flavor": "footwork",
 			"icon": "swiftness.png"
 		},
@@ -31,7 +31,7 @@
 			],
 			"aura_id": "warding",
 			"school": "arcane",
-			"blurb": "Stays on while its mana is reserved. You take 15% less elemental damage, and a shield that soaks up to 50 spell damage recharges over time. Aura Effect raises all of it.",
+			"blurb": "Always on, for 20% of your mana and mana regen. You take 15% less elemental damage, and a shield that soaks up to 50 spell damage recharges over time. Aura Effect raises all of it.",
 			"class": "utility",
 			"cooldown": 5.2,
 			"damage": 0,
@@ -42,7 +42,7 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 3,
-			"reservation": 10,
+			"reservation_pct": 20,
 			"trail_flavor": "wisdom",
 			"icon": "ozocubus_armour.png"
 		},
@@ -673,7 +673,7 @@
 				"return_pct": 30.0
 			},
 			"school": "physical",
-			"blurb": "Stays on while its mana is reserved. Whenever an enemy hits you, briars tear into it, plus 30% of the damage you took. Aura Effect raises it.",
+			"blurb": "Always on, for 20% of your mana and mana regen. Whenever an enemy hits you, briars tear into it, plus 30% of the damage you took. Aura Effect raises it.",
 			"cooldown": 5.2,
 			"damage": 4,
 			"element": "",
@@ -686,7 +686,7 @@
 			"projectile": "",
 			"projectile_speed": 0.0,
 			"range_cells": 3,
-			"reservation": 10,
+			"reservation_pct": 20,
 			"trail_flavor": "footwork",
 			"icon": "fortress_blast.png",
 			"per": "each time you are hit"
@@ -1009,7 +1009,7 @@
 				"radius_base": 2.3
 			},
 			"school": "fire",
-			"blurb": "Stays on while its mana is reserved. Heat rolls off you every 1.6 seconds and burns every enemy it reaches.",
+			"blurb": "Always on, for 20% of your mana and mana regen. Heat rolls off you every 1.6 seconds and burns every enemy it reaches.",
 			"cooldown": 5.2,
 			"damage": 9,
 			"element": "fire",
@@ -1021,7 +1021,7 @@
 			"trail_flavor": "fire",
 			"icon": "furnace.png",
 			"aura_id": "furnace",
-			"reservation": 10,
+			"reservation_pct": 20,
 			"per": "every 1.6s"
 		},
 		"spell_aura_gaze": {
@@ -1035,7 +1035,7 @@
 				"every": 1.6
 			},
 			"school": "arcane",
-			"blurb": "Stays on while its mana is reserved. An eye hangs over you and stares at every enemy near you. They take 20% more damage from everything.",
+			"blurb": "Always on, for 20% of your mana and mana regen. An eye hangs over you and stares at every enemy near you. They take 20% more damage from everything.",
 			"cooldown": 5.2,
 			"damage": 3,
 			"element": "",
@@ -1047,7 +1047,7 @@
 			"trail_flavor": "arcane",
 			"icon": "evil_eye.png",
 			"aura_id": "gaze",
-			"reservation": 10,
+			"reservation_pct": 20,
 			"per": "every 1.6s"
 		},
 		"spell_landlord": {
@@ -1385,7 +1385,7 @@
 				"radius_base": 2.0
 			},
 			"school": "holy",
-			"blurb": "Stays on while its mana is reserved. Two cherubs circle you and keep the ground under you hallowed, hurting enemies on it every 1.2 seconds. Each enemy a reaction hits there heals you for 1% of your health.",
+			"blurb": "Always on, for 20% of your mana and mana regen. Two cherubs circle you and keep the ground under you hallowed, hurting enemies on it every 1.2 seconds. Each enemy a reaction hits there heals you for 1% of your health.",
 			"cooldown": 5.2,
 			"damage": 5,
 			"element": "holy",
@@ -1397,7 +1397,7 @@
 			"trail_flavor": "holy",
 			"icon": "choir.png",
 			"aura_id": "choir",
-			"reservation": 10,
+			"reservation_pct": 20,
 			"per": "every 1.2s"
 		},
 		"spell_rain": {
@@ -1533,7 +1533,7 @@
 				"radius_base": 2.6
 			},
 			"school": "dark",
-			"blurb": "Stays on while its mana is reserved. Three skulls circle you. Every 1.5 seconds they bite the three nearest enemies and leave cursed ground under them.",
+			"blurb": "Always on, for 20% of your mana and mana regen. Three skulls circle you. Every 1.5 seconds they bite the three nearest enemies and leave cursed ground under them.",
 			"cooldown": 5.2,
 			"damage": 7,
 			"element": "dark",
@@ -1545,7 +1545,7 @@
 			"trail_flavor": "dark",
 			"icon": "skeleton_crew.png",
 			"aura_id": "crew",
-			"reservation": 10,
+			"reservation_pct": 20,
 			"per": "every 1.5s"
 		},
 		"spell_cold_reception": {
@@ -1583,7 +1583,7 @@
 				"radius_base": 3.2
 			},
 			"school": "lightning",
-			"blurb": "Stays on while its mana is reserved. Every 3 seconds two balls of lightning fly out with a live wire between them and swing it once round you. It hits and shocks everyone it crosses, twice.",
+			"blurb": "Always on, for 20% of your mana and mana regen. Every 3 seconds two balls of lightning fly out with a live wire between them and swing it once round you. It hits and shocks everyone it crosses, twice.",
 			"cooldown": 5.2,
 			"damage": 3,
 			"element": "lightning",
@@ -1595,7 +1595,7 @@
 			"trail_flavor": "lightning",
 			"icon": "loose_connection.png",
 			"aura_id": "sparks",
-			"reservation": 10,
+			"reservation_pct": 20,
 			"per": "per hit"
 		},
 		"spell_beeline": {

@@ -49,6 +49,7 @@
 			"of_arcane_pool",
 			"of_arcane_flow",
 			"of_thrift",
+			"of_zeal",
 			"of_abundance",
 			"of_item_rarity",
 			"of_plunder",
@@ -3885,19 +3886,16 @@
 			]
 		},
 		{
-			"_doc": "Tier 2 mana-rework 2026-06-17 — aurastacker / archmage affix lane. of_zeal reduces aura reservation cost so a small-pool build can fit more auras. of_archmage scales spell damage with cast cost — the aurastacker payoff (gives up pool to fit auras → bigger casts hit proportionally harder). Both route through existing caps so number ceiling holds.",
+			"_doc": "Percent change to what every aura takes from mana and mana regen (negative is cheaper). Three slots, so the best three rolls together take about two thirds off once repeats fade: cheap auras, never free ones, which stay Hollow Vessel's. of_archmage scales spell damage with cast cost.",
 			"id": "of_zeal",
 			"family": "generic",
 			"kind": "pct",
-			"name": "of Zeal",
+			"name": "Aura Cost",
 			"stat": "aura_reservation_pct",
 			"applies_to": [
 				"helm",
-				"armor",
-				"gloves",
 				"amulet",
-				"cloak",
-				"weapon"
+				"cloak"
 			],
 			"tiers": [
 				[
@@ -3905,20 +3903,20 @@
 					-8
 				],
 				[
-					-15,
-					-12
+					-14,
+					-11
 				],
 				[
-					-22,
-					-17
+					-18,
+					-15
+				],
+				[
+					-24,
+					-19
 				],
 				[
 					-30,
-					-23
-				],
-				[
-					-40,
-					-30
+					-25
 				]
 			]
 		},

@@ -67,7 +67,8 @@
 			"of_item_rarity": 5,
 			"of_growth": 4,
 			"of_arcane_flow": 3,
-			"of_thrift": 3
+			"of_thrift": 3,
+			"of_zeal": 5
 		},
 		"shield": {
 			"of_the_bear": 30,
@@ -144,7 +145,8 @@
 			"of_avarice": 5,
 			"of_item_rarity": 5,
 			"of_abundance": 4,
-			"of_swiftness": 4
+			"of_swiftness": 4,
+			"of_zeal": 5
 		},
 		"ring": {
 			"of_might": 16,
@@ -216,7 +218,8 @@
 			"of_int_pct": 4,
 			"of_arcane_pool": 3,
 			"of_arcane_flow": 3,
-			"of_max_res": 2
+			"of_max_res": 2,
+			"of_zeal": 5
 		},
 		"staff": {
 			"of_damage": 22,
