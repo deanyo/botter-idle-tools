@@ -3,9 +3,10 @@
 	"types": {
 		"wand": "wand",
 		"staff": "staff",
-		"tome_focus": "staff",
+		"tome_focus": "tome",
 		"orb": "orb",
-		"sceptre": "sceptre"
+		"sceptre": "sceptre",
+		"shortbow": "bow"
 	},
 	"lists": {
 		"weapon": {
@@ -229,6 +230,18 @@
 			"of_might": 6,
 			"of_thrift": 6
 		},
+		"tome": {
+			"of_damage": 20,
+			"of_wisdom": 20,
+			"of_quickcast": 18,
+			"of_resonance": 14,
+			"of_arcane_pool": 12,
+			"of_arcane_flow": 12,
+			"of_thrift": 10,
+			"of_lingering": 10,
+			"of_crit": 8,
+			"of_multicast": 8
+		},
 		"orb": {
 			"of_arcane_pool": 24,
 			"of_wisdom": 22,
@@ -260,7 +273,25 @@
 			"of_arcane_pool": 10,
 			"of_arcane_flow": 10,
 			"of_lingering": 8,
-			"of_multicast": 8
+			"of_multicast": 8,
+			"of_chains": 6
+		},
+		"bow": {
+			"of_sharpness": 30,
+			"of_finesse": 24,
+			"of_crit": 24,
+			"of_haste": 20,
+			"of_brawler": 18,
+			"of_executioner": 14,
+			"of_damage": 12,
+			"of_might": 10,
+			"of_lifesteal": 8,
+			"of_multicast": 10,
+			"of_chains": 8,
+			"of_embers": 5,
+			"of_frost": 5,
+			"of_storms": 5,
+			"of_venom": 5
 		}
 	},
 	"themes": {
@@ -323,6 +354,12 @@
 		"vampiric": {
 			"adds": {
 				"of_lifesteal": 30
+			}
+		},
+		"physical": {
+			"adds": {
+				"of_sharpness": 30,
+				"of_brawler": 15
 			}
 		}
 	}

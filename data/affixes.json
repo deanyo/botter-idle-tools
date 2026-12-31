@@ -523,7 +523,8 @@
 			"stat": "spell_chain_bonus",
 			"applies_to": [
 				"amulet",
-				"ring"
+				"ring",
+				"weapon"
 			],
 			"tiers": [
 				[
