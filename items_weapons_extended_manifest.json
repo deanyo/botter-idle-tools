@@ -1678,7 +1678,7 @@
       "base_type": "halberd",
       "damage_max": 68,
       "damage_min": 37,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1743,7 +1743,7 @@
       "base_type": "broad_axe",
       "damage_max": 80,
       "damage_min": 46,
-      "damage_type": "physical",
+      "damage_type": "dark",
       "drop_weights": [
         25,
         60,
@@ -1774,7 +1774,7 @@
       "base_type": "spear",
       "damage_max": 53,
       "damage_min": 29,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "drop_weights": [
         0,
         0,
@@ -1806,7 +1806,7 @@
       "base_type": "claymore",
       "damage_max": 100,
       "damage_min": 57,
-      "damage_type": "physical",
+      "damage_type": "cold",
       "drop_weights": [
         0,
         0,
@@ -1838,7 +1838,7 @@
       "base_type": "hammer",
       "damage_max": 22,
       "damage_min": 12,
-      "damage_type": "physical",
+      "damage_type": "holy",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1875,7 +1875,7 @@
       "base_type": "greatsword",
       "damage_max": 62,
       "damage_min": 34,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1949,7 +1949,7 @@
       "base_type": "broad_axe",
       "damage_max": 194,
       "damage_min": 112,
-      "damage_type": "physical",
+      "damage_type": "cold",
       "drop_weights": [
         0,
         0,
@@ -1981,7 +1981,7 @@
       "base_type": "bardiche",
       "damage_max": 187,
       "damage_min": 104,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "drop_weights": [
         0,
         0,
@@ -2014,7 +2014,7 @@
       "base_type": "giant_club",
       "damage_max": 112,
       "damage_min": 64,
-      "damage_type": "physical",
+      "damage_type": "fire",
       "drop_weights": [
         0,
         0,
@@ -2640,7 +2640,7 @@
       "enchant_chance": 0.0,
       "implicit_affixes": [
         "uq_fourth_smash",
-        "of_might",
+        "of_embers",
         "of_kingslayer"
       ],
       "affix_pool": {
@@ -2986,7 +2986,8 @@
         "of_arcane_pool",
         "of_wisdom"
       ],
-      "overlay": "held_orb_violet"
+      "overlay": "held_orb_violet",
+      "glow": "dark"
     },
     {
       "id": "crystal_orb_caster",
@@ -3074,7 +3075,8 @@
       "implicit_affixes": [
         "of_wisdom"
       ],
-      "overlay": "held_book_navy"
+      "overlay": "held_book_navy",
+      "glow": "dark"
     },
     {
       "id": "necronomicon",
@@ -3104,7 +3106,8 @@
         "of_wisdom",
         "of_damage"
       ],
-      "overlay": "held_book_black"
+      "overlay": "held_book_black",
+      "glow": "dark"
     },
     {
       "id": "sif_muna_index",

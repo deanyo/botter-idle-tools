@@ -1606,7 +1606,7 @@
       "name": "Red Nose",
       "slot": "amulet",
       "rarity": "rare",
-      "tile": "stone_2_red.png",
+      "tile": "klown_red_nose.png",
       "base_type": "amulet",
       "item_tier": 2,
       "flavor_tags": [],

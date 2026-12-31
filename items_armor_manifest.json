@@ -1694,7 +1694,10 @@
         "of_wisdom"
       ],
       "enchant_chance": 0.0,
-      "overlay": "community_anime_hoodie_of_questionable_imagery"
+      "overlay": "community_anime_hoodie_of_questionable_imagery",
+      "ring_for": [
+        "octopode"
+      ]
     },
     {
       "id": "community_booty_shorts_of_temptation",

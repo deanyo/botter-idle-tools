@@ -1396,7 +1396,7 @@
       "base_type": "falchion",
       "damage_max": 82,
       "damage_min": 45,
-      "damage_type": "physical",
+      "damage_type": "fire",
       "drop_weights": [
         0,
         0,
@@ -1462,7 +1462,7 @@
       "base_type": "knife",
       "damage_max": 8,
       "damage_min": 4,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "drop_weights": [
         0,
         0,
@@ -1493,7 +1493,7 @@
       "base_type": "long_sword",
       "damage_max": 53,
       "damage_min": 29,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1531,7 +1531,7 @@
       "base_type": "falchion",
       "damage_max": 53,
       "damage_min": 29,
-      "damage_type": "physical",
+      "damage_type": "fire",
       "drop_weights": [
         0,
         0,
@@ -1593,7 +1593,7 @@
       "base_type": "dagger",
       "damage_max": 12,
       "damage_min": 6,
-      "damage_type": "physical",
+      "damage_type": "cold",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1630,7 +1630,7 @@
       "base_type": "falchion",
       "damage_max": 53,
       "damage_min": 29,
-      "damage_type": "physical",
+      "damage_type": "fire",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1704,7 +1704,7 @@
       "base_type": "long_sword",
       "damage_max": 74,
       "damage_min": 40,
-      "damage_type": "physical",
+      "damage_type": "poison",
       "drop_weights": [
         0,
         0,
@@ -1807,7 +1807,7 @@
       "base_type": "scimitar",
       "damage_max": 48,
       "damage_min": 24,
-      "damage_type": "physical",
+      "damage_type": "holy",
       "default_tint": {
         "hue": 0,
         "sat": 1.0,
@@ -1859,7 +1859,8 @@
       ],
       "id": "bone_knife_bloodstained",
       "implicit_affixes": [
-        "of_haste"
+        "of_haste",
+        "of_lifesteal"
       ],
       "item_tier": 1,
       "lore": "Soaked, scrubbed, soaked again and sold as is.",
@@ -2067,7 +2068,8 @@
         "of_storms": 8,
         "of_executioner": 8,
         "of_thundercaller": 6
-      }
+      },
+      "glow": "lightning"
     },
     {
       "id": "eustachio_dancing_sword",
