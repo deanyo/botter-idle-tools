@@ -59,7 +59,7 @@
     {
       "id": "remote_control",
       "name": "Remote Control",
-      "desc": "+1 redirect per floor. Click something twice in a run to send the bot to it.",
+      "desc": "+1 redirect per floor. Pick something twice in a run to send the bot to it.",
       "stat": "redirects",
       "per_rank": 1,
       "max_rank": 2,
