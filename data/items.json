@@ -17635,6 +17635,33 @@
 			"inn_find": "door"
 		},
 		{
+			"id": "inn_santa",
+			"name": "The Festive Hat",
+			"slot": "helm",
+			"rarity": "uncommon",
+			"tile": "inn_santa.png",
+			"base_type": "cap",
+			"armor": 3,
+			"evasion": 2,
+			"item_tier": 1,
+			"flavor_tags": [],
+			"lore": "Still festive in March.",
+			"drop_weights": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"unique": true,
+			"enchant_chance": 0.0,
+			"implicit_affixes": [
+				"of_cold_resist",
+				"of_regen"
+			],
+			"inn_find": "stocking"
+		},
+		{
 			"id": "gastronok_slow_road",
 			"name": "Slow Road",
 			"slot": "boots",

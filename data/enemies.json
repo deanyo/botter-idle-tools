@@ -4330,6 +4330,7 @@
     "min_floor": 1,
     "tier": 3,
     "boss": false,
+    "material": "wood",
     "attack_kind": "bite",
     "locomotion": "scuttle",
     "damage_split": [
