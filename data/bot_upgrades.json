@@ -30,6 +30,15 @@
       "costs": [500, 2000, 6000]
     },
     {
+      "id": "shortcut",
+      "name": "Shortcut",
+      "desc": "When a floor is done and the stairs are a long walk away with nothing nearby, the bot opens a portal to them. Once per run for each rank.",
+      "stat": "shortcut_uses",
+      "per_rank": 1,
+      "max_rank": 3,
+      "costs": [1000, 4000, 10000]
+    },
+    {
       "id": "bounty",
       "name": "Bounty",
       "desc": "One elite on every floor is wanted, and the map shows where it is. It drops one extra item per rank, always rare or better.",
