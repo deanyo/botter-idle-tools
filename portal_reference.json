@@ -269,7 +269,7 @@
     "bloodletting_per_stack": "Each hit bleeds the target for {N} damage/sec over 4s.",
     "bleed_on_miss": "On a missed melee swing: 100% chance to apply a 3s bleed (4 dmg/s).",
     "dancing_blade": "On melee hit: 25% chance to fire an extra weapon-damage strike at the same target.",
-    "polymorph_first_kill": "First kill each floor splits into a friendly slime (50 ATK, 1 floor lifespan).",
+    "polymorph_first_kill": "First kill each floor splits into a friendly slime (50 damage, 1 floor lifespan).",
     "wolf_kinship_pct": "+{N}% damage to wolf-family enemies (wolf, hound, hell hound, wolf spider).",
     "anchor_regen": "+{N} HP/sec regeneration while equipped.",
     "hp_per_kill_cap": "+1 max HP per kill on this floor (cap +{N}; resets each floor).",

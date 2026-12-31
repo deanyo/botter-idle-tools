@@ -1142,6 +1142,34 @@
         "of_the_cat",
         "of_swiftness"
       ]
+    },
+    {
+      "id": "inn_shoe",
+      "name": "A Very Small Shoe",
+      "slot": "boots",
+      "rarity": "uncommon",
+      "tile": "inn_shoe.png",
+      "base_type": "shoes",
+      "armor": 2,
+      "evasion": 5,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "He only ever makes the left one.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unique": true,
+      "enchant_chance": 0.0,
+      "implicit_affixes": [
+        "of_swiftness",
+        "of_avarice"
+      ],
+      "inn_find": "rainbow",
+      "overlay": "inn_shoe"
     }
   ]
 }
