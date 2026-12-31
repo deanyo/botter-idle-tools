@@ -9265,6 +9265,10 @@
       "rapier": "Also hits 1 enemy beside the target for 60%",
       "sabre": "Also hits 1 enemy beside the target for 60%",
       "broad_sword": "Also hits 1 enemy beside the target for 60%",
+      "cutlass": "Also hits 1 enemy beside the target for 60%",
+      "katana": "Also hits 1 enemy beside the target for 60%",
+      "quick_blade": "Also hits 1 enemy beside the target for 60%",
+      "lajatang": "Also hits 1 enemy beside the target for 60%",
       "greatsword": "Also hits up to 2 beside the target for 100%",
       "claymore": "Also hits up to 2 beside the target for 100%",
       "double_sword": "Also hits up to 2 beside the target for 100%",
@@ -9282,6 +9286,7 @@
       "glaive": "Also hits 1 enemy beside the target for 50%",
       "whip": "Also hits up to 2 beside it for 60%, then 42%",
       "demon_whip": "Also hits up to 2 beside it for 60%, then 42%",
+      "bullwhip": "Also hits up to 2 beside it for 60%, then 42%",
       "dagger": "40% chance to bleed for 32% damage",
       "knife": "40% chance to bleed for 32% damage",
       "shiv": "40% chance to bleed for 32% damage",
@@ -9292,7 +9297,10 @@
       "great_mace": "18% chance to stun for 0.6s",
       "dire_flail": "18% chance to stun for 0.6s",
       "giant_club": "18% chance to stun for 0.6s",
-      "eveningstar": "18% chance to stun for 0.6s"
+      "eveningstar": "18% chance to stun for 0.6s",
+      "hammer": "18% chance to stun for 0.6s",
+      "ankus": "18% chance to stun for 0.6s",
+      "quarterstaff": "18% chance to stun for 0.6s"
     },
     "weapon_carry": "Killing blows carry on to 1 more enemy"
   }

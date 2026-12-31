@@ -258,10 +258,10 @@
 			"overlay": "held_quick_blade",
 			"base_type": "quick_blade",
 			"weapon_class": "1H",
-			"damage_min": 14,
-			"damage_max": 24,
+			"damage_min": 17,
+			"damage_max": 29,
 			"damage_type": "physical",
-			"speed": 0.6,
+			"speed": 0.4,
 			"item_tier": 2,
 			"flavor_tags": [],
 			"lore": "The fastest blade in the Dungeon, by about half an orc.",
@@ -9549,8 +9549,8 @@
 		},
 		{
 			"base_type": "bullwhip",
-			"damage_max": 22,
-			"damage_min": 12,
+			"damage_max": 48,
+			"damage_min": 26,
 			"damage_type": "lightning",
 			"default_tint": {
 				"hue": 0,
@@ -10291,8 +10291,8 @@
 		},
 		{
 			"base_type": "scimitar",
-			"damage_max": 75,
-			"damage_min": 37,
+			"damage_max": 119,
+			"damage_min": 61,
 			"damage_type": "physical",
 			"default_tint": {
 				"hue": 0,
@@ -10455,8 +10455,8 @@
 		},
 		{
 			"base_type": "long_sword",
-			"damage_max": 82,
-			"damage_min": 45,
+			"damage_max": 135,
+			"damage_min": 75,
 			"damage_type": "physical",
 			"default_tint": {
 				"hue": 0,
