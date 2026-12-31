@@ -1389,6 +1389,35 @@
       "biome_pool": [
         "zot"
       ]
+    },
+    {
+      "id": "community_ians_revenge",
+      "name": "Ian's Revenge",
+      "slot": "shield",
+      "rarity": "epic",
+      "tile": "community_ians_revenge.png",
+      "item_tier": 2,
+      "base_type": "buckler",
+      "flavor_tags": [],
+      "lore": "He said it was mild.",
+      "drop_weights": [
+        0,
+        30,
+        10,
+        0,
+        0
+      ],
+      "unique": true,
+      "armor": 4,
+      "evasion": 6,
+      "block_chance": 3,
+      "implicit_affixes": [
+        "uq_chilli",
+        "of_embers"
+      ],
+      "enchant_chance": 0.0,
+      "always_enchant": "fire",
+      "overlay": "community_ians_revenge"
     }
   ]
 }

@@ -14534,6 +14534,39 @@
 			"unique_only": true
 		},
 		{
+			"id": "uq_chilli",
+			"family": "unique",
+			"kind": "pct",
+			"name": "Too Hot",
+			"stat": "ue_chilli",
+			"applies_to": [
+				"any"
+			],
+			"tiers": [
+				[
+					90,
+					90
+				],
+				[
+					90,
+					90
+				],
+				[
+					90,
+					90
+				],
+				[
+					90,
+					90
+				],
+				[
+					90,
+					90
+				]
+			],
+			"unique_only": true
+		},
+		{
 			"id": "uq_bottle",
 			"family": "unique",
 			"kind": "flag",
