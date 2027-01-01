@@ -7,6 +7,12 @@
       "name": "Human",
       "tagline": "Balanced; levels a little faster",
       "sprite": "human_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#7fd4ff",
       "lore": "Average at everything, which makes them quick learners. Every tavern in the world is built to their measurements.",
       "hp_pct": 0,
       "atk_pct": 0,
@@ -35,6 +41,12 @@
       "name": "Spriggan",
       "tagline": "Very fast and evasive, but frail",
       "sprite": "spriggan_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#f6ff3a",
       "lore": "Knee-high forest people. They hit fast, run faster and break easily.",
       "hp_pct": -30,
       "atk_pct": -10,
@@ -64,6 +76,12 @@
       "name": "Minotaur",
       "tagline": "Hits hard and crits often",
       "sprite": "minotaur_male.png",
+      "eyes": [
+        14,
+        17,
+        6
+      ],
+      "eye_color": "#ff5a1e",
       "lore": "Big, bull-headed and always first through the door. They swing slowly and you only need to be hit once.",
       "hp_pct": 10,
       "atk_pct": 20,
@@ -93,6 +111,12 @@
       "name": "Naga",
       "tagline": "Tough and self-healing, but slow",
       "sprite": "naga_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#9dff3c",
       "lore": "Half snake, all muscle. They heal quickly, move slowly and have never bought boots.",
       "hp_pct": 20,
       "atk_pct": 0,
@@ -125,6 +149,12 @@
       "name": "Tengu",
       "tagline": "Fast and aggressive, but frail",
       "sprite": "tengu_wingless_brown_female.png",
+      "eyes": [
+        14,
+        17,
+        6
+      ],
+      "eye_color": "#ff5ad0",
       "lore": "Crow people with short tempers. They like to hit first because they can't afford to be hit back.",
       "hp_pct": -10,
       "atk_pct": 0,
@@ -154,6 +184,12 @@
       "name": "Troll",
       "tagline": "Huge health that heals itself",
       "sprite": "troll_male.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#ffd23c",
       "lore": "Trolls grow back. They learn slowly, eat constantly and outlast nearly everything.",
       "hp_pct": 30,
       "atk_pct": 10,
@@ -183,6 +219,12 @@
       "name": "Octopode",
       "tagline": "Lucky scavenger with odd gear slots",
       "sprite": "octopode_1.png",
+      "eyes": [
+        12,
+        16,
+        9
+      ],
+      "eye_color": "#4fd8ff",
       "grip": [
         -2,
         -5
@@ -228,6 +270,12 @@
       "name": "Demonspawn",
       "tagline": "Strikes hard, crits often, levels fast",
       "sprite": "demonspawn_red_male.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#ffe66a",
       "lore": "Half demon on their mother's side. Good with fire, sharp claws, not welcome in church.",
       "hp_pct": 0,
       "atk_pct": 10,
@@ -260,6 +308,12 @@
       "name": "Vampire",
       "tagline": "Drains life with every strike",
       "sprite": "vampire_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#ff2a3c",
       "lore": "Dead for a while now and still thirsty. Every hit they land heals them a little.",
       "hp_pct": -5,
       "atk_pct": 5,
@@ -289,6 +343,12 @@
       "name": "Mummy",
       "tagline": "Sturdy and levels fast, but slow",
       "sprite": "mummy_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#62ffc8",
       "lore": "Slow, sturdy and thousands of years old, so they've seen most of this before.",
       "hp_pct": 0,
       "atk_pct": -10,
@@ -319,6 +379,12 @@
       "name": "Hill Orc",
       "tagline": "Sturdy fighter that finds more loot",
       "sprite": "lorc_male_0.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#ff8a2a",
       "lore": "Orcs from the mountains who raid for a living. They find more loot because they check everywhere.",
       "hp_pct": 10,
       "atk_pct": 10,
@@ -353,6 +419,12 @@
       "name": "Deep Elf",
       "tagline": "Frail, with deadly crits",
       "sprite": "deep_elf_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#c07aff",
       "lore": "Elves who moved underground and got very good at magic. They die quickly and so does everything near them.",
       "hp_pct": -15,
       "atk_pct": 0,
@@ -383,6 +455,12 @@
       "name": "Gargoyle",
       "tagline": "Heavily armoured, but slow",
       "sprite": "gargoyle_male.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#6ab4ff",
       "lore": "Stone people with skin like a castle wall. Nothing gets through it, and they get nowhere fast.",
       "hp_pct": -10,
       "atk_pct": 0,
@@ -412,6 +490,12 @@
       "name": "Halfling",
       "tagline": "Nimble and lucky, but frail",
       "sprite": "halfling_female.png",
+      "eyes": [
+        14,
+        17,
+        5
+      ],
+      "eye_color": "#5affa0",
       "lore": "Small, cheerful and lucky. They find coins in places you've already looked.",
       "hp_pct": -20,
       "atk_pct": -5,
@@ -441,6 +525,12 @@
       "name": "Kobold",
       "tagline": "Quick scavenger, but frail",
       "sprite": "kobold_female_new.png",
+      "eyes": [
+        14,
+        17,
+        6
+      ],
+      "eye_color": "#ff3030",
       "lore": "Jumpy little hunters who can smell gold through a wall. They don't take a punch well.",
       "hp_pct": -25,
       "atk_pct": 0,
