@@ -1215,9 +1215,9 @@
         }
       ],
       "modulate": [
-        0.85,
-        1.05,
-        0.85,
+        0.55,
+        0.68,
+        0.58,
         1
       ],
       "darkness": 0.3,
@@ -1325,9 +1325,9 @@
             "@tree_2_lightred"
           ],
           "modulate": [
-            1.05,
-            0.96,
-            0.82,
+            0.69,
+            0.61,
+            0.55,
             1
           ],
           "ambient_tint": "#b9803f",
@@ -1974,9 +1974,9 @@
           ],
           "wall_torches": 0.18,
           "modulate": [
-            1.08,
-            0.96,
-            0.78,
+            0.75,
+            0.67,
+            0.6,
             1
           ],
           "ambient_tint": "#d09a3c",
@@ -2293,9 +2293,9 @@
         "@forest_alt_3"
       ],
       "modulate": [
-        1,
-        0.95,
-        0.85,
+        0.65,
+        0.62,
+        0.6,
         1
       ],
       "darkness": 0.3,
@@ -2625,9 +2625,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_straight_east_west",
-        "sigil_straight_north_south",
-        "sigil_straight_east_west_northeast_northwest"
+        "strongbox",
+        "rhombus"
       ],
       "sigil_density": [
         1,
@@ -2883,9 +2882,9 @@
         }
       ],
       "sigil_set": [
-        "sigil_circle",
-        "sigil_cross",
-        "sigil_rhombus"
+        "circle",
+        "cross",
+        "rhombus"
       ],
       "sigil_density": [
         1,
@@ -3132,9 +3131,8 @@
       ],
       "sigil_set": [
         "algiz",
-        "sigil_algiz_left",
-        "sigil_algiz_right",
-        "x-shaped"
+        "x",
+        "diamond"
       ],
       "sigil_density": [
         1,
@@ -3408,7 +3406,7 @@
         "stump",
         "rock"
       ],
-      "ambient_density": 0.03,
+      "ambient_density": 0.02,
       "layout": "caves_open",
       "encompass_chance": 0.2,
       "layouts": [
@@ -4329,9 +4327,9 @@
         "labyrinth_alt"
       ],
       "modulate": [
-        0.95,
-        0.9,
-        0.85,
+        0.66,
+        0.62,
+        0.62,
         1
       ],
       "darkness": 0.45,
@@ -4394,12 +4392,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_y_left",
-        "sigil_y_right",
-        "sigil_y_north",
-        "sigil_y_south",
-        "y-shaped_east",
-        "y-shaped_west"
+        "maze",
+        "strongbox"
       ],
       "sigil_density": [
         1,
@@ -4705,9 +4699,6 @@
       "fog_edge": "mist",
       "looks": [
         {
-          "id": "classic"
-        },
-        {
           "id": "the_void",
           "floor_primary": [
             "dungeon_dark"
@@ -4926,10 +4917,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_sharp_east_northeast",
-        "sigil_sharp_west_southwest",
-        "v-shaped_north",
-        "v-shaped_south"
+        "diamond",
+        "x"
       ],
       "sigil_density": [
         2,
@@ -4972,9 +4961,6 @@
       "ambient_tint": "#b82a3a",
       "fog_edge": "ragged",
       "looks": [
-        {
-          "id": "classic"
-        },
         {
           "id": "brimstone",
           "floor_primary": [
@@ -5208,10 +5194,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_wide_east_northwest",
-        "sigil_wide_north_southeast",
-        "sigil_wide_south_northeast",
-        "sigil_wide_west_southeast"
+        "orb",
+        "ring"
       ],
       "sigil_density": [
         2,
@@ -5455,10 +5439,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_curve_north_east",
-        "sigil_curve_north_west",
-        "sigil_curve_south_east",
-        "sigil_curve_south_west"
+        "ring",
+        "rhombus"
       ],
       "sigil_density": [
         1,
@@ -5972,8 +5954,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_circle",
-        "sigil_cross",
+        "octagon",
+        "circle",
         "algiz"
       ],
       "sigil_density": [
@@ -6243,9 +6225,8 @@
         }
       ],
       "sigil_set": [
-        "sigil_straight_northeast_southwest",
-        "sigil_straight_northwest_southeast",
-        "x-shaped"
+        "octagon",
+        "x"
       ],
       "sigil_density": [
         1,
