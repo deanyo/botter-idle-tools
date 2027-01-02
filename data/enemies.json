@@ -777,7 +777,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "dwarf": {
     "name": "Dwarf",
@@ -914,7 +915,8 @@
         "type": "physical",
         "fraction": 0.4
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "death_yak": {
     "name": "Death Yak",
@@ -1238,7 +1240,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "hill_giant": {
     "name": "Hill Giant",
@@ -1320,7 +1323,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "fire_dragon": {
     "name": "Fire Dragon",
@@ -1351,7 +1355,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "iron_dragon": {
     "name": "Iron Dragon",
@@ -1380,7 +1385,8 @@
         "type": "lightning",
         "fraction": 0.4
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "lich": {
     "name": "Lich",
@@ -1562,7 +1568,8 @@
         "type": "poison",
         "fraction": 0.45
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "frost_giant": {
     "name": "Frost Giant",
@@ -1593,7 +1600,8 @@
         "type": "physical",
         "fraction": 0.5
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "balrug": {
     "name": "Balrug",
@@ -1717,7 +1725,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "minotaur": {
     "name": "Minotaur",
@@ -1947,7 +1956,8 @@
         "type": "physical",
         "fraction": 0.2
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "naga": {
     "name": "Naga",
@@ -2269,7 +2279,8 @@
         "type": "dark",
         "fraction": 0.5
       }
-    ]
+    ],
+    "wounds": "cloth"
   },
   "greater_mummy": {
     "name": "Greater Mummy",
@@ -2302,7 +2313,8 @@
         "type": "dark",
         "fraction": 0.5
       }
-    ]
+    ],
+    "wounds": "cloth"
   },
   "sphinx": {
     "name": "Sphinx",
@@ -2635,7 +2647,8 @@
         "type": "lightning",
         "fraction": 0.4
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "ettin": {
     "name": "Ettin",
@@ -4066,7 +4079,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "rock_troll": {
     "name": "Rock Troll",
@@ -4090,7 +4104,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "red_devil": {
     "name": "Red Devil",
@@ -4146,7 +4161,8 @@
         "type": "physical",
         "fraction": 0.5
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "sun_demon": {
     "name": "Sun Demon",
@@ -4269,7 +4285,8 @@
     "holds": [
       "short_falchion",
       "morningstar"
-    ]
+    ],
+    "wounds": "flesh"
   },
   "flying_skull": {
     "name": "Flying Skull",
@@ -4360,7 +4377,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "cloth"
   },
   "phantom": {
     "name": "Phantom",
@@ -4419,7 +4437,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "giant_scorpion": {
     "name": "Giant Scorpion",
@@ -4521,7 +4540,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "wounds": "wood"
   },
   "killer_bee": {
     "name": "Killer Bee",
@@ -5514,7 +5534,8 @@
         "type": "physical",
         "fraction": 1.0
       }
-    ]
+    ],
+    "wounds": "cloth"
   },
   "ushabti": {
     "name": "Ushabti",
@@ -5618,7 +5639,8 @@
         "type": "physical",
         "fraction": 0.2
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "ice_fiend": {
     "name": "Ice Fiend",
@@ -5648,7 +5670,8 @@
         "type": "dark",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "giant_eyeball": {
     "name": "Giant Eyeball",
@@ -5976,7 +5999,8 @@
         "type": "dark",
         "fraction": 0.5
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "imp": {
     "name": "Imp",
@@ -6169,7 +6193,8 @@
         "type": "physical",
         "fraction": 0.4
       }
-    ]
+    ],
+    "wounds": "stone"
   },
   "salamander_firebrand": {
     "name": "Salamander Firebrand",
@@ -6197,7 +6222,8 @@
         "type": "physical",
         "fraction": 0.3
       }
-    ]
+    ],
+    "wounds": "flesh"
   },
   "iron_golem": {
     "name": "Iron Golem",
@@ -6422,7 +6448,8 @@
     "holds": [
       "greatsword",
       "battle_axe"
-    ]
+    ],
+    "wounds": "flesh"
   },
   "titan": {
     "name": "Titan",
