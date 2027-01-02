@@ -3731,7 +3731,10 @@
 				"amulet",
 				"ring",
 				"helm",
-				"weapon"
+				"weapon",
+				"gloves",
+				"cloak",
+				"shield"
 			],
 			"tiers": [
 				[
@@ -3800,7 +3803,10 @@
 				"amulet",
 				"helm",
 				"weapon",
-				"spell"
+				"spell",
+				"gloves",
+				"cloak",
+				"shield"
 			],
 			"tiers": [
 				[

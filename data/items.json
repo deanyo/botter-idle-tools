@@ -1493,7 +1493,7 @@
 			"unique": false,
 			"enchant_chance": 0.05,
 			"implicit_affixes": [
-				"of_regen"
+				"of_wisdom"
 			]
 		},
 		{
@@ -1774,7 +1774,7 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_the_bear",
-				"of_vitality"
+				"of_wisdom"
 			]
 		},
 		{
@@ -2140,7 +2140,7 @@
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
 				"of_the_bear",
-				"of_vitality"
+				"of_wisdom"
 			]
 		},
 		{
@@ -2889,7 +2889,7 @@
 			"enchant_chance": 0.05,
 			"implicit_affixes": [
 				"of_the_bear",
-				"of_growth"
+				"of_might"
 			],
 			"overlay": "head_iron_2"
 		},
@@ -3051,7 +3051,7 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_the_bear",
-				"of_vitality"
+				"of_might"
 			],
 			"overlay": "head_iron_3"
 		},
@@ -3188,7 +3188,7 @@
 			"implicit_affixes": [
 				"of_the_bear",
 				"of_vitality",
-				"of_growth"
+				"of_might"
 			],
 			"overlay": "head_helm_green"
 		},
@@ -3270,7 +3270,7 @@
 			"implicit_affixes": [
 				"of_the_bear",
 				"of_vitality",
-				"of_growth"
+				"of_might"
 			],
 			"overlay": "head_full_black"
 		},
@@ -3715,7 +3715,7 @@
 			"unique": false,
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
-				"of_warding"
+				"of_wisdom"
 			],
 			"block_chance": 8
 		},
@@ -3907,7 +3907,8 @@
 			"unique": false,
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
-				"of_the_bear"
+				"of_the_bear",
+				"of_wisdom"
 			],
 			"block_chance": 20
 		},
@@ -4213,7 +4214,8 @@
 			"unique": false,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
-				"of_the_bear"
+				"of_the_bear",
+				"of_wisdom"
 			],
 			"block_chance": 20
 		},
@@ -4317,7 +4319,9 @@
 			],
 			"unique": false,
 			"enchant_chance": 0.05,
-			"implicit_affixes": []
+			"implicit_affixes": [
+				"of_wisdom"
+			]
 		},
 		{
 			"id": "studded_boots",
@@ -4835,7 +4839,7 @@
 			"unique": false,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
-				"of_haste",
+				"of_wisdom",
 				"of_the_cat",
 				"of_swiftness"
 			]
@@ -5715,7 +5719,7 @@
 			"unique": false,
 			"enchant_chance": 0.05,
 			"implicit_affixes": [
-				"of_regen"
+				"of_wisdom"
 			]
 		},
 		{
@@ -5737,7 +5741,9 @@
 			],
 			"unique": false,
 			"enchant_chance": 0.05,
-			"implicit_affixes": []
+			"implicit_affixes": [
+				"of_wisdom"
+			]
 		},
 		{
 			"id": "celtic_red",
@@ -6451,9 +6457,9 @@
 			"unique": false,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
-				"of_finesse",
-				"of_haste",
-				"of_might"
+				"of_wisdom",
+				"of_quickcast",
+				"of_crit"
 			]
 		},
 		{
@@ -6610,7 +6616,7 @@
 			"unique": false,
 			"enchant_chance": 0.05,
 			"implicit_affixes": [
-				"of_the_cat"
+				"of_wisdom"
 			]
 		},
 		{
@@ -6637,7 +6643,7 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_the_cat",
-				"of_finesse"
+				"of_wisdom"
 			]
 		},
 		{
@@ -6720,7 +6726,7 @@
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
 				"of_the_cat",
-				"of_finesse",
+				"of_might",
 				"of_the_bear"
 			]
 		},
@@ -9127,7 +9133,7 @@
 			],
 			"id": "leather_boots_voidwrought",
 			"implicit_affixes": [
-				"of_haste"
+				"of_wisdom"
 			],
 			"item_tier": 1,
 			"lore": "Its shadow points the wrong way.",
@@ -9320,6 +9326,7 @@
 			],
 			"id": "crystal_white_voidwrought",
 			"implicit_affixes": [
+				"of_wisdom",
 				"of_regen"
 			],
 			"item_tier": 5,
@@ -9846,8 +9853,8 @@
 			"flavor_tags": [],
 			"id": "dwarven_gloves_nightblue",
 			"implicit_affixes": [
-				"of_finesse",
-				"of_haste",
+				"of_wisdom",
+				"of_quickcast",
 				"of_the_bear"
 			],
 			"item_tier": 3,
@@ -9873,7 +9880,7 @@
 			"flavor_tags": [],
 			"id": "ranger_boots_nightblue",
 			"implicit_affixes": [
-				"of_haste",
+				"of_wisdom",
 				"of_the_cat"
 			],
 			"item_tier": 2,
@@ -12599,7 +12606,9 @@
 			],
 			"unique": false,
 			"enchant_chance": 0.05,
-			"implicit_affixes": []
+			"implicit_affixes": [
+				"of_wisdom"
+			]
 		},
 		{
 			"id": "padded_targe",
@@ -12647,7 +12656,9 @@
 			],
 			"unique": false,
 			"enchant_chance": 0.05,
-			"implicit_affixes": []
+			"implicit_affixes": [
+				"of_wisdom"
+			]
 		},
 		{
 			"id": "acolyte_handwraps",
@@ -12671,7 +12682,7 @@
 			"unique": false,
 			"enchant_chance": 0.05,
 			"implicit_affixes": [
-				"of_finesse"
+				"of_wisdom"
 			]
 		},
 		{
@@ -20492,8 +20503,8 @@
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
 				"of_the_cat",
-				"of_finesse",
-				"of_regen"
+				"of_wisdom",
+				"of_lingering"
 			]
 		},
 		{
@@ -20520,7 +20531,7 @@
 			"implicit_affixes": [
 				"of_the_bear",
 				"of_vitality",
-				"of_regen"
+				"of_might"
 			]
 		},
 		{

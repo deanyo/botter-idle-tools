@@ -323,7 +323,7 @@
   function bonusDescription(affix, rarity) {
     const {lo, hi, mid} = bonusValue(affix, rarity);
     const text = (reference.stat_descriptions || {})[affix.stat] || 'A special effect.';
-    return text.replaceAll('{N}', mid).replaceAll('{LO}', lo).replaceAll('{HI}', hi).replaceAll('+-', '-');
+    return text.replaceAll('{N}', mid).replaceAll('{LO}', lo).replaceAll('{HI}', hi).replaceAll('{SPELL}', String((lo + hi) / 4)).replaceAll('+-', '-');
   }
   function affixLine(affix, rarity, button) {
     const row = document.createElement('div'); row.className = 'affix-line';

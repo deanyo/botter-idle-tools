@@ -264,7 +264,7 @@
     const tiers = affix.tiers || [], band = tiers[Math.min(AffixLists.builtInTier(current(), affix, rarityIndices),tiers.length-1)] || 0;
     const lo = Math.trunc(Array.isArray(band) ? band[0] : band), hi = Math.trunc(Array.isArray(band) ? band[1] : band), middle = (lo+hi)/2;
     const value = Math.sign(middle) * Math.floor(Math.abs(middle)+.5);
-    return (descriptions[affix.stat] || affix.desc || 'A special item effect; describe the intended use in your design notes.').replaceAll('{N}',value).replaceAll('{LO}',lo).replaceAll('{HI}',hi).replaceAll('+-','-').replace(/\bHP\b/g,'health').replace(/\bXP\b/g,'experience').replace(/\bSTR\b/g,'Strength').replace(/\bDEX\b/g,'Dexterity').replace(/\bINT\b/g,'Intelligence');
+    return (descriptions[affix.stat] || affix.desc || 'A special item effect; describe the intended use in your design notes.').replaceAll('{N}',value).replaceAll('{LO}',lo).replaceAll('{HI}',hi).replaceAll('{SPELL}',String((lo+hi)/4)).replaceAll('+-','-').replace(/\bHP\b/g,'health').replace(/\bXP\b/g,'experience').replace(/\bSTR\b/g,'Strength').replace(/\bDEX\b/g,'Dexterity').replace(/\bINT\b/g,'Intelligence');
   }
   function renderBonusGuide() {
     const item = current(), counts = peers().map(i => (i.implicit_affixes || []).length).sort((a,b) => a-b), max = Math.max(...counts), typical = counts[Math.floor(counts.length/2)], selected = item.implicit_affixes.length;

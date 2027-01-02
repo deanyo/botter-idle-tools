@@ -151,6 +151,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      5,
+      21
+    ],
+    "holds": [
+      "club",
+      "rusty_dagger"
     ]
   },
   "kobold": {
@@ -172,6 +180,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      5,
+      17
+    ],
+    "holds": [
+      "shiv",
+      "bone_knife"
     ]
   },
   "giant_cockroach": {
@@ -352,6 +368,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      4,
+      17
+    ],
+    "holds": [
+      "spiked_club",
+      "chipped_shortsword"
     ]
   },
   "big_kobold": {
@@ -373,6 +397,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      3,
+      17
+    ],
+    "holds": [
+      "mace",
+      "spiked_club"
     ]
   },
   "gnoll": {
@@ -393,6 +425,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      4,
+      17
+    ],
+    "holds": [
+      "spear",
+      "halberd"
     ]
   },
   "orc": {
@@ -413,6 +453,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      5,
+      18
+    ],
+    "holds": [
+      "orcish_shortsword",
+      "orcish_hand_axe"
     ]
   },
   "skeleton": {
@@ -442,6 +490,14 @@
         "type": "dark",
         "fraction": 0.3
       }
+    ],
+    "hand": [
+      6,
+      16
+    ],
+    "holds": [
+      "chipped_shortsword",
+      "rusty_dagger"
     ]
   },
   "wolf": {
@@ -639,7 +695,15 @@
         "fraction": 1.0
       }
     ],
-    "armoured": true
+    "armoured": true,
+    "hand": [
+      5,
+      18
+    ],
+    "holds": [
+      "war_axe",
+      "mace"
+    ]
   },
   "orc_priest": {
     "name": "Orc Priest",
@@ -753,6 +817,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      8,
+      16
+    ],
+    "holds": [
+      "short_falchion",
+      "spear"
     ]
   },
   "wraith": {
@@ -909,7 +981,15 @@
         "fraction": 1.0
       }
     ],
-    "armoured": true
+    "armoured": true,
+    "hand": [
+      4,
+      18
+    ],
+    "holds": [
+      "war_axe",
+      "morningstar"
+    ]
   },
   "centaur_warrior": {
     "name": "Centaur Warrior",
@@ -1032,6 +1112,14 @@
         "type": "holy",
         "fraction": 0.35
       }
+    ],
+    "hand": [
+      6,
+      18
+    ],
+    "holds": [
+      "halberd",
+      "cutlass"
     ]
   },
   "death_knight": {
@@ -1084,7 +1172,15 @@
         "fraction": 1.0
       }
     ],
-    "armoured": true
+    "armoured": true,
+    "hand": [
+      5,
+      19
+    ],
+    "holds": [
+      "greatsword",
+      "mace"
+    ]
   },
   "manticore": {
     "name": "Manticore",
@@ -1349,7 +1445,15 @@
         "fraction": 0.3
       }
     ],
-    "armoured": true
+    "armoured": true,
+    "hand": [
+      7,
+      17
+    ],
+    "holds": [
+      "greatsword",
+      "cutlass"
+    ]
   },
   "orc_warlord": {
     "name": "Orc Warlord",
@@ -1370,7 +1474,15 @@
         "fraction": 1.0
       }
     ],
-    "armoured": true
+    "armoured": true,
+    "hand": [
+      6,
+      19
+    ],
+    "holds": [
+      "battle_axe",
+      "bardiche"
+    ]
   },
   "deep_troll": {
     "name": "Deep Troll",
@@ -1864,6 +1976,14 @@
         "type": "poison",
         "fraction": 0.5
       }
+    ],
+    "hand": [
+      6,
+      18
+    ],
+    "holds": [
+      "spear",
+      "cutlass"
     ]
   },
   "yak": {
@@ -2759,6 +2879,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      6,
+      19
+    ],
+    "holds": [
+      "club",
+      "spiked_club"
     ]
   },
   "boss_kirke": {
@@ -2836,6 +2964,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      4,
+      17
+    ],
+    "holds": [
+      "halberd",
+      "war_axe"
     ]
   },
   "boss_psyche": {
@@ -3035,7 +3171,14 @@
       "dark": -50
     },
     "attack_kind": "slash",
-    "locomotion": "walk"
+    "locomotion": "walk",
+    "hand": [
+      5,
+      15
+    ],
+    "holds": [
+      "steel_greatsword"
+    ]
   },
   "boss_boris": {
     "name": "Boris the Lich",
@@ -3513,6 +3656,14 @@
         "type": "lightning",
         "fraction": 0.3
       }
+    ],
+    "hand": [
+      4,
+      17
+    ],
+    "holds": [
+      "short_falchion",
+      "spear"
     ]
   },
   "tengu_conjurer": {
@@ -3766,6 +3917,14 @@
         "type": "poison",
         "fraction": 0.5
       }
+    ],
+    "hand": [
+      6,
+      18
+    ],
+    "holds": [
+      "halberd",
+      "bardiche"
     ]
   },
   "naga_mage": {
@@ -3843,6 +4002,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      4,
+      17
+    ],
+    "holds": [
+      "halberd",
+      "spear"
     ]
   },
   "deep_dwarf": {
@@ -3866,6 +4033,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      6,
+      19
+    ],
+    "holds": [
+      "hand_axe",
+      "mace"
     ]
   },
   "iron_troll": {
@@ -4086,6 +4261,14 @@
         "type": "physical",
         "fraction": 0.4
       }
+    ],
+    "hand": [
+      6,
+      17
+    ],
+    "holds": [
+      "short_falchion",
+      "morningstar"
     ]
   },
   "flying_skull": {
@@ -4748,6 +4931,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      6,
+      17
+    ],
+    "holds": [
+      "spear",
+      "iron_dagger"
     ]
   },
   "spriggan_berserker": {
@@ -5084,6 +5275,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      7,
+      17
+    ],
+    "holds": [
+      "spear",
+      "cutlass"
     ]
   },
   "merfolk_javelineer": {
@@ -5108,6 +5307,13 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      5,
+      12
+    ],
+    "holds": [
+      "spear"
     ]
   },
   "merfolk_aquamancer": {
@@ -5187,6 +5393,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      5,
+      15
+    ],
+    "holds": [
+      "short_falchion",
+      "broad_axe"
     ]
   },
   "ghoul": {
@@ -5554,6 +5768,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      7,
+      18
+    ],
+    "holds": [
+      "halberd",
+      "greatsword"
     ]
   },
   "vault_sentinel": {
@@ -5579,6 +5801,14 @@
         "type": "lightning",
         "fraction": 0.4
       }
+    ],
+    "hand": [
+      7,
+      18
+    ],
+    "holds": [
+      "mace",
+      "broad_axe"
     ]
   },
   "vault_warden": {
@@ -5601,6 +5831,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      7,
+      18
+    ],
+    "holds": [
+      "steel_war_axe",
+      "morningstar"
     ]
   },
   "chaos_spawn": {
@@ -6057,6 +6295,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      5,
+      20
+    ],
+    "holds": [
+      "orcish_shortsword",
+      "elven_dagger"
     ]
   },
   "deep_elf_blademaster": {
@@ -6077,6 +6323,14 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      7,
+      18
+    ],
+    "holds": [
+      "cutlass",
+      "short_falchion"
     ]
   },
   "giant_centipede": {
@@ -6160,6 +6414,14 @@
         "type": "physical",
         "fraction": 0.5
       }
+    ],
+    "hand": [
+      6,
+      17
+    ],
+    "holds": [
+      "greatsword",
+      "battle_axe"
     ]
   },
   "titan": {
@@ -6566,6 +6828,13 @@
         "type": "physical",
         "fraction": 1.0
       }
+    ],
+    "hand": [
+      7,
+      18
+    ],
+    "holds": [
+      "orcish_shortsword"
     ]
   }
 }
