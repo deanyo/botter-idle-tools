@@ -3327,10 +3327,10 @@
         "memory_tint": "#d07040"
       },
       "floor_primary": [
-        "forge"
+        "slag"
       ],
       "floor_accent": [
-        "forge_alt"
+        "slag_hot"
       ],
       "wall_primary": [
         "@forge_alt_5",
@@ -3425,7 +3425,7 @@
       ],
       "liquid_type": "lava",
       "floor_secondary": [
-        "forge_alt2"
+        "slag_hot"
       ],
       "edge_overlay": {
         "patches": []
@@ -3826,9 +3826,11 @@
         "memory_tint": "#90c060"
       },
       "floor_primary": [
-        "dungeon"
+        "ooze"
       ],
-      "floor_accent": [],
+      "floor_accent": [
+        "ooze_wet"
+      ],
       "wall_primary": [
         "slime"
       ],
@@ -3918,7 +3920,9 @@
         "patches": []
       },
       "liquid_type": "water",
-      "floor_secondary": [],
+      "floor_secondary": [
+        "ooze_wet"
+      ],
       "sigil_set": [],
       "tier": 5,
       "spell_schools": [
@@ -3948,9 +3952,11 @@
             "floor_vines"
           ],
           "floor_secondary": [
-            "dungeon_dark"
+            "ooze_wet"
           ],
-          "floor_accent": [],
+          "floor_accent": [
+            "ooze"
+          ],
           "wall_primary": [
             "wall_vines"
           ],
@@ -4004,9 +4010,11 @@
         {
           "id": "royal_jelly",
           "floor_primary": [
-            "dungeon_dark"
+            "ooze_royal"
           ],
-          "floor_secondary": [],
+          "floor_secondary": [
+            "ooze_royal"
+          ],
           "floor_accent": [],
           "wall_primary": [
             "slime"
@@ -4701,7 +4709,7 @@
         {
           "id": "the_void",
           "floor_primary": [
-            "dungeon_dark"
+            "rift"
           ],
           "floor_secondary": [
             "depths"
@@ -4756,10 +4764,10 @@
         {
           "id": "festering",
           "floor_primary": [
-            "moss"
+            "rot"
           ],
           "floor_secondary": [
-            "swamp_alt"
+            "rot"
           ],
           "floor_accent": [],
           "wall_primary": [
@@ -5365,7 +5373,7 @@
         "elf_frame"
       ],
       "wall_primary": [
-        "elf"
+        "elf_hall"
       ],
       "wall_accent": [],
       "modulate": [
@@ -5621,10 +5629,10 @@
         "memory_tint": "#909878"
       },
       "floor_primary": [
-        "spider"
+        "den"
       ],
       "floor_accent": [
-        "moss"
+        "den_web"
       ],
       "wall_primary": [
         "spider"
@@ -5797,10 +5805,10 @@
         {
           "id": "egg_chamber",
           "floor_primary": [
-            "spider"
+            "den"
           ],
           "floor_secondary": [
-            "swamp_alt"
+            "den_web"
           ],
           "floor_accent": [],
           "wall_primary": [
@@ -7304,7 +7312,7 @@
         "memory_tint": "#c06040"
       },
       "floor_primary": [
-        "volcanic_floor"
+        "slag"
       ],
       "floor_accent": [],
       "wall_primary": [
@@ -7375,7 +7383,7 @@
       ],
       "liquid_type": "lava",
       "floor_secondary": [
-        "volcanic_floor"
+        "slag_hot"
       ],
       "edge_overlay": {
         "shadow": "dark",
