@@ -1,5 +1,5 @@
 {
-	"_doc": "What each kind of item can roll. An item's list is its base_type's entry in `types`, else its slot's list, plus the themes named by its flavor_tags and damage_type. A theme adds its affixes where they fit the slot; an `element` theme also takes the other elements' damage off the list, so a frost dagger never rolls fire. A `weapon_element` theme's affixes come off an elemental weapon too, so a lightning whip never rolls physical. Affixes sharing a `one_of` never meet on one ordinary item. Only a unique carries its own `affix_pool`. Higher weight = more likely. Resolved by AffixSystem.list_for; mirrored for the web tools in tools/affix_lists.js and tools/affix_lists.py. An ordinary item leans to one build: `type_builds`, then its implicits, then each affix it rolls say which of the `builds` it is for. An affix that suits is rolled `lean.suits` times as often, one that fights `lean.fights` times. Affixes in no build suit everyone, as do a list's `suits_all`. Resolved by AffixSystem.builds_of. An ordinary item with at least `shapes.min_affixes` affixes can come out Focused (`fewer` affixes, one of them `strength` times as strong) or Double-edged (`more` affixes and a drawback). `drawbacks` lists what a Double-edged item can carry: `builds` are the ones it costs something, and it never lands beside an affix in `never_with`.",
+	"_doc": "What each kind of item can roll. An item's list is its base_type's entry in `types`, else its slot's list, plus the themes named by its flavor_tags and damage_type. A theme adds its affixes where they fit the slot; an `element` theme also takes the other elements' damage off the list, so a frost dagger never rolls fire. A `weapon_element` theme's affixes come off an elemental weapon too, so a lightning whip never rolls physical. Affixes sharing a `one_of` never meet on one ordinary item. Only a unique carries its own `affix_pool`. Higher weight = more likely. Resolved by AffixSystem.list_for; mirrored for the web tools in tools/affix_lists.js and tools/affix_lists.py. An ordinary item leans to one build: `type_builds`, then its implicits, then each affix it rolls say which of the `builds` it is for. An affix that suits is rolled `lean.suits` times as often; those that fight share `lean.fights` of each pick, however short the list. Affixes in no build suit everyone, as do a list's `suits_all`. Resolved by AffixSystem.builds_of. An ordinary item with at least `shapes.min_affixes` affixes can come out Focused (`fewer` affixes, one of them `strength` times as strong) or Double-edged (`more` affixes and a drawback). `drawbacks` lists what a Double-edged item can carry: `builds` are the ones it costs something, and it never lands beside an affix in `never_with`.",
 	"types": {
 		"wand": "wand",
 		"staff": "staff",
@@ -92,7 +92,13 @@
 			"of_wisdom": 10,
 			"of_regen": 10,
 			"of_avarice": 5,
-			"of_swiftness": 4
+			"of_swiftness": 4,
+			"of_cold_resist": 10,
+			"of_fire_resist": 8,
+			"of_poison_resist": 8,
+			"of_holy_resist": 6,
+			"of_dark_resist": 6,
+			"of_arcane_resist": 6
 		},
 		"gloves": {
 			"of_finesse": 18,
@@ -266,7 +272,9 @@
 			"of_resonance": 14,
 			"of_arcane_flow": 5,
 			"of_lingering": 10,
-			"of_crit": 8
+			"of_crit": 8,
+			"of_velocity": 8,
+			"of_executioner": 8
 		},
 		"sceptre": {
 			"of_damage": 24,
@@ -276,7 +284,9 @@
 			"of_resonance": 10,
 			"of_crit": 10,
 			"of_lingering": 8,
-			"of_haste": 8
+			"of_haste": 8,
+			"of_executioner": 8,
+			"of_lifesteal": 8
 		},
 		"wand": {
 			"of_damage": 24,
@@ -441,11 +451,16 @@
 		],
 		"wand": [
 			"of_haste"
+		],
+		"sceptre": [
+			"of_quickcast",
+			"of_resonance",
+			"of_lingering"
 		]
 	},
 	"lean": {
 		"suits": 2.0,
-		"fights": 0.15
+		"fights": 0.03
 	},
 	"shapes": {
 		"min_affixes": 3,
