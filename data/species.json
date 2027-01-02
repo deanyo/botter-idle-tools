@@ -12,6 +12,10 @@
         17,
         5
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#7fd4ff",
       "lore": "Average at everything, which makes them quick learners. Every tavern in the world is built to their measurements.",
       "hp_pct": 0,
@@ -44,6 +48,10 @@
       "eyes": [
         14,
         17,
+        5
+      ],
+      "side_eye": [
+        13,
         5
       ],
       "eye_color": "#f6ff3a",
@@ -81,6 +89,10 @@
         17,
         6
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#ff5a1e",
       "lore": "Big, bull-headed and always first through the door. They swing slowly and you only need to be hit once.",
       "hp_pct": 10,
@@ -114,6 +126,10 @@
       "eyes": [
         14,
         17,
+        5
+      ],
+      "side_eye": [
+        13,
         5
       ],
       "eye_color": "#9dff3c",
@@ -154,6 +170,10 @@
         17,
         6
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#ff5ad0",
       "lore": "Crow people with short tempers. They like to hit first because they can't afford to be hit back.",
       "hp_pct": -10,
@@ -189,6 +209,10 @@
         17,
         5
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#ffd23c",
       "lore": "Trolls grow back. They learn slowly, eat constantly and outlast nearly everything.",
       "hp_pct": 30,
@@ -222,6 +246,10 @@
       "eyes": [
         12,
         16,
+        9
+      ],
+      "side_eye": [
+        13,
         9
       ],
       "eye_color": "#4fd8ff",
@@ -275,6 +303,10 @@
         17,
         5
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#ffe66a",
       "lore": "Half demon on their mother's side. Good with fire, sharp claws, not welcome in church.",
       "hp_pct": 0,
@@ -313,6 +345,10 @@
         17,
         5
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#ff2a3c",
       "lore": "Dead for a while now and still thirsty. Every hit they land heals them a little.",
       "hp_pct": -5,
@@ -346,6 +382,10 @@
       "eyes": [
         14,
         17,
+        5
+      ],
+      "side_eye": [
+        13,
         5
       ],
       "eye_color": "#62ffc8",
@@ -382,6 +422,10 @@
       "eyes": [
         14,
         17,
+        5
+      ],
+      "side_eye": [
+        13,
         5
       ],
       "eye_color": "#ff8a2a",
@@ -424,6 +468,10 @@
         17,
         5
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#c07aff",
       "lore": "Elves who moved underground and got very good at magic. They die quickly and so does everything near them.",
       "hp_pct": -15,
@@ -458,6 +506,10 @@
       "eyes": [
         14,
         17,
+        5
+      ],
+      "side_eye": [
+        13,
         5
       ],
       "eye_color": "#6ab4ff",
@@ -495,6 +547,10 @@
         17,
         5
       ],
+      "side_eye": [
+        13,
+        5
+      ],
       "eye_color": "#5affa0",
       "lore": "Small, cheerful and lucky. They find coins in places you've already looked.",
       "hp_pct": -20,
@@ -529,6 +585,10 @@
         14,
         17,
         6
+      ],
+      "side_eye": [
+        13,
+        5
       ],
       "eye_color": "#ff3030",
       "lore": "Jumpy little hunters who can smell gold through a wall. They don't take a punch well.",
