@@ -7471,7 +7471,7 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_might",
-				"of_sharpness"
+				"of_shadows"
 			]
 		},
 		{
@@ -7502,7 +7502,7 @@
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
 				"of_might",
-				"of_sharpness"
+				"of_shadows"
 			]
 		},
 		{
@@ -7940,7 +7940,7 @@
 			"unique": false,
 			"enchant_chance": 0.05,
 			"implicit_affixes": [
-				"of_sharpness"
+				"of_shadows"
 			]
 		},
 		{
@@ -7972,7 +7972,7 @@
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
 				"of_shadows",
-				"of_sharpness"
+				"of_executioner"
 			]
 		},
 		{
@@ -8326,7 +8326,7 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_haste",
-				"of_sharpness"
+				"of_storms"
 			]
 		},
 		{
@@ -8343,7 +8343,6 @@
 			"speed": 0.85,
 			"item_tier": 4,
 			"flavor_tags": [
-				"lightning",
 				"fire"
 			],
 			"lore": "Made in Pandemonium by someone who was sorry about it afterwards.",
@@ -8357,7 +8356,7 @@
 			"unique": false,
 			"enchant_chance": 0.15,
 			"implicit_affixes": [
-				"of_sharpness",
+				"of_embers",
 				"of_haste",
 				"of_lifesteal"
 			]
@@ -8782,7 +8781,7 @@
 			],
 			"id": "broad_axe_voidwrought",
 			"implicit_affixes": [
-				"of_sharpness",
+				"of_shadows",
 				"of_might"
 			],
 			"item_tier": 2,
@@ -9228,7 +9227,7 @@
 			"id": "warhammer_rosegold",
 			"implicit_affixes": [
 				"of_might",
-				"of_sharpness"
+				"of_devotion"
 			],
 			"item_tier": 2,
 			"lore": "This was very fashionable about eighty years ago.",
@@ -9566,13 +9565,12 @@
 			],
 			"enchant_chance": 0.05,
 			"flavor_tags": [
-				"lightning",
-				"holy"
+				"lightning"
 			],
 			"id": "bullwhip_gilded",
 			"implicit_affixes": [
 				"of_haste",
-				"of_sharpness"
+				"of_storms"
 			],
 			"item_tier": 2,
 			"lore": "Gold leaf over something cheaper.",
@@ -10152,7 +10150,7 @@
 			],
 			"id": "runed_broad_axe_azure",
 			"implicit_affixes": [
-				"of_sharpness",
+				"of_frost",
 				"of_might"
 			],
 			"item_tier": 4,
@@ -10718,7 +10716,7 @@
 			"id": "runed_bardiche_mossy",
 			"implicit_affixes": [
 				"of_might",
-				"of_sharpness",
+				"of_venom",
 				"of_executioner"
 			],
 			"item_tier": 4,
@@ -10816,7 +10814,7 @@
 			"id": "giant_club_crimson",
 			"implicit_affixes": [
 				"of_might",
-				"of_sharpness"
+				"of_embers"
 			],
 			"item_tier": 3,
 			"lore": "Quenched in dragon's blood, and it never quite washed out.",
@@ -12911,7 +12909,7 @@
 			"enchant_chance": 0.1,
 			"implicit_affixes": [
 				"of_might",
-				"of_sharpness"
+				"of_frost"
 			]
 		},
 		{

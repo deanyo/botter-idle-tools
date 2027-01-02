@@ -1,5 +1,5 @@
 {
-	"_doc": "What each kind of item can roll. An item's list is its base_type's entry in `types`, else its slot's list, plus the themes named by its flavor_tags and damage_type. A theme adds its affixes where they fit the slot; an `element` theme also takes the other elements' damage off the list, so a frost dagger never rolls fire. Only a unique carries its own `affix_pool`. Higher weight = more likely. Resolved by AffixSystem.list_for; mirrored for the web tools in tools/affix_lists.js and tools/affix_lists.py.",
+	"_doc": "What each kind of item can roll. An item's list is its base_type's entry in `types`, else its slot's list, plus the themes named by its flavor_tags and damage_type. A theme adds its affixes where they fit the slot; an `element` theme also takes the other elements' damage off the list, so a frost dagger never rolls fire. A `weapon_element` theme's affixes come off an elemental weapon too, so a lightning whip never rolls physical. Affixes sharing a `one_of` never meet on one ordinary item. Only a unique carries its own `affix_pool`. Higher weight = more likely. Resolved by AffixSystem.list_for; mirrored for the web tools in tools/affix_lists.js and tools/affix_lists.py.",
 	"types": {
 		"wand": "wand",
 		"staff": "staff",
@@ -27,14 +27,7 @@
 			"of_devotion": 6,
 			"of_venom": 6,
 			"of_shadows": 6,
-			"of_runes": 6,
-			"of_pyromancer": 6,
-			"of_cryomancer": 6,
-			"of_thundercaller": 6,
-			"of_zealot": 4,
-			"of_pestcaller": 4,
-			"of_nightcaller": 4,
-			"of_mystic": 4
+			"of_runes": 6
 		},
 		"armor": {
 			"of_vitality": 30,
@@ -231,7 +224,14 @@
 			"of_arcane_flow": 12,
 			"of_crit": 8,
 			"of_might": 6,
-			"of_thrift": 6
+			"of_thrift": 6,
+			"of_pyromancer": 4,
+			"of_cryomancer": 4,
+			"of_thundercaller": 4,
+			"of_zealot": 4,
+			"of_pestcaller": 4,
+			"of_nightcaller": 4,
+			"of_mystic": 4
 		},
 		"tome": {
 			"of_damage": 20,
@@ -243,7 +243,14 @@
 			"of_thrift": 10,
 			"of_lingering": 10,
 			"of_crit": 8,
-			"of_multicast": 8
+			"of_multicast": 8,
+			"of_pyromancer": 4,
+			"of_cryomancer": 4,
+			"of_thundercaller": 4,
+			"of_zealot": 4,
+			"of_pestcaller": 4,
+			"of_nightcaller": 4,
+			"of_mystic": 4
 		},
 		"orb": {
 			"of_arcane_pool": 24,
@@ -360,6 +367,7 @@
 			}
 		},
 		"physical": {
+			"weapon_element": true,
 			"adds": {
 				"of_sharpness": 30,
 				"of_brawler": 15

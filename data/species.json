@@ -455,7 +455,7 @@
           "duration_s": 8.0,
           "threshold_pct": 30
         },
-        "desc": "Below 30% HP: +50% damage and haste for 8 seconds, once per floor."
+        "desc": "Below 30% HP: +50% damage and attack speed for 8 seconds, once per floor."
       }
     },
     {

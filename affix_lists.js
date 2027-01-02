@@ -13,7 +13,7 @@ window.AffixLists = {
     const names = [...(item.flavor_tags || []), item.damage_type].filter(n => Object.hasOwn(doc.themes, n));
     const keep = new Set(names.flatMap(n => Object.keys(doc.themes[n].adds)));
     if (names.some(n => doc.themes[n].element)) for (const theme of Object.values(doc.themes)) {
-      if (theme.element) for (const id of Object.keys(theme.adds)) if (!keep.has(id) && !id.endsWith('_resist')) delete out[id];
+      if (theme.element || (item.slot === 'weapon' && theme.weapon_element)) for (const id of Object.keys(theme.adds)) if (!keep.has(id) && !id.endsWith('_resist')) delete out[id];
     }
     for (const n of names) for (const [id, w] of Object.entries(doc.themes[n].adds)) {
       if (affixById.get(id).applies_to.includes(item.slot)) out[id] = Math.max(out[id] || 0, w);

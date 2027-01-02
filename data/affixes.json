@@ -1188,7 +1188,7 @@
 			"id": "of_haste",
 			"family": "generic",
 			"kind": "pct",
-			"name": "Haste",
+			"name": "Attack Speed",
 			"stat": "haste_pct",
 			"applies_to": [
 				"amulet",
@@ -1401,6 +1401,7 @@
 			"kind": "pct",
 			"name": "Increased Fire Damage",
 			"stat": "fire_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
@@ -1433,6 +1434,7 @@
 			"kind": "pct",
 			"name": "Increased Cold Damage",
 			"stat": "cold_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
@@ -1465,6 +1467,7 @@
 			"kind": "pct",
 			"name": "Increased Lightning Damage",
 			"stat": "lightning_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
@@ -1497,6 +1500,7 @@
 			"kind": "pct",
 			"name": "Increased Holy Damage",
 			"stat": "holy_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
@@ -1529,6 +1533,7 @@
 			"kind": "pct",
 			"name": "Increased Poison Damage",
 			"stat": "poison_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
@@ -1561,6 +1566,7 @@
 			"kind": "pct",
 			"name": "Increased Dark Damage",
 			"stat": "dark_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
@@ -1625,6 +1631,7 @@
 			"kind": "pct",
 			"name": "Increased Arcane Damage",
 			"stat": "arcane_dmg_pct",
+			"one_of": "element",
 			"applies_to": [
 				"weapon"
 			],
