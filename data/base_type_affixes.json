@@ -1,5 +1,5 @@
 {
-	"_doc": "What each kind of item can roll. An item's list is its base_type's entry in `types`, else its slot's list, plus the themes named by its flavor_tags and damage_type. A theme adds its affixes where they fit the slot; an `element` theme also takes the other elements' damage off the list, so a frost dagger never rolls fire. A `weapon_element` theme's affixes come off an elemental weapon too, so a lightning whip never rolls physical. Affixes sharing a `one_of` never meet on one ordinary item. Only a unique carries its own `affix_pool`. Higher weight = more likely. Resolved by AffixSystem.list_for; mirrored for the web tools in tools/affix_lists.js and tools/affix_lists.py. An ordinary item leans to one build: `type_builds`, then its implicits, then each affix it rolls say which of the `builds` it is for. An affix that suits is rolled `lean.suits` times as often, one that fights `lean.fights` times. Affixes in no build suit everyone, as do a list's `suits_all`. Resolved by AffixSystem.builds_of.",
+	"_doc": "What each kind of item can roll. An item's list is its base_type's entry in `types`, else its slot's list, plus the themes named by its flavor_tags and damage_type. A theme adds its affixes where they fit the slot; an `element` theme also takes the other elements' damage off the list, so a frost dagger never rolls fire. A `weapon_element` theme's affixes come off an elemental weapon too, so a lightning whip never rolls physical. Affixes sharing a `one_of` never meet on one ordinary item. Only a unique carries its own `affix_pool`. Higher weight = more likely. Resolved by AffixSystem.list_for; mirrored for the web tools in tools/affix_lists.js and tools/affix_lists.py. An ordinary item leans to one build: `type_builds`, then its implicits, then each affix it rolls say which of the `builds` it is for. An affix that suits is rolled `lean.suits` times as often, one that fights `lean.fights` times. Affixes in no build suit everyone, as do a list's `suits_all`. Resolved by AffixSystem.builds_of. An ordinary item with at least `shapes.min_affixes` affixes can come out Focused (`fewer` affixes, one of them `strength` times as strong) or Double-edged (`more` affixes and a drawback). `drawbacks` lists what a Double-edged item can carry: `builds` are the ones it costs something, and it never lands beside an affix in `never_with`.",
 	"types": {
 		"wand": "wand",
 		"staff": "staff",
@@ -446,5 +446,70 @@
 	"lean": {
 		"suits": 2.0,
 		"fights": 0.15
+	},
+	"shapes": {
+		"min_affixes": 3,
+		"focused": {
+			"chance": 0.15,
+			"fewer": 1,
+			"strength": 1.5
+		},
+		"double_edged": {
+			"chance": 0.15,
+			"more": 1
+		}
+	},
+	"drawbacks": {
+		"of_frailty": {
+			"never_with": [
+				"of_vitality",
+				"of_max_health"
+			]
+		},
+		"of_brittleness": {
+			"never_with": [
+				"of_the_bear"
+			]
+		},
+		"of_feebleness": {
+			"never_with": [
+				"of_damage"
+			]
+		},
+		"of_sluggishness": {
+			"builds": [
+				"strength",
+				"dexterity"
+			],
+			"never_with": [
+				"of_haste"
+			]
+		},
+		"of_mana_leak": {
+			"builds": [
+				"spells"
+			],
+			"never_with": [
+				"of_arcane_pool"
+			]
+		},
+		"of_heavy_feet": {
+			"never_with": [
+				"of_swiftness"
+			]
+		},
+		"of_misfortune": {
+			"never_with": [
+				"of_item_rarity"
+			]
+		},
+		"of_vulnerability": {
+			"never_with": []
+		},
+		"of_wasting": {
+			"never_with": [
+				"of_regen"
+			]
+		}
 	}
 }
