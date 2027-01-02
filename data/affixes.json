@@ -79,7 +79,7 @@
 		"legendary": 4
 	},
 	"tier_variance": {
-		"_doc": "Forge S0 (#558): a rolled affix's tier = the rarity's tier (or the soft-clamp override) + an offset drawn from these weights. Offsets are allowed only when their mirror also fits the affix's tier range, so commons and legendaries never move. The weights lean slightly DOWN because tier bands grow geometrically: a symmetric spread drifted mean VALUES up 2-3% at uncommon-epic; these keep mean value within 0.2% of the old fixed-tier value at every rarity (fitted 2026-10-09 against every non-flag affix; re-fit if the band shapes change; test_affix_tier_variance asserts it). Rarity sets affix COUNT; this sets per-affix spread. Implicit affixes are not rolled and stay at the rarity tier. Edges (2026-10-28, Dean: 'we want players to chase perfect items'): the top and bottom rarity tiers can't move symmetrically, so they roll inward from `edge_weights` instead. A legendary's affix is T5 45% / T4 35% / T3 20%, so an all-T5 five-affix legendary is about a 2% drop; a common's is T1 70% / T2 25% / T3 5%. This deliberately lowers mean legendary affix value; test_affix_tier_variance exempts the edges from the no-drift check.",
+		"_doc": "Forge S0 (#558): a rolled affix's tier = the tier of the floor it dropped on (#1560; the rarity's own where there is no floor) + an offset drawn from these weights. Offsets are allowed only when their mirror also fits the affix's tier range, so commons and legendaries never move. The weights lean slightly DOWN because tier bands grow geometrically: a symmetric spread drifted mean VALUES up 2-3% at uncommon-epic; these keep mean value within 0.2% of the old fixed-tier value at every rarity (fitted 2026-10-09 against every non-flag affix; re-fit if the band shapes change; test_affix_tier_variance asserts it). Rarity sets affix COUNT; this sets per-affix spread. Implicit affixes are not rolled and stay at the rarity tier. Edges (2026-10-28, Dean: 'we want players to chase perfect items'): the top and bottom tiers can't move symmetrically, so they roll inward from `edge_weights` instead. A tier 5 drop's affix is T5 45% / T4 35% / T3 20%, so an all-T5 five-affix legendary is about a 2% drop; a tier 1 drop's is T1 70% / T2 25% / T3 5%. This deliberately lowers mean legendary affix value; test_affix_tier_variance exempts the edges from the no-drift check.",
 		"weights": {
 			"0": 60,
 			"1": 13,
@@ -143,7 +143,8 @@
 					8,
 					12
 				]
-			]
+			],
+			"stacks_in_full": true
 		},
 		{
 			"id": "of_finesse",
@@ -183,7 +184,8 @@
 					8,
 					12
 				]
-			]
+			],
+			"stacks_in_full": true
 		},
 		{
 			"id": "of_wisdom",
@@ -223,7 +225,8 @@
 					8,
 					12
 				]
-			]
+			],
+			"stacks_in_full": true
 		},
 		{
 			"id": "of_vitality",
@@ -8931,7 +8934,8 @@
 					10,
 					14
 				]
-			]
+			],
+			"stacks_in_full": true
 		},
 		{
 			"id": "of_dex_pct",
@@ -8964,7 +8968,8 @@
 					10,
 					14
 				]
-			]
+			],
+			"stacks_in_full": true
 		},
 		{
 			"id": "of_int_pct",
@@ -8997,7 +9002,8 @@
 					10,
 					14
 				]
-			]
+			],
+			"stacks_in_full": true
 		},
 		{
 			"id": "of_max_health",
