@@ -297,7 +297,7 @@
       "enchant_chance": 0.05,
       "implicit_affixes": [
         "of_the_bear",
-        "of_growth"
+        "of_might"
       ],
       "overlay": "head_iron_2"
     },
@@ -378,7 +378,7 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_the_bear",
-        "of_vitality"
+        "of_might"
       ],
       "overlay": "head_iron_3"
     },
@@ -488,7 +488,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality",
-        "of_growth"
+        "of_might"
       ],
       "overlay": "head_full_black"
     },
@@ -911,7 +911,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality",
-        "of_growth"
+        "of_might"
       ],
       "overlay": "head_helm_green"
     },
@@ -1838,6 +1838,62 @@
         "of_vitality"
       ],
       "inn_find": "pumpkin"
+    },
+    {
+      "id": "phalanx_helm",
+      "name": "Phalanx Helm",
+      "slot": "helm",
+      "rarity": "legendary",
+      "tile": "helmet_art_3.png",
+      "overlay": "head_phalanx",
+      "base_type": "great_helm",
+      "armor": 21,
+      "evasion": 16,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Sold in sets of 256.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_might",
+        "of_max_health",
+        "of_the_bear"
+      ]
+    },
+    {
+      "id": "plumed_armet",
+      "name": "Plumed Armet",
+      "slot": "helm",
+      "rarity": "legendary",
+      "tile": "helmet_art_2.png",
+      "overlay": "head_armet",
+      "base_type": "great_helm",
+      "armor": 21,
+      "evasion": 16,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Wizards who wear it get asked to hold the horses.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_wisdom",
+        "of_quickcast",
+        "of_arcane_pool"
+      ]
     }
   ]
 }

@@ -184,7 +184,7 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [
-        "of_regen"
+        "of_wisdom"
       ]
     },
     {
@@ -465,7 +465,7 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_the_bear",
-        "of_vitality"
+        "of_wisdom"
       ]
     },
     {
@@ -778,7 +778,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_the_bear",
-        "of_vitality"
+        "of_wisdom"
       ]
     },
     {
@@ -1736,6 +1736,63 @@
         "of_max_health": 5
       },
       "overlay": "community_booty_shorts_of_temptation"
+    },
+    {
+      "id": "storm_dragon_armor",
+      "name": "Storm Dragon Armor",
+      "slot": "armor",
+      "rarity": "legendary",
+      "tile": "blue_dragon_scale_mail_new.png",
+      "overlay": "storm_dragon_armor",
+      "base_type": "dragon_scales",
+      "armor": 42,
+      "evasion": 10,
+      "item_tier": 5,
+      "flavor_tags": [
+        "lightning"
+      ],
+      "lore": "Do not touch the buckle in dry weather.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_thundercaller",
+        "of_lightning_resist",
+        "of_the_bear"
+      ]
+    },
+    {
+      "id": "archmages_robe",
+      "name": "Archmage's Robe",
+      "slot": "armor",
+      "rarity": "legendary",
+      "tile": "robe_1_old_violet.png",
+      "base_type": "robe",
+      "armor": 42,
+      "evasion": 10,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The chalk is always in the other pocket.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_wisdom",
+        "of_arcane_flow",
+        "of_max_health"
+      ]
     }
   ]
 }

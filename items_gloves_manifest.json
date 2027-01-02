@@ -243,9 +243,9 @@
       "unique": false,
       "enchant_chance": 0.15,
       "implicit_affixes": [
-        "of_finesse",
-        "of_haste",
-        "of_might"
+        "of_wisdom",
+        "of_quickcast",
+        "of_crit"
       ]
     },
     {
@@ -356,8 +356,8 @@
       "flavor_tags": [],
       "id": "dwarven_gloves_nightblue",
       "implicit_affixes": [
-        "of_finesse",
-        "of_haste",
+        "of_wisdom",
+        "of_quickcast",
         "of_the_bear"
       ],
       "item_tier": 3,
@@ -499,7 +499,9 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": []
+      "implicit_affixes": [
+        "of_wisdom"
+      ]
     },
     {
       "id": "acolyte_handwraps",
@@ -523,7 +525,7 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [
-        "of_finesse"
+        "of_wisdom"
       ]
     },
     {

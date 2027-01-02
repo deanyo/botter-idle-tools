@@ -165,7 +165,7 @@
       "slot": "shield",
       "rarity": "uncommon",
       "tile": "shield_2_kite.png",
-      "overlay": "held_shield_knight_blue",
+      "overlay": "held_kite_shield",
       "base_type": "kite_shield",
       "armor": 7,
       "evasion": 2,
@@ -192,7 +192,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "elven_buckler_1.png",
-      "overlay": "held_buckler_round_2_copper",
+      "overlay": "held_elven_buckler",
       "base_type": "buckler",
       "armor": 10,
       "evasion": 3,
@@ -246,7 +246,7 @@
       "slot": "shield",
       "rarity": "uncommon",
       "tile": "shield_1.png",
-      "overlay": "held_shield_kite_2",
+      "overlay": "held_guardsman_kite",
       "base_type": "kite_shield",
       "armor": 9,
       "evasion": 3,
@@ -346,7 +346,8 @@
       "unique": false,
       "enchant_chance": 0.1,
       "implicit_affixes": [
-        "of_the_bear"
+        "of_the_bear",
+        "of_wisdom"
       ],
       "block_chance": 20
     },
@@ -383,7 +384,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "large_shield_2_new.png",
-      "overlay": "held_shield_long_cross_iron",
+      "overlay": "held_tower_shield",
       "base_type": "tower_shield",
       "armor": 20,
       "evasion": 7,
@@ -464,7 +465,7 @@
       "slot": "shield",
       "rarity": "epic",
       "tile": "large_shield_3_new.png",
-      "overlay": "held_lshield_gold",
+      "overlay": "held_fortress_wall",
       "base_type": "tower_shield",
       "armor": 22,
       "evasion": 7,
@@ -563,7 +564,8 @@
       "unique": false,
       "enchant_chance": 0.15,
       "implicit_affixes": [
-        "of_the_bear"
+        "of_the_bear",
+        "of_wisdom"
       ],
       "block_chance": 20
     },
@@ -573,7 +575,7 @@
       "slot": "shield",
       "rarity": "legendary",
       "tile": "urand_bullseye.png",
-      "overlay": "held_bullseye",
+      "overlay": "held_bullseye_ring",
       "base_type": "round_shield",
       "armor": 36,
       "evasion": 12,
@@ -601,7 +603,7 @@
       "slot": "shield",
       "rarity": "legendary",
       "tile": "urand_gong.png",
-      "overlay": "held_gong",
+      "overlay": "held_gong_shield",
       "base_type": "buckler",
       "armor": 36,
       "evasion": 12,
@@ -629,7 +631,7 @@
       "slot": "shield",
       "rarity": "rare",
       "tile": "elven_buckler_2.png",
-      "overlay": "held_gil-galad",
+      "overlay": "held_elven_buckler_2",
       "base_type": "buckler",
       "armor": 10,
       "evasion": 3,
@@ -646,7 +648,7 @@
       "unique": false,
       "enchant_chance": 0.1,
       "implicit_affixes": [
-        "of_warding"
+        "of_wisdom"
       ],
       "block_chance": 8
     },
@@ -819,7 +821,7 @@
       "rarity": "rare",
       "slot": "shield",
       "tile": "elven_buckler_2_bone.png",
-      "overlay": "held_shield_round_white_bone",
+      "overlay": "held_elven_buckler_2_pale",
       "unique": false,
       "block_chance": 8
     },
@@ -846,7 +848,7 @@
       "rarity": "rare",
       "slot": "shield",
       "tile": "large_shield_2_new_obsidian.png",
-      "overlay": "held_shield_long_cross_obsidian",
+      "overlay": "held_tower_shield_ironclad",
       "unique": false,
       "recolor_of": "tower_shield",
       "block_chance": 25
@@ -905,7 +907,7 @@
       "rarity": "epic",
       "slot": "shield",
       "tile": "shield_donald_bone.png",
-      "overlay": "held_shield_donald_bone",
+      "overlay": "held_donald_shield_bone",
       "unique": false,
       "block_chance": 20
     },

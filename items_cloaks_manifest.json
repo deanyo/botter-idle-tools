@@ -231,7 +231,7 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [
-        "of_the_cat"
+        "of_wisdom"
       ]
     },
     {
@@ -258,7 +258,7 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_the_cat",
-        "of_finesse"
+        "of_wisdom"
       ]
     },
     {
@@ -341,7 +341,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_the_cat",
-        "of_finesse",
+        "of_might",
         "of_the_bear"
       ]
     },
@@ -672,7 +672,9 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": []
+      "implicit_affixes": [
+        "of_wisdom"
+      ]
     },
     {
       "id": "demonspawn_pyre_mantle",
@@ -1154,8 +1156,8 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_the_cat",
-        "of_finesse",
-        "of_regen"
+        "of_wisdom",
+        "of_lingering"
       ]
     },
     {
@@ -1182,7 +1184,7 @@
       "implicit_affixes": [
         "of_the_bear",
         "of_vitality",
-        "of_regen"
+        "of_might"
       ]
     },
     {
@@ -1210,6 +1212,60 @@
         "of_the_cat",
         "of_the_bear",
         "of_wisdom"
+      ]
+    },
+    {
+      "id": "musketeers_cape",
+      "name": "Musketeer's Cape",
+      "slot": "cloak",
+      "rarity": "legendary",
+      "tile": "cloak_3.png",
+      "base_type": "cloak",
+      "armor": 5,
+      "evasion": 32,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The other three are on their way.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_finesse",
+        "of_crit",
+        "of_the_cat"
+      ]
+    },
+    {
+      "id": "astrologers_mantle",
+      "name": "Astrologer's Mantle",
+      "slot": "cloak",
+      "rarity": "legendary",
+      "tile": "cloak_4_void.png",
+      "base_type": "cloak",
+      "armor": 5,
+      "evasion": 32,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "The hem predicts rain on Thursday.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_wisdom",
+        "of_resonance",
+        "of_thrift"
       ]
     }
   ]

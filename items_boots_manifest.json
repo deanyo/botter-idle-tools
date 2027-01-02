@@ -129,7 +129,9 @@
       ],
       "unique": false,
       "enchant_chance": 0.05,
-      "implicit_affixes": []
+      "implicit_affixes": [
+        "of_wisdom"
+      ]
     },
     {
       "id": "leather_boots",
@@ -452,7 +454,7 @@
       "unique": false,
       "enchant_chance": 0.15,
       "implicit_affixes": [
-        "of_haste",
+        "of_wisdom",
         "of_the_cat",
         "of_swiftness"
       ]
@@ -648,7 +650,7 @@
       ],
       "id": "leather_boots_voidwrought",
       "implicit_affixes": [
-        "of_haste"
+        "of_wisdom"
       ],
       "item_tier": 1,
       "lore": "Its shadow points the wrong way.",
@@ -699,7 +701,7 @@
       "flavor_tags": [],
       "id": "ranger_boots_nightblue",
       "implicit_affixes": [
-        "of_haste",
+        "of_wisdom",
         "of_the_cat"
       ],
       "item_tier": 2,
@@ -1170,6 +1172,61 @@
       ],
       "inn_find": "rainbow",
       "overlay": "inn_shoe"
+    },
+    {
+      "id": "blacksteel_sabatons",
+      "name": "Blacksteel Sabatons",
+      "slot": "boots",
+      "rarity": "legendary",
+      "tile": "boots_iron_2_obsidian.png",
+      "overlay": "boots_blacksteel",
+      "base_type": "greaves",
+      "armor": 16,
+      "evasion": 21,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "These were silver before the tar pits.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_might",
+        "of_vitality",
+        "of_haste"
+      ]
+    },
+    {
+      "id": "runewalker_boots",
+      "name": "Runewalker Boots",
+      "slot": "boots",
+      "rarity": "legendary",
+      "tile": "boots_4_green_violet.png",
+      "base_type": "treads",
+      "armor": 16,
+      "evasion": 21,
+      "item_tier": 5,
+      "flavor_tags": [],
+      "lore": "Each sole is a spell with the last word missing.",
+      "drop_weights": [
+        0,
+        0,
+        0,
+        2,
+        8
+      ],
+      "unique": false,
+      "enchant_chance": 0.15,
+      "implicit_affixes": [
+        "of_wisdom",
+        "of_lingering",
+        "of_swiftness"
+      ]
     }
   ]
 }

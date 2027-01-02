@@ -39,6 +39,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "hand_axe_2_new.png",
+      "overlay": "held_orcish_hand_axe",
       "base_type": "hand_axe",
       "weapon_class": "1H",
       "damage_min": 15,
@@ -67,6 +68,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "hand_axe_3.png",
+      "overlay": "held_steel_hand_axe",
       "base_type": "hand_axe",
       "weapon_class": "1H",
       "damage_min": 24,
@@ -122,6 +124,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "war_axe_2.png",
+      "overlay": "held_dwarven_war_axe",
       "base_type": "war_axe",
       "weapon_class": "1H",
       "damage_min": 22,
@@ -150,6 +153,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "war_axe_4.png",
+      "overlay": "held_steel_war_axe",
       "base_type": "war_axe",
       "weapon_class": "1H",
       "damage_min": 33,
@@ -179,6 +183,7 @@
       "slot": "weapon",
       "rarity": "epic",
       "tile": "war_axe_5.png",
+      "overlay": "held_runed_war_axe",
       "base_type": "war_axe",
       "weapon_class": "1H",
       "damage_min": 52,
@@ -236,6 +241,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "battle_axe_3.png",
+      "overlay": "held_steel_battle_axe",
       "base_type": "battle_axe",
       "weapon_class": "2H",
       "damage_min": 60,
@@ -265,6 +271,7 @@
       "slot": "weapon",
       "rarity": "epic",
       "tile": "battle_axe_5.png",
+      "overlay": "held_runed_battle_axe",
       "base_type": "battle_axe",
       "weapon_class": "2H",
       "damage_min": 104,
@@ -294,6 +301,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "battle_axe_7.png",
+      "overlay": "held_warlord_battle_axe",
       "base_type": "battle_axe",
       "weapon_class": "2H",
       "damage_min": 145,
@@ -439,6 +447,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "executioner_axe_5.png",
+      "overlay": "held_doomed_executioner",
       "base_type": "executioner_axe",
       "weapon_class": "2H",
       "damage_min": 154,
@@ -468,6 +477,7 @@
       "slot": "weapon",
       "rarity": "common",
       "tile": "club_old.png",
+      "overlay": "held_club",
       "base_type": "club",
       "weapon_class": "1H",
       "damage_min": 10,
@@ -493,7 +503,8 @@
       "name": "Spiked Club",
       "slot": "weapon",
       "rarity": "common",
-      "tile": "club_new.png",
+      "tile": "club_nails.png",
+      "overlay": "held_spiked_club",
       "base_type": "club",
       "weapon_class": "1H",
       "damage_min": 9,
@@ -546,6 +557,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "mace_2_new.png",
+      "overlay": "held_steel_mace",
       "base_type": "mace",
       "weapon_class": "1H",
       "damage_min": 22,
@@ -574,6 +586,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "mace_3_new.png",
+      "overlay": "held_dwarven_mace",
       "base_type": "mace",
       "weapon_class": "1H",
       "damage_min": 33,
@@ -631,6 +644,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "morningstar_2_new.png",
+      "overlay": "held_steel_morningstar",
       "base_type": "morningstar",
       "weapon_class": "1H",
       "damage_min": 38,
@@ -660,6 +674,7 @@
       "slot": "weapon",
       "rarity": "epic",
       "tile": "morningstar_3.png",
+      "overlay": "held_runed_morningstar",
       "base_type": "morningstar",
       "weapon_class": "1H",
       "damage_min": 60,
@@ -711,7 +726,7 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_might",
-        "of_sharpness"
+        "of_shadows"
       ]
     },
     {
@@ -742,7 +757,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_might",
-        "of_sharpness"
+        "of_shadows"
       ]
     },
     {
@@ -751,6 +766,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "flail_1_new.png",
+      "overlay": "held_flail",
       "base_type": "flail",
       "weapon_class": "1H",
       "damage_min": 22,
@@ -837,6 +853,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "hammer_2_new.png",
+      "overlay": "held_warhammer",
       "base_type": "hammer",
       "weapon_class": "1H",
       "damage_min": 12,
@@ -865,6 +882,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "hammer_3.png",
+      "overlay": "held_steel_warhammer",
       "base_type": "hammer",
       "weapon_class": "1H",
       "damage_min": 28,
@@ -923,6 +941,7 @@
       "slot": "weapon",
       "rarity": "common",
       "tile": "spear_1.png",
+      "overlay": "held_spear",
       "base_type": "spear",
       "weapon_class": "1H",
       "damage_min": 12,
@@ -977,6 +996,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "spear_3.png",
+      "overlay": "held_steel_spear",
       "base_type": "spear",
       "weapon_class": "1H",
       "damage_min": 29,
@@ -1063,6 +1083,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "halberd_2.png",
+      "overlay": "held_steel_halberd",
       "base_type": "halberd",
       "weapon_class": "2H",
       "damage_min": 50,
@@ -1092,6 +1113,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "bardiche_1.png",
+      "overlay": "held_bardiche",
       "base_type": "bardiche",
       "weapon_class": "2H",
       "damage_min": 56,
@@ -1121,6 +1143,7 @@
       "slot": "weapon",
       "rarity": "epic",
       "tile": "bardiche_4.png",
+      "overlay": "held_runed_bardiche",
       "base_type": "bardiche",
       "weapon_class": "2H",
       "damage_min": 104,
@@ -1172,7 +1195,7 @@
       "unique": false,
       "enchant_chance": 0.05,
       "implicit_affixes": [
-        "of_sharpness"
+        "of_shadows"
       ]
     },
     {
@@ -1181,6 +1204,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "scythe_3.png",
+      "overlay": "held_reapers_scythe",
       "base_type": "scythe",
       "weapon_class": "2H",
       "damage_min": 122,
@@ -1203,7 +1227,7 @@
       "enchant_chance": 0.15,
       "implicit_affixes": [
         "of_shadows",
-        "of_sharpness"
+        "of_executioner"
       ]
     },
     {
@@ -1327,6 +1351,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "claymore_blessed.png",
+      "overlay": "held_blessed_claymore",
       "base_type": "claymore",
       "weapon_class": "2H",
       "damage_min": 132,
@@ -1417,6 +1442,7 @@
       "slot": "weapon",
       "rarity": "common",
       "tile": "quarterstaff_2.png",
+      "overlay": "held_quarterstaff",
       "base_type": "quarterstaff",
       "weapon_class": "2H",
       "damage_min": 16,
@@ -1443,6 +1469,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "quarterstaff_3.png",
+      "overlay": "held_metal_staff",
       "base_type": "quarterstaff",
       "weapon_class": "2H",
       "damage_min": 25,
@@ -1471,6 +1498,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "lajatang_2.png",
+      "overlay": "held_lajatang",
       "base_type": "lajatang",
       "weapon_class": "2H",
       "damage_min": 57,
@@ -1530,6 +1558,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "bullwhip_new.png",
+      "overlay": "held_braided_whip",
       "base_type": "bullwhip",
       "weapon_class": "1H",
       "damage_min": 27,
@@ -1552,7 +1581,7 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_haste",
-        "of_sharpness"
+        "of_storms"
       ]
     },
     {
@@ -1569,7 +1598,6 @@
       "speed": 0.85,
       "item_tier": 4,
       "flavor_tags": [
-        "lightning",
         "fire"
       ],
       "lore": "Made in Pandemonium by someone who was sorry about it afterwards.",
@@ -1583,7 +1611,7 @@
       "unique": false,
       "enchant_chance": 0.15,
       "implicit_affixes": [
-        "of_sharpness",
+        "of_embers",
         "of_haste",
         "of_lifesteal"
       ]
@@ -1594,6 +1622,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "ankus.png",
+      "overlay": "held_ankus",
       "base_type": "ankus",
       "weapon_class": "1H",
       "damage_min": 28,
@@ -1651,6 +1680,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "cutlass_3.png",
+      "overlay": "held_naval_cutlass",
       "base_type": "cutlass",
       "weapon_class": "1H",
       "damage_min": 28,
@@ -1736,6 +1766,7 @@
       "slot": "weapon",
       "speed": 0.8,
       "tile": "quarterstaff_3_navy.png",
+      "overlay": "held_metal_staff_nightblue",
       "unique": false,
       "weapon_class": "2H"
     },
@@ -1757,7 +1788,7 @@
       ],
       "id": "broad_axe_voidwrought",
       "implicit_affixes": [
-        "of_sharpness",
+        "of_shadows",
         "of_might"
       ],
       "item_tier": 2,
@@ -1798,6 +1829,7 @@
       "slot": "weapon",
       "speed": 0.7,
       "tile": "spear_3_moss.png",
+      "overlay": "held_steel_spear_mossy",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "steel_spear"
@@ -1858,7 +1890,7 @@
       "id": "warhammer_rosegold",
       "implicit_affixes": [
         "of_might",
-        "of_sharpness"
+        "of_devotion"
       ],
       "item_tier": 2,
       "lore": "This was very fashionable about eighty years ago.",
@@ -1867,6 +1899,7 @@
       "slot": "weapon",
       "speed": 0.6,
       "tile": "hammer_2_new_rosegold.png",
+      "overlay": "held_warhammer_rosegold",
       "unique": false,
       "weapon_class": "1H",
       "recolor_of": "warhammer"
@@ -1910,8 +1943,8 @@
     },
     {
       "base_type": "bullwhip",
-      "damage_max": 22,
-      "damage_min": 12,
+      "damage_max": 48,
+      "damage_min": 26,
       "damage_type": "lightning",
       "default_tint": {
         "hue": 0,
@@ -1927,13 +1960,12 @@
       ],
       "enchant_chance": 0.05,
       "flavor_tags": [
-        "lightning",
-        "holy"
+        "lightning"
       ],
       "id": "bullwhip_gilded",
       "implicit_affixes": [
         "of_haste",
-        "of_sharpness"
+        "of_storms"
       ],
       "item_tier": 2,
       "lore": "Gold leaf over something cheaper.",
@@ -1963,7 +1995,7 @@
       ],
       "id": "runed_broad_axe_azure",
       "implicit_affixes": [
-        "of_sharpness",
+        "of_frost",
         "of_might"
       ],
       "item_tier": 4,
@@ -1996,7 +2028,7 @@
       "id": "runed_bardiche_mossy",
       "implicit_affixes": [
         "of_might",
-        "of_sharpness",
+        "of_venom",
         "of_executioner"
       ],
       "item_tier": 4,
@@ -2006,6 +2038,7 @@
       "slot": "weapon",
       "speed": 1.05,
       "tile": "bardiche_4_moss.png",
+      "overlay": "held_runed_bardiche_mossy",
       "unique": false,
       "weapon_class": "2H",
       "recolor_of": "runed_bardiche"
@@ -2029,7 +2062,7 @@
       "id": "giant_club_crimson",
       "implicit_affixes": [
         "of_might",
-        "of_sharpness"
+        "of_embers"
       ],
       "item_tier": 3,
       "lore": "Quenched in dragon's blood, and it never quite washed out.",
@@ -2128,6 +2161,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "hand_axe_3_iron.png",
+      "overlay": "held_orc_raider_axe",
       "base_type": "hand_axe",
       "weapon_class": "1H",
       "damage_min": 26,
@@ -2259,7 +2293,7 @@
         "of_pestcaller",
         "of_lingering_pestilence"
       ],
-      "overlay": "bullwhip_new"
+      "overlay": "held_serpent_scourge"
     },
     {
       "id": "wyrmbane",
@@ -2300,6 +2334,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "scythe_3_obsidian.png",
+      "overlay": "held_sigmunds_sickle",
       "base_type": "scythe",
       "weapon_class": "2H",
       "damage_min": 14,
@@ -2344,6 +2379,7 @@
       "slot": "weapon",
       "rarity": "rare",
       "tile": "ankus_iron.png",
+      "overlay": "held_blorks_pickaxe",
       "base_type": "mace",
       "weapon_class": "1H",
       "damage_min": 14,
@@ -2387,6 +2423,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "spear_3_teal.png",
+      "overlay": "held_ilsuiw_trident",
       "base_type": "spear",
       "weapon_class": "1H",
       "damage_min": 29,
@@ -2456,7 +2493,7 @@
       "enchant_chance": 0.1,
       "implicit_affixes": [
         "of_might",
-        "of_sharpness"
+        "of_frost"
       ]
     },
     {
@@ -2465,6 +2502,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "bardiche_4_frost.png",
+      "overlay": "held_glacial_bardiche",
       "base_type": "bardiche",
       "weapon_class": "2H",
       "damage_min": 129,
@@ -2526,6 +2564,7 @@
       "slot": "weapon",
       "rarity": "epic",
       "tile": "spear_3_venom.png",
+      "overlay": "held_viper_lance",
       "base_type": "spear",
       "weapon_class": "1H",
       "damage_min": 45,
@@ -2662,7 +2701,7 @@
       "slot": "weapon",
       "rarity": "common",
       "tile": "casters/wand_copper_copper.png",
-      "overlay": "held_rod_ruby_old_copper",
+      "overlay": "held_copper_wand",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 4,
@@ -2809,7 +2848,7 @@
       "slot": "weapon",
       "rarity": "epic",
       "tile": "casters/staff_7_void.png",
-      "overlay": "staff_7_void",
+      "overlay": "held_elder_staff",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 18,
@@ -3252,7 +3291,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "casters/staff_7_frost.png",
-      "overlay": "staff_7_frost",
+      "overlay": "held_frostbinder_staff",
       "base_type": "staff",
       "weapon_class": "caster",
       "damage_min": 18,
@@ -3373,7 +3412,7 @@
       "slot": "weapon",
       "rarity": "uncommon",
       "tile": "casters/wand_glass_void.png",
-      "overlay": "held_rod_blue_old_void",
+      "overlay": "held_runed_wand_void",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 6,
@@ -3682,7 +3721,7 @@
       "slot": "weapon",
       "rarity": "legendary",
       "tile": "casters/wand_glass_violet.png",
-      "overlay": "held_rod_blue_old_violet",
+      "overlay": "held_duelist_wand_violet",
       "base_type": "wand",
       "weapon_class": "caster",
       "damage_min": 22,
@@ -4588,6 +4627,34 @@
         "of_vitality"
       ],
       "inn_find": "barrel"
+    },
+    {
+      "id": "shortbow",
+      "name": "Shortbow",
+      "slot": "weapon",
+      "rarity": "common",
+      "tile": "shortbow.png",
+      "overlay": "held_shortbow",
+      "base_type": "shortbow",
+      "weapon_class": "ranged",
+      "damage_min": 5,
+      "damage_max": 9,
+      "damage_type": "physical",
+      "speed": 0.7,
+      "item_tier": 1,
+      "flavor_tags": [],
+      "lore": "Strung with a cat's whiskers, or so the cat claims.",
+      "drop_weights": [
+        50,
+        30,
+        5,
+        0,
+        0
+      ],
+      "two_handed": true,
+      "unique": false,
+      "enchant_chance": 0.05,
+      "implicit_affixes": []
     }
   ]
 }
